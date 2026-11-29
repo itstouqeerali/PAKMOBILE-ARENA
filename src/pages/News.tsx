@@ -4,7 +4,6 @@ import {
   Sparkles, 
   BookOpen, 
   Flame, 
-  Calculator,
   Scale,
   Search,
   Check,
@@ -16,7 +15,6 @@ import { NewsCard } from '../components/NewsCard';
 
 interface NewsPageProps {
   onNavigateToHome?: () => void;
-  onNavigateToPta?: () => void;
   onNavigateToCompare?: () => void;
 }
 
@@ -24,7 +22,6 @@ const FALLBACK_IMAGE = 'https://images.unsplash.com/photo-1511707171634-5f897ff0
 
 export const NewsPage: React.FC<NewsPageProps> = ({
   onNavigateToHome,
-  onNavigateToPta,
   onNavigateToCompare
 }) => {
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
@@ -68,8 +65,6 @@ export const NewsPage: React.FC<NewsPageProps> = ({
 
   const getCategoryBadgeClass = (category: string) => {
     switch (category) {
-      case 'PTA & Taxes':
-        return 'bg-amber-100 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 border-amber-200 dark:border-amber-800/60';
       case 'Market Trends':
         return 'bg-orange-100 dark:bg-orange-950/60 text-orange-800 dark:text-orange-300 border-orange-200 dark:border-orange-800/60';
       case 'Telecom':
@@ -101,7 +96,7 @@ export const NewsPage: React.FC<NewsPageProps> = ({
           </h1>
 
           <p className="text-sm sm:text-base text-gray-600 dark:text-zinc-400 leading-relaxed font-normal">
-            Real-time regulatory updates on PTA taxes, domestic assembly figures, carrier 5G frameworks, and retail price movements across Karachi, Lahore, and Islamabad.
+            Real-time updates on new launches, domestic assembly figures, carrier 5G frameworks, and retail price movements across Karachi, Lahore, and Islamabad.
           </p>
 
           {/* Search bar */}
@@ -110,7 +105,7 @@ export const NewsPage: React.FC<NewsPageProps> = ({
               <Search className="w-4 h-4 text-gray-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
               <input
                 type="text"
-                placeholder="Search topics, FBR tax, 5G, or chipsets..."
+                placeholder="Search topics, 5G, prices, or chipsets..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 className="w-full pl-10 pr-4 py-2 text-xs sm:text-sm bg-white dark:bg-zinc-900 border border-gray-200 dark:border-zinc-800 rounded-xl text-gray-900 dark:text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-orange-500/20 focus:border-orange-500 shadow-2xs"
@@ -144,7 +139,6 @@ export const NewsPage: React.FC<NewsPageProps> = ({
                 }`}
               >
                 {cat === 'All' && <BookOpen className="w-3.5 h-3.5" />}
-                {cat === 'PTA & Taxes' && <Calculator className="w-3.5 h-3.5" />}
                 {cat === 'Market Trends' && <Flame className="w-3.5 h-3.5" />}
                 <span>{cat}</span>
               </button>
@@ -193,27 +187,18 @@ export const NewsPage: React.FC<NewsPageProps> = ({
         <div className="bg-orange-50 dark:bg-orange-950/30 border border-orange-200 dark:border-orange-800/50 rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="space-y-1.5 text-center md:text-left">
             <div className="inline-flex items-center gap-1.5 text-xs font-bold text-orange-800 dark:text-orange-300 uppercase tracking-wider">
-              <Calculator className="w-4 h-4 text-orange-600 dark:text-orange-400" />
+              <Scale className="w-4 h-4 text-orange-600 dark:text-orange-400" />
               <span>Smart Buyer Verification</span>
             </div>
             <h3 className="text-xl sm:text-2xl font-extrabold text-gray-900 dark:text-white font-['Outfit']">
-              Planning to import or buy a new phone?
+              Planning to buy a new phone?
             </h3>
             <p className="text-xs sm:text-sm text-gray-600 dark:text-zinc-300 max-w-xl">
-              Calculate exact FBR DIRBS custom duties on Passport or CNIC, or compare any two models side-by-side with official Pakistan market prices.
+              Compare any two models side-by-side with official Pakistan market prices, full specs and camera details.
             </p>
           </div>
 
           <div className="flex items-center gap-3 shrink-0">
-            {onNavigateToPta && (
-              <button
-                onClick={onNavigateToPta}
-                className="px-4 py-2.5 bg-orange-600 hover:bg-orange-700 text-white text-xs sm:text-sm font-bold rounded-xl transition-all shadow-xs flex items-center gap-2 cursor-pointer"
-              >
-                <Calculator className="w-4 h-4" />
-                <span>PTA Calculator</span>
-              </button>
-            )}
             {onNavigateToCompare && (
               <button
                 onClick={onNavigateToCompare}

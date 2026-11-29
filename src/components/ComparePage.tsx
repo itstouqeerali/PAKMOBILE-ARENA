@@ -4,7 +4,6 @@ import {
   Scale, 
   Plus, 
   X, 
-  ShieldCheck, 
   Cpu, 
   Camera, 
   Battery, 
@@ -21,7 +20,6 @@ interface ComparePageProps {
   onRemovePhone: (phoneId: string) => void;
   onAddPhone: (phone: PhoneSpec) => void;
   onSelectPhone: (phone: PhoneSpec) => void;
-  onNavigateToPta: (phone?: PhoneSpec) => void;
   onBackToHome: () => void;
   onAskAi?: (prompt: string) => void;
 }
@@ -31,7 +29,6 @@ export const ComparePage: React.FC<ComparePageProps> = ({
   onRemovePhone,
   onAddPhone,
   onSelectPhone,
-  onNavigateToPta,
   onBackToHome,
   onAskAi,
 }) => {
@@ -148,7 +145,7 @@ export const ComparePage: React.FC<ComparePageProps> = ({
               <span>1v1 Smartphone Comparison</span>
             </h1>
             <p className="text-[11px] sm:text-xs text-gray-500 dark:text-zinc-400 mt-0.5 max-w-md md:max-w-xl mx-auto">
-              Side-by-side hardware specifications, Pakistan market pricing, and official PTA tax duties.
+              Side-by-side hardware specifications and Pakistan market pricing.
             </p>
           </div>
 
@@ -177,7 +174,7 @@ export const ComparePage: React.FC<ComparePageProps> = ({
                 Select 2 Smartphones to Compare
               </h2>
               <p className="text-xs sm:text-sm text-gray-600 dark:text-zinc-400 mt-2 max-w-md mx-auto leading-relaxed">
-                Choose 2 smartphones from our Pakistani market catalog to evaluate direct 1v1 hardware specifications, camera optics, benchmark processing, and official PTA tax duties.
+                Choose 2 smartphones from our Pakistani market catalog to evaluate direct 1v1 hardware specifications, camera optics and benchmark processing.
               </p>
             </div>
 
@@ -235,7 +232,7 @@ export const ComparePage: React.FC<ComparePageProps> = ({
                             className="w-10 h-10 object-contain bg-gray-50 dark:bg-white/5 p-1 rounded-lg border border-gray-200 dark:border-white/10 group-hover:scale-105 transition-transform"
                             referrerPolicy="no-referrer"
                             onError={(e) => {
-                              e.currentTarget.src = "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=80";
+                              e.currentTarget.src = "/images/phone-placeholder.svg";
                             }}
                           />
                           <div className="min-w-0">
@@ -306,7 +303,7 @@ export const ComparePage: React.FC<ComparePageProps> = ({
                       className="max-h-16 sm:max-h-24 w-auto object-contain drop-shadow-xs group-hover:scale-105 transition-transform"
                       referrerPolicy="no-referrer"
                       onError={(e) => {
-                        e.currentTarget.src = "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=80";
+                        e.currentTarget.src = "/images/phone-placeholder.svg";
                       }}
                     />
                   </div>
@@ -329,21 +326,13 @@ export const ComparePage: React.FC<ComparePageProps> = ({
                     </div>
                   </div>
 
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 w-full mt-auto">
+                  <div className="w-full mt-auto">
                     <button
                       onClick={() => onSelectPhone(phone1)}
                       className="py-1.5 px-2 rounded-lg bg-orange-600 hover:bg-orange-700 text-white text-[10px] sm:text-xs font-bold transition-all shadow-xs flex items-center justify-center gap-1 cursor-pointer"
                     >
                       <Eye className="w-3 h-3" />
                       <span>Specs</span>
-                    </button>
-
-                    <button
-                      onClick={() => onNavigateToPta(phone1)}
-                      className="py-1.5 px-2 rounded-lg bg-white dark:bg-white/5 hover:bg-gray-50 dark:hover:bg-white/10 border border-gray-200 dark:border-white/10 text-gray-700 dark:text-zinc-300 text-[10px] sm:text-xs font-semibold transition-all flex items-center justify-center gap-1 cursor-pointer"
-                    >
-                      <ShieldCheck className="w-3 h-3 text-orange-600 dark:text-orange-400" />
-                      <span>PTA</span>
                     </button>
                   </div>
                 </div>
@@ -368,7 +357,7 @@ export const ComparePage: React.FC<ComparePageProps> = ({
                       className="max-h-16 sm:max-h-24 w-auto object-contain drop-shadow-xs group-hover:scale-105 transition-transform"
                       referrerPolicy="no-referrer"
                       onError={(e) => {
-                        e.currentTarget.src = "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=80";
+                        e.currentTarget.src = "/images/phone-placeholder.svg";
                       }}
                     />
                   </div>
@@ -391,21 +380,13 @@ export const ComparePage: React.FC<ComparePageProps> = ({
                     </div>
                   </div>
 
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 w-full mt-auto">
+                  <div className="w-full mt-auto">
                     <button
                       onClick={() => onSelectPhone(phone2)}
                       className="py-1.5 px-2 rounded-lg bg-orange-600 hover:bg-orange-700 text-white text-[10px] sm:text-xs font-bold transition-all shadow-xs flex items-center justify-center gap-1 cursor-pointer"
                     >
                       <Eye className="w-3 h-3" />
                       <span>Specs</span>
-                    </button>
-
-                    <button
-                      onClick={() => onNavigateToPta(phone2)}
-                      className="py-1.5 px-2 rounded-lg bg-white dark:bg-white/5 hover:bg-gray-50 dark:hover:bg-white/10 border border-gray-200 dark:border-white/10 text-gray-700 dark:text-zinc-300 text-[10px] sm:text-xs font-semibold transition-all flex items-center justify-center gap-1 cursor-pointer"
-                    >
-                      <ShieldCheck className="w-3 h-3 text-orange-600 dark:text-orange-400" />
-                      <span>PTA</span>
                     </button>
                   </div>
                 </div>
@@ -474,7 +455,7 @@ export const ComparePage: React.FC<ComparePageProps> = ({
                                   className="w-7 h-7 object-contain bg-gray-50 dark:bg-white/5 p-0.5 rounded-lg border border-gray-200 dark:border-white/10"
                                   referrerPolicy="no-referrer"
                                   onError={(e) => {
-                                    e.currentTarget.src = "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=80";
+                                    e.currentTarget.src = "/images/phone-placeholder.svg";
                                   }}
                                 />
                                 <div className="min-w-0">
@@ -579,68 +560,7 @@ export const ComparePage: React.FC<ComparePageProps> = ({
                 </div>
               </div>
 
-              {/* 2. PTA DIRBS Customs Duty Breakdown */}
-              <div className="rounded-2xl bg-white dark:bg-white/5 dark:backdrop-blur-xl border border-gray-200 dark:border-white/10 shadow-xs dark:shadow-2xl overflow-hidden">
-                <div className="px-3 sm:px-4 py-2 sm:py-2.5 bg-slate-50/80 dark:bg-white/5 border-b border-gray-200 dark:border-white/10 flex items-center justify-center sm:justify-start gap-2">
-                  <div className="w-5 h-5 rounded-md bg-orange-100 dark:bg-orange-950/80 text-orange-700 dark:text-orange-400 flex items-center justify-center flex-shrink-0">
-                    <ShieldCheck className="w-3 h-3" />
-                  </div>
-                  <h3 className="text-xs font-bold uppercase tracking-wider text-slate-800 dark:text-slate-200 font-['Outfit']">
-                    PTA DIRBS Tax Duties (FBR Pakistan 2026)
-                  </h3>
-                </div>
-
-                <div className="p-1.5 sm:p-2.5">
-                  
-                  {/* Passport Tax */}
-                  <div className="py-2 px-2 border-b border-gray-100 dark:border-white/5">
-                    <div className="text-[10px] font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase text-center py-0.5">
-                      Passport Registration Duty
-                    </div>
-                    <div className="grid grid-cols-2 divide-x divide-gray-200 dark:divide-white/10 text-center items-center mt-0.5">
-                      <div className="text-xs md:text-sm font-bold text-slate-900 dark:text-slate-100 text-center leading-snug px-1.5">
-                        {phone1 ? formatPKR(phone1.ptaTax.passportTaxPKR) : '-'}
-                      </div>
-                      <div className="text-xs md:text-sm font-bold text-slate-900 dark:text-slate-100 text-center leading-snug px-1.5">
-                        {phone2 ? formatPKR(phone2.ptaTax.passportTaxPKR) : <span className="text-xs text-slate-400 dark:text-slate-500 font-normal italic">-</span>}
-                      </div>
-                    </div>
-                  </div>
-
-                  {/* CNIC Tax */}
-                  <div className="py-2 px-2 border-b border-gray-100 dark:border-white/5">
-                    <div className="text-[10px] font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase text-center py-0.5">
-                      CNIC Registration Duty
-                    </div>
-                    <div className="grid grid-cols-2 divide-x divide-gray-200 dark:divide-white/10 text-center items-center mt-0.5">
-                      <div className="text-xs md:text-sm font-bold text-slate-900 dark:text-slate-100 text-center leading-snug px-1.5">
-                        {phone1 ? formatPKR(phone1.ptaTax.cnicTaxPKR) : '-'}
-                      </div>
-                      <div className="text-xs md:text-sm font-bold text-slate-900 dark:text-slate-100 text-center leading-snug px-1.5">
-                        {phone2 ? formatPKR(phone2.ptaTax.cnicTaxPKR) : <span className="text-xs text-slate-400 dark:text-slate-500 font-normal italic">-</span>}
-                      </div>
-                    </div>
-                  </div>
-
-                  {/* PTA Status */}
-                  <div className="py-2 px-2">
-                    <div className="text-[10px] font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase text-center py-0.5">
-                      PTA Approval Status
-                    </div>
-                    <div className="grid grid-cols-2 divide-x divide-gray-200 dark:divide-white/10 text-center items-center mt-0.5">
-                      <div className="text-xs md:text-sm font-bold text-slate-900 dark:text-slate-100 text-center leading-snug px-1.5">
-                        {phone1 ? phone1.ptaTax.status : '-'}
-                      </div>
-                      <div className="text-xs md:text-sm font-bold text-slate-900 dark:text-slate-100 text-center leading-snug px-1.5">
-                        {phone2 ? phone2.ptaTax.status : <span className="text-xs text-slate-400 dark:text-slate-500 font-normal italic">-</span>}
-                      </div>
-                    </div>
-                  </div>
-
-                </div>
-              </div>
-
-              {/* 3. Performance & Processing */}
+              {/* 2. Performance & Processing */}
               <div className="rounded-2xl bg-white dark:bg-white/5 dark:backdrop-blur-xl border border-gray-200 dark:border-white/10 shadow-xs dark:shadow-2xl overflow-hidden">
                 <div className="px-3 sm:px-4 py-2 sm:py-2.5 bg-slate-50/80 dark:bg-white/5 border-b border-gray-200 dark:border-white/10 flex items-center justify-center sm:justify-start gap-2">
                   <div className="w-5 h-5 rounded-md bg-orange-100 dark:bg-orange-950/80 text-orange-700 dark:text-orange-400 flex items-center justify-center flex-shrink-0">

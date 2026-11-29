@@ -3,8 +3,6 @@ import {
   ArrowLeft, 
   Scale, 
   Check, 
-  ShieldCheck, 
-  Calculator, 
   Star, 
   CheckCircle2, 
   XCircle, 
@@ -39,7 +37,6 @@ interface PhoneDetailPageProps {
   onSelectBrand?: (brand: string) => void;
   onToggleCompare: (phone: PhoneSpec) => void;
   isCompared: boolean;
-  onNavigateToPta: (phone?: PhoneSpec) => void;
   onNavigateToCompare: () => void;
   onSelectPhone?: (phone: PhoneSpec) => void;
   onAskAi?: (prompt: string) => void;
@@ -416,7 +413,6 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
   onSelectBrand,
   onToggleCompare,
   isCompared,
-  onNavigateToPta,
   onNavigateToCompare,
   onSelectPhone,
   onAskAi,
@@ -560,7 +556,7 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
       image: absoluteImages,
       description:
         phone.metaDescription ||
-        `Official ${phone.name} price in Pakistan starts at Rs. ${phone.pricePKR?.toLocaleString('en-PK')}. View full specs, camera details, battery life, and PTA tax values.`,
+        `Official ${phone.name} price in Pakistan starts at Rs. ${phone.pricePKR?.toLocaleString('en-PK')}. View full specs, camera details, battery life, and full specifications.`,
       brand: {
         '@type': 'Brand',
         name: phone.brand,
@@ -586,11 +582,6 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
         },
       },
       additionalProperty: [
-        {
-          '@type': 'PropertyValue',
-          name: 'PTA Status',
-          value: phone.ptaTax?.status || 'PTA Approved',
-        },
         {
           '@type': 'PropertyValue',
           name: 'RAM',
@@ -654,7 +645,6 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
     phone.marketPriceRangePKR,
     phone.metaDescription,
     phone.variants,
-    phone.ptaTax,
     phone.specs,
     currentVariant,
     activePricePKR,
@@ -764,15 +754,13 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
       `Flagship ${p.specs.display.split(',')[0]} with ${p.specs.refreshRate} refresh rate and high outdoor visibility`,
       `Advanced optics featuring ${p.specs.mainCamera.split('+')[0].trim()} with exceptional dynamic range`,
       `Long-lasting ${p.specs.battery} battery with rapid ${p.specs.charging.split(',')[0]} support`,
-      `Verified PTA DIRBS tax registration status available nationwide across Pakistan`,
+      `Official 1-year brand warranty with nationwide service coverage`,
     ];
   };
 
   const getCons = (p: PhoneSpec) => {
     return [
-      p.pricePKR > 200000 
-        ? `High PTA custom duty slab on passport/CNIC registration for non-official units` 
-        : `No official expandable microSD slot for external storage`,
+      `No official expandable microSD slot for external storage`,
       `Premium retail price reflects prevailing Pakistani market exchange rates`,
       `Fast charging brick may need to be acquired separately depending on retail box pack`,
     ];
@@ -824,7 +812,7 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
       <div className="w-full max-w-5xl mx-auto px-3 sm:px-4 py-3 space-y-4 bg-transparent">
         
         {/* ========================================================================= */}
-        {/* SEQUENCE 1: VISUALIZER, PRICING, VARIANTS, & PTA CUSTOM DUTIES           */}
+        {/* SEQUENCE 1: VISUALIZER, PRICING & VARIANTS                                */}
         {/* ========================================================================= */}
         <div className="grid grid-cols-1 md:grid-cols-12 gap-4 items-start">
           
@@ -845,7 +833,7 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
                     className="max-h-64 sm:max-h-72 w-auto object-contain drop-shadow-md dark:drop-shadow-[0_10px_25px_rgba(0,0,0,0.6)] group-hover:scale-105 transition-all duration-300 animate-in fade-in zoom-in-95"
                     referrerPolicy="no-referrer"
                     onError={(e) => {
-                      e.currentTarget.src = "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=80";
+                      e.currentTarget.src = "/images/phone-placeholder.svg";
                     }}
                   />
                 </div>
@@ -856,11 +844,6 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
                 {phone.brand}
               </span>
 
-              {/* PTA Verified Badge */}
-              <span className="absolute top-3 right-3 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider rounded-md bg-orange-50 dark:bg-orange-950/60 text-orange-800 dark:text-orange-300 border border-orange-200 dark:border-orange-800/60 flex items-center gap-1 shadow-2xs">
-                <ShieldCheck className="w-3 h-3 text-orange-600 dark:text-orange-400" />
-                <span>PTA Verified</span>
-              </span>
             </div>
 
             {/* Official Colorways Selection */}
@@ -907,10 +890,10 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
 
           </div>
 
-          {/* Right Column: Title, Pricing & PTA Duty Section */}
+          {/* Right Column: Title & Pricing Section */}
           <div className="md:col-span-7 space-y-3">
             
-            {/* Standalone Price & PTA Duty Card */}
+            {/* Standalone Price Card */}
             <div className="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-4 space-y-4 shadow-2xs">
               <div>
                 <div className="flex flex-wrap items-center gap-2 text-xs text-slate-500 dark:text-zinc-400 mb-1.5">
@@ -918,16 +901,16 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
                     {phone.brand} Official
                   </span>
 
-                  {/* Rating indicator */}
-                  <div className="flex items-center gap-1 font-bold text-[11px]">
-                    <Star className={`w-3.5 h-3.5 ${currentRating > 0 ? 'fill-amber-400 text-amber-400' : 'text-slate-300 dark:text-zinc-600'}`} />
-                    <span className={currentRating > 0 ? 'text-amber-600 dark:text-amber-400' : 'text-slate-700 dark:text-zinc-300'}>
-                      {currentRating.toFixed(1)}
-                    </span>
-                    <span className="text-slate-400 dark:text-zinc-500 font-normal">
-                      ({totalReviewsCount})
-                    </span>
-                  </div>
+                  {/* Rating indicator — shown only once real reviews exist */}
+                  {totalReviewsCount > 0 ? (
+                    <div className="flex items-center gap-1 font-bold text-[11px]">
+                      <Star className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />
+                      <span className="text-amber-600 dark:text-amber-400">{currentRating.toFixed(1)}</span>
+                      <span className="text-slate-400 dark:text-zinc-500 font-normal">({totalReviewsCount})</span>
+                    </div>
+                  ) : (
+                    <span className="text-[11px] font-medium text-slate-400 dark:text-zinc-500">No reviews yet</span>
+                  )}
 
                   <span>•</span>
                   <span>Released: {phone.releaseDate}</span>
@@ -937,7 +920,7 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
                   {phone.name}
                 </h1>
                 <p className="text-xs text-slate-500 dark:text-zinc-400 mt-0.5">
-                  1-Year Local Brand Warranty / Official PTA Approved
+                  1-Year Local Brand Warranty
                 </p>
               </div>
 
@@ -1002,62 +985,6 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
                 </div>
               </div>
 
-              {/* Official PTA Passport & CNIC Tax Breakdown */}
-              <div className="p-3.5 rounded-lg bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700/80 space-y-3">
-                <div className="flex items-center justify-between">
-                  <div className="flex items-center gap-1.5">
-                    <ShieldCheck className="w-4 h-4 text-orange-600 dark:text-orange-400 flex-shrink-0" />
-                    <span className="text-xs font-bold text-slate-900 dark:text-white">
-                      Official PTA Customs Duty Slabs
-                    </span>
-                  </div>
-                  <button 
-                    onClick={() => onNavigateToPta(phone)}
-                    className="text-xs font-bold text-orange-700 dark:text-orange-400 hover:text-orange-800 underline underline-offset-2 flex items-center gap-1 flex-shrink-0 cursor-pointer"
-                  >
-                    <Calculator className="w-3 h-3" />
-                    <span>Tax Slabs</span>
-                  </button>
-                </div>
-
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                  <div className="p-4 bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-700/80 shadow-2xs flex flex-col justify-between">
-                    <div>
-                      <span className="text-[11px] font-semibold text-slate-500 dark:text-zinc-400 block">PTA Passport Tax:</span>
-                      <span className="text-2xl font-bold font-sans tracking-tight text-orange-600 dark:text-orange-400 block mt-1">
-                        {"Rs " + ((phone.ptaPassportTax ?? phone.ptaTax.passportTaxPKR) || 0).toLocaleString('en-PK')}
-                      </span>
-                    </div>
-                    <span className="text-[10px] text-slate-400 dark:text-zinc-500 mt-2 block">
-                      Within 60 days of arrival in Pakistan
-                    </span>
-                  </div>
-
-                  <div className="p-4 bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-700/80 shadow-2xs flex flex-col justify-between">
-                    <div>
-                      <span className="text-[11px] font-semibold text-slate-500 dark:text-zinc-400 block">PTA CNIC Tax (ID Card):</span>
-                      <span className="text-2xl font-bold font-sans tracking-tight text-slate-900 dark:text-white block mt-1">
-                        {"Rs " + ((phone.ptaCnicTax ?? phone.ptaTax.cnicTaxPKR) || 0).toLocaleString('en-PK')}
-                      </span>
-                    </div>
-                    <span className="text-[10px] text-slate-400 dark:text-zinc-500 mt-2 block">
-                      Standard rate for non-travelers
-                    </span>
-                  </div>
-                </div>
-
-                {(phone.isLocallyAssembled || phone.ptaTax.isLocallyAssembled) && (
-                  <div className="flex items-center gap-1.5 text-[11px] font-medium text-orange-700 dark:text-orange-400 bg-orange-50 dark:bg-orange-950/40 p-2 rounded-lg border border-orange-200 dark:border-orange-800/40">
-                    <ShieldCheck className="w-3.5 h-3.5 flex-shrink-0 text-orange-600 dark:text-orange-400" />
-                    <span>(Pre-paid on official boxed retail warranty)</span>
-                  </div>
-                )}
-
-                <p className="text-[10px] text-slate-500 dark:text-zinc-400 leading-relaxed">
-                  * Official FBR DIRBS customs tax slabs. Boxed smartphones sold through authorized local distributors already include all PTA duties & taxes pre-paid in retail price.
-                </p>
-              </div>
-
               {/* Quick Specs Highlight Bar */}
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
                 <div className="p-2 bg-slate-50 dark:bg-slate-800/60 rounded-lg border border-slate-200/70 dark:border-slate-700/70 flex items-center gap-2">
@@ -1093,7 +1020,7 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
                 </div>
               </div>
 
-              {/* Action Buttons Bar: Compare and PTA Tax */}
+              {/* Action Buttons Bar: Compare */}
               <div className="flex flex-wrap items-center gap-2 pt-2 border-t border-slate-200/80 dark:border-slate-700/80">
                 <button
                   id="detail-compare-btn"
@@ -1108,14 +1035,6 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
                   <span>{isCompared ? 'In Compare' : 'Add to Compare'}</span>
                 </button>
 
-                <button
-                  id="detail-pta-calc-btn"
-                  onClick={() => onNavigateToPta(phone)}
-                  className="flex-1 min-w-[130px] py-2.5 px-3 rounded-xl font-bold text-xs bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700/60 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-zinc-200 transition-all flex items-center justify-center gap-2 cursor-pointer"
-                >
-                  <Calculator className="w-3.5 h-3.5 text-orange-600 dark:text-orange-400" />
-                  <span>PTA Tax Details</span>
-                </button>
               </div>
 
             </div>
@@ -1566,7 +1485,7 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
                 <textarea 
                   required
                   rows={3}
-                  placeholder="Share your thoughts on battery life, camera quality, PTA network coverage, thermals, or day-to-day usability..."
+                  placeholder="Share your thoughts on battery life, camera quality, network coverage, thermals, or day-to-day usability..."
                   value={reviewComment}
                   onChange={(e) => setReviewComment(e.target.value)}
                   className="w-full p-2.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-xs font-medium focus:outline-hidden focus:ring-1 focus:ring-orange-500 text-slate-900 dark:text-white"
@@ -1685,21 +1604,14 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
         <div className="bg-gradient-to-r from-orange-800 to-orange-900 dark:from-orange-950 dark:to-orange-950 border border-orange-700/40 rounded-xl p-4 sm:p-5 text-white shadow-xs flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="space-y-0.5 text-center sm:text-left">
             <h3 className="text-base sm:text-lg font-bold font-['Outfit']">
-              Compare with other devices or check PTA tax
+              Compare with other devices
             </h3>
             <p className="text-xs text-orange-100 max-w-xl">
-              Use our side-by-side comparison engine or calculate customs duties on any international phone model.
+              Use our side-by-side comparison engine to see how this phone stacks up against any other model.
             </p>
           </div>
 
           <div className="flex flex-col sm:flex-row items-center gap-2.5 w-full sm:w-auto">
-            <button
-              onClick={() => onNavigateToPta(phone)}
-              className="w-full sm:w-auto px-4 py-2 rounded-lg bg-white text-orange-800 text-xs font-bold hover:bg-orange-50 transition-colors shadow-xs flex items-center justify-center gap-1.5"
-            >
-              <Calculator className="w-4 h-4 text-orange-600" />
-              <span>PTA Tax Calculator</span>
-            </button>
             <button
               onClick={onNavigateToCompare}
               className="w-full sm:w-auto px-4 py-2 rounded-lg bg-orange-700 hover:bg-orange-600 border border-orange-500 text-white text-xs font-bold transition-colors shadow-xs flex items-center justify-center gap-1.5"

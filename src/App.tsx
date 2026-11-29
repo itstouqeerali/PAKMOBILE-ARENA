@@ -7,14 +7,14 @@ import { Home } from './pages/Home';
 import { BrandPage } from './components/BrandPage';
 import { PhoneDetailPage } from './components/PhoneDetailPage';
 import { ComparePage } from './components/ComparePage';
-import { PtaTaxPage } from './components/PtaTaxPage';
 import News from './pages/News';
 import NewsDetail from './pages/NewsDetail';
 import { Footer } from './components/Footer';
-import { TrustStrip } from './components/TrustStrip';
 import { Scale, ArrowRight, X, Smartphone } from 'lucide-react';
 
-export type AppView = 'home' | 'brand' | 'phone-detail' | 'compare' | 'pta-tax' | 'news';
+export type AppView = 'home' | 'brand' | 'phone-detail' | 'compare' | 'news';
+
+const PLACEHOLDER = '/images/phone-placeholder.svg';
 
 // Graceful Phone Detail Route with dynamic parameter lookup and friendly not-found state
 interface PhoneDetailRouteProps {
@@ -22,7 +22,6 @@ interface PhoneDetailRouteProps {
   onSelectBrand: (brand: string) => void;
   onToggleCompare: (phone: PhoneSpec) => void;
   comparedPhones: PhoneSpec[];
-  onNavigateToPta: (phone?: PhoneSpec) => void;
   onNavigateToCompare: () => void;
   onSelectPhone: (phone: PhoneSpec) => void;
   onAskAi?: (prompt: string) => void;
@@ -33,7 +32,6 @@ const PhoneDetailRoute: React.FC<PhoneDetailRouteProps> = ({
   onSelectBrand,
   onToggleCompare,
   comparedPhones,
-  onNavigateToPta,
   onNavigateToCompare,
   onSelectPhone,
   onAskAi,
@@ -44,23 +42,23 @@ const PhoneDetailRoute: React.FC<PhoneDetailRouteProps> = ({
 
   if (!phone) {
     return (
-      <div className="min-h-[65vh] flex flex-col items-center justify-center px-4 py-16 text-center">
-        <div className="w-16 h-16 rounded-2xl bg-slate-100 dark:bg-zinc-800 text-slate-500 dark:text-zinc-400 flex items-center justify-center mb-4 border border-slate-200 dark:border-zinc-700 shadow-xs">
-          <Smartphone className="w-8 h-8 text-orange-600 dark:text-orange-400" />
+      <div className="flex min-h-[65vh] flex-col items-center justify-center px-4 py-16 text-center">
+        <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-2xl border border-slate-200 bg-slate-100 text-slate-500 shadow-sm dark:border-zinc-700 dark:bg-zinc-800 dark:text-zinc-400">
+          <Smartphone className="h-8 w-8 text-orange-600 dark:text-orange-400" />
         </div>
-        <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-gray-900 dark:text-white font-['Outfit'] mb-2">
+        <h1 className="mb-2 font-['Outfit'] text-2xl font-bold tracking-tight text-gray-900 dark:text-white sm:text-3xl">
           Smartphone Not Found
         </h1>
-        <p className="text-sm sm:text-base text-gray-500 dark:text-zinc-400 max-w-md mb-8">
+        <p className="mb-8 max-w-md text-sm text-gray-500 dark:text-zinc-400 sm:text-base">
           The requested device specification is not available in our verified Pakistani database.
         </p>
         <button
           id="not-found-back-home-btn"
           onClick={onNavigateToHome}
-          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-orange-600 hover:bg-orange-700 text-white font-semibold text-sm transition-all shadow-xs shadow-orange-600/20 active:scale-95 cursor-pointer"
+          className="inline-flex cursor-pointer items-center gap-2 rounded-xl bg-orange-600 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-all hover:bg-orange-700 active:scale-95"
         >
           <span>Back to Phone Catalog</span>
-          <ArrowRight className="w-4 h-4" />
+          <ArrowRight className="h-4 w-4" />
         </button>
       </div>
     );
@@ -75,7 +73,6 @@ const PhoneDetailRoute: React.FC<PhoneDetailRouteProps> = ({
       onSelectBrand={onSelectBrand}
       onToggleCompare={onToggleCompare}
       isCompared={comparedPhones.some((p) => p.id === phone.id)}
-      onNavigateToPta={onNavigateToPta}
       onNavigateToCompare={onNavigateToCompare}
       onSelectPhone={onSelectPhone}
       onAskAi={onAskAi}
@@ -97,19 +94,19 @@ const BrandRoute: React.FC<{
 
   if (!matchedBrand) {
     return (
-      <div className="min-h-[65vh] flex flex-col items-center justify-center px-4 py-16 text-center">
-        <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-gray-900 dark:text-white font-['Outfit'] mb-2">
+      <div className="flex min-h-[65vh] flex-col items-center justify-center px-4 py-16 text-center">
+        <h1 className="mb-2 font-['Outfit'] text-2xl font-bold tracking-tight text-gray-900 dark:text-white sm:text-3xl">
           Brand Not Found
         </h1>
-        <p className="text-sm sm:text-base text-gray-500 dark:text-zinc-400 max-w-md mb-8">
+        <p className="mb-8 max-w-md text-sm text-gray-500 dark:text-zinc-400 sm:text-base">
           The requested mobile brand is not recognized in our catalog.
         </p>
         <button
           onClick={onNavigateToHome}
-          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-orange-600 hover:bg-orange-700 text-white font-semibold text-sm transition-all shadow-xs shadow-orange-600/20 active:scale-95 cursor-pointer"
+          className="inline-flex cursor-pointer items-center gap-2 rounded-xl bg-orange-600 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-all hover:bg-orange-700 active:scale-95"
         >
           <span>Back to Catalog</span>
-          <ArrowRight className="w-4 h-4" />
+          <ArrowRight className="h-4 w-4" />
         </button>
       </div>
     );
@@ -128,20 +125,20 @@ const BrandRoute: React.FC<{
 
 // Graceful 404 Route
 const NotFoundRoute: React.FC<{ onNavigateToHome: () => void }> = ({ onNavigateToHome }) => (
-  <div className="min-h-[65vh] flex flex-col items-center justify-center px-4 py-16 text-center">
-    <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-gray-900 dark:text-white font-['Outfit'] mb-2">
+  <div className="flex min-h-[65vh] flex-col items-center justify-center px-4 py-16 text-center">
+    <h1 className="mb-2 font-['Outfit'] text-2xl font-bold tracking-tight text-gray-900 dark:text-white sm:text-3xl">
       Page Not Found
     </h1>
-    <p className="text-sm sm:text-base text-gray-500 dark:text-zinc-400 max-w-md mb-8">
+    <p className="mb-8 max-w-md text-sm text-gray-500 dark:text-zinc-400 sm:text-base">
       The page you are looking for does not exist or has been moved.
     </p>
     <button
       id="404-back-to-home-btn"
       onClick={onNavigateToHome}
-      className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-orange-600 hover:bg-orange-700 text-white font-semibold text-sm transition-all shadow-xs shadow-orange-600/20 active:scale-95 cursor-pointer"
+      className="inline-flex cursor-pointer items-center gap-2 rounded-xl bg-orange-600 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-all hover:bg-orange-700 active:scale-95"
     >
       <span>Back to Home</span>
-      <ArrowRight className="w-4 h-4" />
+      <ArrowRight className="h-4 w-4" />
     </button>
   </div>
 );
@@ -157,9 +154,6 @@ export default function App() {
 
   // Scroll & Back Restoration State
   const [lastViewedPhoneId, setLastViewedPhoneId] = useState<string | null>(null);
-
-  // Selected phone pre-fill for PTA page
-  const [ptaTargetPhone, setPtaTargetPhone] = useState<PhoneSpec | null>(null);
 
   // Compared phones list (up to 2)
   const [comparedPhones, setComparedPhones] = useState<PhoneSpec[]>([]);
@@ -242,6 +236,14 @@ export default function App() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
+  const handleSelectCategory = (category: FilterCategory) => {
+    setActiveFilter(category);
+    setSelectedBrand(null);
+    setSearchQuery('');
+    navigate('/');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
   const handleSelectPhone = (phone: PhoneSpec) => {
     setLastViewedPhoneId(phone.id);
     navigate(`/phone/${phone.id}`);
@@ -258,11 +260,8 @@ export default function App() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
-  const handleNavigateToPta = (phone?: PhoneSpec) => {
-    if (phone) {
-      setPtaTargetPhone(phone);
-    }
-    navigate('/pta');
+  const handleSelectArticle = (slug: string) => {
+    navigate(`/news/${slug}`);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
@@ -304,7 +303,6 @@ export default function App() {
   const activeNavView: NavbarActiveView = useMemo(() => {
     if (location.pathname.startsWith('/news')) return 'news';
     if (location.pathname === '/compare') return 'compare';
-    if (location.pathname === '/pta' || location.pathname === '/pta-tax') return 'pta-tax';
     if (location.pathname.startsWith('/phone/')) return 'phone-detail';
     if (selectedBrand && selectedBrand !== 'all') return 'brand';
     return 'home';
@@ -314,14 +312,14 @@ export default function App() {
     (location.pathname === '/' || location.pathname.startsWith('/brand')) && comparedPhones.length > 0;
 
   return (
-    <div className="min-h-screen bg-gray-50 dark:bg-zinc-950 text-gray-900 dark:text-zinc-100 font-sans flex flex-col selection:bg-orange-100 selection:text-orange-900 dark:selection:bg-orange-900/60 dark:selection:text-orange-200 transition-colors duration-200">
+    <div className="flex min-h-screen flex-col bg-gray-50 font-sans text-gray-900 transition-colors duration-200 selection:bg-orange-100 selection:text-orange-900 dark:bg-zinc-950 dark:text-zinc-100 dark:selection:bg-orange-900/60 dark:selection:text-orange-200">
       {/* 1. Header Navbar */}
       <Navbar
         onNavigateToHome={handleNavigateToHome}
         onNavigateToCompare={handleNavigateToCompare}
-        onNavigateToPta={() => handleNavigateToPta()}
         onNavigateToNews={handleNavigateToNews}
         onSelectBrand={handleSelectBrand}
+        onSelectPhone={handleSelectPhone}
         compareCount={comparedPhones.length}
         activeView={activeNavView}
         selectedBrand={selectedBrand}
@@ -344,7 +342,6 @@ export default function App() {
             element={
               <News
                 onNavigateToHome={handleNavigateToHome}
-                onNavigateToPta={() => handleNavigateToPta()}
                 onNavigateToCompare={handleNavigateToCompare}
               />
             }
@@ -354,7 +351,6 @@ export default function App() {
             element={
               <NewsDetail
                 onNavigateToHome={handleNavigateToHome}
-                onNavigateToPta={() => handleNavigateToPta()}
                 onNavigateToCompare={handleNavigateToCompare}
               />
             }
@@ -369,7 +365,6 @@ export default function App() {
                 onSelectBrand={handleSelectBrand}
                 onToggleCompare={handleToggleCompare}
                 comparedPhones={comparedPhones}
-                onNavigateToPta={handleNavigateToPta}
                 onNavigateToCompare={handleNavigateToCompare}
                 onSelectPhone={handleSelectPhone}
               />
@@ -384,29 +379,6 @@ export default function App() {
                 comparedPhones={comparedPhones}
                 onRemovePhone={handleRemoveComparedPhone}
                 onAddPhone={handleAddComparedPhone}
-                onSelectPhone={handleSelectPhone}
-                onNavigateToPta={handleNavigateToPta}
-                onBackToHome={handleNavigateToHome}
-              />
-            }
-          />
-
-          {/* PTA Tax Calculator Routes */}
-          <Route
-            path="/pta"
-            element={
-              <PtaTaxPage
-                initialPhone={ptaTargetPhone}
-                onSelectPhone={handleSelectPhone}
-                onBackToHome={handleNavigateToHome}
-              />
-            }
-          />
-          <Route
-            path="/pta-tax"
-            element={
-              <PtaTaxPage
-                initialPhone={ptaTargetPhone}
                 onSelectPhone={handleSelectPhone}
                 onBackToHome={handleNavigateToHome}
               />
@@ -441,6 +413,8 @@ export default function App() {
                 onSelectPhone={handleSelectPhone}
                 onToggleCompare={handleToggleCompare}
                 comparedPhoneIds={comparedPhones.map((p) => p.id)}
+                onNavigateToNews={handleNavigateToNews}
+                onSelectArticle={handleSelectArticle}
               />
             }
           />
@@ -455,7 +429,7 @@ export default function App() {
         <aside
           id="floating-compare-bar"
           aria-label="Smartphone Comparison Dock"
-          className="fixed bottom-4 sm:bottom-6 left-1/2 -translate-x-1/2 z-40 bg-white/95 dark:bg-zinc-900/90 backdrop-blur-2xl border border-gray-200 dark:border-white/10 shadow-2xl dark:shadow-black/80 rounded-2xl p-2.5 sm:p-3 px-3 sm:px-4 flex items-center gap-2 sm:gap-3.5 animate-in slide-in-from-bottom-6 duration-200 max-w-[96vw] sm:max-w-fit relative"
+          className="fixed bottom-4 left-1/2 z-40 flex max-w-[96vw] -translate-x-1/2 items-center gap-2 rounded-2xl border border-gray-200 bg-white/95 p-2.5 px-3 shadow-2xl backdrop-blur-2xl animate-in slide-in-from-bottom-6 duration-200 dark:border-white/10 dark:bg-zinc-900/90 dark:shadow-black/80 sm:bottom-6 sm:max-w-fit sm:gap-3.5 sm:p-3 sm:px-4"
         >
           {/* Absolute Top-Right Dismiss Button */}
           <button
@@ -463,14 +437,14 @@ export default function App() {
             onClick={handleClearAllCompared}
             aria-label="Dismiss and clear all compared smartphones"
             title="Clear and close comparison dock"
-            className="absolute -top-2.5 -right-2.5 w-6 h-6 bg-white dark:bg-zinc-800 hover:bg-rose-50 dark:hover:bg-rose-950/50 text-gray-400 dark:text-zinc-400 hover:text-rose-600 dark:hover:text-rose-400 rounded-full border border-gray-300 dark:border-white/15 shadow-md flex items-center justify-center transition-all z-50 focus:outline-none"
+            className="absolute -right-2.5 -top-2.5 z-50 flex h-6 w-6 items-center justify-center rounded-full border border-gray-300 bg-white text-gray-400 shadow-md transition-all hover:bg-rose-50 hover:text-rose-600 focus:outline-none dark:border-white/15 dark:bg-zinc-800 dark:text-zinc-400 dark:hover:bg-rose-950/50 dark:hover:text-rose-400"
           >
-            <X className="w-3.5 h-3.5" />
+            <X className="h-3.5 w-3.5" />
           </button>
 
-          <div className="flex items-center gap-2 flex-shrink-0">
-            <div className="w-7 h-7 sm:w-8 sm:h-8 rounded-xl bg-orange-50 dark:bg-orange-950/60 text-orange-700 dark:text-orange-400 flex items-center justify-center font-bold text-xs border border-orange-200 dark:border-orange-800/60 flex-shrink-0">
-              <Scale className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
+          <div className="flex shrink-0 items-center gap-2">
+            <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-xl border border-orange-200 bg-orange-50 text-xs font-bold text-orange-700 sm:h-8 sm:w-8 dark:border-orange-800/60 dark:bg-orange-950/60 dark:text-orange-400">
+              <Scale className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
             </div>
             <div className="hidden sm:block">
               <div className="text-xs font-bold text-gray-900 dark:text-white">
@@ -481,28 +455,28 @@ export default function App() {
           </div>
 
           {/* Mini Phone Avatars */}
-          <div className="flex items-center gap-1 sm:gap-1.5 flex-shrink-0">
+          <div className="flex shrink-0 items-center gap-1 sm:gap-1.5">
             {comparedPhones.map((phone) => (
               <div
                 key={phone.id}
-                className="relative group bg-gray-50 dark:bg-white/10 rounded-xl p-1 border border-gray-200 dark:border-white/10 flex-shrink-0"
+                className="group relative shrink-0 rounded-xl border border-gray-200 bg-gray-50 p-1 dark:border-white/10 dark:bg-white/10"
               >
                 <img
                   src={phone.image}
                   alt={phone.name}
-                  className="w-6 h-6 sm:w-7 sm:h-7 object-contain"
+                  className="h-6 w-6 object-contain sm:h-7 sm:w-7"
                   referrerPolicy="no-referrer"
                   onError={(e) => {
-                    e.currentTarget.src =
-                      'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=80';
+                    const img = e.currentTarget;
+                    if (!img.src.endsWith('phone-placeholder.svg')) img.src = PLACEHOLDER;
                   }}
                 />
                 <button
                   onClick={() => handleRemoveComparedPhone(phone.id)}
                   aria-label={`Remove ${phone.name} from comparison`}
-                  className="absolute -top-1.5 -right-1.5 w-4 h-4 bg-rose-500 text-white rounded-full flex items-center justify-center text-[10px] opacity-0 group-hover:opacity-100 transition-opacity"
+                  className="absolute -right-1.5 -top-1.5 flex h-4 w-4 items-center justify-center rounded-full bg-rose-500 text-[10px] text-white opacity-0 transition-opacity group-hover:opacity-100"
                 >
-                  <X className="w-2.5 h-2.5" />
+                  <X className="h-2.5 w-2.5" />
                 </button>
               </div>
             ))}
@@ -511,21 +485,21 @@ export default function App() {
           <button
             id="floating-open-compare-page-btn"
             onClick={handleNavigateToCompare}
-            className="px-3.5 sm:px-4 py-2 bg-orange-600 hover:bg-orange-700 text-white text-xs font-bold rounded-xl transition-all shadow-xs flex items-center gap-1.5 whitespace-nowrap flex-shrink-0"
+            className="flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-xl bg-orange-600 px-3.5 py-2 text-xs font-bold text-white shadow-sm transition-all hover:bg-orange-700 sm:px-4"
           >
             <span>Compare ({comparedPhones.length})</span>
-            <ArrowRight className="w-3.5 h-3.5" />
+            <ArrowRight className="h-3.5 w-3.5" />
           </button>
         </aside>
       )}
 
-      {/* 3. Trust strip + Footer */}
-      <TrustStrip />
+      {/* 3. Footer */}
       <Footer
-        onNavigateToPta={() => handleNavigateToPta()}
         onNavigateToCompare={handleNavigateToCompare}
         onNavigateToNews={handleNavigateToNews}
+        onNavigateToHome={handleNavigateToHome}
         onSelectBrand={handleSelectBrand}
+        onSelectCategory={handleSelectCategory}
       />
     </div>
   );
