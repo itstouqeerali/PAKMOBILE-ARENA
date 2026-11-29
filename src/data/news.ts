@@ -48,7 +48,7 @@ export const NEWS_DATA: NewsArticle[] = [
       {
         "heading": "Relevance and Anticipated Availability in Pakistan",
         "paragraphs": [
-          "The realme GT-series has cultivated a devoted following among Pakistani mobile gamers and tech enthusiasts seeking top-tier performance without exorbitant price tags. With local assembly facilities established in Pakistan, market analysts anticipate competitive distributor pricing upon regional commercial debut.",
+          "The realme GT-series has cultivated a devoted following among Pakistani mobile gamers and tech enthusiasts seeking top-tier performance without exorbitant price tags. With local assembly facilities established in Pakistan, market analysts anticipate competitive distributor pricing and streamlined PTA approval upon regional commercial debut.",
           "As flagship battery expectations transition from 5,000mAh to 6,500mAh, the realme GT 7 Pro stands at the forefront of the mobile industry's high-efficiency endurance revolution."
         ]
       }
@@ -418,7 +418,7 @@ export const NEWS_DATA: NewsArticle[] = [
       {
         "heading": "Availability for Pakistani iPhone Owners",
         "paragraphs": [
-          "In Pakistan, official iPhone 15 Pro, iPhone 15 Pro Max, and all iPhone 16 models will receive the update automatically when set to English language configurations. Overseas returnees and local buyers purchasing official units from authorized retailers like Mercantile and Airlink will experience full local feature parity.",
+          "In Pakistan, official PTA-approved iPhone 15 Pro, iPhone 15 Pro Max, and all iPhone 16 models will receive the update automatically when set to English language configurations. Overseas returnees and local buyers purchasing official units from authorized retailers like Mercantile and Airlink will experience full local feature parity.",
           "Apple confirmed that additional localized linguistic dialects and regional feature expansions are slated for incremental point releases over the coming quarters."
         ]
       }
@@ -584,8 +584,8 @@ export const NEWS_DATA: NewsArticle[] = [
     ]
   },
   {
-    "id": "apple-iphone-18-pro-max-global-launch-pakistan-availability",
-    "slug": "apple-iphone-18-pro-max-global-launch-pakistan-availability",
+    "id": "apple-iphone-18-pro-max-global-launch-pakistan-availability-pta-tax",
+    "slug": "apple-iphone-18-pro-max-global-launch-pakistan-availability-pta-tax",
     "title": "Apple iPhone 18 Pro Series Global Launch: Variable Aperture Camera, 2nm Silicon, and Pakistan Availability",
     "summary": "Apple has formally introduced the iPhone 18 Pro and iPhone 18 Pro Max, spotlighting a mechanical variable aperture camera system, aerospace titanium unibody, and next-gen A19 Pro silicon with unified memory architecture.",
     "category": "Phone Launches",
@@ -600,11 +600,12 @@ export const NEWS_DATA: NewsArticle[] = [
       "iPhone 18 Pro",
       "iPhone 18 Pro Max",
       "A19 Pro",
+      "PTA Tax",
       "Variable Aperture",
       "iOS 20"
     ],
     "metaTitle": "Apple iPhone 18 Pro Max Launch, Specs & Pakistan Availability | Pak Mobile Arena",
-    "metaDescription": "",
+    "metaDescription": "Apple announces iPhone 18 Pro and Pro Max with A19 Pro silicon, variable aperture camera, titanium chassis, and updated Pakistan PTA tax valuation details.",
     "content": [
       {
         "heading": "Revolutionary Variable Aperture Photographic Hardware",
@@ -628,10 +629,10 @@ export const NEWS_DATA: NewsArticle[] = [
         ]
       },
       {
-        "heading": "",
+        "heading": "Pakistan Availability, Currency Slabs & PTA Tax Estimates",
         "paragraphs": [
-          "Authorized Apple distributors and premium retail partners in Pakistan—including Mercantile and Airlink—have signaled that preorders for official units will commence shortly after international shipments begin.",
-          "Consumers are strongly advised to purchase through verified channels to guarantee legitimate approval and 1-year local warranty."
+          "Authorized Apple distributors and premium retail partners in Pakistan—including Mercantile and Airlink—have signaled that preorders for official PTA-approved units will commence shortly after international shipments begin.",
+          "Under current Federal Board of Revenue (FBR) customs valuations for CBU smartphones exceeding the $500 threshold, the estimated PTA tax on the iPhone 18 Pro Max stands at approximately Rs. 145,000 on CNIC and Rs. 125,000 on Passport registration. Consumers are strongly advised to purchase through verified channels to guarantee legitimate PTA approval and 1-year local warranty."
         ]
       }
     ]
@@ -789,17 +790,55 @@ export const NEWS_DATA: NewsArticle[] = [
       {
         "heading": "Commercial Availability and Pakistani Market Impact",
         "paragraphs": [
-          "Flagship devices equipped with the Snapdragon 8 Elite—spearheaded by the Samsung Galaxy S25 series and Xiaomi 15 line—are scheduled for immediate global distribution, with official retail shipments reaching Pakistani distributors in Karachi, Lahore, and Islamabad throughout the current quarter.",
+          "Flagship devices equipped with the Snapdragon 8 Elite—spearheaded by the Samsung Galaxy S25 series and Xiaomi 15 line—are scheduled for immediate global distribution, with official PTA-compliant retail shipments reaching Pakistani distributors in Karachi, Lahore, and Islamabad throughout the current quarter.",
           "Local authorized retailers indicate that while initial CBU import duties remain in the upper customs valuation slab, consumer demand for Snapdragon 8 Elite handsets is anticipated to break previous flagship preorder volumes due to the sheer architectural leap over older silicon."
         ]
       }
     ]
   },
   {
-    "id": "tecnos-spark-30-series-launch-pakistan-price-2026",
-    "slug": "tecnos-spark-30-series-launch-pakistan-price-2026",
-    "title": "Tecno Spark 30 Pro Official Release Date, Price in Pakistan (September 2026)",
-    "summary": "Tecno Pakistan launches the Spark 30 Pro featuring a 108MP camera and 120Hz AMOLED display.",
+    "id": "pta-tax-slab-update-iphone-17",
+    "slug": "pta-tax-slab-update-iphone-17",
+    "title": "PTA Announces Revised Tax Slabs for Upcoming Flagship Smartphones",
+    "summary": "The Pakistan Telecommunication Authority (PTA) has released updated CNIC and Passport tax calculations for flagship devices entering the local market.",
+    "content": [
+      {
+        "heading": "Official FBR & PTA Tariff Revision",
+        "paragraphs": [
+          "The Pakistan Telecommunication Authority (PTA), in coordination with the Federal Board of Revenue (FBR), has officially updated the customs valuation and DIRBS registration slabs for incoming flagship devices in Pakistan.",
+          "The revised policy aims to streamline mobile imports, provide clear incentives for local assembly lines, and offer transparent customs duty calculations for overseas Pakistani returnees utilizing passport-based allowances."
+        ]
+      },
+      {
+        "heading": "Impact on Flagship Devices & Commercial Availability",
+        "paragraphs": [
+          "Under the updated tariff tables, devices with CBU import values exceeding $500 will see adjusted regulatory duties and sales tax brackets. Handsets assembled domestically in Pakistani CKD facilities will continue to enjoy zero import surcharges.",
+          "Consumers purchasing officially distributed box-pack units across major commercial hubs like Hafeez Centre (Lahore) and Saddar (Karachi) will have full PTA certification included in the retail price."
+        ]
+      }
+    ],
+    "category": "PTA Tax",
+    "author": "PakMobile Arena News Desk",
+    "date": "September 24, 2026",
+    "isoDate": "2026-09-24",
+    "readTime": "4 min read",
+    "imageUrl": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1200&q=80",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1200&q=80",
+    "tags": [
+      "PTA Tax",
+      "FBR Customs",
+      "DIRBS",
+      "Flagship Slabs",
+      "Imports"
+    ],
+    "metaTitle": "PTA Announces Revised Tax Slabs for Flagships (September 2026)",
+    "metaDescription": "Check official updated PTA tax slabs for flagship smartphones on CNIC and Passport under latest FBR guidelines."
+  },
+  {
+    "id": "tecnos-spark-30-series-launch-pakistan-price-pta-tax-2026",
+    "slug": "tecnos-spark-30-series-launch-pakistan-price-pta-tax-2026",
+    "title": "Tecno Spark 30 Pro Official Release Date, Price in Pakistan & Zero PTA Tax Verification (September 2026)",
+    "summary": "Tecno Pakistan launches the Spark 30 Pro featuring a 108MP camera, 120Hz AMOLED display, and 100% official PTA tax approval straight out of the box.",
     "category": "Budget News",
     "date": "September 21, 2026",
     "isoDate": "2026-09-21",
@@ -811,11 +850,12 @@ export const NEWS_DATA: NewsArticle[] = [
       "Tecno",
       "Spark 30 Pro",
       "Price in Pakistan",
+      "PTA Tax",
       "AMOLED",
       "Budget"
     ],
-    "metaTitle": "",
-    "metaDescription": "",
+    "metaTitle": "Tecno Spark 30 Pro Price in Pakistan, Release Date & PTA Tax",
+    "metaDescription": "Tecno Spark 30 Pro official release date, price in Pakistan, 108MP camera, 120Hz AMOLED display, and zero PTA tax registration details.",
     "content": [
       {
         "heading": "Commercial Launch Across Major Pakistani Retail Hubs",
@@ -832,6 +872,13 @@ export const NEWS_DATA: NewsArticle[] = [
         ]
       },
       {
+        "heading": "Official Pakistan Pricing and PTA Tax Verification",
+        "paragraphs": [
+          "In terms of pricing and tax compliance, the official retail price in Pakistan for the Tecno Spark 30 Pro is established at PKR 39,999 for the 8GB/128GB base model, while the high-capacity 8GB/256GB variant commands PKR 44,999.",
+          "Because the entire Spark 30 series is assembled domestically within Transsion's cutting-edge manufacturing facilities in Karachi under Pakistan's Mobile Device Manufacturing (MDM) policy, the handset carries 100% official PTA tax approval straight out of the box. Consumers pay strictly the marked retail price with zero additional DIRBS registration fees, avoiding the steep customs tariffs (exceeding PKR 18,000) that typically apply to commercially imported CBU handsets in this price bracket."
+        ]
+      },
+      {
         "heading": "Battery Endurance & Final Verdict",
         "paragraphs": [
           "To power the system, Tecno incorporates a robust 5,000mAh high-density battery backed by 33W fast charging, capable of replenishing the battery from zero to full in under 70 minutes. Dual stereo speakers tuned with DTS audio enhancement, an under-display optical fingerprint sensor, and IP54 splash resistance round out the hardware suite.",
@@ -841,10 +888,10 @@ export const NEWS_DATA: NewsArticle[] = [
     ]
   },
   {
-    "id": "infinix-hot-50-pro-plus-price-in-pakistan-slim-design",
-    "slug": "infinix-hot-50-pro-plus-price-in-pakistan-slim-design",
-    "title": "Infinix Hot 50 Pro Plus Official Release Date, Price in Pakistan: World's Thinnest Curved AMOLED Phone",
-    "summary": "Measuring just 6.8mm in thickness, the Infinix Hot 50 Pro Plus debuts in Pakistan with a 3D curved 120Hz AMOLED screen and Helio G100 processor.",
+    "id": "infinix-hot-50-pro-plus-price-in-pakistan-pta-tax-slim-design",
+    "slug": "infinix-hot-50-pro-plus-price-in-pakistan-pta-tax-slim-design",
+    "title": "Infinix Hot 50 Pro Plus Official Release Date, Price in Pakistan & PTA Tax Details for World's Thinnest Curved AMOLED Phone",
+    "summary": "Measuring just 6.8mm in thickness, the Infinix Hot 50 Pro Plus debuts in Pakistan with a 3D curved 120Hz AMOLED screen, Helio G100 processor, and complete PTA tax clearance.",
     "category": "Mid-Range",
     "date": "September 21, 2026",
     "isoDate": "2026-09-21",
@@ -857,10 +904,11 @@ export const NEWS_DATA: NewsArticle[] = [
       "Hot 50 Pro Plus",
       "Curved AMOLED",
       "Price in Pakistan",
+      "PTA Tax",
       "Slim Phone"
     ],
-    "metaTitle": "",
-    "metaDescription": "",
+    "metaTitle": "Infinix Hot 50 Pro Plus Price in Pakistan, Release Date & PTA Tax",
+    "metaDescription": "Infinix Hot 50 Pro Plus launch date, price in Pakistan, ultra-slim 6.8mm body, curved AMOLED display, Helio G100 specs, and official PTA tax status.",
     "content": [
       {
         "heading": "A New Benchmark for Ultra-Slim Ergonomics",
@@ -877,9 +925,9 @@ export const NEWS_DATA: NewsArticle[] = [
         ]
       },
       {
-        "heading": "Price in Pakistan & Carlcare Warranty",
+        "heading": "Price in Pakistan, Carlcare Warranty & PTA Approval",
         "paragraphs": [
-          "The official retail price of the Infinix Hot 50 Pro Plus in Pakistan is set at PKR 52,999 for the sole 8GB/256GB configuration.",
+          "The official retail price of the Infinix Hot 50 Pro Plus in Pakistan is set at PKR 52,999 for the sole 8GB/256GB configuration. Manufactured locally in Transsion Holdings' Pakistani assembly plants, the device arrives 100% official PTA approved with zero extra customs taxes, import duties, or individual DIRBS registration steps required from the buyer.",
           "Customers are also backed by an official 12-month Carlcare countrywide warranty, ensuring accessible after-sales service and genuine replacement components in all major urban hubs."
         ]
       },
@@ -893,10 +941,10 @@ export const NEWS_DATA: NewsArticle[] = [
     ]
   },
   {
-    "id": "redmi-14c-price-in-pakistan-official-release-date",
-    "slug": "redmi-14c-price-in-pakistan-official-release-date",
-    "title": "Xiaomi Redmi 14C Official Release Date, Price in Pakistan",
-    "summary": "Xiaomi and Air Link launch the budget-friendly Redmi 14C in Pakistan with a massive 6.88-inch 120Hz display and 5160mAh battery.",
+    "id": "redmi-14c-price-in-pakistan-official-release-date-pta-tax",
+    "slug": "redmi-14c-price-in-pakistan-official-release-date-pta-tax",
+    "title": "Xiaomi Redmi 14C Official Release Date, Price in Pakistan & Certified PTA Tax Slabs Announced",
+    "summary": "Xiaomi and Air Link launch the budget-friendly Redmi 14C in Pakistan with a massive 6.88-inch 120Hz display, 5160mAh battery, and full local PTA tax clearance.",
     "category": "Budget News",
     "date": "September 21, 2026",
     "isoDate": "2026-09-21",
@@ -908,11 +956,12 @@ export const NEWS_DATA: NewsArticle[] = [
       "Xiaomi",
       "Redmi 14C",
       "Price in Pakistan",
+      "PTA Tax",
       "Air Link",
       "Budget"
     ],
-    "metaTitle": "",
-    "metaDescription": "",
+    "metaTitle": "Xiaomi Redmi 14C Price in Pakistan, Release Date & PTA Tax 2026",
+    "metaDescription": "Xiaomi Redmi 14C official release date, price in Pakistan, 6.88-inch 120Hz display, 5160mAh battery, and official PTA tax clearance detailed.",
     "content": [
       {
         "heading": "Air Link Local Assembly & Strategic Pakistan Debut",
@@ -928,26 +977,26 @@ export const NEWS_DATA: NewsArticle[] = [
         ]
       },
       {
-        "heading": "Domestic Pricing Tiers",
+        "heading": "Domestic Pricing Tiers and PTA Approval",
         "paragraphs": [
           "Regarding commercial pricing in Pakistan, the Redmi 14C enters the market with exceptionally aggressive introductory price tags: PKR 28,999 for the 4GB/128GB variant, PKR 31,999 for the 6GB/128GB tier, and PKR 35,999 for the top-tier 8GB/256GB model.",
-          "Buyers bypass all customs clearance procedures and import tariffs, making it an entirely hassle-free purchase in both online stores like MiStore.pk and physical wholesale markets."
+          "Because the device is assembled domestically at Air Link's high-tech industrial assembly plant in Lahore under official Xiaomi license agreements, it is 100% official PTA tax approved straight out of the box. Buyers bypass all customs clearance procedures and import tariffs, making it an entirely hassle-free purchase in both online stores like MiStore.pk and physical wholesale markets."
         ]
       },
       {
         "heading": "5,160mAh Battery Life & Buyer Recommendation",
         "paragraphs": [
           "Powering the Redmi 14C is a generous 5,160mAh battery with 18W fast charging support via USB Type-C, providing up to two full days of typical usage on a single charge. Additional conveniences include a side-mounted fingerprint scanner, a 3.5mm headphone jack, and Xiaomi's sleek HyperOS interface built on Android 14.",
-          "In conclusion, the Xiaomi Redmi 14C establishes a new gold standard for entry-level reliability in Pakistan, blending modern aesthetics, expansive screen real estate, and guaranteed local availability below PKR 36,000."
+          "In conclusion, the Xiaomi Redmi 14C establishes a new gold standard for entry-level reliability in Pakistan, blending modern aesthetics, expansive screen real estate, and guaranteed local PTA clearance below PKR 36,000."
         ]
       }
     ]
   },
   {
-    "id": "oppo-reno-12-5g-price-drop-pakistan-ai-features",
-    "slug": "oppo-reno-12-5g-price-drop-pakistan-ai-features",
-    "title": "Oppo Reno 12 5G Price in Pakistan Slashed: Official Release Date Revision, AI Camera Specs",
-    "summary": "Oppo Pakistan cuts the price of the Reno 12 5G to PKR 119,999, highlighting on-device Generative AI editing tools and All-Round Armor durability.",
+    "id": "oppo-reno-12-5g-price-drop-pakistan-pta-tax-ai-features",
+    "slug": "oppo-reno-12-5g-price-drop-pakistan-pta-tax-ai-features",
+    "title": "Oppo Reno 12 5G Price in Pakistan Slashed: Official Release Date Revision, AI Camera Specs & PTA Tax Report",
+    "summary": "Oppo Pakistan cuts the price of the Reno 12 5G to PKR 119,999, highlighting on-device Generative AI editing tools, All-Round Armor durability, and verified PTA tax compliance.",
     "category": "Mid-Range",
     "date": "September 21, 2026",
     "isoDate": "2026-09-21",
@@ -959,11 +1008,12 @@ export const NEWS_DATA: NewsArticle[] = [
       "Oppo",
       "Reno 12 5G",
       "Price Drop",
+      "PTA Tax",
       "Price in Pakistan",
       "AI Camera"
     ],
-    "metaTitle": "",
-    "metaDescription": "Oppo Reno 12 5G official price in Pakistan dropped to PKR 119,999.",
+    "metaTitle": "Oppo Reno 12 5G Price in Pakistan, Release Date & PTA Tax Update",
+    "metaDescription": "Oppo Reno 12 5G official price in Pakistan dropped to PKR 119,999. Read release date, GenAI camera tools, All-Round Armor, and official PTA tax status.",
     "content": [
       {
         "heading": "Aggressive Autumn Price Revision in Pakistan",
@@ -980,10 +1030,10 @@ export const NEWS_DATA: NewsArticle[] = [
         ]
       },
       {
-        "heading": "Official Price Cut to PKR 119,999",
+        "heading": "Official Price Cut to PKR 119,999 & Zero Secondary Taxes",
         "paragraphs": [
-          "Following the recent national price cut, the official price of the Oppo Reno 12 5G in Pakistan is now slashed to PKR 119,999 (down from its original launch price of PKR 129,999).",
-          "By contrast, an imported unit in this price category would cost far more, making the locally assembled retail offering an enormous financial bargain."
+          "Following the recent national price cut, the official price of the Oppo Reno 12 5G in Pakistan is now slashed to PKR 119,999 (down from its original launch price of PKR 129,999). As a locally assembled smartphone under official manufacturing permits, the Reno 12 5G is 100% PTA approved, requiring zero secondary customs duties or DIRBS registration levies from the buyer.",
+          "By contrast, an imported CBU unit in this price category would incur an FBR customs duty exceeding PKR 45,000 on CNIC, making the locally assembled retail offering an enormous financial bargain."
         ]
       },
       {
@@ -996,10 +1046,10 @@ export const NEWS_DATA: NewsArticle[] = [
     ]
   },
   {
-    "id": "realme-c65-official-price-in-pakistan-specs",
-    "slug": "realme-c65-official-price-in-pakistan-specs",
-    "title": "Realme C65 Official Release Date, Price in Pakistan: 45W Fast Charging Champion",
-    "summary": "Realme expands its budget portfolio in Pakistan with the Realme C65, featuring 45W SuperVOOC charging and 48-month fluency certification.",
+    "id": "realme-c65-official-price-in-pakistan-pta-tax-specs",
+    "slug": "realme-c65-official-price-in-pakistan-pta-tax-specs",
+    "title": "Realme C65 Official Release Date, Price in Pakistan & PTA Tax Exemption on 45W Fast Charging Champion",
+    "summary": "Realme expands its budget portfolio in Pakistan with the Realme C65, featuring 45W SuperVOOC charging, 48-month fluency certification, and 100% PTA tax approval.",
     "category": "Budget News",
     "date": "September 21, 2026",
     "isoDate": "2026-09-21",
@@ -1011,11 +1061,12 @@ export const NEWS_DATA: NewsArticle[] = [
       "Realme",
       "C65",
       "Price in Pakistan",
+      "PTA Tax",
       "Fast Charging",
       "Budget"
     ],
-    "metaTitle": "",
-    "metaDescription": "",
+    "metaTitle": "Realme C65 Price in Pakistan, Release Date & PTA Tax Details",
+    "metaDescription": "Realme C65 official release date, price in Pakistan, 45W fast charging, 48-month fluency certification, and zero PTA tax clearance explained.",
     "content": [
       {
         "heading": "Realme Expands C-Series For Pakistani Everyday Users",
@@ -1032,25 +1083,26 @@ export const NEWS_DATA: NewsArticle[] = [
         ]
       },
       {
-        "heading": "Retail Price in Pakistan",
+        "heading": "Retail Price in Pakistan & Guaranteed PTA Approval",
         "paragraphs": [
           "In terms of local market pricing, the official retail price for the Realme C65 in Pakistan is set at PKR 44,999 for the 8GB/128GB configuration, while the top-tier 8GB/256GB model is available at PKR 49,999.",
-          "Customers face zero hidden import duties, with retail purchases backed by a standard 12-month brand warranty serviceable at authorized centers in Karachi, Lahore, Rawalpindi, and Multan."
+          "As the smartphone is produced locally under official Pakistani manufacturing agreements, it arrives 100% PTA approved with complete DIRBS pre-registration. Customers face zero hidden import duties, with retail purchases backed by a standard 12-month brand warranty serviceable at authorized centers in Karachi, Lahore, Rawalpindi, and Multan."
         ]
       },
       {
         "heading": "45W SuperVOOC Recharging & Final Takeaway",
         "paragraphs": [
-          "Where the Realme C65 truly leads its rivals is in power delivery: it packs a large 5,000mAh battery equipped with 45W Fast Charge technology, making it one of the quickest-charging smartphones in Pakistan under PKR 50,000. It reaches 50% battery capacity in just 30 minutes."
+          "Where the Realme C65 truly leads its rivals is in power delivery: it packs a large 5,000mAh battery equipped with 45W Fast Charge technology, making it one of the quickest-charging smartphones in Pakistan under PKR 50,000. It reaches 50% battery capacity in just 30 minutes.",
+          "In conclusion, the Realme C65 is a well-rounded, dependable daily smartphone that delivers premium charging speeds, durable software fluency, and complete domestic tax clearance for under PKR 50,000."
         ]
       }
     ]
   },
   {
-    "id": "vivo-y28-price-in-pakistan-6000mah-battery",
-    "slug": "vivo-y28-price-in-pakistan-6000mah-battery",
-    "title": "Vivo Y28 Official Release Date, Price in Pakistan: 6000mAh Battery King Hits Retail Shelves",
-    "summary": "Vivo officially launches the Vivo Y28 in Pakistan, offering an industry-leading 6,000mAh battery, 4-year health guarantee and 44W FlashCharge.",
+    "id": "vivo-y28-price-in-pakistan-6000mah-battery-pta-approved",
+    "slug": "vivo-y28-price-in-pakistan-6000mah-battery-pta-approved",
+    "title": "Vivo Y28 Official Release Date, Price in Pakistan & PTA Tax Guide: 6000mAh Battery King Hits Retail Shelves",
+    "summary": "Vivo officially launches the Vivo Y28 in Pakistan, offering an industry-leading 6,000mAh battery, 4-year health guarantee, 44W FlashCharge, and full PTA approval.",
     "category": "Budget News",
     "date": "September 21, 2026",
     "isoDate": "2026-09-21",
@@ -1063,10 +1115,11 @@ export const NEWS_DATA: NewsArticle[] = [
       "Vivo Y28",
       "Battery King",
       "Price in Pakistan",
+      "PTA Tax",
       "Budget"
     ],
-    "metaTitle": "",
-    "metaDescription": "Vivo Y28 launched in Pakistan with 6000mAh battery and 44W FlashCharge.",
+    "metaTitle": "Vivo Y28 Price in Pakistan, Release Date & PTA Tax Breakdown",
+    "metaDescription": "Vivo Y28 launched in Pakistan with 6000mAh battery and 44W FlashCharge. Check updated price in Pakistan, release date, and official PTA tax status.",
     "content": [
       {
         "heading": "Engineered for Pakistan's Demanding Battery Requirements",
@@ -1090,19 +1143,19 @@ export const NEWS_DATA: NewsArticle[] = [
         ]
       },
       {
-        "heading": "",
+        "heading": "Domestic Pricing & Official PTA Tax Exemption",
         "paragraphs": [
-          "The official price of the Vivo Y28 in Pakistan starts at PKR 49,999 for the 8GB/128GB model, while the expanded 8GB/256GB variant is priced at PKR 54,999. Manufactured at Vivo's extensive industrial plant near the Faisalabad Industrial Estate, the smartphone ships as a fully official unit with local warranty.",
+          "The official price of the Vivo Y28 in Pakistan starts at PKR 49,999 for the 8GB/128GB model, while the expanded 8GB/256GB variant is priced at PKR 54,999. Manufactured at Vivo's extensive industrial plant near the Faisalabad Industrial Estate, the smartphone is 100% official PTA approved with zero extra customs taxes.",
           "In conclusion, the Vivo Y28 is the undisputed battery champion in Pakistan's sub-PKR 55,000 category, offering unparalleled battery longevity, robust outdoor visibility, and full domestic regulatory peace of mind."
         ]
       }
     ]
   },
   {
-    "id": "samsung-galaxy-a15-price-in-pakistan-super-amoled",
-    "slug": "samsung-galaxy-a15-price-in-pakistan-super-amoled",
-    "title": "Samsung Galaxy A15 Official Release Date, Price in Pakistan: Super AMOLED Budget Leader",
-    "summary": "Samsung's locally assembled Galaxy A15 dominates budget sales in Pakistan with a 90Hz Super AMOLED display and 4 OS upgrades.",
+    "id": "samsung-galaxy-a15-price-in-pakistan-pta-tax-super-amoled",
+    "slug": "samsung-galaxy-a15-price-in-pakistan-pta-tax-super-amoled",
+    "title": "Samsung Galaxy A15 Official Release Date, Price in Pakistan & PTA Tax Slabs: Super AMOLED Budget Leader",
+    "summary": "Samsung's locally assembled Galaxy A15 dominates budget sales in Pakistan with a 90Hz Super AMOLED display, 4 OS upgrades, and 100% official PTA tax approval.",
     "category": "Budget News",
     "date": "September 21, 2026",
     "isoDate": "2026-09-21",
@@ -1115,10 +1168,11 @@ export const NEWS_DATA: NewsArticle[] = [
       "Galaxy A15",
       "Super AMOLED",
       "Price in Pakistan",
+      "PTA Tax",
       "Lucky Motor"
     ],
-    "metaTitle": "",
-    "metaDescription": "Samsung Galaxy A15 5G review in Pakistan.",
+    "metaTitle": "Samsung Galaxy A15 Price in Pakistan, Release Date & PTA Tax 2026",
+    "metaDescription": "Samsung Galaxy A15 5G review in Pakistan. Discover price in Pakistan, release date, 90Hz Super AMOLED display, 4 OS upgrades, and PTA tax clearance.",
     "content": [
       {
         "heading": "Samsung's Unrivaled Domestic Market Anchor",
@@ -1138,7 +1192,7 @@ export const NEWS_DATA: NewsArticle[] = [
         "heading": "Unmatched 4-Year Android OS Upgrade Commitment",
         "paragraphs": [
           "Uniquely in this segment, Samsung promises up to four generations of major Android OS upgrades and five years of security maintenance, guaranteeing that the device remains secure and up to date well into 2029.",
-          "On the commercial front, the official retail price for the Samsung Galaxy A15 in Pakistan is PKR 49,999 for the 6GB/128GB variant, with the 8GB/256GB edition listed at PKR 54,999. Buyers are fully protected by official Samsung Pakistan warranties with walk-in customer care centers located nationwide."
+          "On the commercial front, the official retail price for the Samsung Galaxy A15 in Pakistan is PKR 49,999 for the 6GB/128GB variant, with the 8GB/256GB edition listed at PKR 54,999. Because it is assembled domestically as a CKD product, the device comes 100% official PTA approved with zero extra customs taxes or individual DIRBS registration steps required from the consumer. Buyers are fully protected by official Samsung Pakistan warranties with walk-in customer care centers located nationwide."
         ]
       },
       {
@@ -1150,10 +1204,10 @@ export const NEWS_DATA: NewsArticle[] = [
     ]
   },
   {
-    "id": "honor-200-lite-5g-price-in-pakistan-slim-design",
-    "slug": "honor-200-lite-5g-price-in-pakistan-slim-design",
-    "title": "Honor 200 Lite 5G Official Release Date, Price in Pakistan: 108MP Slim Fashion Phone",
-    "summary": "Honor Pakistan expands retail availability of the Honor 200 Lite 5G, highlighting its 6.78mm ultra-slim body and 3240Hz PWM AMOLED screen.",
+    "id": "honor-200-lite-5g-price-in-pakistan-pta-tax-slim-design",
+    "slug": "honor-200-lite-5g-price-in-pakistan-pta-tax-slim-design",
+    "title": "Honor 200 Lite 5G Official Release Date, Price in Pakistan & Certified PTA Tax Details: 108MP Slim Fashion Phone",
+    "summary": "Honor Pakistan expands retail availability of the Honor 200 Lite 5G, highlighting its 6.78mm ultra-slim body, 3240Hz PWM AMOLED screen, and complete PTA tax clearance.",
     "category": "Mid-Range",
     "date": "September 21, 2026",
     "isoDate": "2026-09-21",
@@ -1165,11 +1219,12 @@ export const NEWS_DATA: NewsArticle[] = [
       "Honor",
       "Honor 200 Lite 5G",
       "Price in Pakistan",
+      "PTA Tax",
       "Eye Comfort",
       "Slim Phone"
     ],
-    "metaTitle": "",
-    "metaDescription": "Honor 200 Lite 5G launched in Pakistan.",
+    "metaTitle": "Honor 200 Lite 5G Price in Pakistan, Release Date & PTA Tax",
+    "metaDescription": "Honor 200 Lite 5G launched in Pakistan. Check official price in Pakistan, release date, 108MP camera, 3240Hz PWM AMOLED screen, and PTA tax status.",
     "content": [
       {
         "heading": "Honor Expands High-End Retail Footprint in Pakistan",
@@ -1193,10 +1248,35 @@ export const NEWS_DATA: NewsArticle[] = [
         ]
       },
       {
-        "heading": "Official Price in Pakistan",
+        "heading": "Official Price in Pakistan & PTA Certification",
         "paragraphs": [
-          "The official retail price of the Honor 200 Lite 5G in Pakistan is announced at PKR 65,999.",
+          "The official retail price of the Honor 200 Lite 5G in Pakistan is announced at PKR 65,999. Distributed through official national channels, the handset is 100% official PTA tax approved, carrying full DIRBS compliance upon unboxing with zero secondary customs fees.",
           "Backed by a 4,500mAh battery with 35W Honor SuperCharge technology reaching 50% in approximately 30 minutes, the Honor 200 Lite 5G represents a compelling, design-forward mid-range alternative for Pakistani consumers seeking advanced eye comfort and lightweight luxury."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pta-tax-revision-rumors-sept-2026",
+    "slug": "pta-tax-revision-rumors-sept-2026",
+    "title": "FBR Considering Revisions in PTA Tax for High-End Flagships in Late 2026",
+    "summary": "Sources suggest that the FBR might introduce a new tax slab for smartphones priced above Rs 300,000 to regulate the import of premium devices.",
+    "category": "PTA Tax",
+    "date": "September 12, 2026",
+    "isoDate": "2026-09-12",
+    "imageUrl": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=80",
+    "author": "PakMobile Arena Editorial Team",
+    "tags": [
+      "PTA Tax",
+      "FBR",
+      "Flagship"
+    ],
+    "content": [
+      {
+        "heading": "Potential PTA Tax Revisions",
+        "paragraphs": [
+          "Sources suggest that the FBR might introduce a new tax slab for smartphones priced above Rs 300,000 to regulate the import of premium devices."
         ]
       }
     ]
@@ -1585,10 +1665,10 @@ export const NEWS_DATA: NewsArticle[] = [
         ]
       },
       {
-        "heading": "",
+        "heading": "Pakistani Pricing, Booking Windows and DIRBS Projections",
         "paragraphs": [
-          "Global pre-orders commence on September 12, with retail availability set for September 18 at base prices of $1,199 (Pro) and $1,299 (Pro Max). In Pakistan, where commercial bank dollar parity sits near Rs 278.30, imported units will carry the highest premium pricing.",
-          "Major distributors are finalizing corporate pre-booking tranches for arrival late this month."
+          "Global pre-orders commence on September 12, with retail availability set for September 18 at base prices of $1,199 (Pro) and $1,299 (Pro Max). In Pakistan, where commercial bank dollar parity sits near Rs 278.30, imported units will incur the highest FBR luxury customs tier.",
+          "With standard 25% sales tax, Rs 17,600 regulatory duty, and advance levies under DIRBS, consumers can expect total PTA taxes to land between Rs 155,000 and Rs 185,000 depending on storage configurations. Major distributors are finalizing corporate pre-booking tranches for arrival late this month."
         ]
       }
     ]
@@ -1670,7 +1750,7 @@ export const NEWS_DATA: NewsArticle[] = [
     "category": "Local Market",
     "imageUrl": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=1200&q=80",
     "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Tecno begins retail shipments of its anticipated mid-ranger, offering 120Hz curved AMOLED visuals.",
+    "summary": "Tecno begins retail shipments of its anticipated mid-ranger, offering 120Hz curved AMOLED visuals and factory-approved DIRBS registration.",
     "author": "PakMobile Arena Retail Reporter",
     "tags": [
       "Tecno Pakistan",
@@ -1690,7 +1770,7 @@ export const NEWS_DATA: NewsArticle[] = [
       {
         "heading": "Assembled Locally with Boxed Warranty Recourse",
         "paragraphs": [
-          "Buyers also receive standard 12-month Carlcare warranty backing and 100-day broken screen replacement coverage."
+          "Manufactured in domestic assembly lines in Karachi, boxed retail units feature pre-paid PTA taxes and immediate DIRBS registration upon activation. Buyers also receive standard 12-month Carlcare warranty backing and 100-day broken screen replacement coverage."
         ]
       }
     ]
@@ -1759,8 +1839,8 @@ export const NEWS_DATA: NewsArticle[] = [
       {
         "heading": "Pakistani Import Forecast and Valuation Expectations",
         "paragraphs": [
-          "For consumers in Pakistan, the arrival of next-tier flagships will command premium pricing at launch.",
-          "Local authorized distributor networks are preparing pre-order allocations, with retail trade analysts projecting that initial demand will center heavily on corporate upgrade plans and premium retail hubs in Islamabad, Lahore, and Karachi."
+          "For consumers in Pakistan, the arrival of next-tier flagships will trigger the standard top-tier FBR customs duty schedule. Under prevailing SRO valuation guidelines, devices commanding retail prices in excess of ,000 face standard 25% sales tax and fixed customs tariffs upon passenger entry or commercial consignment.",
+          "Local authorized distributor networks are preparing pre-order allocations, with retail trade analysts projecting that initial demand will center heavily on corporate upgrade plans and premium retail hubs in Islamabad, Lahore, and Karachi. Prospective buyers should anticipate landed prices reflecting both interbank dollar parity and the mandated DIRBS registration levies, reinforcing the critical need to purchase only official boxed stock with valid local warranty verification."
         ]
       }
     ]
@@ -1794,7 +1874,8 @@ export const NEWS_DATA: NewsArticle[] = [
       {
         "heading": "Local Manufacturing Outlook in Pakistan",
         "paragraphs": [
-          "Given that earlier models in the Galaxy A0-series ranked among the highest-volume locally assembled devices in Pakistan, industry observers anticipate that commercial SKD lines will commence domestic production within the next quarter. Domestic assembly will ensure competitive pricing under Rs 32,000, insulating budget buyers from currency fluctuations and import freight overheads."
+          "Given that earlier models in the Galaxy A0-series ranked among the highest-volume locally assembled devices in Pakistan, industry observers anticipate that commercial SKD lines will commence domestic production within the next quarter. Domestic assembly will ensure competitive pricing under Rs 32,000, insulating budget buyers from currency fluctuations and import freight overheads.",
+          "With complete local DIRBS compliance out-of-the-box and full nationwide support via Samsung's authorized service centers across Karachi, Lahore, Rawalpindi, and Peshawar, the Galaxy A07s is poised to become a staple offering for gig workers, students, and first-time smartphone adopters seeking recognized brand reliability."
         ]
       }
     ]
@@ -1828,7 +1909,8 @@ export const NEWS_DATA: NewsArticle[] = [
       {
         "heading": "Positioning in South Asian Luxury Markets",
         "paragraphs": [
-          "While foldable handsets occupy a niche tier in Pakistan due to foreign exchange and luxury duties, high-end power users and corporate executives continue to show rising appetite for book-style productivity devices. Importers predict that parallel gray channels and official international warranty units will command premium interest across tech enclaves in major metropolitan cities."
+          "While foldable handsets occupy a niche tier in Pakistan due to foreign exchange and luxury duties, high-end power users and corporate executives continue to show rising appetite for book-style productivity devices. Importers predict that parallel gray channels and official international warranty units will command premium interest across tech enclaves in major metropolitan cities.",
+          "Prospective owners must keep in mind the substantial PTA DIRBS tax liability exceeding Rs 140,000 for foreign-sourced units over 00 C&F valuation, leading savvy consumers to demand official distributor warranty representations that bundle pre-paid tax verification and screen-protection riders."
         ]
       }
     ]
@@ -1863,7 +1945,7 @@ export const NEWS_DATA: NewsArticle[] = [
       {
         "heading": "Retail Availability and Distributor Channels",
         "paragraphs": [
-          "Retail dealers across Saddar, Karachi, and Hafeez Centre, Lahore, report that pre-booking allocations include bundle gifts such as true-wireless earbuds and extended display replacement vouchers.",
+          "Retail dealers across Saddar, Karachi, and Hafeez Centre, Lahore, report that pre-booking allocations include bundle gifts such as true-wireless earbuds and extended display replacement vouchers. The device will be fully assembled in domestic facilities, guaranteeing immediate official PTA DIRBS approval and 12-month Carlcare warranty coverage upon unboxing.",
           "By maintaining domestic assembly plants in Karachi, Tecno bypasses heavy finished-goods import tariffs, enabling pricing that directly undercuts imported alternatives while maintaining ready spare part availability for screens and charging modules."
         ]
       }
@@ -1942,6 +2024,42 @@ export const NEWS_DATA: NewsArticle[] = [
     ]
   },
   {
+    "id": "pta-dirbs-server-cluster-upgrade-fast-registration",
+    "slug": "pta-dirbs-server-cluster-upgrade-fast-registration",
+    "title": "PTA DIRBS Upgrades Server Cluster to Reduce IMEI Verification Response Times",
+    "date": "September 7, 2026",
+    "isoDate": "2026-09-07",
+    "category": "PTA & Taxes",
+    "readTime": "4 min read",
+    "imageUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1200&q=80",
+    "image": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Pakistan Telecommunication Authority modernizes database infrastructure, expediting automated tax status queries and merchant batch clearances.",
+    "author": "PakMobile Arena Regulatory Bureau",
+    "tags": [
+      "PTA",
+      "DIRBS",
+      "IMEI Check",
+      "Customs Verification",
+      "Telecom Pakistan"
+    ],
+    "content": [
+      {
+        "heading": "Optimizing 8484 Shortcode and API Performance",
+        "paragraphs": [
+          "The Pakistan Telecommunication Authority (PTA) has deployed upgraded database cluster nodes across its national DIRBS facilities. The hardware overhaul aims to eliminate response bottlenecks experienced by consumers verifying IMEI status through the 8484 SMS shortcode and online verification portals during peak shopping hours.",
+          "Average query processing times have been reduced from over four minutes during high-traffic intervals to under 12 seconds, allowing shoppers to verify device legitimacy in real time at retail counters before completing transactions. The new clusters feature redundant fiber backbones and distributed load balancers spread across data centers in Islamabad and Karachi."
+        ]
+      },
+      {
+        "heading": "Direct Integration with Commercial Banking Portals",
+        "paragraphs": [
+          "The infrastructure update also strengthens backend connections with commercial banking APIs and FBR customs records, allowing automated cross-referencing of paid customs duty challans. Handsets registered via mobile banking apps now receive network whitelist activation across all four cellular operators within 30 minutes of tax clearance.",
+          "This instant synchronization eradicates fraudulent second-hand scams where non-compliant or temporarily patched devices are sold to unsuspecting buyers, providing peace of mind for both shoppers and retail merchants in key tech markets."
+        ]
+      }
+    ]
+  },
+  {
     "id": "lpddr6-ram-standard-finalized-mobile-performance",
     "slug": "lpddr6-ram-standard-finalized-mobile-performance",
     "title": "LPDDR6 Memory Standard Finalized: What Next-Gen RAM Means for Future Mid-Rangers",
@@ -2000,13 +2118,14 @@ export const NEWS_DATA: NewsArticle[] = [
       {
         "heading": "Analyzing Depreciation Curves in Secondary Tech Hubs",
         "paragraphs": [
-          "Data collected from major secondary electronics retail centers including Hall Road in Lahore, Singapore Plaza in Rawalpindi, and Amma Tower in Karachi highlights a clear valuation trend: older premium flagships with official approval retain substantially higher residual value compared to depreciated mid-tier alternatives.",
+          "Data collected from major secondary electronics retail centers including Hall Road in Lahore, Singapore Plaza in Rawalpindi, and Amma Tower in Karachi highlights a clear valuation trend: older premium flagships with official PTA approval retain substantially higher residual value compared to depreciated mid-tier alternatives.",
           "Specifically, the Apple iPhone 14 Pro series and Samsung Galaxy S23 Ultra have maintained upwards of 68% of their inflation-adjusted value, driven primarily by strong spare parts availability, durable display glass, and continuous multi-year operating system update commitments. In contrast, unbranded or gray-market models suffer severe depreciation upon secondary resale."
         ]
       },
       {
         "heading": "Key Inspection Points for Pre-Owned Shoppers",
         "paragraphs": [
+          "Consumers navigating the pre-owned market are strongly advised to inspect device hardware systematically: verifying true battery health cycles through diagnostic software, confirming factory display seal water-resistance, and performing real-time IMEI status checks on the PTA DIRBS portal to guard against cloned device patches.",
           "Purchasing from established brick-and-mortar retailers offering written 7-day checking warranties and computerized payment receipts remains the most reliable strategy to prevent inadvertent purchase of blacklisted or stolen mobile stock."
         ]
       }
@@ -2085,6 +2204,47 @@ export const NEWS_DATA: NewsArticle[] = [
         "heading": "Long-Term Architecture Lifecycles & Software Support",
         "paragraphs": [
           "With silicon hardware iterations slowing to realistic cadences, brands are redirecting engineering resources into firmware optimization and sustained Android OS update guarantees. Pakistani consumers investing in current-generation mid-range devices can expect cleaner driver support and longer software lifespans without feeling pressured into annual hardware refreshes."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pta-dirbs-infrastructure-automation-2026",
+    "slug": "pta-dirbs-infrastructure-automation-2026",
+    "title": "PTA DIRBS Upgrades Server Infrastructure to Automate Commercial Tax Clearance",
+    "date": "September 7, 2026",
+    "isoDate": "2026-09-07",
+    "category": "PTA & Taxes",
+    "readTime": "4 min read",
+    "imageUrl": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80",
+    "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Pakistan Telecommunication Authority completes core database migrations, reducing commercial customs verification timelines from days to minutes.",
+    "author": "PakMobile Arena Regulatory Bureau",
+    "tags": [
+      "DIRBS Upgrade",
+      "PTA Taxes",
+      "Instant Clearance",
+      "Customs Portal"
+    ],
+    "content": [
+      {
+        "heading": "Automated API Integration with Commercial Banks",
+        "paragraphs": [
+          "The Pakistan Telecommunication Authority (PTA), in coordination with customs clearance hubs, has finalized high-capacity server infrastructure upgrades for the Device Identification, Registration and Blocking System (DIRBS). The updated system integrates real-time payment validation APIs with 1Link and major commercial banks, removing previous 48-hour manual reconciliation delays.",
+          "Importers and individual passengers registering newly brought handsets through mobile banking portals can now experience instantaneous GSMA white-listing. Once tax payment confirmation clears, base cellular networks automatically provision signal access within 15 minutes."
+        ]
+      },
+      {
+        "heading": "Eliminating Retail Clearance Backlogs",
+        "paragraphs": [
+          "Electronic markets across Lahore, Karachi, and Rawalpindi have welcomed the change. Bulk commercial batch approvals that previously stalled warehouse distribution lines during holiday seasons are now handled via automated cryptographic certificates, substantially lowering inventory carrying costs for local distributors.",
+          "Authorized retail representatives report that shipments cleared at Karachi port now reach distribution warehouses within 24 hours of customs duty settlement, curbing the supply deficits that previously caused arbitrary retail markup spikes."
+        ]
+      },
+      {
+        "heading": "Consumer Safeguards and Real-Time IMEI Checks",
+        "paragraphs": [
+          "The infrastructure overhaul also improves the consumer-facing 8484 SMS and web verification services. Shoppers in physical retail corridors like Hafeez Centre and Saddar can verify device status instantly without facing gateway timeout errors during peak afternoon shopping hours."
         ]
       }
     ]
@@ -2276,7 +2436,8 @@ export const NEWS_DATA: NewsArticle[] = [
       {
         "heading": "Standardizing the Pre-Owned Marketplace",
         "paragraphs": [
-          "The unregulated nature of used smartphone sales in regional electronic bazaars is facing structural disruption from tech-enabled trade-in platforms. Leading certified refurbishment startups have begun issuing cryptographic digital certificates tied directly to a handset's primary IMEI number, documenting screen replacements, battery cell serial numbers, and genuine board history."
+          "The unregulated nature of used smartphone sales in regional electronic bazaars is facing structural disruption from tech-enabled trade-in platforms. Leading certified refurbishment startups have begun issuing cryptographic digital certificates tied directly to a handset's primary IMEI number, documenting screen replacements, battery cell serial numbers, and genuine board history.",
+          "This transparency addresses the primary risk factor cited by Pakistani second-hand shoppers: fear of swapped camera sensors, degraded aftermarket batteries, or cloned IMEIs susceptible to DIRBS de-registration."
         ]
       },
       {
@@ -2284,6 +2445,12 @@ export const NEWS_DATA: NewsArticle[] = [
         "paragraphs": [
           "Phones carrying verifiable diagnostic check sheets and certified refurbishment seals command premiums of 10% to 15% in secondary transactions. Buyers benefit from clear warranty recourse, while sellers enjoy streamlined trade-in procedures at retail counters.",
           "Physical shops in major tech plazas are partnering with these digital certification programs to provide customers with instant QR-code scan verification on display shelves, verifying that devices have cleared official police lost-or-stolen databases."
+        ]
+      },
+      {
+        "heading": "Recommended Inspection Protocol for Buyers",
+        "paragraphs": [
+          "Even with digital certifications, consumers are advised to test hardware sensors manually: confirm hardware gyro response, test fast-charging handshake protocols, and run PTA 8484 SMS checks to confirm that tax status matches both SIM slots."
         ]
       }
     ]
@@ -2442,7 +2609,7 @@ export const NEWS_DATA: NewsArticle[] = [
         "heading": "Consumer Benefits and Practical Network Expectations",
         "paragraphs": [
           "For Pakistani smartphone shoppers, this transition marks the true democratization of high-speed connectivity. While initial 5G speeds in congested market centers like Hafeez Centre in Lahore and Saddar in Karachi average between 300 to 500 Mbps, the primary immediate advantage is reduced network latency during online gaming and uninterrupted streaming in dense public gatherings.",
-          "Verifying the GSMA-registered TAC code on the PTA 8484 SMS portal remains vital to confirm that both SIM slots possess authentic 5G provisioning."
+          "Buyers are advised to inspect box labels carefully to ensure official PTA DIRBS approval stamps and band compatibility before finalizing purchases, particularly in tier-two cities where 5G tower activation is scheduled across Q4 2026. Verifying the GSMA-registered TAC code on the PTA 8484 SMS portal remains vital to confirm that both SIM slots possess authentic 5G provisioning."
         ]
       },
       {
@@ -2450,6 +2617,49 @@ export const NEWS_DATA: NewsArticle[] = [
         "paragraphs": [
           "Local distribution giants are partnering directly with telecom carriers including Jazz and Zong to introduce promotional data-bundle vouchers inside retail boxes. Despite inflationary pressures and import tariff schedules, fierce competition among local assembly plants has prevented steep price hikes on new 5G handsets, keeping entry prices firmly anchored around the Rs 42,000 to Rs 48,000 threshold.",
           "Retailers report that foot traffic inquiring about 5G capabilities has doubled over the past month, signaling a widespread consumer sentiment shift. As secondary markets begin discounting older 4G inventory to clear shelf space, budget-conscious buyers stand to benefit from both heavily discounted 4G clearance stock and future-proof sub-Rs 50,000 5G hardware."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fbr-customs-valuation-sro-market-stability-2026",
+    "slug": "fbr-customs-valuation-sro-market-stability-2026",
+    "title": "Federal Budget Compliance: SRO Valuation Rules Stabilize Smartphone Retail Margins",
+    "date": "September 5, 2026",
+    "isoDate": "2026-09-05",
+    "category": "PTA & Taxes",
+    "readTime": "5 min read",
+    "imageUrl": "https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&w=1200&q=80",
+    "image": "https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Official enforcement of revised customs values has curtailed grey-channel arbitrage, providing predictability for buyers and verified warranty dealers.",
+    "author": "PakMobile Arena Regulatory Bureau",
+    "tags": [
+      "PTA Tax",
+      "FBR Customs",
+      "DIRBS Verification",
+      "Official Warranty",
+      "Tax Update"
+    ],
+    "content": [
+      {
+        "heading": "Clearer Tax Bands Curb Airport and Border Inconsistencies",
+        "paragraphs": [
+          "The Federal Board of Revenue's updated valuation directives have significantly streamlined the customs clearance workflow for commercial consignments and individual passenger declarations. Previously, erratic valuation appraisals at major airports led to fluctuating registration costs for consumers registering imported handsets through the online DIRBS portal.",
+          "With strict C&F valuation bands pegged directly to official invoice baselines, the margin between non-PTA devices sold under table in secondary markets and officially imported, tax-paid inventory has narrowed to historical lows. Flagship devices crossing the $500 threshold now face clear, predictable levies of 25% sales tax alongside fixed regulatory duty, eliminating unpredictable assessments by customs appraisers."
+        ]
+      },
+      {
+        "heading": "Impact on Warranty Sales and Consumer Confidence",
+        "paragraphs": [
+          "Authorized retail distributors across major electronic hubs report a notable rebound in consumer interest for official distributor-backed units (such as Airlink, Corecell, and Muller & Phipps). Shoppers who previously risked purchasing non-cleared devices are now favoring boxed units that include comprehensive 12-month local repair warranties and immediate network activation without fear of 60-day SIM blockages.",
+          "The elimination of valuation discrepancies has allowed authorized retail channels to publish transparent, all-inclusive pricing across both physical storefronts and e-commerce platforms. Commercial banks have also responded by expanding zero-percent installment schemes on officially taxed smartphones, providing middle-class consumers with legitimate financing alternatives."
+        ]
+      },
+      {
+        "heading": "Decline in Grey-Market Arbitrage & Consumer Safeguards",
+        "paragraphs": [
+          "Market associations in Karachi's Star City Mall and Rawalpindi's Singapore Plaza observe a steady decline in unapproved grey-market stock. Because the price delta between non-compliant kit phones and PTA-approved boxed handsets has compressed to less than 12%, consumers are increasingly unwilling to forfeit official warranty coverage and software update integrity for marginal short-term savings.",
+          "The FBR and PTA continue to advise prospective smartphone buyers to demand verified tax invoices displaying the official NTN of the merchant alongside device IMEI numbers. This document trail guarantees legal protection in warranty dispute scenarios and prevents unexpected retroactive taxation."
         ]
       }
     ]
@@ -2484,7 +2694,7 @@ export const NEWS_DATA: NewsArticle[] = [
       {
         "heading": "Why Brand-New Mid-Rangers Offer Better Peace of Mind",
         "paragraphs": [
-          "Conversely, modern locally manufactured mid-rangers provide fresh 5,000 mAh silicon-carbon batteries, official 45W–80W inbox chargers, full multi-year Android security patch roadmaps, and legitimate IMEI verification. For users prioritizing battery endurance and uninterrupted daily reliability over benchmark bragging rights, brand-new retail boxes remain the mathematically superior investment.",
+          "Conversely, modern locally manufactured mid-rangers provide fresh 5,000 mAh silicon-carbon batteries, official 45W–80W inbox chargers, full multi-year Android security patch roadmaps, and legitimate IMEI registration on your own CNIC. For users prioritizing battery endurance and uninterrupted daily reliability over benchmark bragging rights, brand-new retail boxes remain the mathematically superior investment.",
           "Furthermore, newly unboxed handsets come backed by national warranty networks operated by authorized service centers across all major provincial capitals. If an optical sensor or display panel malfunctions, certified replacement parts are swapped within days without the risk of low-grade market salvage components."
         ]
       },
@@ -2577,8 +2787,51 @@ export const NEWS_DATA: NewsArticle[] = [
       {
         "heading": "Consumer Impact: Should You Buy a 5G Phone in Pakistan Today?",
         "paragraphs": [
-          "For Pakistani buyers spending upwards of Rs 50,000, purchasing a 5G-enabled device now offers genuine future-proofing rather than just marketing hype.",
+          "With more than 3.8 million 5G-compatible devices officially registered in the DIRBS database, local manufacturing plants for brands like Samsung, Xiaomi, and Tecno have pivoted heavily towards budget 5G silicon. For Pakistani buyers spending upwards of Rs 50,000, purchasing a 5G-enabled device now offers genuine future-proofing rather than just marketing hype.",
           "Consumers holding older 4G-only flagships need not panic, as 4G LTE-A networks continue to carry the bulk of daily digital traffic with ample bandwidth. However, for users who rely on heavy file uploads, video conferencing, or hotspot tethering in urban centers, the leap to a modern 5G modem provides noticeable daily responsiveness and lower packet loss."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fbr-sro-1064-smartphone-custom-valuation-2026",
+    "slug": "fbr-sro-1064-smartphone-custom-valuation-2026",
+    "title": "FBR Implements Revised SRO 1064 Valuation Rulings for Flagship Smartphone Imports",
+    "date": "September 4, 2026",
+    "isoDate": "2026-09-04",
+    "category": "PTA & Taxes",
+    "readTime": "5 min read",
+    "imageUrl": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=80",
+    "image": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Federal Board of Revenue updates customs assessment tiers and regulatory duty bands for flagship imports, impacting iPhone 17 and Galaxy S26 pricing.",
+    "author": "PakMobile Arena Regulatory Bureau",
+    "tags": [
+      "PTA Tax",
+      "FBR Rulings",
+      "DIRBS",
+      "iPhone Tax",
+      "Galaxy S26"
+    ],
+    "content": [
+      {
+        "heading": "Understanding the New Fixed Duty Slabs",
+        "paragraphs": [
+          "The Federal Board of Revenue (FBR) in conjunction with customs authorities has finalized the updated valuation rulings under SRO 1064(I)/2026, establishing standardized C&F bands for smartphones crossing the US$ 500 threshold. Under this revised tax schedule, regulatory duty remains fixed at Rs 17,600, while sales tax stands at 25% of the assessed customs value.",
+          "The revision aims to curb arbitrary customs assessments at major airports and inland container depots, establishing uniform registration levies across CNIC and passport routes under the DIRBS system. By issuing predetermined valuation benchmarks for devices like the upcoming Apple iPhone 17 family and Samsung Galaxy S26 series, customs assessment officers are now bound to standardized assessment schedules, minimizing human discretion at import clearing desks."
+        ]
+      },
+      {
+        "heading": "DIRBS Alignment Across CNIC and Passport Registrations",
+        "paragraphs": [
+          "Under SRO 1064, the procedure for passenger baggage clearance at international arrival terminals has been directly synchronized with the National Database and Registration Authority (NADRA) biometric database. Individual travelers registering handsets on a valid Pakistani passport enjoy calibrated slabs intended to ease personal duty burdens, whereas repeated registrations under the same CNIC within a 12-month calendar cycle automatically trigger commercial withholding brackets.",
+          "This computerized coordination ensures that frequent fliers and overseas Pakistanis visiting during the holiday season can clear their daily-driver handsets through the PTA DIRBS portal within 60 days without encountering arbitrary tax surcharges or unexpected service blocks."
+        ]
+      },
+      {
+        "heading": "Market Fallout: Grey Market Margins Compress",
+        "paragraphs": [
+          "Retail hubs across Karachi's Saddar, Lahore's Hafeez Centre, and Rawalpindi's Singapore Plaza report that the narrowing gap between official warranty distributor pricing and non-PTA grey market stock is shifting buyers back toward official channel handsets. Flagship buyers are increasingly factoring full PTA compliance into upfront purchase budgets.",
+          "Historically, speculative traders in electronics plazas maintained substantial markups on non-PTA handsets paired with temporary SIM bypass software. With strict DIRBS hardware-level blocking and stabilized official import duties, buyers are concluding that paying for factory-approved, warranty-backed PTA devices provides superior long-term resale security and hassle-free carrier support."
         ]
       }
     ]
@@ -2682,6 +2935,7 @@ export const NEWS_DATA: NewsArticle[] = [
     "tags": [
       "Smart Buying",
       "Price Comparison",
+      "DIRBS Verification",
       "Retail Tips"
     ],
     "content": [
@@ -2702,7 +2956,58 @@ export const NEWS_DATA: NewsArticle[] = [
       {
         "heading": "Essential Inspection Checkpoints for In-Store Purchases",
         "paragraphs": [
-          "Always insist on checking both SIM 1 and SIM 2 slots on dual-SIM devices using the `*#06#` dialer code against the barcode sticker affixed to the outer retail box."
+          "Shoppers are strongly advised to verify the device IMEI via the official PTA 8484 SMS shortcode before handing over cash, check distributor security seals on the box, and ensure a computerized sales tax invoice is provided for valid warranty claims.",
+          "Always insist on checking both SIM 1 and SIM 2 slots on dual-SIM devices using the `*#06#` dialer code against the barcode sticker affixed to the outer retail box. Confirming that the device status shows \"Compliant\" on the DIRBS verification portal guarantees zero interruption in cellular services and safeguards your investment."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fbr-pta-custom-valuation-rates-2026",
+    "slug": "fbr-pta-custom-valuation-rates-2026",
+    "title": "FBR & PTA Re-evaluate Custom Valuation Rates for Smartphone Imports",
+    "date": "August 24, 2026",
+    "isoDate": "2026-08-24",
+    "category": "PTA & Taxes",
+    "readTime": "5 min read",
+    "imageUrl": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=1200&q=80",
+    "image": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=1200&q=80",
+    "summary": "The Federal Board of Revenue and PTA have initiated a joint nationwide revision of customs valuation rulings to restructure DIRBS tax slabs for commercial and individual smartphone imports.",
+    "author": "PakMobile Arena Regulatory Bureau",
+    "tags": [
+      "PTA Tax",
+      "FBR Valuation",
+      "DIRBS Registration",
+      "Customs Duty",
+      "Hafeez Centre",
+      "Mobile Tariffs"
+    ],
+    "content": [
+      {
+        "heading": "Strategic Shift in Federal Import Valuation",
+        "paragraphs": [
+          "In a coordinated high-level initiative aimed at synchronizing state revenue with real-time international currency valuations, the Federal Board of Revenue (FBR) alongside the Pakistan Telecommunication Authority (PTA) has initiated a comprehensive review of customs valuation rulings across all Completely Built Up (CBU) mobile imports. The re-evaluation addresses long-standing anomalies where mid-range consumer handsets were subjected to disproportionately steep regulatory duties.",
+          "According to working documents circulated among customs collectorates and DIRBS operational committees, the proposed adjustments will restructure the multi-tier valuation matrix. Devices falling within the $150 to $350 international invoice bracket are expected to see recalibrated base valuations, reducing the historic incentive for gray-market smuggling corridors that bypass formal customs declarations."
+        ]
+      },
+      {
+        "heading": "DIRBS Registration & Passport vs. CNIC Disparities",
+        "paragraphs": [
+          "A central pillar of the regulatory consultation revolves around streamlining the Device Identification, Registration and Blocking System (DIRBS). At present, individual travelers registering foreign-purchased smartphones face stark differences between Passport and CNIC duty assessment tiers. On high-value flagship devices like the Apple iPhone 17 series and Samsung Galaxy S25 Ultra, customs tariffs on a standard CNIC can exceed Rs 174,000 compared to Rs 142,500 on an authenticated passenger passport.",
+          "Customs authorities are reviewing whether to introduce unified biometric electronic clearing kiosks at major international airports—specifically Allama Iqbal International Airport in Lahore, Jinnah International in Karachi, and Islamabad International Airport. This mechanism aims to automate immediate duty settlements within 60 days of passenger arrival, preventing unauthorized commercial exploitation of individual traveler baggage allowances."
+        ]
+      },
+      {
+        "heading": "Ground Impact on Hafeez Centre and Saddar Retail Corridors",
+        "paragraphs": [
+          "The announcement has triggered swift price discovery across Pakistan’s primary wholesale electronics markets. In Lahore’s Hafeez Centre and Hall Road, alongside Karachi’s Saddar electronic enclave, traders report an immediate cooling in speculative non-PTA stock trading. Wholesalers who previously maintained unapproved stock with temporary \"JV SIM\" or bypass configurations are accelerating liquidations to avoid sudden DIRBS enforcement clampdowns.",
+          "Conversely, official authorized distributors—including Airlink Communication, Mercantile, M&P, and Lucky Motor Corporation—have welcomed the move. Industry spokespersons emphasize that a rationalized duty structure protects consumer warranties, guarantees authentic PTA pin-pack inventory on retail shelves, and establishes predictable pricing parity against regional South Asian benchmarks."
+        ]
+      },
+      {
+        "heading": "Long-Term Outlook for Pakistani Smartphone Buyers",
+        "paragraphs": [
+          "For everyday Pakistani consumers, the prospective overhaul promises clearer transparency when budgeting for new handset purchases. Rather than navigating convoluted customs duty brackets and unpredictable dealer markups, buyers will benefit from formalized retail price points backed by verifiable digital receipts. The ministry is expected to gazette the finalized tariff schedules prior to the commencement of the upcoming fiscal quarter."
         ]
       }
     ]
@@ -2888,7 +3193,7 @@ export const NEWS_DATA: NewsArticle[] = [
       {
         "heading": "Wholesale Physical Corridors: Hafeez Centre, Hall Road, and Saddar",
         "paragraphs": [
-          "Iconic electronic corridors—such as Hafeez Centre and Hall Road in Lahore, Saddar and Star City Mall in Karachi, and Blue Area in Islamabad—remain the historic epicenter of hard-cash bargaining.",
+          "Iconic electronic corridors—such as Hafeez Centre and Hall Road in Lahore, Saddar and Star City Mall in Karachi, and Blue Area in Islamabad—remain the historic epicenter of hard-cash bargaining. Physical stores offer tangible advantages that online interfaces cannot replicate: immediate hands-on inspection of box security seals, real-time PTA DIRBS IMEI verification via SMS to 8484 before payment, and the ability to negotiate immediate cash discounts of Rs 1,500 to Rs 4,000 below official manufacturer MSRP.",
           "However, the physical market is fraught with potential pitfalls for novice shoppers. Card payment terminal surcharges (typically 2% to 3.5% on debit or credit transactions), persistent shopkeeper upselling toward high-commission brands, and the risk of counterfeit accessories or resealed packaging demand vigilance and street-smart negotiation expertise."
         ]
       },
@@ -2896,7 +3201,7 @@ export const NEWS_DATA: NewsArticle[] = [
         "heading": "The E-Commerce Revolution: PriceOye, Daraz, and Brand Stores",
         "paragraphs": [
           "Conversely, specialized consumer platforms like PriceOye and Daraz Mall have fundamentally altered digital smartphone procurement in Pakistan. PriceOye’s standardized open-parcel delivery inspection allows customers to unbox and inspect their parcel in front of the courier rider prior to signing or releasing cash-on-delivery payments, effectively neutralizing longstanding fears of receiving broken or mismatched goods.",
-          "Digital shoppers also benefit from zero-markup 3-to-12 month credit card installment programs, seasonal bank discount vouchers, and direct delivery to secondary and tertiary cities where physical wholesale markets do not exist."
+          "Moreover, verified online platforms guarantee 100% genuine official distributor stock (Airlink, Mercantile, M&P, Carlcare) paired with valid digital tax invoices. Digital shoppers also benefit from zero-markup 3-to-12 month credit card installment programs, seasonal bank discount vouchers, and direct delivery to secondary and tertiary cities where physical wholesale markets do not exist."
         ]
       },
       {
@@ -2953,6 +3258,26 @@ export const NEWS_DATA: NewsArticle[] = [
         "heading": "Thermal Resilience Under 45°C Summer Heat",
         "paragraphs": [
           "Rapid charging in Pakistan demands rigorous thermal engineering. Fast charging lithium-ion battery cells in ambient indoor temperatures regularly exceeding 42°C can severely degrade long-term battery health if thermal management is neglected. Modern smartphones now incorporate dual graphite cooling sheets and intelligent bypass charging modes (powering the motherboard directly during gaming without overheating the battery), ensuring 4-year cell health preservation."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "iphone-17-pta-tax-slabs-sept-2026",
+    "slug": "iphone-17-pta-tax-slabs-sept-2026",
+    "title": "iPhone 17 Series PTA Tax Slabs Officially Confirmed in Pakistan",
+    "summary": "With the global rollout of the iPhone 17 series, the FBR has updated the customs valuation, bringing the PTA tax for the Pro Max variant to an all-time high.",
+    "category": "PTA Tax",
+    "date": "September 13, 2026",
+    "isoDate": "2026-09-13",
+    "readTime": "3 min read",
+    "imageUrl": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=80",
+    "content": [
+      {
+        "heading": "Updated Customs Valuation for iPhone 17 Series",
+        "paragraphs": [
+          "The Federal Board of Revenue (FBR) alongside the Pakistan Telecommunication Authority (PTA) has issued updated regulatory customs duties and mobile tax slabs for the upcoming Apple iPhone 17 family.",
+          "Consumers intending to register their international units on passport or CNIC must account for these officially confirmed tariffs."
         ]
       }
     ]
@@ -3015,6 +3340,25 @@ export const NEWS_DATA: NewsArticle[] = [
     ]
   },
   {
+    "id": "pta-crackdown-illegal-patches",
+    "slug": "pta-crackdown-illegal-patches",
+    "title": "PTA Intensifies Crackdown on Illegally Patched Non-PTA Smartphones",
+    "summary": "The telecom authority has launched a new automated system to immediately block high-end smartphones running on software-patched IMEIs.",
+    "category": "Tech News",
+    "date": "September 13, 2026",
+    "isoDate": "2026-09-13",
+    "readTime": "3 min read",
+    "imageUrl": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=80",
+    "content": [
+      {
+        "heading": "DIRBS Automated Flagging Engine",
+        "paragraphs": [
+          "The PTA's Device Identification Registration and Blocking System (DIRBS) has been upgraded with automated algorithmic checks to detect and permanently blacklist duplicate or duplicated CPID and patched IMEI entries."
+        ]
+      }
+    ]
+  },
+  {
     "id": "oppo-reno-12f-sales-record",
     "slug": "oppo-reno-12f-sales-record",
     "title": "Oppo Reno 12F 5G Breaks Mid-Range Sales Records in its First Week",
@@ -3033,8 +3377,11 @@ export const NEWS_DATA: NewsArticle[] = [
       }
     ]
   }
-]
-;
+];
+/**
+ * Returns the entire news collection strictly sorted in descending chronological order
+ * (Newest news first, oldest last) by ISO date string.
+ */
 export function getSortedNews(articles: NewsArticle[] = NEWS_DATA): NewsArticle[] {
   return [...articles].sort((a, b) => new Date(b.isoDate || b.date).getTime() - new Date(a.isoDate || a.date).getTime());
 }

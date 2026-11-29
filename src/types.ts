@@ -32,6 +32,15 @@ export interface PhoneSpec {
     max: number;
   };
   variants?: PhoneVariant[];
+  ptaTax: {
+    passportTaxPKR: number;
+    cnicTaxPKR: number;
+    status: 'Official PTA Approved' | 'Non-PTA' | 'Factory Unlocked';
+    isLocallyAssembled?: boolean;
+  };
+  ptaPassportTax?: number;
+  ptaCnicTax?: number;
+  isLocallyAssembled?: boolean;
   releaseDate: string;
   rating: number;
   reviewCount: number;
@@ -102,7 +111,7 @@ export interface BrandInfo {
   slug: string;
 }
 
-export type NewsCategory = 'All' | 'Market Trends' | 'Telecom' | 'Hardware & Tech' | 'Consumer Guide' | 'Launches';
+export type NewsCategory = 'All' | 'PTA & Taxes' | 'Market Trends' | 'Telecom' | 'Hardware & Tech' | 'Consumer Guide' | 'Launches';
 
 export interface NewsArticleSection {
   heading: string;

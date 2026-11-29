@@ -13,6 +13,8 @@ const FALLBACK_IMAGE = 'https://images.unsplash.com/photo-1511707171634-5f897ff0
 
 export const getCategoryBadgeClass = (category: string) => {
   switch (category) {
+    case 'PTA & Taxes':
+      return 'bg-amber-100 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 border-amber-200 dark:border-amber-800/60';
     case 'Market Trends':
       return 'bg-orange-100 dark:bg-orange-950/60 text-orange-800 dark:text-orange-300 border-orange-200 dark:border-orange-800/60';
     case 'Telecom':

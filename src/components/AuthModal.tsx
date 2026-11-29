@@ -51,7 +51,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose }) => {
           <p className="text-xs text-gray-500 mt-1">
             {mode === 'signin' 
               ? 'Access saved phones, watchlists, and price alerts across Pakistan' 
-              : 'Join PakMobile Arena to track price drops & market updates'}
+              : 'Join PakMobile Arena to track price drops & PTA tax updates'}
           </p>
         </div>
 

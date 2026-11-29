@@ -113,7 +113,7 @@ export const BrandPage: React.FC<BrandPageProps> = ({
               </h1>
 
               <p className="text-sm sm:text-base text-gray-600 dark:text-zinc-400 max-w-2xl leading-relaxed">
-                Explore the complete lineup of official {brandName} smartphones in Pakistan. Compare verified PKR retail market prices, camera & processor specifications for 2026.
+                Explore the complete lineup of official {brandName} smartphones in Pakistan. Compare verified PKR retail market prices, camera & processor specifications, and PTA DIRBS tax duties for 2026.
               </p>
             </div>
 

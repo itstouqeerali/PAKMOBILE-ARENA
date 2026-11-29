@@ -62,7 +62,7 @@ const BRAND_DEFINITIONS: Array<Omit<BrandInfo, 'count'>> = [
     "slug": "oppo"
   },
   {
-    "name": "Nubia",
+    "name": "nubia",
     "logoText": "NUBIA",
     "slug": "nubia"
   }
@@ -76,7 +76,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     "brand": "Apple",
     "model": "iPhone 17 Pro Max (256GB, 512GB, 1TB, 2TB)",
     "pricePKR": 469999,
-    "officialPricePKR": 564999,
+    "officialPricePKR": 535600,
     "marketPriceRangePKR": {
       "min": 455000,
       "max": 470000
@@ -88,7 +88,7 @@ export const PHONES_DATA: PhoneSpec[] = [
         "ram": "12 GB Unified High-Bandwidth Memory",
         "storage": "256 GB NVMe high-speed flash storage",
         "pricePKR": 469999,
-        "officialPricePKR": 564999,
+        "officialPricePKR": 535600,
         "marketPriceRangePKR": {
           "min": 455000,
           "max": 470000
@@ -112,6 +112,7 @@ export const PHONES_DATA: PhoneSpec[] = [
         "ram": "12 GB Unified High-Bandwidth Memory",
         "storage": "1 TB (1024 GB) NVMe flash storage with ProRes Log 4K120 direct recording",
         "pricePKR": 732000,
+        "officialPricePKR": 732000,
         "marketPriceRangePKR": {
           "min": 720000,
           "max": 745000
@@ -123,12 +124,22 @@ export const PHONES_DATA: PhoneSpec[] = [
         "ram": "12 GB Unified High-Bandwidth Memory",
         "storage": "2 TB (2048 GB) Ultra NVMe flash storage with ProRes Log 4K120 direct recording",
         "pricePKR": 898500,
+        "officialPricePKR": 898500,
         "marketPriceRangePKR": {
           "min": 880000,
           "max": 910000
         }
       }
     ],
+    "ptaTax": {
+      "passportTaxPKR": 142500,
+      "cnicTaxPKR": 174000,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": false
+    },
+    "ptaPassportTax": 142500,
+    "ptaCnicTax": 174000,
+    "isLocallyAssembled": false,
     "releaseDate": "September 2025",
     "rating": 0,
     "reviewCount": 0,
@@ -198,7 +209,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "price": 469999,
     "metaTitle": "Apple iPhone 17 Pro Max Price in Pakistan & Specs",
-    "metaDescription": "Official Apple iPhone 17 Pro Max price in Pakistan starts at Rs. 462,499. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Apple iPhone 17 Pro Max price in Pakistan starts at Rs. 462,499. Check full specifications (12 GB Unified High-Bandwidth Memory, 256 GB, 48MP Fusion main, Rechargeable lithium-ion; up to 37 hours video playback), Official PTA Approved rates (Passport Tax: Rs. 142,500 / CNIC Tax: Rs. 174,000), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "apple-iphone-15-pro-max",
@@ -206,7 +217,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     "brand": "Apple",
     "model": "iPhone 15 Pro Max (256GB)",
     "pricePKR": 392000,
-    "officialPricePKR": 474999,
+    "officialPricePKR": 481500,
     "marketPriceRangePKR": {
       "min": 385000,
       "max": 400000
@@ -217,7 +228,7 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "256GB",
         "storage": "256 GB NVMe high-speed flash storage",
         "pricePKR": 392000,
-        "officialPricePKR": 474999,
+        "officialPricePKR": 481500,
         "marketPriceRangePKR": {
           "min": 385000,
           "max": 400000
@@ -228,6 +239,7 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "512GB",
         "storage": "512 GB NVMe high-speed flash storage",
         "pricePKR": 575499,
+        "officialPricePKR": 575499,
         "marketPriceRangePKR": {
           "min": 565000,
           "max": 585000
@@ -245,6 +257,15 @@ export const PHONES_DATA: PhoneSpec[] = [
         }
       }
     ],
+    "ptaTax": {
+      "passportTaxPKR": 138500,
+      "cnicTaxPKR": 168000,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": false
+    },
+    "ptaPassportTax": 138500,
+    "ptaCnicTax": 168000,
+    "isLocallyAssembled": false,
     "releaseDate": "September 2023",
     "rating": 0,
     "reviewCount": 0,
@@ -319,7 +340,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "price": 392000,
     "metaTitle": "Apple iPhone 15 Pro Max Price in Pakistan & Specs",
-    "metaDescription": "Official Apple iPhone 15 Pro Max price in Pakistan starts at Rs. 392,000. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Apple iPhone 15 Pro Max price in Pakistan starts at Rs. 392,000. Check full specifications (8 GB Unified Memory, 256 GB, Pro 48MP Main, 4422 mAh Li-Ion High-Efficiency All-Day Battery), Official PTA Approved rates (Passport Tax: Rs. 138,500 / CNIC Tax: Rs. 168,000), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "samsung-galaxy-s26-ultra",
@@ -327,10 +348,10 @@ export const PHONES_DATA: PhoneSpec[] = [
     "brand": "Samsung",
     "model": "Galaxy S26 Ultra (256GB, 512GB, 1TB)",
     "pricePKR": 389999,
-    "officialPricePKR": 449999,
+    "officialPricePKR": 459999,
     "marketPriceRangePKR": {
       "min": 345000,
-      "max": 389999
+      "max": 365000
     },
     "variants": [
       {
@@ -339,7 +360,7 @@ export const PHONES_DATA: PhoneSpec[] = [
         "ram": "12 GB LPDDR5X (+ 12 GB RAM Plus virtual memory = 24GB)",
         "storage": "256 GB UFS 4.0 ultra-fast internal storage",
         "pricePKR": 389999,
-        "officialPricePKR": 449999,
+        "officialPricePKR": 459999,
         "marketPriceRangePKR": {
           "min": 345000,
           "max": 365000
@@ -370,6 +391,15 @@ export const PHONES_DATA: PhoneSpec[] = [
         }
       }
     ],
+    "ptaTax": {
+      "passportTaxPKR": 145000,
+      "cnicTaxPKR": 175000,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": false
+    },
+    "ptaPassportTax": 145000,
+    "ptaCnicTax": 175000,
+    "isLocallyAssembled": false,
     "releaseDate": "March 2026",
     "rating": 0,
     "reviewCount": 0,
@@ -381,19 +411,19 @@ export const PHONES_DATA: PhoneSpec[] = [
       "gaming"
     ],
     "specs": {
-      "display": "6.9\" QHD+ Dynamic LTPO AMOLED 2X, 1-120Hz Adaptive Refresh Rate, 3120 x 1440 pixels (505 ppi), 2600 nits Peak Brightness, Corning Gorilla Glass Armor 2 with Anti-Reflective Coating & Hardware-Level Privacy Display Angle Protection",
+      "display": "6.9\" QHD+ Dynamic LTPO AMOLED 2X, 1-120Hz Adaptive Refresh Rate, 3120 x 1440 pixels (505 ppi), 3000 nits Peak Brightness, Corning Gorilla Glass Armor 2 with Anti-Reflective Coating & Hardware-Level Privacy Display Angle Protection",
       "refreshRate": "120Hz Dynamic LTPO AMOLED 2X",
       "processor": "Qualcomm Snapdragon 8 Elite Gen 5 for Galaxy",
       "ram": "12 GB / 16 GB LPDDR5X (+ RAM Plus virtual memory support)",
       "storage": "256 GB / 512 GB / 1 TB UFS 4.0 Ultra-High-Speed Storage",
-      "mainCamera": "200MP ISOCELL HP2+ Ultra Main OIS (f/1.7, Multi-directional PDAF, Laser AF) + 50MP Periscope Telephoto (5x Optical / 10x Optical Quality / 100x Space Zoom, OIS, f/2.9) + 50MP Ultra-Wide (120˚ FOV, Super Steady, Dual Pixel PDAF, Macro) + 10MP Telephoto (3x Optical, OIS) with 8K@30fps UHD HDR Video",
+      "mainCamera": "200MP ISOCELL HP2+ Ultra Main OIS (f/1.4, Multi-directional PDAF, Laser AF) + 50MP Periscope Telephoto (5x Optical / 10x Optical Quality / 100x Space Zoom, OIS, f/2.9) + 50MP Ultra-Wide (120˚ FOV, Super Steady, Dual Pixel PDAF, Macro) + 10MP Telephoto (3x Optical, OIS) with 8K@30fps UHD HDR Video",
       "selfieCamera": "12MP Dual Pixel Front Camera (f/2.2, 26mm, Dual Pixel PDAF, 4K@60fps UHD with Auto HDR)",
       "battery": "5000 mAh Li-Ion Intelligent All-Day Battery with 2.2x larger vapor chamber liquid cooling",
       "charging": "60W Super Fast Charging 2.0 (75% in 30 mins) + 25W Fast Wireless 2.0 + 4.5W Wireless PowerShare",
       "os": "Android 16 with One UI 8.5 (Guaranteed 7 Major Android OS Upgrades & 7 Years Security Updates, Full Galaxy AI Suite 2.0)",
       "network": "5G Dual SIM (Nano-SIM + eSIM / Dual eSIM), Built-in S Pen stylus without Bluetooth or remote Air Actions, IP68 Dust/Water Resistant (1.5m for 30 mins), Armor Aluminum frame, Stereo Dual Speakers tuned by AKG with Dolby Atmos, Ultrasonic In-Display Fingerprint 3D Sonic Gen 2",
       "resolution": "Dynamic LTPO AMOLED 2X QHD+ (3120 x 1440 pixels), 19.5:9 ratio (~500 ppi)",
-      "peakBrightness": "2600 nits peak brightness, Vision Booster 2.0",
+      "peakBrightness": "3000 nits peak brightness, Vision Booster 2.0",
       "hdrSupport": "HDR10+, 1-120Hz dynamic LTPO adaptive refresh rate",
       "dimensions": "163.6 x 78.1 x 7.9 mm; 214 g",
       "buildMaterials": "Armor Aluminum frame with Corning Gorilla Glass protection",
@@ -444,7 +474,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "price": 389999,
     "metaTitle": "Samsung Galaxy S26 Ultra Price in Pakistan & Specs",
-    "metaDescription": "Official Samsung Galaxy S26 Ultra price in Pakistan starts at Rs. 354,999. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Samsung Galaxy S26 Ultra price in Pakistan starts at Rs. 354,999. Check full specifications (12 GB, 256 GB, 200MP ISOCELL HP2, 5000 mAh Li-Ion Intelligent All-Day Battery with 2.2x larger vapor chamber liquid cooling), Official PTA Approved rates (Passport Tax: Rs. 145,000 / CNIC Tax: Rs. 175,000), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "samsung-galaxy-s24-ultra",
@@ -452,7 +482,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     "brand": "Samsung",
     "model": "Galaxy S24 Ultra (12GB/256GB)",
     "pricePKR": 316999,
-    "officialPricePKR": 434999,
+    "officialPricePKR": 469999,
     "marketPriceRangePKR": {
       "min": 312000,
       "max": 325000
@@ -495,6 +525,15 @@ export const PHONES_DATA: PhoneSpec[] = [
         }
       }
     ],
+    "ptaTax": {
+      "passportTaxPKR": 138500,
+      "cnicTaxPKR": 168000,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": false
+    },
+    "ptaPassportTax": 138500,
+    "ptaCnicTax": 168000,
+    "isLocallyAssembled": false,
     "releaseDate": "January 2024",
     "rating": 0,
     "reviewCount": 0,
@@ -577,7 +616,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "price": 316999,
     "metaTitle": "Samsung Galaxy S24 Ultra Price in Pakistan & Specs",
-    "metaDescription": "Official Samsung Galaxy S24 Ultra price in Pakistan starts at Rs. 316,999. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Samsung Galaxy S24 Ultra price in Pakistan starts at Rs. 316,999. Check full specifications (12 GB LPDDR5X, 256 GB, 200MP Wide OIS, 5000 mAh Li-Ion Intelligent All-Day Battery with 1.9x larger vapor chamber cooling), Official PTA Approved rates (Passport Tax: Rs. 138,500 / CNIC Tax: Rs. 168,000), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "samsung-galaxy-a55-5g",
@@ -585,7 +624,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     "brand": "Samsung",
     "model": "Galaxy A55 5G (8GB/256GB)",
     "pricePKR": 99999,
-    "officialPricePKR": 119999,
+    "officialPricePKR": 139999,
     "marketPriceRangePKR": {
       "min": 98000,
       "max": 104000
@@ -597,13 +636,22 @@ export const PHONES_DATA: PhoneSpec[] = [
         "ram": "8 GB (+ 8 GB RAM Plus virtual memory = 16GB)",
         "storage": "256 GB built-in (microSD Card Slot supported up to 1TB via shared SIM slot)",
         "pricePKR": 99999,
-        "officialPricePKR": 119999,
+        "officialPricePKR": 139999,
         "marketPriceRangePKR": {
           "min": 98000,
           "max": 104000
         }
       }
     ],
+    "ptaTax": {
+      "passportTaxPKR": 68900,
+      "cnicTaxPKR": 84200,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 68900,
+    "ptaCnicTax": 84200,
+    "isLocallyAssembled": true,
     "releaseDate": "March 2024",
     "rating": 0,
     "reviewCount": 0,
@@ -676,7 +724,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "price": 99999,
     "metaTitle": "Samsung Galaxy A55 5G Price in Pakistan & Specs",
-    "metaDescription": "Official Samsung Galaxy A55 5G price in Pakistan starts at Rs. 99,999. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Samsung Galaxy A55 5G price in Pakistan starts at Rs. 99,999. Check full specifications (8 GB, 256 GB built-in, 50MP Main OIS, 5000 mAh Li-Ion Long-Lasting 2-Day Battery with 70% larger vapor chamber cooling), Official PTA Approved rates (Passport Tax: Rs. 68,900 / CNIC Tax: Rs. 84,200), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "samsung-galaxy-a35-5g",
@@ -703,6 +751,15 @@ export const PHONES_DATA: PhoneSpec[] = [
         }
       }
     ],
+    "ptaTax": {
+      "passportTaxPKR": 40500,
+      "cnicTaxPKR": 50400,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 40500,
+    "ptaCnicTax": 50400,
+    "isLocallyAssembled": true,
     "releaseDate": "March 2024",
     "rating": 0,
     "reviewCount": 0,
@@ -776,7 +833,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "price": 83499,
     "metaTitle": "Samsung Galaxy A35 5G Price in Pakistan & Specs",
-    "metaDescription": "Official Samsung Galaxy A35 5G price in Pakistan starts at Rs. 83,499. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Samsung Galaxy A35 5G price in Pakistan starts at Rs. 83,499. Check full specifications (8 GB, 256 GB built-in, 50MP Main OIS, 5000 mAh Li-Ion Long-Lasting 2-Day Battery with intelligent power management), Official PTA Approved rates (Passport Tax: Rs. 40,500 / CNIC Tax: Rs. 50,400), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "samsung-galaxy-a54-5g",
@@ -815,6 +872,15 @@ export const PHONES_DATA: PhoneSpec[] = [
         }
       }
     ],
+    "ptaTax": {
+      "passportTaxPKR": 40500,
+      "cnicTaxPKR": 50400,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 40500,
+    "ptaCnicTax": 50400,
+    "isLocallyAssembled": true,
     "releaseDate": "March 2023",
     "rating": 0,
     "reviewCount": 0,
@@ -885,7 +951,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "price": 80499,
     "metaTitle": "Samsung Galaxy A54 5G Price in Pakistan & Specs",
-    "metaDescription": "Official Samsung Galaxy A54 5G price in Pakistan starts at Rs. 80,499. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Samsung Galaxy A54 5G price in Pakistan starts at Rs. 80,499. Check full specifications (8 GB, 256 GB built-in, 50MP Main OIS, 5000 mAh Li-Po Long-Lasting 2-Day Battery), Official PTA Approved rates (Passport Tax: Rs. 40,500 / CNIC Tax: Rs. 50,400), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "tecno-camon-30-pro-5g",
@@ -912,6 +978,15 @@ export const PHONES_DATA: PhoneSpec[] = [
         }
       }
     ],
+    "ptaTax": {
+      "passportTaxPKR": 40500,
+      "cnicTaxPKR": 50400,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 40500,
+    "ptaCnicTax": 50400,
+    "isLocallyAssembled": true,
     "releaseDate": "May 2024",
     "rating": 0,
     "reviewCount": 0,
@@ -981,7 +1056,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "price": 93499,
     "metaTitle": "Tecno Camon 30 Pro 5G Price in Pakistan & Specs",
-    "metaDescription": "Official Tecno Camon 30 Pro 5G price in Pakistan starts at Rs. 93,499. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Tecno Camon 30 Pro 5G price in Pakistan starts at Rs. 93,499. Check full specifications (12 GB LPDDR5X, 512 GB UFS 3.1 high-speed storage, 50MP Sony IMX890 Flagship OIS, 5000 mAh Li-Po Long-Lasting Battery), Official PTA Approved rates (Passport Tax: Rs. 40,500 / CNIC Tax: Rs. 50,400), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "tecno-spark-40-pro-plus",
@@ -992,7 +1067,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     "officialPricePKR": 79999,
     "marketPriceRangePKR": {
       "min": 68500,
-      "max": 72999
+      "max": 71500
     },
     "variants": [
       {
@@ -1008,6 +1083,15 @@ export const PHONES_DATA: PhoneSpec[] = [
         }
       }
     ],
+    "ptaTax": {
+      "passportTaxPKR": 9580,
+      "cnicTaxPKR": 11560,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 9580,
+    "ptaCnicTax": 11560,
+    "isLocallyAssembled": true,
     "releaseDate": "January 2025",
     "rating": 0,
     "reviewCount": 0,
@@ -1079,7 +1163,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "price": 72999,
     "metaTitle": "Tecno Spark 40 Pro Plus Price in Pakistan & Specs",
-    "metaDescription": "Official Tecno Spark 40 Pro Plus price in Pakistan starts at Rs. 69,999. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Tecno Spark 40 Pro Plus price in Pakistan starts at Rs. 69,999. Check full specifications (8 GB, 256 GB UFS 2.2 built-in, 50MP main with EIS and rear dual flash, 5200 mAh High-Density Long-Life Battery), Official PTA Approved rates (Passport Tax: Rs. 9,580 / CNIC Tax: Rs. 11,560), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "infinix-note-40-pro",
@@ -1106,6 +1190,15 @@ export const PHONES_DATA: PhoneSpec[] = [
         }
       }
     ],
+    "ptaTax": {
+      "passportTaxPKR": 40500,
+      "cnicTaxPKR": 50400,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 40500,
+    "ptaCnicTax": 50400,
+    "isLocallyAssembled": true,
     "releaseDate": "April 2024",
     "rating": 0,
     "reviewCount": 0,
@@ -1177,7 +1270,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "price": 63899,
     "metaTitle": "Infinix Note 40 Pro Price in Pakistan & Specs",
-    "metaDescription": "Official Infinix Note 40 Pro price in Pakistan starts at Rs. 63,899. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Infinix Note 40 Pro price in Pakistan starts at Rs. 63,899. Check full specifications (8 GB, 256 GB Internal Storage, 108MP OIS Main Camera, 5000 mAh All-Round FastCharge 2.0 Battery), Official PTA Approved rates (Passport Tax: Rs. 40,500 / CNIC Tax: Rs. 50,400), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "infinix-gt-20-pro-5g",
@@ -1204,6 +1297,15 @@ export const PHONES_DATA: PhoneSpec[] = [
         }
       }
     ],
+    "ptaTax": {
+      "passportTaxPKR": 40500,
+      "cnicTaxPKR": 50400,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 40500,
+    "ptaCnicTax": 50400,
+    "isLocallyAssembled": true,
     "releaseDate": "May 2024",
     "rating": 0,
     "reviewCount": 0,
@@ -1273,7 +1375,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "price": 87999,
     "metaTitle": "Infinix GT 20 Pro 5G Price in Pakistan & Specs",
-    "metaDescription": "Official Infinix GT 20 Pro 5G price in Pakistan starts at Rs. 87,999. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Infinix GT 20 Pro 5G price in Pakistan starts at Rs. 87,999. Check full specifications (12 GB LPDDR5X, 256 GB UFS 3.1 ultra-fast storage, 108MP OIS Ultra-Clear Gaming Camera, 5000 mAh High-Density Esports Battery with Bypass Charging Mode), Official PTA Approved rates (Passport Tax: Rs. 40,500 / CNIC Tax: Rs. 50,400), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "vivo-v40-5g",
@@ -1300,6 +1402,15 @@ export const PHONES_DATA: PhoneSpec[] = [
         }
       }
     ],
+    "ptaTax": {
+      "passportTaxPKR": 68900,
+      "cnicTaxPKR": 84200,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 68900,
+    "ptaCnicTax": 84200,
+    "isLocallyAssembled": true,
     "releaseDate": "August 2024",
     "rating": 0,
     "reviewCount": 0,
@@ -1364,7 +1475,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "price": 126899,
     "metaTitle": "Vivo V40 5G Price in Pakistan & Specs",
-    "metaDescription": "Official Vivo V40 5G price in Pakistan starts at Rs. 126,899. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Vivo V40 5G price in Pakistan starts at Rs. 126,899. Check full specifications (12 GB LPDDR4X, 256 GB UFS 2.2 ultra-fast storage, ZEISS Co-Engineered Optics: 50MP Main OIS, 5500 mAh BlueVolt Silicon-Carbon Battery), Official PTA Approved rates (Passport Tax: Rs. 68,900 / CNIC Tax: Rs. 84,200), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "vivo-v30-5g",
@@ -1391,6 +1502,15 @@ export const PHONES_DATA: PhoneSpec[] = [
         }
       }
     ],
+    "ptaTax": {
+      "passportTaxPKR": 68900,
+      "cnicTaxPKR": 84200,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 68900,
+    "ptaCnicTax": 84200,
+    "isLocallyAssembled": true,
     "releaseDate": "March 2024",
     "rating": 0,
     "reviewCount": 0,
@@ -1454,7 +1574,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "price": 110500,
     "metaTitle": "Vivo V30 5G Price in Pakistan & Specs",
-    "metaDescription": "Official Vivo V30 5G price in Pakistan starts at Rs. 110,500. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Vivo V30 5G price in Pakistan starts at Rs. 110,500. Check full specifications (12 GB, 256 GB Internal Storage, 50MP VCS True Color Main, 5000 mAh Ultra-Slim High-Density Battery), Official PTA Approved rates (Passport Tax: Rs. 68,900 / CNIC Tax: Rs. 84,200), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "xiaomi-redmi-note-13-pro",
@@ -1493,6 +1613,15 @@ export const PHONES_DATA: PhoneSpec[] = [
         }
       }
     ],
+    "ptaTax": {
+      "passportTaxPKR": 40500,
+      "cnicTaxPKR": 50400,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 40500,
+    "ptaCnicTax": 50400,
+    "isLocallyAssembled": true,
     "releaseDate": "January 2024",
     "rating": 0,
     "reviewCount": 0,
@@ -1560,7 +1689,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "price": 61500,
     "metaTitle": "Xiaomi Redmi Note 13 Pro Price in Pakistan & Specs",
-    "metaDescription": "Official Xiaomi Redmi Note 13 Pro price in Pakistan starts at Rs. 61,500. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Xiaomi Redmi Note 13 Pro price in Pakistan starts at Rs. 61,500. Check full specifications (8 GB, 256 GB, 200MP Main Sensor, 5000 mAh High-Capacity Battery), Official PTA Approved rates (Passport Tax: Rs. 40,500 / CNIC Tax: Rs. 50,400), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "xiaomi-redmi-13",
@@ -1592,12 +1721,22 @@ export const PHONES_DATA: PhoneSpec[] = [
         "ram": "8 GB (+ 8 GB Virtual Memory Extension = 16GB)",
         "storage": "256 GB built-in (microSD Card Slot supported up to 1TB)",
         "pricePKR": 44999,
+        "officialPricePKR": 44999,
         "marketPriceRangePKR": {
           "min": 43500,
           "max": 46000
         }
       }
     ],
+    "ptaTax": {
+      "passportTaxPKR": 9580,
+      "cnicTaxPKR": 11560,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 9580,
+    "ptaCnicTax": 11560,
+    "isLocallyAssembled": true,
     "releaseDate": "June 2024",
     "rating": 0,
     "reviewCount": 0,
@@ -1671,7 +1810,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "price": 39999,
     "metaTitle": "Xiaomi Redmi 13 Price in Pakistan & Specs",
-    "metaDescription": "Official Xiaomi Redmi 13 price in Pakistan starts at Rs. 39,999. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Xiaomi Redmi 13 price in Pakistan starts at Rs. 39,999. Check full specifications (8 GB LPDDR4X, 128 GB, 108MP Ultra-Clear Super Main Sensor, 5030 mAh High-Capacity Long-Lasting Battery), Official PTA Approved rates (Passport Tax: Rs. 9,580 / CNIC Tax: Rs. 11,560), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "realme-12-pro-plus-5g",
@@ -1698,6 +1837,15 @@ export const PHONES_DATA: PhoneSpec[] = [
         }
       }
     ],
+    "ptaTax": {
+      "passportTaxPKR": 68900,
+      "cnicTaxPKR": 84200,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 68900,
+    "ptaCnicTax": 84200,
+    "isLocallyAssembled": true,
     "releaseDate": "February 2024",
     "rating": 0,
     "reviewCount": 0,
@@ -1761,7 +1909,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "price": 104999,
     "metaTitle": "Realme 12 Pro Plus 5G Price in Pakistan & Specs",
-    "metaDescription": "Official Realme 12 Pro Plus 5G price in Pakistan starts at Rs. 104,999. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Realme 12 Pro Plus 5G price in Pakistan starts at Rs. 104,999. Check full specifications (12 GB, 512 GB UFS 3.1 high-speed storage, 64MP Periscope Telephoto, 5000 mAh Massive Battery with 3D Vapor Chamber Cooling), Official PTA Approved rates (Passport Tax: Rs. 68,900 / CNIC Tax: Rs. 84,200), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "samsung-galaxy-a15",
@@ -1800,6 +1948,15 @@ export const PHONES_DATA: PhoneSpec[] = [
         }
       }
     ],
+    "ptaTax": {
+      "passportTaxPKR": 9580,
+      "cnicTaxPKR": 11560,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 9580,
+    "ptaCnicTax": 11560,
+    "isLocallyAssembled": true,
     "releaseDate": "December 2023",
     "rating": 0,
     "reviewCount": 0,
@@ -1868,7 +2025,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "price": 44999,
     "metaTitle": "Samsung Galaxy A15 Price in Pakistan & Specs",
-    "metaDescription": "Official Samsung Galaxy A15 price in Pakistan starts at Rs. 44,999. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Samsung Galaxy A15 price in Pakistan starts at Rs. 44,999. Check full specifications (6 GB, 128 GB, 50MP Main, 5000 mAh Long-Lasting Battery), Official PTA Approved rates (Passport Tax: Rs. 9,580 / CNIC Tax: Rs. 11,560), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "vivo-y200-4g",
@@ -1876,7 +2033,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     "brand": "Vivo",
     "model": "Y200 4G (128GB / 256GB)",
     "pricePKR": 52499,
-    "officialPricePKR": 57999,
+    "officialPricePKR": 65999,
     "marketPriceRangePKR": {
       "min": 51500,
       "max": 54000
@@ -1888,7 +2045,7 @@ export const PHONES_DATA: PhoneSpec[] = [
         "ram": "8 GB LPDDR4X (+ 8 GB Extended RAM = 16GB)",
         "storage": "128 GB UFS 2.2 internal storage",
         "pricePKR": 52499,
-        "officialPricePKR": 57999,
+        "officialPricePKR": 59999,
         "marketPriceRangePKR": {
           "min": 51500,
           "max": 54000
@@ -1900,13 +2057,22 @@ export const PHONES_DATA: PhoneSpec[] = [
         "ram": "8 GB LPDDR4X (+ 8 GB Extended RAM = 16GB)",
         "storage": "256 GB UFS 2.2 internal storage",
         "pricePKR": 56100,
-        "officialPricePKR": 62999,
+        "officialPricePKR": 65999,
         "marketPriceRangePKR": {
           "min": 55000,
           "max": 57500
         }
       }
     ],
+    "ptaTax": {
+      "passportTaxPKR": 9580,
+      "cnicTaxPKR": 11560,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 9580,
+    "ptaCnicTax": 11560,
+    "isLocallyAssembled": true,
     "releaseDate": "May 2024",
     "rating": 0,
     "reviewCount": 0,
@@ -1970,7 +2136,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "price": 52499,
     "metaTitle": "Vivo Y200 4G Price in Pakistan & Specs",
-    "metaDescription": "Official Vivo Y200 4G price in Pakistan starts at Rs. 52,499. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Vivo Y200 4G price in Pakistan starts at Rs. 52,499. Check full specifications (8 GB LPDDR4X, 128 GB, 50MP Ultra-Sensing Main Camera, 5000 mAh High-Density Large Battery with 4-Year Battery Health durability), Official PTA Approved rates (Passport Tax: Rs. 9,580 / CNIC Tax: Rs. 11,560), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "tecno-spark-20-pro-plus",
@@ -1978,6 +2144,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     "brand": "Tecno",
     "model": "Spark 20 Pro+ (256GB)",
     "pricePKR": 59999,
+    "officialPricePKR": 59999,
     "marketPriceRangePKR": {
       "min": 58500,
       "max": 61500
@@ -1989,12 +2156,22 @@ export const PHONES_DATA: PhoneSpec[] = [
         "ram": "8 GB LPDDR4X (+ 8 GB Memory Fusion = 16GB)",
         "storage": "256 GB internal flash storage",
         "pricePKR": 59999,
+        "officialPricePKR": 59999,
         "marketPriceRangePKR": {
           "min": 58500,
           "max": 61500
         }
       }
     ],
+    "ptaTax": {
+      "passportTaxPKR": 9580,
+      "cnicTaxPKR": 11560,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 9580,
+    "ptaCnicTax": 11560,
+    "isLocallyAssembled": true,
     "releaseDate": "February 2024",
     "rating": 0,
     "reviewCount": 0,
@@ -2068,7 +2245,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "price": 59999,
     "metaTitle": "Tecno Spark 20 Pro+ Price in Pakistan & Specs",
-    "metaDescription": "Official Tecno Spark 20 Pro+ price in Pakistan starts at Rs. 59,999. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Tecno Spark 20 Pro+ price in Pakistan starts at Rs. 59,999. Check full specifications (8 GB LPDDR4X, 256 GB internal storage, 108MP Ultra-Sensing Main Camera, 5000 mAh Long-Life Battery), Official PTA Approved rates (Passport Tax: Rs. 9,580 / CNIC Tax: Rs. 11,560), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "infinix-hot-40-pro",
@@ -2107,6 +2284,15 @@ export const PHONES_DATA: PhoneSpec[] = [
         }
       }
     ],
+    "ptaTax": {
+      "passportTaxPKR": 9580,
+      "cnicTaxPKR": 11560,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 9580,
+    "ptaCnicTax": 11560,
+    "isLocallyAssembled": true,
     "releaseDate": "January 2024",
     "rating": 0,
     "reviewCount": 0,
@@ -2180,7 +2366,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "price": 36999,
     "metaTitle": "Infinix Hot 40 Pro Price in Pakistan & Specs",
-    "metaDescription": "Official Infinix Hot 40 Pro price in Pakistan starts at Rs. 36,999. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Infinix Hot 40 Pro price in Pakistan starts at Rs. 36,999. Check full specifications (8 GB LPDDR4X, 128 GB, 108MP Ultra-Clear Triple Camera, 5000 mAh High-Capacity Battery with Metamaterial Gaming Cooling System), Official PTA Approved rates (Passport Tax: Rs. 9,580 / CNIC Tax: Rs. 11,560), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "xiaomi-redmi-13c",
@@ -2219,6 +2405,15 @@ export const PHONES_DATA: PhoneSpec[] = [
         }
       }
     ],
+    "ptaTax": {
+      "passportTaxPKR": 3200,
+      "cnicTaxPKR": 4030,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 3200,
+    "ptaCnicTax": 4030,
+    "isLocallyAssembled": true,
     "releaseDate": "November 2023",
     "rating": 0,
     "reviewCount": 0,
@@ -2292,7 +2487,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "price": 29499,
     "metaTitle": "Xiaomi Redmi 13C Price in Pakistan & Specs",
-    "metaDescription": "Official Xiaomi Redmi 13C price in Pakistan starts at Rs. 29,499. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Xiaomi Redmi 13C price in Pakistan starts at Rs. 29,499. Check full specifications (4 GB, 128 GB internal storage, 50MP AI Main Camera, 5000 mAh Ultra-Large Battery), Official PTA Approved rates (Passport Tax: Rs. 3,200 / CNIC Tax: Rs. 4,030), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "xiaomi-redmi-note-13-4g",
@@ -2331,6 +2526,15 @@ export const PHONES_DATA: PhoneSpec[] = [
         }
       }
     ],
+    "ptaTax": {
+      "passportTaxPKR": 9580,
+      "cnicTaxPKR": 11560,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 9580,
+    "ptaCnicTax": 11560,
+    "isLocallyAssembled": true,
     "releaseDate": "January 2024",
     "rating": 0,
     "reviewCount": 0,
@@ -2403,7 +2607,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "price": 46499,
     "metaTitle": "Xiaomi Redmi Note 13 Price in Pakistan & Specs",
-    "metaDescription": "Official Xiaomi Redmi Note 13 price in Pakistan starts at Rs. 46,499. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Xiaomi Redmi Note 13 price in Pakistan starts at Rs. 46,499. Check full specifications (8 GB LPDDR4X, 128 GB, 108MP Ultra-Clear Main Camera, 5000 mAh High-Capacity Battery), Official PTA Approved rates (Passport Tax: Rs. 9,580 / CNIC Tax: Rs. 11,560), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "tecno-camon-30",
@@ -2442,6 +2646,15 @@ export const PHONES_DATA: PhoneSpec[] = [
         }
       }
     ],
+    "ptaTax": {
+      "passportTaxPKR": 9580,
+      "cnicTaxPKR": 11560,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 9580,
+    "ptaCnicTax": 11560,
+    "isLocallyAssembled": true,
     "releaseDate": "April 2024",
     "rating": 0,
     "reviewCount": 0,
@@ -2511,7 +2724,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "price": 49999,
     "metaTitle": "Tecno Camon 30 Price in Pakistan & Specs",
-    "metaDescription": "Official Tecno Camon 30 price in Pakistan starts at Rs. 49,999. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Tecno Camon 30 price in Pakistan starts at Rs. 49,999. Check full specifications (8 GB, 256 GB internal storage, 50MP OIS Ultra-Steady Main Camera, 5000 mAh Long-Life Battery with 1600-cycle durability), Official PTA Approved rates (Passport Tax: Rs. 9,580 / CNIC Tax: Rs. 11,560), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "realme-c67",
@@ -2538,6 +2751,15 @@ export const PHONES_DATA: PhoneSpec[] = [
         }
       }
     ],
+    "ptaTax": {
+      "passportTaxPKR": 9580,
+      "cnicTaxPKR": 11560,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 9580,
+    "ptaCnicTax": 11560,
+    "isLocallyAssembled": true,
     "releaseDate": "January 2024",
     "rating": 0,
     "reviewCount": 0,
@@ -2602,7 +2824,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "price": 38499,
     "metaTitle": "Realme C67 Price in Pakistan & Specs",
-    "metaDescription": "Official Realme C67 price in Pakistan starts at Rs. 38,499. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Realme C67 price in Pakistan starts at Rs. 38,499. Check full specifications (8 GB LPDDR4X, 128 GB internal storage, 108MP 3x In-Sensor Zoom Camera, 5000 mAh Massive Battery), Official PTA Approved rates (Passport Tax: Rs. 9,580 / CNIC Tax: Rs. 11,560), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "infinix-note-40",
@@ -2610,6 +2832,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     "brand": "Infinix",
     "model": "Note 40 (256GB)",
     "pricePKR": 57999,
+    "officialPricePKR": 57999,
     "marketPriceRangePKR": {
       "min": 56500,
       "max": 59000
@@ -2621,12 +2844,22 @@ export const PHONES_DATA: PhoneSpec[] = [
         "ram": "8 GB LPDDR4X (+ 8 GB Extended RAM = 16GB)",
         "storage": "256 GB UFS 2.2 internal storage",
         "pricePKR": 57999,
+        "officialPricePKR": 57999,
         "marketPriceRangePKR": {
           "min": 56500,
           "max": 59000
         }
       }
     ],
+    "ptaTax": {
+      "passportTaxPKR": 9580,
+      "cnicTaxPKR": 11560,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 9580,
+    "ptaCnicTax": 11560,
+    "isLocallyAssembled": true,
     "releaseDate": "March 2024",
     "rating": 0,
     "reviewCount": 0,
@@ -2695,7 +2928,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "price": 57999,
     "metaTitle": "Infinix Note 40 Price in Pakistan & Specs",
-    "metaDescription": "Official Infinix Note 40 price in Pakistan starts at Rs. 57,999. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Infinix Note 40 price in Pakistan starts at Rs. 57,999. Check full specifications (8 GB LPDDR4X, 256 GB UFS 2.2 internal storage, 108MP Super-Zoom Triple Camera, 5000 mAh High-Density Long-Life Battery), Official PTA Approved rates (Passport Tax: Rs. 9,580 / CNIC Tax: Rs. 11,560), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "samsung-galaxy-a05s",
@@ -2734,6 +2967,15 @@ export const PHONES_DATA: PhoneSpec[] = [
         }
       }
     ],
+    "ptaTax": {
+      "passportTaxPKR": 3200,
+      "cnicTaxPKR": 4030,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 3200,
+    "ptaCnicTax": 4030,
+    "isLocallyAssembled": true,
     "releaseDate": "October 2023",
     "rating": 0,
     "reviewCount": 0,
@@ -2803,7 +3045,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "price": 29500,
     "metaTitle": "Samsung Galaxy A05s Price in Pakistan & Specs",
-    "metaDescription": "Official Samsung Galaxy A05s price in Pakistan starts at Rs. 29,500. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Samsung Galaxy A05s price in Pakistan starts at Rs. 29,500. Check full specifications (4 GB, 128 GB internal storage, 50MP Main Camera, 5000 mAh Long-Lasting Battery), Official PTA Approved rates (Passport Tax: Rs. 3,200 / CNIC Tax: Rs. 4,030), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "infinix-hot-50-pro-plus",
@@ -2830,6 +3072,15 @@ export const PHONES_DATA: PhoneSpec[] = [
         }
       }
     ],
+    "ptaTax": {
+      "passportTaxPKR": 9580,
+      "cnicTaxPKR": 11560,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 9580,
+    "ptaCnicTax": 11560,
+    "isLocallyAssembled": true,
     "releaseDate": "October 2024",
     "rating": 0,
     "reviewCount": 0,
@@ -2898,7 +3149,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "price": 54500,
     "metaTitle": "Infinix Hot 50 Pro+ Price in Pakistan & Specs",
-    "metaDescription": "Official Infinix Hot 50 Pro+ price in Pakistan starts at Rs. 54,500. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Infinix Hot 50 Pro+ price in Pakistan starts at Rs. 54,500. Check full specifications (8 GB LPDDR4X, 256 GB UFS internal storage, 50MP Ultra-Clear Main Camera, 5000 mAh High-Density Long-Life Battery), Official PTA Approved rates (Passport Tax: Rs. 9,580 / CNIC Tax: Rs. 11,560), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "infinix-hot-50-pro",
@@ -2937,6 +3188,15 @@ export const PHONES_DATA: PhoneSpec[] = [
         }
       }
     ],
+    "ptaTax": {
+      "passportTaxPKR": 9580,
+      "cnicTaxPKR": 11560,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 9580,
+    "ptaCnicTax": 11560,
+    "isLocallyAssembled": true,
     "releaseDate": "October 2024",
     "rating": 0,
     "reviewCount": 0,
@@ -3005,7 +3265,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "price": 39499,
     "metaTitle": "Infinix Hot 50 Pro Price in Pakistan & Specs",
-    "metaDescription": "Official Infinix Hot 50 Pro price in Pakistan starts at Rs. 39,499. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Infinix Hot 50 Pro price in Pakistan starts at Rs. 39,499. Check full specifications (8 GB LPDDR4X, 128 GB, 50MP Ultra-Clear Main Camera, 5000 mAh Long-Lasting Battery), Official PTA Approved rates (Passport Tax: Rs. 9,580 / CNIC Tax: Rs. 11,560), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "tecno-spark-30-pro",
@@ -3013,6 +3273,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     "brand": "Tecno",
     "model": "Spark 30 Pro (128GB / 256GB)",
     "pricePKR": 41499,
+    "officialPricePKR": 41499,
     "marketPriceRangePKR": {
       "min": 40500,
       "max": 42500
@@ -3024,6 +3285,7 @@ export const PHONES_DATA: PhoneSpec[] = [
         "ram": "8 GB LPDDR4X (+ 8 GB Memory Fusion = 16GB)",
         "storage": "128 GB internal storage",
         "pricePKR": 41499,
+        "officialPricePKR": 41499,
         "marketPriceRangePKR": {
           "min": 40500,
           "max": 42500
@@ -3042,6 +3304,15 @@ export const PHONES_DATA: PhoneSpec[] = [
         }
       }
     ],
+    "ptaTax": {
+      "passportTaxPKR": 9580,
+      "cnicTaxPKR": 11560,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 9580,
+    "ptaCnicTax": 11560,
+    "isLocallyAssembled": true,
     "releaseDate": "September 2024",
     "rating": 0,
     "reviewCount": 0,
@@ -3106,7 +3377,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "price": 41499,
     "metaTitle": "Tecno Spark 30 Pro Price in Pakistan & Specs",
-    "metaDescription": "Official Tecno Spark 30 Pro price in Pakistan starts at Rs. 41,499. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Tecno Spark 30 Pro price in Pakistan starts at Rs. 41,499. Check full specifications (8 GB LPDDR4X, 128 GB, 108MP Ultra-Clear Main Camera, 5000 mAh High-Capacity Battery), Official PTA Approved rates (Passport Tax: Rs. 9,580 / CNIC Tax: Rs. 11,560), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "xiaomi-redmi-14c",
@@ -3114,6 +3385,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     "brand": "Xiaomi",
     "model": "Redmi 14C (128GB)",
     "pricePKR": 29999,
+    "officialPricePKR": 29999,
     "marketPriceRangePKR": {
       "min": 29000,
       "max": 31000
@@ -3125,6 +3397,7 @@ export const PHONES_DATA: PhoneSpec[] = [
         "ram": "4 GB LPDDR4X (+ 4 GB Memory Extension = 8GB)",
         "storage": "128 GB internal storage",
         "pricePKR": 29999,
+        "officialPricePKR": 29999,
         "marketPriceRangePKR": {
           "min": 29000,
           "max": 31000
@@ -3143,6 +3416,15 @@ export const PHONES_DATA: PhoneSpec[] = [
         }
       }
     ],
+    "ptaTax": {
+      "passportTaxPKR": 3200,
+      "cnicTaxPKR": 4030,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 3200,
+    "ptaCnicTax": 4030,
+    "isLocallyAssembled": true,
     "releaseDate": "August 2024",
     "rating": 0,
     "reviewCount": 0,
@@ -3215,15 +3497,15 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "price": 29999,
     "metaTitle": "Xiaomi Redmi 14C Price in Pakistan & Specs",
-    "metaDescription": "Official Xiaomi Redmi 14C price in Pakistan starts at Rs. 29,999. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Xiaomi Redmi 14C price in Pakistan starts at Rs. 29,999. Check full specifications (4 GB, 128 GB eMMC 5.1 internal storage, 50MP AI Dual Camera, 5160 mAh Massive Battery), Official PTA Approved rates (Passport Tax: Rs. 3,200 / CNIC Tax: Rs. 4,030), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "vivo-y28-4g",
-    "name": "Vivo Y28 4G",
+    "name": "Vivo Y28",
     "brand": "Vivo",
     "model": "Y28 (128GB / 256GB)",
-    "pricePKR": 42999,
-    "officialPricePKR": 44999,
+    "pricePKR": 38999,
+    "officialPricePKR": 47999,
     "marketPriceRangePKR": {
       "min": 38000,
       "max": 40500
@@ -3235,7 +3517,7 @@ export const PHONES_DATA: PhoneSpec[] = [
         "ram": "8 GB LPDDR4X (+ 8 GB Extended RAM = 16GB)",
         "storage": "128 GB internal storage",
         "pricePKR": 41999,
-        "officialPricePKR": 44999,
+        "officialPricePKR": 47999,
         "marketPriceRangePKR": {
           "min": 41000,
           "max": 43500
@@ -3254,6 +3536,15 @@ export const PHONES_DATA: PhoneSpec[] = [
         }
       }
     ],
+    "ptaTax": {
+      "passportTaxPKR": 9580,
+      "cnicTaxPKR": 11560,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 9580,
+    "ptaCnicTax": 11560,
+    "isLocallyAssembled": true,
     "releaseDate": "July 2024",
     "rating": 0,
     "reviewCount": 0,
@@ -3318,7 +3609,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "price": 38999,
     "metaTitle": "Vivo Y28 Price in Pakistan & Specs",
-    "metaDescription": "Official Vivo Y28 price in Pakistan starts at Rs. 38,999. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Vivo Y28 price in Pakistan starts at Rs. 38,999. Check full specifications (8 GB LPDDR4X, 128 GB, 50MP HD Main Camera, 6000 mAh Ultra-Large 4-Year Health Battery), Official PTA Approved rates (Passport Tax: Rs. 9,580 / CNIC Tax: Rs. 11,560), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "samsung-galaxy-a06",
@@ -3326,7 +3617,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     "brand": "Samsung",
     "model": "Galaxy A06 (64GB / 128GB)",
     "pricePKR": 22499,
-    "officialPricePKR": 26999,
+    "officialPricePKR": 27999,
     "marketPriceRangePKR": {
       "min": 21800,
       "max": 23500
@@ -3338,7 +3629,7 @@ export const PHONES_DATA: PhoneSpec[] = [
         "ram": "4 GB LPDDR4X (+ 4 GB RAM Plus)",
         "storage": "64 GB internal storage",
         "pricePKR": 22499,
-        "officialPricePKR": 26999,
+        "officialPricePKR": 27999,
         "marketPriceRangePKR": {
           "min": 21800,
           "max": 23500
@@ -3357,6 +3648,15 @@ export const PHONES_DATA: PhoneSpec[] = [
         }
       }
     ],
+    "ptaTax": {
+      "passportTaxPKR": 3200,
+      "cnicTaxPKR": 4030,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 3200,
+    "ptaCnicTax": 4030,
+    "isLocallyAssembled": true,
     "releaseDate": "August 2024",
     "rating": 0,
     "reviewCount": 0,
@@ -3426,7 +3726,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "price": 22499,
     "metaTitle": "Samsung Galaxy A06 Price in Pakistan & Specs",
-    "metaDescription": "Official Samsung Galaxy A06 price in Pakistan starts at Rs. 22,499. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Samsung Galaxy A06 price in Pakistan starts at Rs. 22,499. Check full specifications (4 GB LPDDR4X, 64 GB, 50MP Main Camera, 5000 mAh Long-Lasting Battery), Official PTA Approved rates (Passport Tax: Rs. 3,200 / CNIC Tax: Rs. 4,030), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "tecno-spark-50-pro",
@@ -3434,6 +3734,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     "brand": "Tecno",
     "model": "Spark 50 Pro (8GB / 128GB)",
     "pricePKR": 74999,
+    "officialPricePKR": 74999,
     "marketPriceRangePKR": {
       "min": 74000,
       "max": 76000
@@ -3445,12 +3746,22 @@ export const PHONES_DATA: PhoneSpec[] = [
         "ram": "8GB physical RAM; up to 16GB extended memory",
         "storage": "128 GB UFS Internal Storage (microSD expandable up to 1TB)",
         "pricePKR": 74999,
+        "officialPricePKR": 74999,
         "marketPriceRangePKR": {
           "min": 74000,
           "max": 76000
         }
       }
     ],
+    "ptaTax": {
+      "passportTaxPKR": 9580,
+      "cnicTaxPKR": 11560,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 9580,
+    "ptaCnicTax": 11560,
+    "isLocallyAssembled": true,
     "releaseDate": "September 2026",
     "rating": 0,
     "reviewCount": 0,
@@ -3525,7 +3836,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "price": 74999,
     "metaTitle": "Tecno Spark 50 Pro Price in Pakistan & Specs",
-    "metaDescription": "Official Tecno Spark 50 Pro price in Pakistan starts at Rs. 74,999. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Tecno Spark 50 Pro price in Pakistan starts at Rs. 74,999. Check full specifications (8GB physical RAM; up to 16GB extended memory, 128GB; Pakistan specification, 50MP Sony LYTIA 600 Main Sensor, 6000 mAh Mega Battery), Official PTA Approved rates (Passport Tax: Rs. 9,580 / CNIC Tax: Rs. 11,560), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "vivo-v80-lite-5g",
@@ -3552,6 +3863,15 @@ export const PHONES_DATA: PhoneSpec[] = [
         }
       }
     ],
+    "ptaTax": {
+      "passportTaxPKR": 68900,
+      "cnicTaxPKR": 84200,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 68900,
+    "ptaCnicTax": 84200,
+    "isLocallyAssembled": true,
     "releaseDate": "September 2026",
     "rating": 0,
     "reviewCount": 0,
@@ -3618,7 +3938,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "price": 111999,
     "metaTitle": "Vivo V80 Lite 5G Price in Pakistan & Specs",
-    "metaDescription": "Official Vivo V80 Lite 5G price in Pakistan starts at Rs. 111,999. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Vivo V80 Lite 5G price in Pakistan starts at Rs. 111,999. Check full specifications (8GB LPDDR4X; 8GB software extended RAM, 128GB, 50MP f/1.8 main, 7050mAh typical; 6850mAh rated), Official PTA Approved rates (Passport Tax: Rs. 68,900 / CNIC Tax: Rs. 84,200), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "samsung-galaxy-z-fold-6",
@@ -3669,6 +3989,15 @@ export const PHONES_DATA: PhoneSpec[] = [
         }
       }
     ],
+    "ptaTax": {
+      "passportTaxPKR": 148000,
+      "cnicTaxPKR": 178000,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": false
+    },
+    "ptaPassportTax": 148000,
+    "ptaCnicTax": 178000,
+    "isLocallyAssembled": false,
     "releaseDate": "July 2024",
     "rating": 0,
     "reviewCount": 0,
@@ -3743,7 +4072,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "price": 469999,
     "metaTitle": "Samsung Galaxy Z Fold 6 Price in Pakistan & Specs",
-    "metaDescription": "Official Samsung Galaxy Z Fold 6 price in Pakistan starts at Rs. 469,999. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Samsung Galaxy Z Fold 6 price in Pakistan starts at Rs. 469,999. Check full specifications (12 GB LPDDR5X High-Bandwidth RAM, 256 GB, Flagship Triple System: 50MP Wide Main, 4400 mAh Dual-Cell Intelligent Battery), Official PTA Approved rates (Passport Tax: Rs. 148,000 / CNIC Tax: Rs. 178,000), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "infinix-zero-40-5g",
@@ -3753,8 +4082,13 @@ export const PHONES_DATA: PhoneSpec[] = [
     "pricePKR": 94500,
     "officialPricePKR": 99999,
     "marketPriceRangePKR": {
-      "min": 94500,
+      "min": 95000,
       "max": 99999
+    },
+    "ptaTax": {
+      "passportTaxPKR": 15000,
+      "cnicTaxPKR": 18000,
+      "status": "Official PTA Approved"
     },
     "rating": 0,
     "reviewCount": 0,
@@ -3826,6 +4160,9 @@ export const PHONES_DATA: PhoneSpec[] = [
       "Violet Garden": "/images/phones/infinix-zero-40-5g-pakistan-priceoye-t3zks-500x500.webp"
     },
     "price": 94500,
+    "ptaPassportTax": 15000,
+    "ptaCnicTax": 18000,
+    "isLocallyAssembled": false,
     "popularInCities": [
       "Karachi",
       "Lahore",
@@ -3837,7 +4174,7 @@ export const PHONES_DATA: PhoneSpec[] = [
       "Gujranwala"
     ],
     "metaTitle": "Infinix Zero 40 5G Price in Pakistan & Specs",
-    "metaDescription": "Official Infinix Zero 40 5G price in Pakistan starts at Rs. 99,999. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Infinix Zero 40 5G price in Pakistan starts at Rs. 99,999. Check full specifications (12GB, 256GB, 108MP OIS, 5000 mAh), Official PTA Approved rates (Passport Tax: Rs. 15,000 / CNIC Tax: Rs. 18,000), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "redmi-note-14-pro-plus-5g",
@@ -3845,9 +4182,15 @@ export const PHONES_DATA: PhoneSpec[] = [
     "brand": "Xiaomi",
     "model": "Note 14 Pro+ 5G",
     "pricePKR": 135000,
+    "officialPricePKR": 135000,
     "marketPriceRangePKR": {
       "min": 130000,
       "max": 135000
+    },
+    "ptaTax": {
+      "passportTaxPKR": 15000,
+      "cnicTaxPKR": 18000,
+      "status": "Official PTA Approved"
     },
     "rating": 0,
     "reviewCount": 0,
@@ -3858,6 +4201,7 @@ export const PHONES_DATA: PhoneSpec[] = [
         "ram": "12GB RAM",
         "storage": "256GB Storage",
         "pricePKR": 135000,
+        "officialPricePKR": 135000,
         "marketPriceRangePKR": {
           "min": 130000,
           "max": 135000
@@ -3922,6 +4266,9 @@ export const PHONES_DATA: PhoneSpec[] = [
       "Phantom Purple": "/images/phones/xiaomi-redmi-note-14-pro-plus-pakistan-priceoye-pqiez-500x500.webp"
     },
     "price": 135000,
+    "ptaPassportTax": 15000,
+    "ptaCnicTax": 18000,
+    "isLocallyAssembled": false,
     "popularInCities": [
       "Karachi",
       "Lahore",
@@ -3933,7 +4280,7 @@ export const PHONES_DATA: PhoneSpec[] = [
       "Gujranwala"
     ],
     "metaTitle": "Redmi Note 14 Pro+ 5G Price in Pakistan & Specs",
-    "metaDescription": "Official Redmi Note 14 Pro+ 5G price in Pakistan starts at Rs. 135,000. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Redmi Note 14 Pro+ 5G price in Pakistan starts at Rs. 135,000. Check full specifications (12GB, 256GB, 200MP main, 5110mAh typical), Official PTA Approved rates (Passport Tax: Rs. 15,000 / CNIC Tax: Rs. 18,000), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "realme-13-pro-plus-5g",
@@ -3941,9 +4288,15 @@ export const PHONES_DATA: PhoneSpec[] = [
     "brand": "Realme",
     "model": "13 Pro+ 5G",
     "pricePKR": 121000,
+    "officialPricePKR": 121000,
     "marketPriceRangePKR": {
       "min": 115000,
       "max": 121000
+    },
+    "ptaTax": {
+      "passportTaxPKR": 15000,
+      "cnicTaxPKR": 18000,
+      "status": "Official PTA Approved"
     },
     "rating": 0,
     "reviewCount": 0,
@@ -3954,6 +4307,7 @@ export const PHONES_DATA: PhoneSpec[] = [
         "ram": "8GB RAM",
         "storage": "256GB Storage",
         "pricePKR": 121000,
+        "officialPricePKR": 121000,
         "marketPriceRangePKR": {
           "min": 115000,
           "max": 121000
@@ -3965,6 +4319,7 @@ export const PHONES_DATA: PhoneSpec[] = [
         "ram": "12GB RAM",
         "storage": "512GB Storage",
         "pricePKR": 145000,
+        "officialPricePKR": 145000,
         "marketPriceRangePKR": {
           "min": 140000,
           "max": 145000
@@ -4021,6 +4376,9 @@ export const PHONES_DATA: PhoneSpec[] = [
       "Emerald Green": "/images/phones/realme-13-plus-5g-pakistan-priceoye-269o1-500x500.webp"
     },
     "price": 121000,
+    "ptaPassportTax": 15000,
+    "ptaCnicTax": 18000,
+    "isLocallyAssembled": false,
     "popularInCities": [
       "Karachi",
       "Lahore",
@@ -4032,7 +4390,7 @@ export const PHONES_DATA: PhoneSpec[] = [
       "Gujranwala"
     ],
     "metaTitle": "Realme 13 Pro+ 5G Price in Pakistan & Specs",
-    "metaDescription": "Official Realme 13 Pro+ 5G price in Pakistan starts at Rs. 121,000. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Realme 13 Pro+ 5G price in Pakistan starts at Rs. 121,000. Check full specifications (8GB, 256GB, 50MP Sony LYT-701 main, 5200 mAh), Official PTA Approved rates (Passport Tax: Rs. 15,000 / CNIC Tax: Rs. 18,000), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "oppo-reno-12f-5g",
@@ -4042,8 +4400,13 @@ export const PHONES_DATA: PhoneSpec[] = [
     "pricePKR": 71999,
     "officialPricePKR": 79999,
     "marketPriceRangePKR": {
-      "min": 71999,
+      "min": 75000,
       "max": 79999
+    },
+    "ptaTax": {
+      "passportTaxPKR": 15000,
+      "cnicTaxPKR": 18000,
+      "status": "Official PTA Approved"
     },
     "rating": 0,
     "reviewCount": 0,
@@ -4111,6 +4474,9 @@ export const PHONES_DATA: PhoneSpec[] = [
       "Olive Green": "/images/phones/oppo-reno-12f-5g-sa-pakistan-priceoye-eogj1-500x500.webp"
     },
     "price": 71999,
+    "ptaPassportTax": 15000,
+    "ptaCnicTax": 18000,
+    "isLocallyAssembled": false,
     "popularInCities": [
       "Karachi",
       "Lahore",
@@ -4122,7 +4488,7 @@ export const PHONES_DATA: PhoneSpec[] = [
       "Gujranwala"
     ],
     "metaTitle": "Oppo Reno 12F 5G Price in Pakistan & Specs",
-    "metaDescription": "Official Oppo Reno 12F 5G price in Pakistan starts at Rs. 79,999. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Oppo Reno 12F 5G price in Pakistan starts at Rs. 79,999. Check full specifications (12GB LPDDR4X, 256GB UFS 2.2; memory card supported, 50MP main, 5000 mAh), Official PTA Approved rates (Passport Tax: Rs. 15,000 / CNIC Tax: Rs. 18,000), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "realme-13-plus-5g",
@@ -4132,12 +4498,21 @@ export const PHONES_DATA: PhoneSpec[] = [
     "pricePKR": 75999,
     "officialPricePKR": 89999,
     "marketPriceRangePKR": {
-      "min": 75999,
+      "min": 81000,
       "max": 89999
     },
     "price": 75999,
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 15500,
+      "cnicTaxPKR": 18500,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 15500,
+    "ptaCnicTax": 18500,
+    "isLocallyAssembled": true,
     "variants": [
       {
         "id": "realme-13-plus-12-256",
@@ -4223,12 +4598,21 @@ export const PHONES_DATA: PhoneSpec[] = [
     "pricePKR": 159999,
     "officialPricePKR": 175999,
     "marketPriceRangePKR": {
-      "min": 159999,
+      "min": 168000,
       "max": 175999
     },
     "price": 159999,
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 43000,
+      "cnicTaxPKR": 51611,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 43000,
+    "ptaCnicTax": 51611,
+    "isLocallyAssembled": true,
     "variants": [
       {
         "id": "xiaomi-14t-12-512",
@@ -4315,12 +4699,21 @@ export const PHONES_DATA: PhoneSpec[] = [
     "pricePKR": 89499,
     "officialPricePKR": 99999,
     "marketPriceRangePKR": {
-      "min": 89499,
+      "min": 89999,
       "max": 99999
     },
     "price": 89499,
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 15500,
+      "cnicTaxPKR": 18500,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 15500,
+    "ptaCnicTax": 18500,
+    "isLocallyAssembled": true,
     "variants": [
       {
         "id": "vivo-v40e-8-256",
@@ -4406,12 +4799,21 @@ export const PHONES_DATA: PhoneSpec[] = [
     "pricePKR": 48499,
     "officialPricePKR": 54999,
     "marketPriceRangePKR": {
-      "min": 48499,
+      "min": 49999,
       "max": 54999
     },
     "price": 48499,
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 9500,
+      "cnicTaxPKR": 11500,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 9500,
+    "ptaCnicTax": 11500,
+    "isLocallyAssembled": true,
     "variants": [
       {
         "id": "oppo-a60-8-256",
@@ -4496,6 +4898,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     "brand": "Tecno",
     "model": "Pova 6 Pro 5G (12GB/256GB)",
     "pricePKR": 68999,
+    "officialPricePKR": 68999,
     "marketPriceRangePKR": {
       "min": 64000,
       "max": 68999
@@ -4503,6 +4906,15 @@ export const PHONES_DATA: PhoneSpec[] = [
     "price": 68999,
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 12500,
+      "cnicTaxPKR": 14500,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 12500,
+    "ptaCnicTax": 14500,
+    "isLocallyAssembled": true,
     "variants": [
       {
         "id": "tecno-pova-6-pro-12-256",
@@ -4510,6 +4922,7 @@ export const PHONES_DATA: PhoneSpec[] = [
         "ram": "12GB Physical RAM (+12GB Extended Memory Fusion = 24GB)",
         "storage": "256GB High-Speed Storage",
         "pricePKR": 68999,
+        "officialPricePKR": 68999,
         "marketPriceRangePKR": {
           "min": 64000,
           "max": 68999
@@ -4587,12 +5000,21 @@ export const PHONES_DATA: PhoneSpec[] = [
     "pricePKR": 88999,
     "officialPricePKR": 129999,
     "marketPriceRangePKR": {
-      "min": 88999,
+      "min": 104990,
       "max": 129999
     },
     "price": 88999,
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 22000,
+      "cnicTaxPKR": 28000,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 22000,
+    "ptaCnicTax": 28000,
+    "isLocallyAssembled": true,
     "variants": [
       {
         "id": "honor-x9b-12-256",
@@ -4677,14 +5099,23 @@ export const PHONES_DATA: PhoneSpec[] = [
     "brand": "Samsung",
     "model": "Galaxy A25 5G (8GB/256GB)",
     "pricePKR": 69999,
-    "officialPricePKR": 98499,
+    "officialPricePKR": 90499,
     "marketPriceRangePKR": {
-      "min": 69999,
+      "min": 82000,
       "max": 90499
     },
     "price": 69999,
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 15500,
+      "cnicTaxPKR": 18500,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 15500,
+    "ptaCnicTax": 18500,
+    "isLocallyAssembled": true,
     "variants": [
       {
         "id": "samsung-a25-8-256",
@@ -4692,7 +5123,7 @@ export const PHONES_DATA: PhoneSpec[] = [
         "ram": "8GB RAM (+8GB RAM Plus)",
         "storage": "256GB Built-in Storage (microSD up to 1TB)",
         "pricePKR": 69999,
-        "officialPricePKR": 98499,
+        "officialPricePKR": 90499,
         "marketPriceRangePKR": {
           "min": 82000,
           "max": 90499
@@ -4776,6 +5207,15 @@ export const PHONES_DATA: PhoneSpec[] = [
     "price": 122099,
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 22000,
+      "cnicTaxPKR": 28000,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 22000,
+    "ptaCnicTax": 28000,
+    "isLocallyAssembled": true,
     "variants": [
       {
         "id": "poco-x6-pro-12-512",
@@ -4861,12 +5301,21 @@ export const PHONES_DATA: PhoneSpec[] = [
     "pricePKR": 16999,
     "officialPricePKR": 26499,
     "marketPriceRangePKR": {
-      "min": 16999,
+      "min": 22999,
       "max": 26499
     },
     "price": 16999,
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 0,
+      "cnicTaxPKR": 0,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 0,
+    "ptaCnicTax": 0,
+    "isLocallyAssembled": true,
     "variants": [
       {
         "id": "tecno-spark-go-1-4-128",
@@ -4874,6 +5323,7 @@ export const PHONES_DATA: PhoneSpec[] = [
         "ram": "4GB RAM (+4GB Extended RAM = 8GB)",
         "storage": "128GB Storage",
         "pricePKR": 26499,
+        "officialPricePKR": 26499,
         "marketPriceRangePKR": {
           "min": 25500,
           "max": 26499
@@ -4964,12 +5414,21 @@ export const PHONES_DATA: PhoneSpec[] = [
     "pricePKR": 167999,
     "officialPricePKR": 219999,
     "marketPriceRangePKR": {
-      "min": 167999,
+      "min": 175999,
       "max": 219999
     },
     "price": 167999,
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 45000,
+      "cnicTaxPKR": 54000,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 45000,
+    "ptaCnicTax": 54000,
+    "isLocallyAssembled": true,
     "variants": [
       {
         "id": "samsung-s24fe-8-256",
@@ -5054,7 +5513,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     "brand": "Apple",
     "model": "iPhone 16 Pro Max (256GB, 512GB, 1TB)",
     "pricePKR": 459999,
-    "officialPricePKR": 480999,
+    "officialPricePKR": 535000,
     "marketPriceRangePKR": {
       "min": 440000,
       "max": 475000
@@ -5062,6 +5521,15 @@ export const PHONES_DATA: PhoneSpec[] = [
     "price": 459999,
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 128500,
+      "cnicTaxPKR": 148500,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": false
+    },
+    "ptaPassportTax": 128500,
+    "ptaCnicTax": 148500,
+    "isLocallyAssembled": false,
     "variants": [
       {
         "id": "iphone-16-pro-max-256",
@@ -5069,7 +5537,7 @@ export const PHONES_DATA: PhoneSpec[] = [
         "ram": "8GB Unified Memory",
         "storage": "256GB NVMe Storage",
         "pricePKR": 459999,
-        "officialPricePKR": 480999,
+        "officialPricePKR": 535000,
         "marketPriceRangePKR": {
           "min": 440000,
           "max": 475000
@@ -5162,7 +5630,7 @@ export const PHONES_DATA: PhoneSpec[] = [
       "Faisalabad"
     ],
     "metaTitle": "Apple iPhone 16 Pro Max Price in Pakistan & Specifications | Pak Mobile Arena",
-    "metaDescription": "Latest Apple iPhone 16 Pro Max price in Pakistan starts at PKR 459,999.",
+    "metaDescription": "Latest Apple iPhone 16 Pro Max price in Pakistan starts at PKR 459,999. Check full specifications, A18 Pro chip, 4K120fps Dolby Vision, Camera Control button, and official PTA tax.",
     "releaseDate": "2024-09-20",
     "tags": [
       "flagship",
@@ -5187,6 +5655,15 @@ export const PHONES_DATA: PhoneSpec[] = [
     "price": 46999,
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 8500,
+      "cnicTaxPKR": 10500,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 8500,
+    "ptaCnicTax": 10500,
+    "isLocallyAssembled": true,
     "variants": [
       {
         "id": "samsung-a16-6-128",
@@ -5294,6 +5771,15 @@ export const PHONES_DATA: PhoneSpec[] = [
     "price": 131999,
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 18500,
+      "cnicTaxPKR": 21500,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": false
+    },
+    "ptaPassportTax": 18500,
+    "ptaCnicTax": 21500,
+    "isLocallyAssembled": false,
     "variants": [
       {
         "id": "poco-f6-12-512",
@@ -5387,6 +5873,15 @@ export const PHONES_DATA: PhoneSpec[] = [
     "price": 25499,
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 2800,
+      "cnicTaxPKR": 3500,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 2800,
+    "ptaCnicTax": 3500,
+    "isLocallyAssembled": true,
     "variants": [
       {
         "id": "infinix-smart-9-3-64",
@@ -5471,7 +5966,7 @@ export const PHONES_DATA: PhoneSpec[] = [
       "Multan"
     ],
     "metaTitle": "Infinix Smart 9 Price in Pakistan & Specifications | Pak Mobile Arena",
-    "metaDescription": "Infinix Smart 9 price in Pakistan starts at PKR 25,499. Check 120Hz display, Helio G81 processor, 5000 mAh battery, dual stereo speakers",
+    "metaDescription": "Infinix Smart 9 price in Pakistan starts at PKR 25,499. Check 120Hz display, Helio G81 processor, 5000 mAh battery, dual stereo speakers, and official Carlcare PTA approval.",
     "releaseDate": "2024-10-08",
     "tags": [
       "budget",
@@ -5493,6 +5988,15 @@ export const PHONES_DATA: PhoneSpec[] = [
     "price": 25500,
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 3500,
+      "cnicTaxPKR": 4500,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 3500,
+    "ptaCnicTax": 4500,
+    "isLocallyAssembled": true,
     "variants": [
       {
         "id": "oppo-a3x-4-64",
@@ -5583,6 +6087,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     "brand": "Vivo",
     "model": "Y18 (4GB/128GB, 6GB/128GB)",
     "pricePKR": 32999,
+    "officialPricePKR": 32999,
     "marketPriceRangePKR": {
       "min": 31500,
       "max": 39999
@@ -5590,6 +6095,15 @@ export const PHONES_DATA: PhoneSpec[] = [
     "price": 32999,
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 4500,
+      "cnicTaxPKR": 5500,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 4500,
+    "ptaCnicTax": 5500,
+    "isLocallyAssembled": true,
     "variants": [
       {
         "id": "vivo-y18-4-128",
@@ -5597,6 +6111,7 @@ export const PHONES_DATA: PhoneSpec[] = [
         "ram": "4GB LPDDR4X RAM",
         "storage": "128GB eMMC 5.1 Storage",
         "pricePKR": 32999,
+        "officialPricePKR": 32999,
         "marketPriceRangePKR": {
           "min": 31500,
           "max": 33500
@@ -5683,6 +6198,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     "brand": "Tecno",
     "model": "Camon 30S (8GB/256GB)",
     "pricePKR": 54999,
+    "officialPricePKR": 53999,
     "marketPriceRangePKR": {
       "min": 51999,
       "max": 55000
@@ -5690,6 +6206,15 @@ export const PHONES_DATA: PhoneSpec[] = [
     "price": 54999,
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 7500,
+      "cnicTaxPKR": 9000,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 7500,
+    "ptaCnicTax": 9000,
+    "isLocallyAssembled": true,
     "variants": [
       {
         "id": "tecno-camon-30s-8-256",
@@ -5697,6 +6222,7 @@ export const PHONES_DATA: PhoneSpec[] = [
         "ram": "8GB LPDDR4X RAM",
         "storage": "256GB UFS 2.2 Storage",
         "pricePKR": 54999,
+        "officialPricePKR": 53999,
         "marketPriceRangePKR": {
           "min": 51999,
           "max": 55000
@@ -5774,6 +6300,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     "brand": "Vivo",
     "model": "V30e 5G (8GB/256GB)",
     "pricePKR": 95999,
+    "officialPricePKR": 95999,
     "marketPriceRangePKR": {
       "min": 88999,
       "max": 96000
@@ -5781,6 +6308,15 @@ export const PHONES_DATA: PhoneSpec[] = [
     "price": 95999,
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 12500,
+      "cnicTaxPKR": 14500,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 12500,
+    "ptaCnicTax": 14500,
+    "isLocallyAssembled": true,
     "variants": [
       {
         "id": "vivo-v30e-8-256",
@@ -5788,6 +6324,7 @@ export const PHONES_DATA: PhoneSpec[] = [
         "ram": "8GB LPDDR4X RAM",
         "storage": "256GB UFS 2.2 Storage",
         "pricePKR": 95999,
+        "officialPricePKR": 95999,
         "marketPriceRangePKR": {
           "min": 88999,
           "max": 96000
@@ -5870,6 +6407,15 @@ export const PHONES_DATA: PhoneSpec[] = [
     "price": 65500,
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 10500,
+      "cnicTaxPKR": 12500,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": false
+    },
+    "ptaPassportTax": 10500,
+    "ptaCnicTax": 12500,
+    "isLocallyAssembled": false,
     "variants": [
       {
         "id": "honor-x8b-8-512",
@@ -5962,6 +6508,15 @@ export const PHONES_DATA: PhoneSpec[] = [
     "price": 21999,
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 2500,
+      "cnicTaxPKR": 3200,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 2500,
+    "ptaCnicTax": 3200,
+    "isLocallyAssembled": true,
     "variants": [
       {
         "id": "realme-note-50-4-64",
@@ -6060,6 +6615,15 @@ export const PHONES_DATA: PhoneSpec[] = [
     },
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 115000,
+      "cnicTaxPKR": 137000,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": false
+    },
+    "ptaPassportTax": 115000,
+    "ptaCnicTax": 137000,
+    "isLocallyAssembled": false,
     "variants": [
       {
         "id": "samsung-galaxy-s25-ultra-12-256",
@@ -6145,6 +6709,15 @@ export const PHONES_DATA: PhoneSpec[] = [
     },
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 5500,
+      "cnicTaxPKR": 7500,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 5500,
+    "ptaCnicTax": 7500,
+    "isLocallyAssembled": true,
     "variants": [
       {
         "id": "realme-c65-8-256",
@@ -6211,6 +6784,15 @@ export const PHONES_DATA: PhoneSpec[] = [
     },
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 3200,
+      "cnicTaxPKR": 4500,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 3200,
+    "ptaCnicTax": 4500,
+    "isLocallyAssembled": true,
     "variants": [
       {
         "id": "xiaomi-redmi-a3-4-128",
@@ -6271,13 +6853,22 @@ export const PHONES_DATA: PhoneSpec[] = [
     "model": "X7b",
     "pricePKR": 46500,
     "price": 46500,
-    "officialPricePKR": 59999,
+    "officialPricePKR": 54999,
     "marketPriceRangePKR": {
       "min": 46500,
       "max": 54999
     },
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 7200,
+      "cnicTaxPKR": 9500,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 7200,
+    "ptaCnicTax": 9500,
+    "isLocallyAssembled": true,
     "variants": [
       {
         "id": "honor-x7b-8-256",
@@ -6285,7 +6876,7 @@ export const PHONES_DATA: PhoneSpec[] = [
         "ram": "8GB (+8GB HONOR RAM Turbo)",
         "storage": "256GB Built-in",
         "pricePKR": 46500,
-        "officialPricePKR": 59999,
+        "officialPricePKR": 54999,
         "marketPriceRangePKR": {
           "min": 46500,
           "max": 54999
@@ -6346,6 +6937,15 @@ export const PHONES_DATA: PhoneSpec[] = [
     },
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 3800,
+      "cnicTaxPKR": 5200,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 3800,
+    "ptaCnicTax": 5200,
+    "isLocallyAssembled": true,
     "variants": [
       {
         "id": "vivo-y03-4-64",
@@ -6411,6 +7011,15 @@ export const PHONES_DATA: PhoneSpec[] = [
     },
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 3800,
+      "cnicTaxPKR": 5200,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 3800,
+    "ptaCnicTax": 5200,
+    "isLocallyAssembled": true,
     "variants": [
       {
         "id": "infinix-hot-50i-6-128",
@@ -6501,13 +7110,22 @@ export const PHONES_DATA: PhoneSpec[] = [
     "model": "A58",
     "pricePKR": 43999,
     "price": 43999,
-    "officialPricePKR": 48999,
+    "officialPricePKR": 49999,
     "marketPriceRangePKR": {
       "min": 43999,
       "max": 49999
     },
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 7200,
+      "cnicTaxPKR": 9500,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 7200,
+    "ptaCnicTax": 9500,
+    "isLocallyAssembled": true,
     "variants": [
       {
         "id": "oppo-a58-6-128",
@@ -6515,7 +7133,7 @@ export const PHONES_DATA: PhoneSpec[] = [
         "ram": "6GB LPDDR4X (+6GB RAM Expansion)",
         "storage": "128GB eMMC 5.1",
         "pricePKR": 43999,
-        "officialPricePKR": 48999,
+        "officialPricePKR": 49999,
         "marketPriceRangePKR": {
           "min": 43999,
           "max": 49999
@@ -6597,6 +7215,15 @@ export const PHONES_DATA: PhoneSpec[] = [
     },
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 3200,
+      "cnicTaxPKR": 4500,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 3200,
+    "ptaCnicTax": 4500,
+    "isLocallyAssembled": true,
     "variants": [
       {
         "id": "samsung-galaxy-a05-4-64",
@@ -6690,6 +7317,15 @@ export const PHONES_DATA: PhoneSpec[] = [
     },
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 4800,
+      "cnicTaxPKR": 6800,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 4800,
+    "ptaCnicTax": 6800,
+    "isLocallyAssembled": true,
     "variants": [
       {
         "id": "realme-c61-6-128",
@@ -6772,13 +7408,22 @@ export const PHONES_DATA: PhoneSpec[] = [
     "model": "Y17s",
     "pricePKR": 32499,
     "price": 32499,
-    "officialPricePKR": 42999,
+    "officialPricePKR": 36999,
     "marketPriceRangePKR": {
       "min": 32499,
       "max": 36999
     },
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 5200,
+      "cnicTaxPKR": 7200,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 5200,
+    "ptaCnicTax": 7200,
+    "isLocallyAssembled": true,
     "variants": [
       {
         "id": "vivo-y17s-6-128",
@@ -6786,7 +7431,7 @@ export const PHONES_DATA: PhoneSpec[] = [
         "ram": "6GB LPDDR4X (+6GB Extended RAM)",
         "storage": "128GB eMMC 5.1",
         "pricePKR": 32499,
-        "officialPricePKR": 42999,
+        "officialPricePKR": 36999,
         "marketPriceRangePKR": {
           "min": 32499,
           "max": 36999
@@ -6865,13 +7510,22 @@ export const PHONES_DATA: PhoneSpec[] = [
     "model": "X6a",
     "pricePKR": 27999,
     "price": 27999,
-    "officialPricePKR": 28499,
+    "officialPricePKR": 29999,
     "marketPriceRangePKR": {
       "min": 27499,
       "max": 29999
     },
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 3200,
+      "cnicTaxPKR": 4500,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 3200,
+    "ptaCnicTax": 4500,
+    "isLocallyAssembled": true,
     "variants": [
       {
         "id": "honor-x6a-4-128",
@@ -6879,7 +7533,7 @@ export const PHONES_DATA: PhoneSpec[] = [
         "ram": "4GB RAM (+4GB HONOR RAM Turbo)",
         "storage": "128GB Built-in Storage",
         "pricePKR": 27999,
-        "officialPricePKR": 28499,
+        "officialPricePKR": 29999,
         "marketPriceRangePKR": {
           "min": 27499,
           "max": 29999
@@ -6954,7 +7608,7 @@ export const PHONES_DATA: PhoneSpec[] = [
       "under-30k"
     ],
     "metaTitle": "Honor X6a Price in Pakistan & Verified Specifications | Pak Mobile Arena",
-    "metaDescription": ""
+    "metaDescription": "Check official Honor X6a price in Pakistan, 5200mAh battery, 50MP triple camera, 90Hz display, PTA tax rates and authentic user specs."
   },
   {
     "id": "infinix-hot-40i",
@@ -6970,6 +7624,15 @@ export const PHONES_DATA: PhoneSpec[] = [
     },
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 3500,
+      "cnicTaxPKR": 4800,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 3500,
+    "ptaCnicTax": 4800,
+    "isLocallyAssembled": true,
     "variants": [
       {
         "id": "infinix-hot-40i-8-128",
@@ -7069,7 +7732,7 @@ export const PHONES_DATA: PhoneSpec[] = [
       "under-35k"
     ],
     "metaTitle": "Infinix Hot 40i Price in Pakistan & Full Specs | Pak Mobile Arena",
-    "metaDescription": "Infinix Hot 40i price in Pakistan starts at Rs. 28,499. Features 32MP selfie camera, 50MP dual camera, 90Hz Magic Ring display, 18W fast charging"
+    "metaDescription": "Infinix Hot 40i price in Pakistan starts at Rs. 28,499. Features 32MP selfie camera, 50MP dual camera, 90Hz Magic Ring display, 18W fast charging and official PTA approval."
   },
   {
     "id": "infinix-smart-8",
@@ -7085,6 +7748,15 @@ export const PHONES_DATA: PhoneSpec[] = [
     },
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 2800,
+      "cnicTaxPKR": 3900,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 2800,
+    "ptaCnicTax": 3900,
+    "isLocallyAssembled": true,
     "variants": [
       {
         "id": "infinix-smart-8-4-64",
@@ -7184,22 +7856,31 @@ export const PHONES_DATA: PhoneSpec[] = [
       "under-25k"
     ],
     "metaTitle": "Infinix Smart 8 Price in Pakistan & Specs | Pak Mobile Arena",
-    "metaDescription": "Infinix Smart 8 price in Pakistan is Rs. 21,999. Featuring 90Hz Magic Ring punch-hole display, 5000mAh battery, Type-C charging, side fingerprint sensor"
+    "metaDescription": "Infinix Smart 8 price in Pakistan is Rs. 21,999. Featuring 90Hz Magic Ring punch-hole display, 5000mAh battery, Type-C charging, side fingerprint sensor, and verified PTA approval."
   },
   {
     "id": "oppo-a38",
-    "name": "Oppo A38",
-    "brand": "Oppo",
+    "name": "OPPO A38",
+    "brand": "OPPO",
     "model": "A38",
     "pricePKR": 34999,
     "price": 34999,
-    "officialPricePKR": 44999,
+    "officialPricePKR": 36999,
     "marketPriceRangePKR": {
       "min": 34499,
       "max": 36999
     },
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 4200,
+      "cnicTaxPKR": 5800,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 4200,
+    "ptaCnicTax": 5800,
+    "isLocallyAssembled": true,
     "variants": [
       {
         "id": "oppo-a38-4-128",
@@ -7207,7 +7888,7 @@ export const PHONES_DATA: PhoneSpec[] = [
         "ram": "4GB LPDDR4X (+4GB RAM Expansion = 8GB)",
         "storage": "128GB eMMC 5.1 Storage",
         "pricePKR": 34999,
-        "officialPricePKR": 44999,
+        "officialPricePKR": 36999,
         "marketPriceRangePKR": {
           "min": 34499,
           "max": 36999
@@ -7279,12 +7960,12 @@ export const PHONES_DATA: PhoneSpec[] = [
       "under-40k"
     ],
     "metaTitle": "OPPO A38 Price in Pakistan & Full Specifications | Pak Mobile Arena",
-    "metaDescription": "OPPO A38 price in Pakistan is Rs. 34,999."
+    "metaDescription": "OPPO A38 price in Pakistan is Rs. 34,999. Highlights 33W SUPERVOOC fast charge, 50MP AI camera, 90Hz Sunlight display, IP54 rating, and official PTA tax status."
   },
   {
     "id": "realme-c51",
-    "name": "Realme C51",
-    "brand": "Realme",
+    "name": "realme C51",
+    "brand": "realme",
     "model": "C51",
     "pricePKR": 25499,
     "price": 25499,
@@ -7295,6 +7976,15 @@ export const PHONES_DATA: PhoneSpec[] = [
     },
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 3400,
+      "cnicTaxPKR": 4700,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 3400,
+    "ptaCnicTax": 4700,
+    "isLocallyAssembled": true,
     "variants": [
       {
         "id": "realme-c51-4-64",
@@ -7385,13 +8075,13 @@ export const PHONES_DATA: PhoneSpec[] = [
       "trending",
       "under-30k"
     ],
-    "metaTitle": "Realme C51 Price in Pakistan & Detailed Specs | Pak Mobile Arena",
-    "metaDescription": "Realme C51 price in Pakistan starts at Rs. 25,499. Includes 33W SUPERVOOC charging, 50MP AI camera, 90Hz Mini Capsule screen, 7.99mm slim design"
+    "metaTitle": "realme C51 Price in Pakistan & Detailed Specs | Pak Mobile Arena",
+    "metaDescription": "realme C51 price in Pakistan starts at Rs. 25,499. Includes 33W SUPERVOOC charging, 50MP AI camera, 90Hz Mini Capsule screen, 7.99mm slim design and PTA approval."
   },
   {
     "id": "realme-c53",
-    "name": "Realme C53",
-    "brand": "Realme",
+    "name": "realme C53",
+    "brand": "realme",
     "model": "C53",
     "pricePKR": 31499,
     "price": 31499,
@@ -7402,6 +8092,15 @@ export const PHONES_DATA: PhoneSpec[] = [
     },
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 3800,
+      "cnicTaxPKR": 5200,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 3800,
+    "ptaCnicTax": 5200,
+    "isLocallyAssembled": true,
     "variants": [
       {
         "id": "realme-c53-6-128",
@@ -7480,8 +8179,8 @@ export const PHONES_DATA: PhoneSpec[] = [
       "trending",
       "under-35k"
     ],
-    "metaTitle": "Realme C53 Price in Pakistan & Official Specs | Pak Mobile Arena",
-    "metaDescription": "Realme C53 price in Pakistan is Rs. 31,499. Boasting 7.49mm ultra-slim body, 33W SUPERVOOC, 50MP AI camera, 90Hz Mini Capsule screen"
+    "metaTitle": "realme C53 Price in Pakistan & Official Specs | Pak Mobile Arena",
+    "metaDescription": "realme C53 price in Pakistan is Rs. 31,499. Boasting 7.49mm ultra-slim body, 33W SUPERVOOC, 50MP AI camera, 90Hz Mini Capsule screen, and PTA approval."
   },
   {
     "id": "tecno-spark-20",
@@ -7497,6 +8196,15 @@ export const PHONES_DATA: PhoneSpec[] = [
     },
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 3900,
+      "cnicTaxPKR": 5300,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 3900,
+    "ptaCnicTax": 5300,
+    "isLocallyAssembled": true,
     "variants": [
       {
         "id": "tecno-spark-20-8-256",
@@ -7585,11 +8293,11 @@ export const PHONES_DATA: PhoneSpec[] = [
       "under-35k"
     ],
     "metaTitle": "Tecno Spark 20 Price in Pakistan & Detailed Specs | Pak Mobile Arena",
-    "metaDescription": "Tecno Spark 20 price in Pakistan is Rs. 32,999 for 256GB."
+    "metaDescription": "Tecno Spark 20 price in Pakistan is Rs. 32,999 for 256GB. Offers 32MP Glowing Selfie, 50MP camera, dual stereo speakers, 90Hz Dynamic Port display, and verified PTA tax info."
   },
   {
     "id": "vivo-y27s",
-    "name": "Vivo Y27s",
+    "name": "vivo Y27s",
     "brand": "Vivo",
     "model": "Y27s",
     "pricePKR": 43999,
@@ -7601,6 +8309,15 @@ export const PHONES_DATA: PhoneSpec[] = [
     },
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 4800,
+      "cnicTaxPKR": 6600,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 4800,
+    "ptaCnicTax": 6600,
+    "isLocallyAssembled": true,
     "variants": [
       {
         "id": "vivo-y27s-8-128",
@@ -7692,12 +8409,12 @@ export const PHONES_DATA: PhoneSpec[] = [
       "trending",
       "under-50k"
     ],
-    "metaTitle": "Vivo Y27s Price in Pakistan & Full Specs | Pak Mobile Arena",
-    "metaDescription": "Vivo Y27s price in Pakistan is Rs. 43,999. Features 44W FlashCharge, Snapdragon 680, 50MP camera, 90Hz FHD+ display and IP54 rating."
+    "metaTitle": "vivo Y27s Price in Pakistan & Full Specs | Pak Mobile Arena",
+    "metaDescription": "vivo Y27s price in Pakistan is Rs. 43,999. Features 44W FlashCharge, Snapdragon 680, 50MP camera, 90Hz FHD+ display, IP54 rating, and verified PTA tax status."
   },
   {
     "id": "vivo-y36",
-    "name": "Vivo Y36",
+    "name": "vivo Y36",
     "brand": "Vivo",
     "model": "Y36",
     "pricePKR": 48999,
@@ -7709,6 +8426,15 @@ export const PHONES_DATA: PhoneSpec[] = [
     },
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 5200,
+      "cnicTaxPKR": 7200,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 5200,
+    "ptaCnicTax": 7200,
+    "isLocallyAssembled": true,
     "variants": [
       {
         "id": "vivo-y36-8-128",
@@ -7805,8 +8531,8 @@ export const PHONES_DATA: PhoneSpec[] = [
       "trending",
       "under-55k"
     ],
-    "metaTitle": "Vivo Y36 Price in Pakistan & Authentic Specs | Pak Mobile Arena",
-    "metaDescription": "Vivo Y36 price in Pakistan is Rs. 48,999. Offers Fluorite AG Glass design, 44W FlashCharge, 50MP camera, 16MP selfie, 90Hz FHD+ screen, IP54"
+    "metaTitle": "vivo Y36 Price in Pakistan & Authentic Specs | Pak Mobile Arena",
+    "metaDescription": "vivo Y36 price in Pakistan is Rs. 48,999. Offers Fluorite AG Glass design, 44W FlashCharge, 50MP camera, 16MP selfie, 90Hz FHD+ screen, IP54 and verified PTA status."
   },
   {
     "id": "xiaomi-redmi-12",
@@ -7822,6 +8548,15 @@ export const PHONES_DATA: PhoneSpec[] = [
     },
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 4200,
+      "cnicTaxPKR": 5800,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 4200,
+    "ptaCnicTax": 5800,
+    "isLocallyAssembled": true,
     "variants": [
       {
         "id": "xiaomi-redmi-12-8-128",
@@ -7919,7 +8654,727 @@ export const PHONES_DATA: PhoneSpec[] = [
       "under-40k"
     ],
     "metaTitle": "Xiaomi Redmi 12 Price in Pakistan & Detailed Specs | Pak Mobile Arena",
-    "metaDescription": "Xiaomi Redmi 12 price in Pakistan is Rs. 34,999."
+    "metaDescription": "Xiaomi Redmi 12 price in Pakistan is Rs. 34,999. Featuring premium glass back, 50MP triple camera with 120° ultra-wide, 90Hz FHD+ screen, IP53 rating and PTA tax rates."
+  },
+  {
+    "id": "oppo-a7-pro",
+    "name": "Oppo A7 Pro",
+    "brand": "Oppo",
+    "model": "A7 Pro 5G (8GB/128GB)",
+    "pricePKR": 139999,
+    "officialPricePKR": 139999,
+    "marketPriceRangePKR": {
+      "min": 135999,
+      "max": 143999
+    },
+    "variants": [
+      {
+        "id": "a7-pro-8-128",
+        "name": "8GB / 128GB",
+        "ram": "8 GB LPDDR4X",
+        "storage": "128 GB (UFS 2.2, microSDXC supported)",
+        "pricePKR": 139999,
+        "officialPricePKR": 139999,
+        "marketPriceRangePKR": {
+          "min": 135999,
+          "max": 143999
+        }
+      },
+      {
+        "id": "a7-pro-8-256",
+        "name": "8GB / 256GB",
+        "ram": "8 GB LPDDR4X",
+        "storage": "256 GB (UFS 2.2, microSDXC supported)",
+        "pricePKR": 159999,
+        "officialPricePKR": 159999,
+        "marketPriceRangePKR": {
+          "min": 154999,
+          "max": 164999
+        }
+      }
+    ],
+    "ptaTax": {
+      "passportTaxPKR": 30204,
+      "cnicTaxPKR": 32665,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": false
+    },
+    "ptaPassportTax": 30204,
+    "ptaCnicTax": 32665,
+    "isLocallyAssembled": false,
+    "releaseDate": "November 2026",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/oppo-a7-pro-5g-pakistan-priceoye-41bw2-500x500.webp",
+    "tags": [
+      "5g",
+      "battery",
+      "camera"
+    ],
+    "specs": {
+      "display": "6.57\" Flexible AMOLED, FHD+ 2372 x 1080 pixels, 120Hz Adaptive Refresh Rate, 1400 nits HBM Peak Brightness, 100% DCI-P3, Crystal Guard protection",
+      "refreshRate": "120Hz Flexible AMOLED",
+      "processor": "MediaTek Dimensity 6360 Max (6nm) Octa-Core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55) with Mali-G57 MC2 GPU",
+      "ram": "8 GB LPDDR4X",
+      "storage": "128 GB / 256 GB (UFS 2.2, microSDXC supported)",
+      "mainCamera": "50MP Main (f/1.9, PDAF, OIS) + 2MP Monochrome (f/2.4) with LED flash, HDR, panorama",
+      "selfieCamera": "50MP Ultra-Wide Front Camera (f/2.1, 100° FOV, AF)",
+      "battery": "8000 mAh Si/C Li-Ion (rated 7820 mAh)",
+      "charging": "45W SUPERVOOC wired (45W UFCS/PPS, 13.5W PD), 10W reverse wired",
+      "os": "Android 16 with ColorOS 16.0",
+      "network": "5G Dual SIM (Nano-SIM, dual stand-by), 4G LTE, eSIM not supported",
+      "resolution": "FHD+ AMOLED (2372 x 1080 pixels), ~397 ppi",
+      "peakBrightness": "1400 nits HBM, 800 nits typical",
+      "hdrSupport": "Not specified",
+      "dimensions": "159.08 x 75.81 x 8.80 mm, 205g",
+      "buildMaterials": "Glass front, plastic frame, plastic back",
+      "simSlot": "Dual Nano-SIM + microSDXC (eSIM not supported)",
+      "waterResistance": "IP68/IP69K dust and water resistant (up to 1.5m for 30 mins)",
+      "stabilization": "OIS on 50MP main sensor + gyro-EIS",
+      "videoRecording": "2.5K @ 30fps (via OTA), 1080p @ 30/60fps with gyro-EIS",
+      "opticsFeatures": "50MP main with PDAF, 2MP monochrome, Night, Portrait, Underwater mode, dual-view video",
+      "frontVideoRecording": "2.5K @ 30fps (via OTA), 1080p @ 30fps",
+      "wirelessCharging": "Not supported (45W wired SUPERVOOC)",
+      "wifiBluetooth": "Wi-Fi 5 (802.11ac dual-band), Bluetooth 5.4, NFC",
+      "specialHardware": "Infrared port, under-display optical fingerprint, face recognition",
+      "biometricsAudio": "Under-display optical fingerprint scanner, face recognition, loudspeaker (3.5mm jack: No)"
+    },
+    "colors": [
+      "Shine Titanium",
+      "Surfing Blue"
+    ],
+    "images": [
+      "/images/phones/oppo-a7-pro-5g-pakistan-priceoye-41bw2-500x500.webp"
+    ],
+    "price": 139999,
+    "metaTitle": "Oppo A7 Pro Price in Pakistan & Specs",
+    "metaDescription": "Official Oppo A7 Pro price in Pakistan starts at Rs. 139,999. Check full specifications (8 GB, 128 GB built-in, 50MP main with OIS, 8000 mAh battery), Official PTA Approved rates (Passport Tax: Rs. 30,204 / CNIC Tax: Rs. 32,665), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "motorola-edge-70-pro",
+    "name": "Motorola Edge 70 Pro",
+    "brand": "Motorola",
+    "model": "Edge 70 Pro (12GB/512GB)",
+    "pricePKR": 169749,
+    "officialPricePKR": 174999,
+    "marketPriceRangePKR": {
+      "min": 164999,
+      "max": 174999
+    },
+    "variants": [
+      {
+        "id": "edge-70-pro-12-512",
+        "name": "12GB / 512GB",
+        "ram": "12 GB LPDDR5X",
+        "storage": "512 GB (UFS 4.1, no card slot)",
+        "pricePKR": 169749,
+        "officialPricePKR": 174999,
+        "marketPriceRangePKR": {
+          "min": 164999,
+          "max": 174999
+        }
+      }
+    ],
+    "ptaTax": {
+      "passportTaxPKR": 45000,
+      "cnicTaxPKR": 54000,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": false
+    },
+    "ptaPassportTax": 45000,
+    "ptaCnicTax": 54000,
+    "isLocallyAssembled": false,
+    "releaseDate": "November 2026",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/motorola-edge-70-pro-pakistan-priceoye-qhfj0-500x500.webp",
+    "tags": [
+      "flagship",
+      "5g",
+      "camera"
+    ],
+    "specs": {
+      "display": "6.78\" Extreme AMOLED, 1.5K 1272 x 2772 pixels, 144Hz Refresh Rate, 5200 nits Peak Brightness, HDR, Corning Gorilla Glass 7i, Pantone Validated",
+      "refreshRate": "144Hz Extreme AMOLED",
+      "processor": "MediaTek Dimensity 8500 Extreme (4nm) Octa-Core (1x3.4 GHz + 3x3.2 GHz + 4x2.2 GHz Cortex-A725) with Mali-G720 MC8 GPU",
+      "ram": "12 GB LPDDR5X",
+      "storage": "512 GB (UFS 4.1, no card slot)",
+      "mainCamera": "50MP Main Sony LYTIA 710 (f/1.8, PDAF, OIS) + 50MP Periscope Telephoto (f/2.5, 3.5x optical zoom, OIS) + 50MP Ultra-Wide (f/2.0, 122°, macro) with LED flash, HDR, panorama, 50x Super Zoom Pro",
+      "selfieCamera": "50MP Front Camera (f/1.9, PDAF, Quad Pixel)",
+      "battery": "6500 mAh Si/C Li-Ion (rated 6300 mAh)",
+      "charging": "90W TurboPower wired (charger sold separately), 15W wireless (region-dependent), 10W reverse wireless",
+      "os": "Android 16 with Hello UI and moto ai (3 major Android upgrades)",
+      "network": "5G Dual SIM (Nano-SIM + eSIM / Nano-SIM + Nano-SIM, variant-dependent)",
+      "resolution": "1.5K Extreme AMOLED (1272 x 2772 pixels), ~450 ppi",
+      "peakBrightness": "5200 nits peak, 1800 nits HBM",
+      "hdrSupport": "HDR10+, Pantone Validated display",
+      "dimensions": "162.7 x 75.6 x 7.2 mm, 183g",
+      "buildMaterials": "Corning Gorilla Glass 7i front, plastic frame, silicone polymer (eco-leather) back",
+      "simSlot": "Nano-SIM + eSIM / Nano-SIM + Nano-SIM (variant-dependent)",
+      "waterResistance": "IP68/IP69 dust and water resistant, MIL-STD-810H compliant",
+      "stabilization": "OIS on main and periscope telephoto + gyro-EIS",
+      "videoRecording": "4K @ 30/60/120fps, 1080p @ 30/60/120/240fps with gyro-EIS, HDR10+",
+      "opticsFeatures": "50MP Sony LYTIA 710 main, 50MP periscope 3.5x optical zoom, 50MP ultrawide 122° macro, 50x Super Zoom Pro (AI), Pantone Validated colour",
+      "frontVideoRecording": "4K @ 30fps, 1080p @ 30/120fps",
+      "wirelessCharging": "15W wireless (region-dependent), 10W reverse wireless",
+      "wifiBluetooth": "Wi-Fi 7 (802.11be tri-band), Bluetooth 5.4, NFC",
+      "specialHardware": "MIL-STD-810H, Smart Connect, moto ai, vapour chamber cooling, Pantone Validated display",
+      "biometricsAudio": "Under-display optical fingerprint scanner, stereo speakers with Dolby Atmos (3.5mm jack: No)"
+    },
+    "colors": [
+      "Pantone Titan",
+      "Pantone Zinfandel",
+      "Pantone Chicory Coffee",
+      "Pantone Lily White"
+    ],
+    "images": [
+      "/images/phones/motorola-edge-70-pro-pakistan-priceoye-qhfj0-500x500.webp"
+    ],
+    "price": 169749,
+    "metaTitle": "Motorola Edge 70 Pro Price in Pakistan & Specs",
+    "metaDescription": "Official Motorola Edge 70 Pro price in Pakistan starts at Rs. 174,999. Check full specifications (12 GB, 512 GB built-in, 50MP triple camera with 3.5x periscope zoom, 6500 mAh battery), Official PTA Approved rates (Passport Tax: Rs. 45,000 / CNIC Tax: Rs. 54,000), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "samsung-galaxy-a08",
+    "name": "Samsung Galaxy A08",
+    "brand": "Samsung",
+    "model": "Galaxy A08 (4GB/64GB)",
+    "pricePKR": 55999,
+    "officialPricePKR": 55999,
+    "marketPriceRangePKR": {
+      "min": 53999,
+      "max": 57999
+    },
+    "variants": [
+      {
+        "id": "a08-4-64",
+        "name": "4GB / 64GB",
+        "ram": "4 GB",
+        "storage": "64 GB (microSDXC dedicated slot up to 2TB)",
+        "pricePKR": 55999,
+        "officialPricePKR": 55999,
+        "marketPriceRangePKR": {
+          "min": 53999,
+          "max": 57999
+        }
+      },
+      {
+        "id": "a08-4-128",
+        "name": "4GB / 128GB",
+        "ram": "4 GB",
+        "storage": "128 GB (microSDXC dedicated slot up to 2TB)",
+        "pricePKR": 67999,
+        "officialPricePKR": 67999,
+        "marketPriceRangePKR": {
+          "min": 65999,
+          "max": 69999
+        }
+      },
+      {
+        "id": "a08-6-128",
+        "name": "6GB / 128GB",
+        "ram": "6 GB",
+        "storage": "128 GB (microSDXC dedicated slot up to 2TB)",
+        "pricePKR": 78999,
+        "officialPricePKR": 78999,
+        "marketPriceRangePKR": {
+          "min": 76999,
+          "max": 80999
+        }
+      }
+    ],
+    "ptaTax": {
+      "passportTaxPKR": 9580,
+      "cnicTaxPKR": 11560,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 9580,
+    "ptaCnicTax": 11560,
+    "isLocallyAssembled": true,
+    "releaseDate": "November 2026",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/samsung-galaxy-a08-pakistan-priceoye-wb3os-500x500.webp",
+    "tags": [
+      "budget",
+      "battery"
+    ],
+    "specs": {
+      "display": "6.7\" PLS LCD, HD+ 720 x 1600 pixels, 90Hz Refresh Rate, Infinity-U notch",
+      "refreshRate": "90Hz PLS LCD",
+      "processor": "MediaTek Helio G99+ (6nm) Octa-Core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55) with Mali-G57 MC2 GPU",
+      "ram": "4 GB / 6 GB",
+      "storage": "64 GB / 128 GB (microSDXC dedicated slot up to 2TB)",
+      "mainCamera": "50MP Main (f/1.8, PDAF) + 2MP Depth (f/2.4) with LED flash, digital zoom up to 10x",
+      "selfieCamera": "8MP Front Camera (f/2.0)",
+      "battery": "6000 mAh Li-Ion (rated minimum 5830 mAh)",
+      "charging": "25W wired fast charging",
+      "os": "Android 17 with One UI 9 (6 major OS upgrades & 6 years security updates)",
+      "network": "4G LTE Dual SIM (Nano-SIM, dual stand-by), no 5G",
+      "resolution": "HD+ PLS LCD (1600 x 720 pixels), 20:9 ratio (~262 ppi)",
+      "peakBrightness": "Not specified",
+      "hdrSupport": "Not specified",
+      "dimensions": "167.4 x 77.4 x 8.0 mm, 197g",
+      "buildMaterials": "Glass front, plastic back, plastic frame",
+      "simSlot": "Dual Nano-SIM with dedicated microSD slot (SIM 1 + SIM 2 + MicroSD)",
+      "waterResistance": "IP64 dust and splash resistant",
+      "stabilization": "No OIS (Samsung official); EIS not specified",
+      "videoRecording": "1080p @ 30fps, slow motion 120fps @ HD",
+      "opticsFeatures": "50MP main with PDAF, 2MP depth sensor, LED flash",
+      "frontVideoRecording": "1080p @ 30fps",
+      "wirelessCharging": "Not supported (25W wired charging)",
+      "wifiBluetooth": "Wi-Fi 5 (802.11ac dual-band), Bluetooth 5.3, USB Type-C 2.0",
+      "specialHardware": "Samsung Knox Vault, Circle to Search, RAM Plus",
+      "biometricsAudio": "Side-mounted fingerprint scanner, mono loudspeaker, 3.5mm headphone jack"
+    },
+    "colors": [
+      "Dark Blue",
+      "Silver",
+      "Green"
+    ],
+    "images": [
+      "/images/phones/samsung-galaxy-a08-pakistan-priceoye-wb3os-500x500.webp"
+    ],
+    "price": 55999,
+    "metaTitle": "Samsung Galaxy A08 Price in Pakistan & Specs",
+    "metaDescription": "Official Samsung Galaxy A08 price in Pakistan starts at Rs. 55,999. Check full specifications (4 GB, 64 GB built-in, 50MP main camera, 6000 mAh battery), Official PTA Approved rates (Passport Tax: Rs. 9,580 / CNIC Tax: Rs. 11,560), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "samsung-galaxy-a18",
+    "name": "Samsung Galaxy A18",
+    "brand": "Samsung",
+    "model": "Galaxy A18 (8GB/128GB)",
+    "pricePKR": 99999,
+    "officialPricePKR": 99999,
+    "marketPriceRangePKR": {
+      "min": 96999,
+      "max": 102999
+    },
+    "variants": [
+      {
+        "id": "a18-8-128",
+        "name": "8GB / 128GB",
+        "ram": "8 GB",
+        "storage": "128 GB (microSDXC up to 2TB via hybrid slot)",
+        "pricePKR": 99999,
+        "officialPricePKR": 99999,
+        "marketPriceRangePKR": {
+          "min": 96999,
+          "max": 102999
+        }
+      },
+      {
+        "id": "a18-8-256",
+        "name": "8GB / 256GB",
+        "ram": "8 GB",
+        "storage": "256 GB (microSDXC up to 2TB via hybrid slot)",
+        "pricePKR": 122500,
+        "officialPricePKR": 122500,
+        "marketPriceRangePKR": {
+          "min": 118999,
+          "max": 125999
+        }
+      }
+    ],
+    "ptaTax": {
+      "passportTaxPKR": 12500,
+      "cnicTaxPKR": 14500,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 12500,
+    "ptaCnicTax": 14500,
+    "isLocallyAssembled": true,
+    "releaseDate": "November 2026",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/samsung-galaxy-a18-pakistan-priceoye-iy9xk-500x500.webp",
+    "tags": [
+      "trending",
+      "camera"
+    ],
+    "specs": {
+      "display": "6.7\" Super AMOLED, FHD+ 1080 x 2340 pixels, 90Hz Refresh Rate, 800 nits HBM, Corning Gorilla Glass 3, Infinity-U notch",
+      "refreshRate": "90Hz Super AMOLED",
+      "processor": "Samsung Exynos 1610 (5nm) Octa-Core (2x2.4 GHz Cortex-A7X & 6x2.0 GHz Cortex-A55) with Mali-G68 GPU",
+      "ram": "8 GB",
+      "storage": "128 GB / 256 GB (microSDXC up to 2TB via hybrid slot)",
+      "mainCamera": "50MP Main (f/1.8, PDAF) + 5MP Ultra-Wide (f/2.2) + 2MP Macro (f/2.4) with LED flash, panorama, photo HDR",
+      "selfieCamera": "13MP Front Camera (f/2.0)",
+      "battery": "5000 mAh Li-Po",
+      "charging": "25W wired fast charging (50% in 30 mins)",
+      "os": "Android 17 with One UI 9 (6 major OS upgrades & 6 years security updates)",
+      "network": "4G LTE Dual SIM (Nano-SIM, dual stand-by), no 5G on Pakistan 4G variant",
+      "resolution": "FHD+ Super AMOLED (2340 x 1080 pixels), 19.5:9 ratio (~385 ppi)",
+      "peakBrightness": "800 nits HBM",
+      "hdrSupport": "Not specified",
+      "dimensions": "164.4 x 77.9 x 7.7 mm, 196g",
+      "buildMaterials": "Glass front (Corning Gorilla Glass 3), plastic back, plastic frame",
+      "simSlot": "Hybrid Dual SIM (Nano-SIM, dual stand-by, shares slot with microSD)",
+      "waterResistance": "IP64 dust and splash resistant",
+      "stabilization": "No OIS (Samsung official); gyro-EIS on video",
+      "videoRecording": "1080p @ 30fps, slow motion 120fps @ HD",
+      "opticsFeatures": "50MP main with PDAF, 5MP ultra-wide, 2MP macro, LED flash, panorama, photo HDR, gyro-EIS video",
+      "frontVideoRecording": "1080p @ 30fps",
+      "wirelessCharging": "Not supported (25W wired charging)",
+      "wifiBluetooth": "Wi-Fi 5 (802.11ac dual-band), Bluetooth 5.3, NFC, USB Type-C 2.0",
+      "specialHardware": "Samsung Knox Vault, Circle to Search, RAM Plus",
+      "biometricsAudio": "Side-mounted fingerprint scanner, mono loudspeaker (3.5mm jack: No)"
+    },
+    "colors": [
+      "Black",
+      "Silver",
+      "Light Blue"
+    ],
+    "images": [
+      "/images/phones/samsung-galaxy-a18-pakistan-priceoye-iy9xk-500x500.webp"
+    ],
+    "price": 95995,
+    "metaTitle": "Samsung Galaxy A18 Price in Pakistan & Specs",
+    "metaDescription": "Official Samsung Galaxy A18 price in Pakistan starts at Rs. 99,999. Check full specifications (8 GB, 128 GB built-in, 50MP triple camera, 5000 mAh battery), Official PTA Approved rates (Passport Tax: Rs. 12,500 / CNIC Tax: Rs. 14,500), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "honor-x9e-pro",
+    "name": "Honor X9e Pro",
+    "brand": "Honor",
+    "model": "X9e Pro 5G (8GB/256GB)",
+    "pricePKR": 119999,
+    "officialPricePKR": 119999,
+    "marketPriceRangePKR": {
+      "min": 115999,
+      "max": 123999
+    },
+    "variants": [
+      {
+        "id": "x9e-pro-8-256",
+        "name": "8GB / 256GB",
+        "ram": "8 GB (RAM expansion up to 24GB virtual)",
+        "storage": "256 GB built-in (no microSD slot)",
+        "pricePKR": 119999,
+        "officialPricePKR": 119999,
+        "marketPriceRangePKR": {
+          "min": 115999,
+          "max": 123999
+        }
+      },
+      {
+        "id": "x9e-pro-12-256",
+        "name": "12GB / 256GB",
+        "ram": "12 GB (RAM expansion up to 24GB virtual)",
+        "storage": "256 GB built-in (no microSD slot)",
+        "pricePKR": 154999,
+        "officialPricePKR": 154999,
+        "marketPriceRangePKR": {
+          "min": 149999,
+          "max": 159999
+        }
+      }
+    ],
+    "ptaTax": {
+      "passportTaxPKR": 44985,
+      "cnicTaxPKR": 50605,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 44985,
+    "ptaCnicTax": 50605,
+    "isLocallyAssembled": true,
+    "releaseDate": "November 2026",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/honor-x9e-pro-pakistan-priceoye-phlpr-500x500.webp",
+    "tags": [
+      "5g",
+      "battery",
+      "camera"
+    ],
+    "specs": {
+      "display": "6.8\" LTPS AMOLED, 1.5K 2788 x 1280 pixels, 120Hz Adaptive Refresh Rate, 10000 nits Peak Brightness, 1 billion colours, 100% DCI-P3, Corning Gorilla Glass Victus 2",
+      "refreshRate": "120Hz LTPS AMOLED",
+      "processor": "Qualcomm Snapdragon 6 Gen 5 (4nm) Octa-Core (4x2.6 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55) with Adreno 812 GPU",
+      "ram": "8 GB / 12 GB (RAM expansion up to 24GB virtual)",
+      "storage": "256 GB built-in (no microSD slot)",
+      "mainCamera": "108MP Main (f/1.75, PDAF, OIS + EIS) + 5MP Ultra-Wide (f/2.2) with LED flash, panorama, HDR",
+      "selfieCamera": "16MP Front Camera (f/2.45)",
+      "battery": "11000 mAh Silicon-Carbon (rated 10510 mAh)",
+      "charging": "80W HONOR SuperCharge wired, 27W reverse wired charging",
+      "os": "Android 16 with MagicOS 10",
+      "network": "5G Dual SIM (Nano-SIM, dual stand-by)",
+      "resolution": "1.5K LTPS AMOLED (2788 x 1280 pixels), 19.5:9 ratio (~451 ppi)",
+      "peakBrightness": "10000 nits peak, 2000 nits HBM, 800 nits typical",
+      "hdrSupport": "HDR support, 1 billion colours, 100% DCI-P3",
+      "dimensions": "162.2 x 77 x 8.08 mm, 203g",
+      "buildMaterials": "Glass front (Corning Gorilla Glass Victus 2), plastic frame, plastic or silicone polymer (eco leather) back",
+      "simSlot": "Dual Nano-SIM (no microSD slot)",
+      "waterResistance": "IP66 + IP68 + IP69 + IP69K dust and water resistant, SGS 5-star drop resistance",
+      "stabilization": "OIS + EIS (CIPA 6.0 level)",
+      "videoRecording": "4K, 1080p (fps not specified)",
+      "opticsFeatures": "108MP HIGH-RES mode, AI Image, underwater camera mode",
+      "frontVideoRecording": "1080p @ 30fps",
+      "wirelessCharging": "Not specified",
+      "wifiBluetooth": "Wi-Fi 6e (802.11ax tri-band), Bluetooth 6.0, NFC, infrared port",
+      "specialHardware": "SGS 5-star drop/crush certification, underwater mode, AI FreeGrip, IR blaster, NFC",
+      "biometricsAudio": "Under-display optical fingerprint scanner, stereo speakers (3.5mm jack: No)"
+    },
+    "colors": [
+      "Deep Purple",
+      "Reddish Brown",
+      "Dawn Gold",
+      "Midnight Black"
+    ],
+    "images": [
+      "/images/phones/honor-x9e-pro-pakistan-priceoye-phlpr-500x500.webp"
+    ],
+    "price": 119999,
+    "metaTitle": "Honor X9e Pro Price in Pakistan & Specs",
+    "metaDescription": "Official Honor X9e Pro price in Pakistan starts at Rs. 119,999. Check full specifications (8 GB, 256 GB built-in, 108MP main with OIS, 11000 mAh battery), Official PTA Approved rates (Passport Tax: Rs. 44,985 / CNIC Tax: Rs. 50,605), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "motorola-moto-g47",
+    "name": "Motorola Moto G47",
+    "brand": "Motorola",
+    "model": "Moto G47 5G (8GB/128GB)",
+    "pricePKR": 72495,
+    "officialPricePKR": 75999,
+    "marketPriceRangePKR": {
+      "min": 69999,
+      "max": 74999
+    },
+    "variants": [
+      {
+        "id": "g47-8-128",
+        "name": "8GB / 128GB",
+        "ram": "8 GB LPDDR4X (+ up to 16GB virtual RAM Boost)",
+        "storage": "128 GB (UFS 2.2, microSDXC up to 1TB)",
+        "pricePKR": 72495,
+        "officialPricePKR": 75999,
+        "marketPriceRangePKR": {
+          "min": 69999,
+          "max": 74999
+        }
+      }
+    ],
+    "ptaTax": {
+      "passportTaxPKR": 9580,
+      "cnicTaxPKR": 11560,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": false
+    },
+    "ptaPassportTax": 9580,
+    "ptaCnicTax": 11560,
+    "isLocallyAssembled": false,
+    "releaseDate": "November 2026",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/motorola-moto-g47-5g-pakistan-priceoye-6e9fg-500x500.webp",
+    "tags": [
+      "5g",
+      "camera",
+      "battery"
+    ],
+    "specs": {
+      "display": "6.67\" IPS LCD, HD+ 720 x 1604 pixels, 120Hz Refresh Rate, 1050 nits (HBM), Corning Gorilla Glass 7i, Water Touch support",
+      "refreshRate": "120Hz IPS LCD",
+      "processor": "MediaTek Dimensity 6300 (6nm) Octa-Core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55) with Mali-G57 MC2 GPU",
+      "ram": "8 GB LPDDR4X (+ up to 16GB virtual RAM Boost)",
+      "storage": "128 GB (UFS 2.2, microSDXC up to 1TB)",
+      "mainCamera": "108MP Main (f/1.7, PDAF, 3x lossless zoom) + 2MP Macro (f/2.4) with LED flash, HDR, panorama",
+      "selfieCamera": "8MP Front Camera (f/2.0)",
+      "battery": "5200 mAh (rated 5100 mAh)",
+      "charging": "20W TurboPower wired, 6W reverse wired",
+      "os": "Android 16 with Hello UI",
+      "network": "5G Dual SIM (Nano-SIM, dual stand-by)",
+      "resolution": "HD+ IPS LCD (1604 x 720 pixels), 20:9 ratio (~264 ppi)",
+      "peakBrightness": "1050 nits (HBM)",
+      "hdrSupport": "Not specified",
+      "dimensions": "166.23 x 76.50 x 7.85 mm, 191g",
+      "buildMaterials": "Glass front (Corning Gorilla Glass 7i), plastic frame, silicone polymer (eco leather) back",
+      "simSlot": "Dual Nano-SIM + microSDXC",
+      "waterResistance": "IP64 dust and splash resistant, MIL-STD-810H compliant",
+      "stabilization": "Not specified",
+      "videoRecording": "1440p @ 30fps, 1080p @ 30/60fps",
+      "opticsFeatures": "108MP main with 3x lossless zoom, Macro Vision, 2-in-1 light sensor, AI imaging",
+      "frontVideoRecording": "1440p @ 30fps, 1080p @ 30/60fps",
+      "wirelessCharging": "Not specified",
+      "wifiBluetooth": "Wi-Fi 5 (802.11ac dual-band), Bluetooth 5.4, NFC, FM radio",
+      "specialHardware": "MIL-STD-810H durability, Water Touch display, Dolby Atmos, Circle to Search, Gemini AI, 3.5mm headphone jack",
+      "biometricsAudio": "Side-mounted fingerprint scanner, stereo speakers with Dolby Atmos, 3.5mm headphone jack"
+    },
+    "colors": [
+      "PANTONE Impenetrable",
+      "PANTONE Nautical Blue",
+      "PANTONE Fuchsia Red"
+    ],
+    "images": [
+      "/images/phones/motorola-moto-g47-5g-pakistan-priceoye-6e9fg-500x500.webp"
+    ],
+    "price": 72495,
+    "metaTitle": "Motorola Moto G47 Price in Pakistan & Specs",
+    "metaDescription": "Official Motorola Moto G47 price in Pakistan starts at Rs. 75,999. Check full specifications (8 GB, 128 GB built-in, 108MP main camera, 5200 mAh battery), Official PTA Approved rates (Passport Tax: Rs. 9,580 / CNIC Tax: Rs. 11,560), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "nubia-neo-5-max",
+    "name": "nubia Neo 5 Max",
+    "brand": "nubia",
+    "model": "Neo 5 Max PadPhone 5G (8GB/256GB)",
+    "pricePKR": 90495,
+    "officialPricePKR": 99999,
+    "marketPriceRangePKR": {
+      "min": 87999,
+      "max": 92999
+    },
+    "variants": [
+      {
+        "id": "neo-5-max-8-256",
+        "name": "8GB / 256GB",
+        "ram": "8 GB LPDDR5X (+ up to 12GB Dynamic RAM)",
+        "storage": "256 GB (UFS 2.2, no card slot)",
+        "pricePKR": 90495,
+        "officialPricePKR": 99999,
+        "marketPriceRangePKR": {
+          "min": 87999,
+          "max": 92999
+        }
+      }
+    ],
+    "ptaTax": {
+      "passportTaxPKR": 68900,
+      "cnicTaxPKR": 84200,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": false
+    },
+    "ptaPassportTax": 68900,
+    "ptaCnicTax": 84200,
+    "isLocallyAssembled": false,
+    "releaseDate": "November 2026",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/zte-nubia-neo-5-max-pakistan-priceoye-91j6c-500x500.webp",
+    "tags": [
+      "gaming",
+      "5g",
+      "battery"
+    ],
+    "specs": {
+      "display": "7.5\" IPS LCD, 1.5K 1280 x 2772 pixels, 120Hz Refresh Rate, 1000 nits Peak Brightness, SGS hardware-level eye care",
+      "refreshRate": "120Hz IPS LCD (up to 144Hz in supported games)",
+      "processor": "MediaTek Dimensity 7100 (6nm) Octa-Core (4x2.4 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55) with Mali-G610 MC2 GPU",
+      "ram": "8 GB LPDDR5X (+ up to 12GB Dynamic RAM)",
+      "storage": "256 GB (UFS 2.2, no card slot)",
+      "mainCamera": "50MP Main (f/1.8, PDAF) + 2MP Depth with LED flash, HDR, panorama",
+      "selfieCamera": "16MP Front Camera (f/2.0)",
+      "battery": "7100 mAh dual-cell",
+      "charging": "45W wired (PD, 100% in ~70 mins), bypass charging, 10W reverse charging",
+      "os": "Android 16 with MyOS 16, Game Space 5.0",
+      "network": "5G Dual SIM (Nano-SIM, dual stand-by)",
+      "resolution": "1.5K IPS LCD (2772 x 1280 pixels), 19.5:9 ratio (~407 ppi)",
+      "peakBrightness": "1000 nits",
+      "hdrSupport": "Not specified",
+      "dimensions": "180.9 x 88.4 x 8.0 mm, 245g",
+      "buildMaterials": "Glass front, cyber-mecha polycarbonate back, composite frame",
+      "simSlot": "Dual Nano-SIM (no card slot)",
+      "waterResistance": "IP64 dust and splash resistant",
+      "stabilization": "Not specified",
+      "videoRecording": "1080p @ 30fps",
+      "opticsFeatures": "50MP main with PDAF, 2MP depth sensor, LED flash, HDR, panorama",
+      "frontVideoRecording": "1080p @ 30fps",
+      "wirelessCharging": "Not specified",
+      "wifiBluetooth": "Wi-Fi (802.11 a/b/g/n/ac dual-band), Bluetooth 5.2, NFC",
+      "specialHardware": "990Hz Neo Triggers 5.0 shoulder triggers, RGB light, dual-layer VC cooling, Z-axis linear motor, AI Copilot Demi 2.0",
+      "biometricsAudio": "Side-mounted fingerprint scanner, stereo speakers with Dolby Atmos (3.5mm jack: No)"
+    },
+    "colors": [
+      "Shadow Black",
+      "Titanium Gold",
+      "Cyber Silver"
+    ],
+    "images": [
+      "/images/phones/zte-nubia-neo-5-max-pakistan-priceoye-91j6c-500x500.webp"
+    ],
+    "price": 99999,
+    "metaTitle": "nubia Neo 5 Max Price in Pakistan & Specs",
+    "metaDescription": "Official nubia Neo 5 Max price in Pakistan starts at Rs. 99,999. Check full specifications (8 GB, 256 GB built-in, 50MP main camera, 7100 mAh battery), Official PTA Approved rates (Passport Tax: Rs. 68,900 / CNIC Tax: Rs. 84,200), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "nubia-neo-5-pro",
+    "name": "nubia Neo 5 Pro",
+    "brand": "nubia",
+    "model": "Neo 5 Pro 5G (12GB/256GB)",
+    "pricePKR": 108495,
+    "officialPricePKR": 119999,
+    "marketPriceRangePKR": {
+      "min": 108495,
+      "max": 144999
+    },
+    "variants": [
+      {
+        "id": "neo-5-pro-12-256",
+        "name": "12GB / 256GB",
+        "ram": "12 GB",
+        "storage": "256 GB (no card slot)",
+        "pricePKR": 108495,
+        "officialPricePKR": 119999,
+        "marketPriceRangePKR": {
+          "min": 108495,
+          "max": 144999
+        }
+      }
+    ],
+    "ptaTax": {
+      "passportTaxPKR": 68900,
+      "cnicTaxPKR": 84200,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": false
+    },
+    "ptaPassportTax": 68900,
+    "ptaCnicTax": 84200,
+    "isLocallyAssembled": false,
+    "releaseDate": "November 2026",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/zte-nubia-neo-5-pro-pakistan-priceoye-5jgtl-500x500.webp",
+    "tags": [
+      "gaming",
+      "5g"
+    ],
+    "specs": {
+      "display": "6.8\" OLED/AMOLED, FHD+ 1080 x 2392 pixels, 120Hz Refresh Rate, 1300 nits Peak Brightness",
+      "refreshRate": "120Hz OLED",
+      "processor": "Unisoc T9100 (6nm) Octa-Core (1x2.7 GHz Cortex-A76 + 3x2.3 GHz Cortex-A76 + 4x2.1 GHz Cortex-A55) with Mali-G57 MP4 GPU",
+      "ram": "12 GB",
+      "storage": "256 GB (no card slot)",
+      "mainCamera": "50MP Main (PDAF) + 2MP Depth with LED flash, HDR, panorama",
+      "selfieCamera": "16MP Front Camera",
+      "battery": "6000 mAh",
+      "charging": "80W wired, bypass charging",
+      "os": "Android 16 with MyOS 16",
+      "network": "5G Dual SIM (Nano-SIM + eSIM / Nano-SIM + Nano-SIM, variant-dependent)",
+      "resolution": "FHD+ OLED (2392 x 1080 pixels), 20:9 ratio (~387 ppi)",
+      "peakBrightness": "1300 nits (single source)",
+      "hdrSupport": "Not specified",
+      "dimensions": "166.1 x 78.8 x 8.5 mm, 210g",
+      "buildMaterials": "Not specified",
+      "simSlot": "Nano-SIM + eSIM / Nano-SIM + Nano-SIM (variant-dependent)",
+      "waterResistance": "IP64 dust and splash resistant",
+      "stabilization": "Not specified",
+      "videoRecording": "4K @ 30fps, 1080p @ 30fps",
+      "opticsFeatures": "50MP main with PDAF, 2MP depth sensor, LED flash, HDR, panorama",
+      "frontVideoRecording": "1080p @ 30fps",
+      "wirelessCharging": "Not specified",
+      "wifiBluetooth": "Wi-Fi (802.11 a/b/g/n/ac dual-band), Bluetooth 5.2, NFC",
+      "specialHardware": "550Hz Neo Triggers 5.0 shoulder triggers, RGB light, large cooling area",
+      "biometricsAudio": "Under-display optical fingerprint scanner, stereo speakers, 3.5mm jack: Not specified"
+    },
+    "colors": [
+      "Black"
+    ],
+    "images": [
+      "/images/phones/zte-nubia-neo-5-pro-pakistan-priceoye-5jgtl-500x500.webp"
+    ],
+    "price": 108495,
+    "metaTitle": "nubia Neo 5 Pro Price in Pakistan & Specs",
+    "metaDescription": "Official nubia Neo 5 Pro price in Pakistan starts at Rs. 119,999. Check full specifications (12 GB, 256 GB built-in, 50MP main camera, 6000 mAh battery), Official PTA Approved rates (Passport Tax: Rs. 68,900 / CNIC Tax: Rs. 84,200), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "samsung-galaxy-s24",
@@ -7935,6 +9390,15 @@ export const PHONES_DATA: PhoneSpec[] = [
     },
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 125000,
+      "cnicTaxPKR": 152000,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": false
+    },
+    "ptaPassportTax": 125000,
+    "ptaCnicTax": 152000,
+    "isLocallyAssembled": false,
     "releaseDate": "January 2024",
     "image": "/images/phones/samsung-galaxy-s24-onyx-black.webp",
     "tags": [
@@ -8038,13 +9502,22 @@ export const PHONES_DATA: PhoneSpec[] = [
     "model": "iPhone 16 (128GB)",
     "pricePKR": 321999,
     "price": 321999,
-    "officialPricePKR": 322999,
+    "officialPricePKR": 339999,
     "marketPriceRangePKR": {
       "min": 318000,
       "max": 335000
     },
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 132000,
+      "cnicTaxPKR": 162000,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": false
+    },
+    "ptaPassportTax": 132000,
+    "ptaCnicTax": 162000,
+    "isLocallyAssembled": false,
     "releaseDate": "September 2024",
     "image": "/images/phones/apple-iphone-16-black.webp",
     "tags": [
@@ -8088,7 +9561,7 @@ export const PHONES_DATA: PhoneSpec[] = [
         "ram": "8GB",
         "storage": "128GB NVMe",
         "pricePKR": 321999,
-        "officialPricePKR": 322999,
+        "officialPricePKR": 339999,
         "marketPriceRangePKR": {
           "min": 318000,
           "max": 335000
@@ -8159,6 +9632,15 @@ export const PHONES_DATA: PhoneSpec[] = [
     },
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 115000,
+      "cnicTaxPKR": 138000,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": false
+    },
+    "ptaPassportTax": 115000,
+    "ptaCnicTax": 138000,
+    "isLocallyAssembled": false,
     "releaseDate": "September 2024",
     "image": "/images/phones/xiaomi-14t-pro-titan-black.webp",
     "tags": [
@@ -8253,6 +9735,15 @@ export const PHONES_DATA: PhoneSpec[] = [
     },
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 3800,
+      "cnicTaxPKR": 5200,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 3800,
+    "ptaCnicTax": 5200,
+    "isLocallyAssembled": true,
     "releaseDate": "October 2024",
     "image": "/images/phones/vivo-y19s-glossy-black.webp",
     "tags": [
@@ -8347,8 +9838,17 @@ export const PHONES_DATA: PhoneSpec[] = [
     },
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 44000,
+      "cnicTaxPKR": 54000,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 44000,
+    "ptaCnicTax": 54000,
+    "isLocallyAssembled": true,
     "releaseDate": "June 2024",
-    "image": "/images/phones/oppo-reno-12-matte-brown.webp",
+    "image": "/images/phones/oppo-reno-12-astro-silver.webp",
     "tags": [
       "premium-midrange",
       "camera",
@@ -8437,6 +9937,15 @@ export const PHONES_DATA: PhoneSpec[] = [
     },
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 4900,
+      "cnicTaxPKR": 6800,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 4900,
+    "ptaCnicTax": 6800,
+    "isLocallyAssembled": true,
     "releaseDate": "June 2024",
     "image": "/images/phones/realme-c63-leather-blue.webp",
     "tags": [
@@ -8527,6 +10036,15 @@ export const PHONES_DATA: PhoneSpec[] = [
     },
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 3100,
+      "cnicTaxPKR": 4200,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 3100,
+    "ptaCnicTax": 4200,
+    "isLocallyAssembled": true,
     "releaseDate": "August 2024",
     "image": "/images/phones/realme-note-60-voyage-blue.webp",
     "tags": [
@@ -8629,6 +10147,15 @@ export const PHONES_DATA: PhoneSpec[] = [
     },
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 3900,
+      "cnicTaxPKR": 5500,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 3900,
+    "ptaCnicTax": 5500,
+    "isLocallyAssembled": true,
     "releaseDate": "September 2024",
     "image": "/images/phones/infinix-hot-50-sleek-black.webp",
     "tags": [
@@ -8735,6 +10262,15 @@ export const PHONES_DATA: PhoneSpec[] = [
     },
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 3900,
+      "cnicTaxPKR": 5500,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 3900,
+    "ptaCnicTax": 5500,
+    "isLocallyAssembled": true,
     "releaseDate": "September 2024",
     "image": "/images/phones/tecno-spark-30-stellar-shadow.webp",
     "tags": [
@@ -8829,6 +10365,15 @@ export const PHONES_DATA: PhoneSpec[] = [
     },
     "rating": 0,
     "reviewCount": 0,
+    "ptaTax": {
+      "passportTaxPKR": 3100,
+      "cnicTaxPKR": 4200,
+      "status": "Official PTA Approved",
+      "isLocallyAssembled": true
+    },
+    "ptaPassportTax": 3100,
+    "ptaCnicTax": 4200,
+    "isLocallyAssembled": true,
     "releaseDate": "October 2024",
     "image": "/images/phones/honor-x5b-plus-midnight-black.webp",
     "tags": [
@@ -8904,644 +10449,9 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "metaTitle": "Honor X5b Plus Price in Pakistan & Specs",
     "metaDescription": "Honor X5b Plus price in Pakistan starts at Rs. 26,499. Features 50MP camera, 5200mAh battery, 6.56-inch 90Hz display, and MagicOS 8.0."
-  },
-  {
-    "id": "oppo-a7-pro",
-    "name": "Oppo A7 Pro",
-    "brand": "Oppo",
-    "model": "A7 Pro 5G (8GB/128GB)",
-    "pricePKR": 139999,
-    "marketPriceRangePKR": {
-      "min": 135999,
-      "max": 143999
-    },
-    "variants": [
-      {
-        "id": "a7-pro-8-128",
-        "name": "8GB / 128GB",
-        "ram": "8 GB LPDDR4X",
-        "storage": "128 GB (UFS 2.2, microSDXC supported)",
-        "pricePKR": 139999,
-        "marketPriceRangePKR": {
-          "min": 135999,
-          "max": 143999
-        }
-      },
-      {
-        "id": "a7-pro-8-256",
-        "name": "8GB / 256GB",
-        "ram": "8 GB LPDDR4X",
-        "storage": "256 GB (UFS 2.2, microSDXC supported)",
-        "pricePKR": 159999,
-        "marketPriceRangePKR": {
-          "min": 154999,
-          "max": 164999
-        }
-      }
-    ],
-    "releaseDate": "November 2026",
-    "rating": 0,
-    "reviewCount": 0,
-    "image": "/images/phones/oppo-a7-pro-5g-pakistan-priceoye-41bw2-500x500.webp",
-    "tags": [
-      "5g",
-      "battery",
-      "camera"
-    ],
-    "specs": {
-      "display": "6.57\" Flexible AMOLED, FHD+ 2372 x 1080 pixels, 120Hz Adaptive Refresh Rate, 1400 nits HBM Peak Brightness, 100% DCI-P3, Crystal Guard protection",
-      "refreshRate": "120Hz Flexible AMOLED",
-      "processor": "MediaTek Dimensity 6360 Max (6nm) Octa-Core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55) with Mali-G57 MC2 GPU",
-      "ram": "8 GB LPDDR4X",
-      "storage": "128 GB / 256 GB (UFS 2.2, microSDXC supported)",
-      "mainCamera": "50MP Main (f/1.9, PDAF, OIS) + 2MP Monochrome (f/2.4) with LED flash, HDR, panorama",
-      "selfieCamera": "50MP Ultra-Wide Front Camera (f/2.1, 100° FOV, AF)",
-      "battery": "8000 mAh Si/C Li-Ion (rated 7820 mAh)",
-      "charging": "45W SUPERVOOC wired (45W UFCS/PPS, 13.5W PD), 10W reverse wired",
-      "os": "Android 16 with ColorOS 16.0",
-      "network": "5G Dual SIM (Nano-SIM, dual stand-by), 4G LTE, eSIM not supported",
-      "resolution": "FHD+ AMOLED (2372 x 1080 pixels), ~397 ppi",
-      "peakBrightness": "1400 nits HBM, 800 nits typical",
-      "hdrSupport": "Not specified",
-      "dimensions": "159.08 x 75.81 x 8.80 mm, 205g",
-      "buildMaterials": "Glass front, plastic frame, plastic back",
-      "simSlot": "Dual Nano-SIM + microSDXC (eSIM not supported)",
-      "waterResistance": "IP68/IP69K dust and water resistant (up to 1.5m for 30 mins)",
-      "stabilization": "OIS on 50MP main sensor + gyro-EIS",
-      "videoRecording": "2.5K @ 30fps (via OTA), 1080p @ 30/60fps with gyro-EIS",
-      "opticsFeatures": "50MP main with PDAF, 2MP monochrome, Night, Portrait, Underwater mode, dual-view video",
-      "frontVideoRecording": "2.5K @ 30fps (via OTA), 1080p @ 30fps",
-      "wirelessCharging": "Not supported (45W wired SUPERVOOC)",
-      "wifiBluetooth": "Wi-Fi 5 (802.11ac dual-band), Bluetooth 5.4, NFC",
-      "specialHardware": "Infrared port, under-display optical fingerprint, face recognition",
-      "biometricsAudio": "Under-display optical fingerprint scanner, face recognition, loudspeaker (3.5mm jack: No)"
-    },
-    "colors": [
-      "Shine Titanium",
-      "Surfing Blue"
-    ],
-    "images": [
-      "/images/phones/oppo-a7-pro-5g-pakistan-priceoye-41bw2-500x500.webp"
-    ],
-    "price": 139999,
-    "metaTitle": "Oppo A7 Pro Price in Pakistan & Specs",
-    "metaDescription": "Official Oppo A7 Pro price in Pakistan starts at Rs. 139,999. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
-  },
-  {
-    "id": "motorola-edge-70-pro",
-    "name": "Motorola Edge 70 Pro",
-    "brand": "Motorola",
-    "model": "Edge 70 Pro (12GB/512GB)",
-    "pricePKR": 169749,
-    "officialPricePKR": 174999,
-    "marketPriceRangePKR": {
-      "min": 164999,
-      "max": 174999
-    },
-    "variants": [
-      {
-        "id": "edge-70-pro-12-512",
-        "name": "12GB / 512GB",
-        "ram": "12 GB LPDDR5X",
-        "storage": "512 GB (UFS 4.1, no card slot)",
-        "pricePKR": 169749,
-        "officialPricePKR": 174999,
-        "marketPriceRangePKR": {
-          "min": 164999,
-          "max": 174999
-        }
-      }
-    ],
-    "releaseDate": "November 2026",
-    "rating": 0,
-    "reviewCount": 0,
-    "image": "/images/phones/motorola-edge-70-pro-pakistan-priceoye-qhfj0-500x500.webp",
-    "tags": [
-      "flagship",
-      "5g",
-      "camera"
-    ],
-    "specs": {
-      "display": "6.78\" Extreme AMOLED, 1.5K 1272 x 2772 pixels, 144Hz Refresh Rate, 5200 nits Peak Brightness, HDR, Corning Gorilla Glass 7i, Pantone Validated",
-      "refreshRate": "144Hz Extreme AMOLED",
-      "processor": "MediaTek Dimensity 8500 Extreme (4nm) Octa-Core (1x3.4 GHz + 3x3.2 GHz + 4x2.2 GHz Cortex-A725) with Mali-G720 MC8 GPU",
-      "ram": "12 GB LPDDR5X",
-      "storage": "512 GB (UFS 4.1, no card slot)",
-      "mainCamera": "50MP Main Sony LYTIA 710 (f/1.8, PDAF, OIS) + 50MP Periscope Telephoto (f/2.5, 3.5x optical zoom, OIS) + 50MP Ultra-Wide (f/2.0, 122°, macro) with LED flash, HDR, panorama, 50x Super Zoom Pro",
-      "selfieCamera": "50MP Front Camera (f/1.9, PDAF, Quad Pixel)",
-      "battery": "6500 mAh Si/C Li-Ion (rated 6300 mAh)",
-      "charging": "90W TurboPower wired (charger sold separately), 15W wireless (region-dependent), 10W reverse wireless",
-      "os": "Android 16 with Hello UI and moto ai (3 major Android upgrades)",
-      "network": "5G Dual SIM (Nano-SIM + eSIM / Nano-SIM + Nano-SIM, variant-dependent)",
-      "resolution": "1.5K Extreme AMOLED (1272 x 2772 pixels), ~450 ppi",
-      "peakBrightness": "5200 nits peak, 1800 nits HBM",
-      "hdrSupport": "HDR10+, Pantone Validated display",
-      "dimensions": "162.7 x 75.6 x 7.2 mm, 183g",
-      "buildMaterials": "Corning Gorilla Glass 7i front, plastic frame, silicone polymer (eco-leather) back",
-      "simSlot": "Nano-SIM + eSIM / Nano-SIM + Nano-SIM (variant-dependent)",
-      "waterResistance": "IP68/IP69 dust and water resistant, MIL-STD-810H compliant",
-      "stabilization": "OIS on main and periscope telephoto + gyro-EIS",
-      "videoRecording": "4K @ 30/60/120fps, 1080p @ 30/60/120/240fps with gyro-EIS, HDR10+",
-      "opticsFeatures": "50MP Sony LYTIA 710 main, 50MP periscope 3.5x optical zoom, 50MP ultrawide 122° macro, 50x Super Zoom Pro (AI), Pantone Validated colour",
-      "frontVideoRecording": "4K @ 30fps, 1080p @ 30/120fps",
-      "wirelessCharging": "15W wireless (region-dependent), 10W reverse wireless",
-      "wifiBluetooth": "Wi-Fi 7 (802.11be tri-band), Bluetooth 5.4, NFC",
-      "specialHardware": "MIL-STD-810H, Smart Connect, moto ai, vapour chamber cooling, Pantone Validated display",
-      "biometricsAudio": "Under-display optical fingerprint scanner, stereo speakers with Dolby Atmos (3.5mm jack: No)"
-    },
-    "colors": [
-      "Pantone Titan",
-      "Pantone Zinfandel",
-      "Pantone Chicory Coffee",
-      "Pantone Lily White"
-    ],
-    "images": [
-      "/images/phones/motorola-edge-70-pro-pakistan-priceoye-qhfj0-500x500.webp"
-    ],
-    "price": 169749,
-    "metaTitle": "Motorola Edge 70 Pro Price in Pakistan & Specs",
-    "metaDescription": "Official Motorola Edge 70 Pro price in Pakistan starts at Rs. 174,999. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
-  },
-  {
-    "id": "samsung-galaxy-a08",
-    "name": "Samsung Galaxy A08",
-    "brand": "Samsung",
-    "model": "Galaxy A08 (4GB/64GB)",
-    "pricePKR": 55999,
-    "marketPriceRangePKR": {
-      "min": 53999,
-      "max": 57999
-    },
-    "variants": [
-      {
-        "id": "a08-4-64",
-        "name": "4GB / 64GB",
-        "ram": "4 GB",
-        "storage": "64 GB (microSDXC dedicated slot up to 2TB)",
-        "pricePKR": 55999,
-        "marketPriceRangePKR": {
-          "min": 53999,
-          "max": 57999
-        }
-      },
-      {
-        "id": "a08-4-128",
-        "name": "4GB / 128GB",
-        "ram": "4 GB",
-        "storage": "128 GB (microSDXC dedicated slot up to 2TB)",
-        "pricePKR": 67999,
-        "marketPriceRangePKR": {
-          "min": 65999,
-          "max": 69999
-        }
-      },
-      {
-        "id": "a08-6-128",
-        "name": "6GB / 128GB",
-        "ram": "6 GB",
-        "storage": "128 GB (microSDXC dedicated slot up to 2TB)",
-        "pricePKR": 78999,
-        "marketPriceRangePKR": {
-          "min": 76999,
-          "max": 80999
-        }
-      }
-    ],
-    "releaseDate": "November 2026",
-    "rating": 0,
-    "reviewCount": 0,
-    "image": "/images/phones/samsung-galaxy-a08-pakistan-priceoye-wb3os-500x500.webp",
-    "tags": [
-      "budget",
-      "battery"
-    ],
-    "specs": {
-      "display": "6.7\" PLS LCD, HD+ 720 x 1600 pixels, 90Hz Refresh Rate, Infinity-U notch",
-      "refreshRate": "90Hz PLS LCD",
-      "processor": "MediaTek Helio G99 (6nm) Octa-Core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55) with Mali-G57 MC2 GPU",
-      "ram": "4 GB / 6 GB",
-      "storage": "64 GB / 128 GB (microSDXC dedicated slot up to 2TB)",
-      "mainCamera": "50MP Main (f/1.8, PDAF) + 2MP Depth (f/2.4) with LED flash, digital zoom up to 10x",
-      "selfieCamera": "8MP Front Camera (f/2.0)",
-      "battery": "6000 mAh Li-Ion (rated minimum 5830 mAh)",
-      "charging": "25W wired fast charging",
-      "os": "Android 17 with One UI 9 (6 major OS upgrades & 6 years security updates)",
-      "network": "4G LTE Dual SIM (Nano-SIM, dual stand-by), no 5G",
-      "resolution": "HD+ PLS LCD (1600 x 720 pixels), 20:9 ratio (~262 ppi)",
-      "peakBrightness": "Not specified",
-      "hdrSupport": "Not specified",
-      "dimensions": "167.4 x 77.4 x 8.0 mm, 197g",
-      "buildMaterials": "Glass front, plastic back, plastic frame",
-      "simSlot": "Dual Nano-SIM with dedicated microSD slot (SIM 1 + SIM 2 + MicroSD)",
-      "waterResistance": "IP64 dust and splash resistant",
-      "stabilization": "No OIS (Samsung official); EIS not specified",
-      "videoRecording": "1080p @ 30fps, slow motion 120fps @ HD",
-      "opticsFeatures": "50MP main with PDAF, 2MP depth sensor, LED flash",
-      "frontVideoRecording": "1080p @ 30fps",
-      "wirelessCharging": "Not supported (25W wired charging)",
-      "wifiBluetooth": "Wi-Fi 5 (802.11ac dual-band), Bluetooth 5.3, USB Type-C 2.0",
-      "specialHardware": "Samsung Knox Vault, Circle to Search, RAM Plus",
-      "biometricsAudio": "Side-mounted fingerprint scanner, mono loudspeaker, 3.5mm headphone jack"
-    },
-    "colors": [
-      "Dark Blue",
-      "Silver",
-      "Green"
-    ],
-    "images": [
-      "/images/phones/samsung-galaxy-a08-pakistan-priceoye-wb3os-500x500.webp"
-    ],
-    "price": 55999,
-    "metaTitle": "Samsung Galaxy A08 Price in Pakistan & Specs",
-    "metaDescription": "Official Samsung Galaxy A08 price in Pakistan starts at Rs. 55,999. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
-  },
-  {
-    "id": "samsung-galaxy-a18",
-    "name": "Samsung Galaxy A18",
-    "brand": "Samsung",
-    "model": "Galaxy A18 (8GB/128GB)",
-    "pricePKR": 99999,
-    "marketPriceRangePKR": {
-      "min": 96999,
-      "max": 102999
-    },
-    "variants": [
-      {
-        "id": "a18-8-128",
-        "name": "8GB / 128GB",
-        "ram": "8 GB",
-        "storage": "128 GB (microSDXC up to 2TB via hybrid slot)",
-        "pricePKR": 99999,
-        "marketPriceRangePKR": {
-          "min": 96999,
-          "max": 102999
-        }
-      },
-      {
-        "id": "a18-8-256",
-        "name": "8GB / 256GB",
-        "ram": "8 GB",
-        "storage": "256 GB (microSDXC up to 2TB via hybrid slot)",
-        "pricePKR": 122500,
-        "marketPriceRangePKR": {
-          "min": 118999,
-          "max": 125999
-        }
-      }
-    ],
-    "releaseDate": "November 2026",
-    "rating": 0,
-    "reviewCount": 0,
-    "image": "/images/phones/samsung-galaxy-a18-pakistan-priceoye-iy9xk-500x500.webp",
-    "tags": [
-      "trending",
-      "camera"
-    ],
-    "specs": {
-      "display": "6.7\" Super AMOLED, FHD+ 1080 x 2340 pixels, 90Hz Refresh Rate, 800 nits HBM, Corning Gorilla Glass 3, Infinity-U notch",
-      "refreshRate": "90Hz Super AMOLED",
-      "processor": "Samsung Exynos 1610 (5nm) Octa-Core (2x2.4 GHz Cortex-A7X & 6x2.0 GHz Cortex-A55) with Mali-G68 GPU",
-      "ram": "8 GB",
-      "storage": "128 GB / 256 GB (microSDXC up to 2TB via hybrid slot)",
-      "mainCamera": "50MP Main (f/1.8, PDAF, OIS) + 5MP Ultra-Wide (f/2.2) + 2MP Macro (f/2.4) with LED flash, panorama, photo HDR",
-      "selfieCamera": "13MP Front Camera (f/2.0)",
-      "battery": "5000 mAh Li-Po",
-      "charging": "25W wired fast charging (50% in 30 mins)",
-      "os": "Android 17 with One UI 9 (6 major OS upgrades & 6 years security updates)",
-      "network": "4G LTE Dual SIM (Nano-SIM, dual stand-by), no 5G on Pakistan 4G variant",
-      "resolution": "FHD+ Super AMOLED (2340 x 1080 pixels), 19.5:9 ratio (~385 ppi)",
-      "peakBrightness": "800 nits HBM",
-      "hdrSupport": "Not specified",
-      "dimensions": "164.4 x 77.9 x 7.7 mm, 196g",
-      "buildMaterials": "Glass front (Corning Gorilla Glass 3), plastic back, plastic frame",
-      "simSlot": "Hybrid Dual SIM (Nano-SIM, dual stand-by, shares slot with microSD)",
-      "waterResistance": "IP64 dust and splash resistant",
-      "stabilization": "No OIS (Samsung official); gyro-EIS on video",
-      "videoRecording": "1080p @ 30fps, slow motion 120fps @ HD",
-      "opticsFeatures": "50MP main with PDAF, 5MP ultra-wide, 2MP macro, LED flash, panorama, photo HDR, gyro-EIS video",
-      "frontVideoRecording": "1080p @ 30fps",
-      "wirelessCharging": "Not supported (25W wired charging)",
-      "wifiBluetooth": "Wi-Fi 5 (802.11ac dual-band), Bluetooth 5.3, NFC, USB Type-C 2.0",
-      "specialHardware": "Samsung Knox Vault, Circle to Search, RAM Plus",
-      "biometricsAudio": "Side-mounted fingerprint scanner, mono loudspeaker (3.5mm jack: No)"
-    },
-    "colors": [
-      "Black",
-      "Silver",
-      "Light Blue"
-    ],
-    "images": [
-      "/images/phones/samsung-galaxy-a18-pakistan-priceoye-iy9xk-500x500.webp"
-    ],
-    "price": 95995,
-    "metaTitle": "Samsung Galaxy A18 Price in Pakistan & Specs",
-    "metaDescription": "Official Samsung Galaxy A18 price in Pakistan starts at Rs. 99,999. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
-  },
-  {
-    "id": "honor-x9e-pro",
-    "name": "Honor X9e Pro",
-    "brand": "Honor",
-    "model": "X9e Pro 5G (8GB/256GB)",
-    "pricePKR": 119999,
-    "marketPriceRangePKR": {
-      "min": 115999,
-      "max": 123999
-    },
-    "variants": [
-      {
-        "id": "x9e-pro-8-256",
-        "name": "8GB / 256GB",
-        "ram": "8 GB (RAM expansion up to 24GB virtual)",
-        "storage": "256 GB built-in (no microSD slot)",
-        "pricePKR": 119999,
-        "marketPriceRangePKR": {
-          "min": 115999,
-          "max": 123999
-        }
-      },
-      {
-        "id": "x9e-pro-12-256",
-        "name": "12GB / 256GB",
-        "ram": "12 GB (RAM expansion up to 24GB virtual)",
-        "storage": "256 GB built-in (no microSD slot)",
-        "pricePKR": 154999,
-        "marketPriceRangePKR": {
-          "min": 149999,
-          "max": 159999
-        }
-      }
-    ],
-    "releaseDate": "November 2026",
-    "rating": 0,
-    "reviewCount": 0,
-    "image": "/images/phones/honor-x9e-pro-pakistan-priceoye-phlpr-500x500.webp",
-    "tags": [
-      "5g",
-      "battery",
-      "camera"
-    ],
-    "specs": {
-      "display": "6.8\" LTPS AMOLED, 1.5K 2788 x 1280 pixels, 120Hz Adaptive Refresh Rate, 10000 nits Peak Brightness, 1 billion colours, 100% DCI-P3, Corning Gorilla Glass Victus 2",
-      "refreshRate": "120Hz LTPS AMOLED",
-      "processor": "Qualcomm Snapdragon 6 Gen 5 (4nm) Octa-Core (4x2.6 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55) with Adreno 812 GPU",
-      "ram": "8 GB / 12 GB (RAM expansion up to 24GB virtual)",
-      "storage": "256 GB built-in (no microSD slot)",
-      "mainCamera": "108MP Main (f/1.75, PDAF, OIS + EIS) + 5MP Ultra-Wide (f/2.2) with LED flash, panorama, HDR",
-      "selfieCamera": "16MP Front Camera (f/2.45)",
-      "battery": "11000 mAh Silicon-Carbon (rated 10510 mAh)",
-      "charging": "80W HONOR SuperCharge wired, 27W reverse wired charging",
-      "os": "Android 16 with MagicOS 10",
-      "network": "5G Dual SIM (Nano-SIM, dual stand-by)",
-      "resolution": "1.5K LTPS AMOLED (2788 x 1280 pixels), 19.5:9 ratio (~451 ppi)",
-      "peakBrightness": "10000 nits peak, 2000 nits HBM, 800 nits typical",
-      "hdrSupport": "HDR support, 1 billion colours, 100% DCI-P3",
-      "dimensions": "162.2 x 77 x 8.08 mm, 203g",
-      "buildMaterials": "Glass front (Corning Gorilla Glass Victus 2), plastic frame, plastic or silicone polymer (eco leather) back",
-      "simSlot": "Dual Nano-SIM (no microSD slot)",
-      "waterResistance": "IP66 + IP68 + IP69 + IP69K dust and water resistant, SGS 5-star drop resistance",
-      "stabilization": "OIS + EIS (CIPA 6.0 level)",
-      "videoRecording": "4K, 1080p (fps not specified)",
-      "opticsFeatures": "108MP HIGH-RES mode, AI Image, underwater camera mode",
-      "frontVideoRecording": "1080p @ 30fps",
-      "wirelessCharging": "Not specified",
-      "wifiBluetooth": "Wi-Fi 6e (802.11ax tri-band), Bluetooth 6.0, NFC, infrared port",
-      "specialHardware": "SGS 5-star drop/crush certification, underwater mode, AI FreeGrip, IR blaster, NFC",
-      "biometricsAudio": "Under-display optical fingerprint scanner, stereo speakers (3.5mm jack: No)"
-    },
-    "colors": [
-      "Deep Purple",
-      "Reddish Brown",
-      "Dawn Gold",
-      "Midnight Black"
-    ],
-    "images": [
-      "/images/phones/honor-x9e-pro-pakistan-priceoye-phlpr-500x500.webp"
-    ],
-    "price": 119999,
-    "metaTitle": "Honor X9e Pro Price in Pakistan & Specs",
-    "metaDescription": "Official Honor X9e Pro price in Pakistan starts at Rs. 119,999. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
-  },
-  {
-    "id": "motorola-moto-g47",
-    "name": "Motorola Moto G47",
-    "brand": "Motorola",
-    "model": "Moto G47 5G (8GB/128GB)",
-    "pricePKR": 72495,
-    "officialPricePKR": 75999,
-    "marketPriceRangePKR": {
-      "min": 69999,
-      "max": 74999
-    },
-    "variants": [
-      {
-        "id": "g47-8-128",
-        "name": "8GB / 128GB",
-        "ram": "8 GB LPDDR4X (+ up to 16GB virtual RAM Boost)",
-        "storage": "128 GB (UFS 2.2, microSDXC up to 1TB)",
-        "pricePKR": 72495,
-        "officialPricePKR": 75999,
-        "marketPriceRangePKR": {
-          "min": 69999,
-          "max": 74999
-        }
-      }
-    ],
-    "releaseDate": "November 2026",
-    "rating": 0,
-    "reviewCount": 0,
-    "image": "/images/phones/motorola-moto-g47-5g-pakistan-priceoye-6e9fg-500x500.webp",
-    "tags": [
-      "5g",
-      "camera",
-      "battery"
-    ],
-    "specs": {
-      "display": "6.67\" IPS LCD, HD+ 720 x 1604 pixels, 120Hz Refresh Rate, 1050 nits (HBM), Corning Gorilla Glass 7i, Water Touch support",
-      "refreshRate": "120Hz IPS LCD",
-      "processor": "MediaTek Dimensity 6300 (6nm) Octa-Core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55) with Mali-G57 MC2 GPU",
-      "ram": "8 GB LPDDR4X (+ up to 16GB virtual RAM Boost)",
-      "storage": "128 GB (UFS 2.2, microSDXC up to 1TB)",
-      "mainCamera": "108MP Main (f/1.7, PDAF, 3x lossless zoom) + 2MP Macro (f/2.4) with LED flash, HDR, panorama",
-      "selfieCamera": "8MP Front Camera (f/2.0)",
-      "battery": "5200 mAh (rated 5100 mAh)",
-      "charging": "20W TurboPower wired, 6W reverse wired",
-      "os": "Android 16 with Hello UI",
-      "network": "5G Dual SIM (Nano-SIM, dual stand-by)",
-      "resolution": "HD+ IPS LCD (1604 x 720 pixels), 20:9 ratio (~264 ppi)",
-      "peakBrightness": "1050 nits (HBM)",
-      "hdrSupport": "Not specified",
-      "dimensions": "166.23 x 76.50 x 7.85 mm, 191g",
-      "buildMaterials": "Glass front (Corning Gorilla Glass 7i), plastic frame, silicone polymer (eco leather) back",
-      "simSlot": "Dual Nano-SIM + microSDXC",
-      "waterResistance": "IP64 dust and splash resistant, MIL-STD-810H compliant",
-      "stabilization": "Not specified",
-      "videoRecording": "1440p @ 30fps, 1080p @ 30/60fps",
-      "opticsFeatures": "108MP main with 3x lossless zoom, Macro Vision, 2-in-1 light sensor, AI imaging",
-      "frontVideoRecording": "1440p @ 30fps, 1080p @ 30/60fps",
-      "wirelessCharging": "Not specified",
-      "wifiBluetooth": "Wi-Fi 5 (802.11ac dual-band), Bluetooth 5.4, NFC, FM radio",
-      "specialHardware": "MIL-STD-810H durability, Water Touch display, Dolby Atmos, Circle to Search, Gemini AI, 3.5mm headphone jack",
-      "biometricsAudio": "Side-mounted fingerprint scanner, stereo speakers with Dolby Atmos, 3.5mm headphone jack"
-    },
-    "colors": [
-      "PANTONE Impenetrable",
-      "PANTONE Nautical Blue",
-      "PANTONE Fuchsia Red"
-    ],
-    "images": [
-      "/images/phones/motorola-moto-g47-5g-pakistan-priceoye-6e9fg-500x500.webp"
-    ],
-    "price": 72495,
-    "metaTitle": "Motorola Moto G47 Price in Pakistan & Specs",
-    "metaDescription": "Official Motorola Moto G47 price in Pakistan starts at Rs. 75,999. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
-  },
-  {
-    "id": "nubia-neo-5-max",
-    "name": "Nubia Neo 5 Max",
-    "brand": "Nubia",
-    "model": "Neo 5 Max PadPhone 5G (8GB/256GB)",
-    "pricePKR": 90495,
-    "officialPricePKR": 99999,
-    "marketPriceRangePKR": {
-      "min": 87999,
-      "max": 92999
-    },
-    "variants": [
-      {
-        "id": "neo-5-max-8-256",
-        "name": "8GB / 256GB",
-        "ram": "8 GB LPDDR5X (+ up to 12GB Dynamic RAM)",
-        "storage": "256 GB (UFS 2.2, no card slot)",
-        "pricePKR": 90495,
-        "officialPricePKR": 99999,
-        "marketPriceRangePKR": {
-          "min": 87999,
-          "max": 92999
-        }
-      }
-    ],
-    "releaseDate": "November 2026",
-    "rating": 0,
-    "reviewCount": 0,
-    "image": "/images/phones/zte-nubia-neo-5-max-pakistan-priceoye-91j6c-500x500.webp",
-    "tags": [
-      "gaming",
-      "5g",
-      "battery"
-    ],
-    "specs": {
-      "display": "7.5\" IPS LCD, 1.5K 1280 x 2772 pixels, 120Hz Refresh Rate, 1000 nits Peak Brightness, SGS hardware-level eye care",
-      "refreshRate": "120Hz IPS LCD (up to 144Hz in supported games)",
-      "processor": "MediaTek Dimensity 7100 (6nm) Octa-Core (4x2.4 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55) with Mali-G610 MC2 GPU",
-      "ram": "8 GB LPDDR5X (+ up to 12GB Dynamic RAM)",
-      "storage": "256 GB (UFS 2.2, no card slot)",
-      "mainCamera": "50MP Main (f/1.8, PDAF) + 2MP Depth with LED flash, HDR, panorama",
-      "selfieCamera": "16MP Front Camera (f/2.0)",
-      "battery": "7100 mAh dual-cell",
-      "charging": "45W wired (PD, 100% in ~70 mins), bypass charging, 10W reverse charging",
-      "os": "Android 16 with MyOS 16, Game Space 5.0",
-      "network": "5G Dual SIM (Nano-SIM, dual stand-by)",
-      "resolution": "1.5K IPS LCD (2772 x 1280 pixels), 19.5:9 ratio (~407 ppi)",
-      "peakBrightness": "1000 nits",
-      "hdrSupport": "Not specified",
-      "dimensions": "180.9 x 88.4 x 8.0 mm, 245g",
-      "buildMaterials": "Glass front, cyber-mecha polycarbonate back, composite frame",
-      "simSlot": "Dual Nano-SIM (no card slot)",
-      "waterResistance": "IP64 dust and splash resistant",
-      "stabilization": "Not specified",
-      "videoRecording": "1080p @ 30fps",
-      "opticsFeatures": "50MP main with PDAF, 2MP depth sensor, LED flash, HDR, panorama",
-      "frontVideoRecording": "1080p @ 30fps",
-      "wirelessCharging": "Not specified",
-      "wifiBluetooth": "Wi-Fi (802.11 a/b/g/n/ac dual-band), Bluetooth 5.2, NFC",
-      "specialHardware": "990Hz Neo Triggers 5.0 shoulder triggers, RGB light, dual-layer VC cooling, Z-axis linear motor, AI Copilot Demi 2.0",
-      "biometricsAudio": "Side-mounted fingerprint scanner, stereo speakers with Dolby Atmos (3.5mm jack: No)"
-    },
-    "colors": [
-      "Shadow Black",
-      "Titanium Gold",
-      "Cyber Silver"
-    ],
-    "images": [
-      "/images/phones/zte-nubia-neo-5-max-pakistan-priceoye-91j6c-500x500.webp"
-    ],
-    "price": 99999,
-    "metaTitle": "Nubia Neo 5 Max Price in Pakistan & Specs",
-    "metaDescription": "Official Nubia Neo 5 Max price in Pakistan starts at Rs. 99,999. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
-  },
-  {
-    "id": "nubia-neo-5-pro",
-    "name": "Nubia Neo 5 Pro",
-    "brand": "Nubia",
-    "model": "Neo 5 Pro 5G (12GB/256GB)",
-    "pricePKR": 108495,
-    "officialPricePKR": 119999,
-    "marketPriceRangePKR": {
-      "min": 108495,
-      "max": 144999
-    },
-    "variants": [
-      {
-        "id": "neo-5-pro-12-256",
-        "name": "12GB / 256GB",
-        "ram": "12 GB",
-        "storage": "256 GB (no card slot)",
-        "pricePKR": 108495,
-        "officialPricePKR": 119999,
-        "marketPriceRangePKR": {
-          "min": 108495,
-          "max": 144999
-        }
-      }
-    ],
-    "releaseDate": "November 2026",
-    "rating": 0,
-    "reviewCount": 0,
-    "image": "/images/phones/zte-nubia-neo-5-pro-pakistan-priceoye-5jgtl-500x500.webp",
-    "tags": [
-      "gaming",
-      "5g"
-    ],
-    "specs": {
-      "display": "6.8\" OLED/AMOLED, FHD+ 1080 x 2392 pixels, 120Hz Refresh Rate, 1300 nits Peak Brightness",
-      "refreshRate": "120Hz OLED",
-      "processor": "Unisoc T9100 (6nm) Octa-Core (1x2.7 GHz Cortex-A76 + 3x2.3 GHz Cortex-A76 + 4x2.1 GHz Cortex-A55) with Mali-G57 MP4 GPU",
-      "ram": "12 GB",
-      "storage": "256 GB (no card slot)",
-      "mainCamera": "50MP Main (PDAF) + 2MP Depth with LED flash, HDR, panorama",
-      "selfieCamera": "16MP Front Camera",
-      "battery": "6000 mAh",
-      "charging": "80W wired, bypass charging",
-      "os": "Android 16 with MyOS 16",
-      "network": "5G Dual SIM (Nano-SIM + eSIM / Nano-SIM + Nano-SIM, variant-dependent)",
-      "resolution": "FHD+ OLED (2392 x 1080 pixels), 20:9 ratio (~387 ppi)",
-      "peakBrightness": "1300 nits (single source)",
-      "hdrSupport": "Not specified",
-      "dimensions": "166.1 x 78.8 x 8.5 mm, 210g",
-      "buildMaterials": "Not specified",
-      "simSlot": "Nano-SIM + eSIM / Nano-SIM + Nano-SIM (variant-dependent)",
-      "waterResistance": "IP64 dust and splash resistant",
-      "stabilization": "Not specified",
-      "videoRecording": "4K @ 30fps, 1080p @ 30fps",
-      "opticsFeatures": "50MP main with PDAF, 2MP depth sensor, LED flash, HDR, panorama",
-      "frontVideoRecording": "1080p @ 30fps",
-      "wirelessCharging": "Not specified",
-      "wifiBluetooth": "Wi-Fi (802.11 a/b/g/n/ac dual-band), Bluetooth 5.2, NFC",
-      "specialHardware": "550Hz Neo Triggers 5.0 shoulder triggers, RGB light, large cooling area",
-      "biometricsAudio": "Under-display optical fingerprint scanner, stereo speakers, 3.5mm jack: Not specified"
-    },
-    "colors": [
-      "Black"
-    ],
-    "images": [
-      "/images/phones/zte-nubia-neo-5-pro-pakistan-priceoye-5jgtl-500x500.webp"
-    ],
-    "price": 108495,
-    "metaTitle": "Nubia Neo 5 Pro Price in Pakistan & Specs",
-    "metaDescription": "Official Nubia Neo 5 Pro price in Pakistan starts at Rs. 119,999. Check full specifications and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   }
-]
-;
+];
+
 export const BRANDS: BrandInfo[] = BRAND_DEFINITIONS.map((b) => ({
   ...b,
   count: PHONES_DATA.filter((p) => p.brand.toLowerCase() === b.name.toLowerCase()).length,

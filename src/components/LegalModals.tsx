@@ -219,7 +219,7 @@ export const LegalModals: React.FC<LegalModalsProps> = ({ activeModal, onClose }
                     Platform Usage Agreement
                   </span>
                   <p className="text-xs text-gray-600 dark:text-zinc-400">
-                    By accessing PakMobile Arena, you acknowledge and agree to the following terms regarding smartphone pricing and technical specifications.
+                    By accessing PakMobile Arena, you acknowledge and agree to the following terms regarding smartphone pricing, technical specifications, and PTA DIRBS compliance.
                   </p>
                 </div>
               </div>
@@ -240,10 +240,13 @@ export const LegalModals: React.FC<LegalModalsProps> = ({ activeModal, onClose }
               <div className="space-y-3">
                 <h3 className="text-sm font-bold text-gray-900 dark:text-white flex items-center gap-2">
                   <span className="w-2 h-2 rounded-full bg-orange-500"></span>
-                  <span>2. Price Accuracy & Daily Updates</span>
+                  <span>2. Official PTA Tax & Customs Duty Disclaimer</span>
                 </h3>
                 <p>
-                  Prices shown are daily Pakistani market estimates gathered from authorized retailers and wholesale markets. Actual shop prices may vary slightly by city, retailer and stock availability — always confirm the final price with your retailer before buying.
+                  PTA passport and CNIC registration duties displayed in our calculator reflect official Statutory Regulatory Orders (SROs) published by the Federal Board of Revenue (FBR) and Pakistan Telecommunication Authority (PTA).
+                </p>
+                <p>
+                  Final tax calculation for unregistered imported devices is determined by the official PTA DIRBS system at the time of PSID generation.
                 </p>
               </div>
 
@@ -329,7 +332,8 @@ export const LegalModals: React.FC<LegalModalsProps> = ({ activeModal, onClose }
                     >
                       <option value="General Inquiry">General Consumer Inquiry</option>
                       <option value="Price Correction">Local Market Price Correction / Tip</option>
-                          <option value="Device Request">Request a New Smartphone Addition</option>
+                      <option value="PTA SRO Update">PTA Tax / SRO Rate Update</option>
+                      <option value="Device Request">Request a New Smartphone Addition</option>
                       <option value="Business Partnership">Advertising & Commercial Partnership</option>
                     </select>
                   </div>
@@ -420,7 +424,7 @@ export const LegalModals: React.FC<LegalModalsProps> = ({ activeModal, onClose }
                     Pakistan's Trusted Smartphone Portal
                   </span>
                   <p className="text-xs text-orange-950 dark:text-orange-300">
-                    PakMobile Arena was established to bring total price clarity and hardware benchmarking to mobile phone buyers across Pakistan.
+                    PakMobile Arena was established to bring total price clarity, hardware benchmarking, and verified PTA registration guidance to mobile phone buyers across Pakistan.
                   </p>
                 </div>
               </div>
@@ -444,10 +448,10 @@ export const LegalModals: React.FC<LegalModalsProps> = ({ activeModal, onClose }
               <div className="space-y-3">
                 <h3 className="text-sm font-bold text-gray-900 dark:text-white flex items-center gap-2">
                   <ShieldCheck className="w-4 h-4 text-orange-600 dark:text-orange-400" />
-                  <span>Buying Safely in Pakistan</span>
+                  <span>PTA DIRBS Compliance & Public Service Notice</span>
                 </h3>
                 <p>
-                  Always buy from authorized retailers, check the sealed box and warranty card, and verify the phone's IMEI via SMS 8484 before paying.
+                  We support the Pakistan Telecommunication Authority's Device Identification, Registration and Blocking System (DIRBS). Always ensure you purchase officially approved devices or calculate exact customs duties before importing international devices into Pakistan.
                 </p>
               </div>
 
