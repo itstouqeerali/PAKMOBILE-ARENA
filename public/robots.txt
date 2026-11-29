@@ -1,0 +1,12 @@
+# robots.txt for PakMobile Arena (https://pakmobilearena.online)
+User-agent: *
+Allow: /
+
+# Disallow internal API or dynamic state routes if applicable
+Disallow: /api/
+
+# Host
+Host: https://pakmobilearena.online
+
+# Sitemaps
+Sitemap: https://pakmobilearena.online/sitemap.xml

@@ -1,0 +1,129 @@
+import React, { useMemo } from 'react';
+import { PHONES_DATA } from '../data/phones';
+import { PhoneSpec } from '../types';
+import { PhoneCard } from './PhoneCard';
+
+interface DealRowsProps {
+  onSelectPhone: (phone: PhoneSpec) => void;
+  onToggleCompare: (phone: PhoneSpec) => void;
+  comparedPhoneIds: string[];
+}
+
+const parseReleaseDate = (value: string): number => {
+  const t = Date.parse(value);
+  return Number.isNaN(t) ? 0 : t;
+};
+
+interface DealRowProps {
+  id: string;
+  title: string;
+  phones: PhoneSpec[];
+  onSelectPhone: (phone: PhoneSpec) => void;
+  onToggleCompare: (phone: PhoneSpec) => void;
+  comparedPhoneIds: string[];
+}
+
+const DealRow: React.FC<DealRowProps> = ({
+  id,
+  title,
+  phones,
+  onSelectPhone,
+  onToggleCompare,
+  comparedPhoneIds,
+}) => {
+  if (phones.length === 0) return null;
+  return (
+    <section id={id} aria-label={title} className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8">
+      <div className="flex items-end justify-between mb-4">
+        <h2 className="text-xl sm:text-2xl font-extrabold tracking-tight text-gray-900 dark:text-white font-['Outfit']">
+          {title}
+        </h2>
+        <span className="text-xs font-bold text-orange-600 dark:text-orange-400 whitespace-nowrap">
+          {phones.length} phones
+        </span>
+      </div>
+      <div className="flex gap-4 overflow-x-auto no-scrollbar pb-2 snap-x snap-mandatory">
+        {phones.map((phone) => (
+          <div key={phone.id} className="w-44 sm:w-60 shrink-0 snap-start">
+            <PhoneCard
+              cardIdPrefix="deal-card"
+              phone={phone}
+              onSelect={onSelectPhone}
+              onToggleCompare={onToggleCompare}
+              isCompared={comparedPhoneIds.includes(phone.id)}
+            />
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+};
+
+/**
+ * PriceOye-style home merchandising rows: New Arrivals, Best Sellers and
+ * Top Deals as horizontal image-first carousels. Shown only while browsing
+ * (no brand, filter, search or price range active).
+ */
+export const DealRows: React.FC<DealRowsProps> = ({
+  onSelectPhone,
+  onToggleCompare,
+  comparedPhoneIds,
+}) => {
+  const newArrivals = useMemo(
+    () =>
+      [...PHONES_DATA]
+        .sort((a, b) => parseReleaseDate(b.releaseDate) - parseReleaseDate(a.releaseDate))
+        .slice(0, 10),
+    []
+  );
+
+  const bestSellers = useMemo(
+    () =>
+      PHONES_DATA.filter((p) => p.tags?.includes('trending'))
+        .sort((a, b) => (b.rating ?? 0) - (a.rating ?? 0))
+        .slice(0, 10),
+    []
+  );
+
+  const topDeals = useMemo(
+    () =>
+      PHONES_DATA.filter((p) => (p.officialPricePKR ?? 0) > p.pricePKR)
+        .map((p) => ({
+          phone: p,
+          discount: ((p.officialPricePKR ?? 0) - p.pricePKR) / (p.officialPricePKR ?? 1),
+        }))
+        .sort((a, b) => b.discount - a.discount)
+        .slice(0, 10)
+        .map((entry) => entry.phone),
+    []
+  );
+
+  return (
+    <div className="space-y-0">
+      <DealRow
+        id="new-arrivals-row"
+        title="New Arrivals"
+        phones={newArrivals}
+        onSelectPhone={onSelectPhone}
+        onToggleCompare={onToggleCompare}
+        comparedPhoneIds={comparedPhoneIds}
+      />
+      <DealRow
+        id="best-sellers-row"
+        title="Best Sellers"
+        phones={bestSellers}
+        onSelectPhone={onSelectPhone}
+        onToggleCompare={onToggleCompare}
+        comparedPhoneIds={comparedPhoneIds}
+      />
+      <DealRow
+        id="top-deals-row"
+        title="Top Deals"
+        phones={topDeals}
+        onSelectPhone={onSelectPhone}
+        onToggleCompare={onToggleCompare}
+        comparedPhoneIds={comparedPhoneIds}
+      />
+    </div>
+  );
+};
