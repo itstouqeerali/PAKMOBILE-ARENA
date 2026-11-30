@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
 import { HeroSection } from '../components/HeroSection';
-import { BrandTiles } from '../components/BrandTiles';
 import { DealRows } from '../components/DealRows';
 import { PhoneGridShowcase } from '../components/PhoneGridShowcase';
 import { FilterCategory, PhoneSpec, PriceRange } from '../types';
@@ -20,10 +19,10 @@ export interface HomeProps {
 }
 
 /**
- * PriceOye-style home: visual hero with search + Shop by Price, brand tiles,
- * New Arrivals / Best Sellers / Top Deals carousels, then the full catalog.
- * The merchandising sections only show while browsing (no brand, filter,
- * search or price range active).
+ * PriceOye-style home: visual hero with search + Shop by Price, Newly
+ * Launched / Trending Now / Budget Picks / Top Deals carousels, then the
+ * full catalog. The merchandising sections only show while browsing
+ * (no brand, filter, search or price range active).
  */
 export const Home: React.FC<HomeProps> = ({
   activeFilter,
@@ -68,8 +67,7 @@ export const Home: React.FC<HomeProps> = ({
         />
       )}
 
-      {/* Shop by Brand tiles + deal carousels — browse mode only */}
-      {isBrowsing && <BrandTiles onSelectBrand={setSelectedBrand} />}
+      {/* Deal carousels — browse mode only */}
       {isBrowsing && (
         <DealRows
           onSelectPhone={onSelectPhone}

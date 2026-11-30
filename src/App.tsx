@@ -2,19 +2,21 @@ import React, { useState, useEffect, useMemo } from 'react';
 import { Routes, Route, useNavigate, useLocation, useParams } from 'react-router-dom';
 import { FilterCategory, PhoneSpec } from './types';
 import { PHONES_DATA, BRANDS } from './data/phones';
+import { SECTIONS, getSectionPhones } from './data/sections';
+import { getNewsArticleBySlug } from './data/news';
+import { SectionPage } from './pages/SectionPage';
 import { Navbar, NavbarActiveView } from './components/Navbar';
 import { Home } from './pages/Home';
 import { BrandPage } from './components/BrandPage';
 import { PhoneDetailPage } from './components/PhoneDetailPage';
 import { ComparePage } from './components/ComparePage';
-import { PtaTaxPage } from './components/PtaTaxPage';
 import News from './pages/News';
 import NewsDetail from './pages/NewsDetail';
 import { Footer } from './components/Footer';
 import { TrustStrip } from './components/TrustStrip';
 import { Scale, ArrowRight, X, Smartphone } from 'lucide-react';
 
-export type AppView = 'home' | 'brand' | 'phone-detail' | 'compare' | 'pta-tax' | 'news';
+export type AppView = 'home' | 'brand' | 'phone-detail' | 'compare' | 'section' | 'news';
 
 // Graceful Phone Detail Route with dynamic parameter lookup and friendly not-found state
 interface PhoneDetailRouteProps {
@@ -22,7 +24,6 @@ interface PhoneDetailRouteProps {
   onSelectBrand: (brand: string) => void;
   onToggleCompare: (phone: PhoneSpec) => void;
   comparedPhones: PhoneSpec[];
-  onNavigateToPta: (phone?: PhoneSpec) => void;
   onNavigateToCompare: () => void;
   onSelectPhone: (phone: PhoneSpec) => void;
   onAskAi?: (prompt: string) => void;
@@ -33,7 +34,6 @@ const PhoneDetailRoute: React.FC<PhoneDetailRouteProps> = ({
   onSelectBrand,
   onToggleCompare,
   comparedPhones,
-  onNavigateToPta,
   onNavigateToCompare,
   onSelectPhone,
   onAskAi,
@@ -75,7 +75,6 @@ const PhoneDetailRoute: React.FC<PhoneDetailRouteProps> = ({
       onSelectBrand={onSelectBrand}
       onToggleCompare={onToggleCompare}
       isCompared={comparedPhones.some((p) => p.id === phone.id)}
-      onNavigateToPta={onNavigateToPta}
       onNavigateToCompare={onNavigateToCompare}
       onSelectPhone={onSelectPhone}
       onAskAi={onAskAi}
@@ -158,9 +157,6 @@ export default function App() {
   // Scroll & Back Restoration State
   const [lastViewedPhoneId, setLastViewedPhoneId] = useState<string | null>(null);
 
-  // Selected phone pre-fill for PTA page
-  const [ptaTargetPhone, setPtaTargetPhone] = useState<PhoneSpec | null>(null);
-
   // Compared phones list (up to 2)
   const [comparedPhones, setComparedPhones] = useState<PhoneSpec[]>([]);
 
@@ -191,21 +187,145 @@ export default function App() {
     }
   }, [theme]);
 
-  // Dynamic canonical synchronization for client-side navigation & SEO
+  // Per-page SEO: unique title + meta description + canonical + OG/Twitter
+  // tags for every route (phone, brand, section, news, compare, search).
+  // Phone detail pages set their own tags too (PhoneDetailPage's effect
+  // runs after this one and writes the same values).
   useEffect(() => {
     try {
+      const site = 'https://pakmobilearena.online';
+      const params = new URLSearchParams(location.search);
+      const pageUrl = `${site}${location.pathname}`;
+      let title = "PakMobile Arena — Pakistan's Premier Smartphone Specs & Prices";
+      let description =
+        'Explore smartphone specifications, daily updated Pakistani market prices (PKR), and compare mobile phones on PakMobile Arena.';
+      let image: string | null = null;
+
+      const phoneMatch = location.pathname.match(/^\/phone\/([^/]+)$/);
+      const brandMatch = location.pathname.match(/^\/brand\/([^/]+)$/);
+      const newsMatch = location.pathname.match(/^\/news\/([^/]+)$/);
+      if (phoneMatch) {
+        const phone = PHONES_DATA.find((p) => p.id === phoneMatch[1]);
+        if (phone) {
+          title = phone.metaTitle || `${phone.name} Price in Pakistan — PakMobile Arena`;
+          description =
+            phone.metaDescription ||
+            `Official ${phone.name} price in Pakistan. View full specs, camera details, battery life, and prices.`;
+          image = phone.image.startsWith('http') ? phone.image : `${site}${phone.image}`;
+        }
+      } else if (brandMatch) {
+        const brand = BRANDS.find((b) => b.slug === brandMatch[1]);
+        if (brand) {
+          title = `${brand.name} Mobiles Price in Pakistan — PakMobile Arena`;
+          description = `Explore the complete lineup of official ${brand.name} smartphones in Pakistan. Compare verified PKR retail market prices, camera & processor specifications.`;
+        }
+      } else if (location.pathname === '/compare') {
+        title = 'Compare Smartphones — PakMobile Arena';
+        description =
+          'Side-by-side smartphone comparison with Pakistan market prices (PKR). Compare specs, cameras, batteries and prices.';
+      } else if (location.pathname === '/news') {
+        title = 'Mobile News — PakMobile Arena';
+        description = 'Latest mobile news, launches, price updates and market trends from Pakistan.';
+      } else if (newsMatch) {
+        const article = getNewsArticleBySlug(newsMatch[1]);
+        if (article) {
+          title = article.metaTitle || `${article.title} — PakMobile Arena`;
+          description = article.metaDescription || article.summary;
+          const img = article.imageUrl || article.image;
+          if (img) image = img.startsWith('http') ? img : `${site}${img}`;
+        }
+      } else if (location.pathname === '/search') {
+        const q = params.get('q') ?? '';
+        title = q ? `Search results for "${q}" — PakMobile Arena` : 'Search Mobiles — PakMobile Arena';
+        description = q ? `Mobiles matching "${q}" with prices in Pakistan.` : description;
+      } else {
+        const section = SECTIONS.find((sec) => `/${sec.slug}` === location.pathname);
+        if (section) {
+          title = `${section.title} — PakMobile Arena`;
+          description = `${section.subtitle} Browse ${getSectionPhones(section.slug).length} phones with prices in Pakistan.`;
+        }
+      }
+
+      document.title = title;
+      const setMetaTag = (attr: string, key: string, content: string) => {
+        let tag = document.querySelector(`meta[${attr}="${key}"]`);
+        if (!tag) {
+          tag = document.createElement('meta');
+          tag.setAttribute(attr, key);
+          document.head.appendChild(tag);
+        }
+        tag.setAttribute('content', content);
+      };
+      setMetaTag('name', 'description', description);
+      setMetaTag('property', 'og:title', title);
+      setMetaTag('property', 'og:description', description);
+      setMetaTag('property', 'og:url', pageUrl);
+      setMetaTag('property', 'og:type', phoneMatch ? 'product' : 'website');
+      setMetaTag('name', 'twitter:card', 'summary_large_image');
+      setMetaTag('name', 'twitter:title', title);
+      setMetaTag('name', 'twitter:description', description);
+      if (image) {
+        setMetaTag('property', 'og:image', image);
+        setMetaTag('name', 'twitter:image', image);
+      }
       let canonicalLink = document.querySelector('link[rel="canonical"]') as HTMLLinkElement | null;
       if (!canonicalLink) {
         canonicalLink = document.createElement('link');
         canonicalLink.rel = 'canonical';
         document.head.appendChild(canonicalLink);
       }
-      const cleanPath = location.pathname === '/' ? '/' : location.pathname;
-      canonicalLink.href = `https://pakmobilearena.online${cleanPath}`;
+      canonicalLink.href = pageUrl;
     } catch {
       // Safe fallback
     }
-  }, [location.pathname]);
+  }, [location.pathname, location.search]);
+
+  // Keep the brand filter in sync when a brand page is opened directly
+  useEffect(() => {
+    const match = location.pathname.match(/^\/brand\/([^/]+)$/);
+    if (match) {
+      const brand = BRANDS.find((b) => b.slug === match[1]);
+      if (brand && selectedBrand !== brand.name) setSelectedBrand(brand.name);
+    }
+  }, [location.pathname, selectedBrand]);
+
+  // Restore the search query when a shared /search link is opened
+  useEffect(() => {
+    if (location.pathname === '/search') {
+      const q = new URLSearchParams(location.search).get('q') ?? '';
+      if (q !== searchQuery) setSearchQuery(q);
+    }
+  }, [location.pathname, location.search, searchQuery]);
+
+  // Restore a shared comparison from /compare?phones=id1,id2
+  useEffect(() => {
+    if (location.pathname !== '/compare') return;
+    const raw = new URLSearchParams(location.search).get('phones');
+    if (!raw) return; // no param: the state->URL effect below writes it
+    const ids = raw
+      .split(',')
+      .filter(Boolean)
+      .filter((id) => PHONES_DATA.some((p) => p.id === id));
+    const current = comparedPhones.map((p) => p.id);
+    if (ids.length !== current.length || ids.some((id, i) => id !== current[i])) {
+      setComparedPhones(ids.map((id) => PHONES_DATA.find((p) => p.id === id)!));
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [location.pathname, location.search]);
+
+  // Keep /compare shareable: the URL carries the compared phone ids.
+  // location.search is a dep on purpose: the restore effect can land the
+  // strip-navigation after the state update, and without it this effect
+  // would see the old search with the new state and never re-run.
+  useEffect(() => {
+    if (location.pathname !== '/compare') return;
+    const ids = comparedPhones.map((p) => p.id).join(',');
+    const current = new URLSearchParams(location.search).get('phones') ?? '';
+    if (current !== ids) {
+      navigate(ids ? `/compare?phones=${ids}` : '/compare', { replace: true });
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [comparedPhones, location.pathname, location.search]);
 
   // Scroll restoration to last viewed phone card when navigating back to home
   useEffect(() => {
@@ -238,8 +358,29 @@ export default function App() {
     setSelectedBrand(brand);
     setActiveFilter('all');
     setSearchQuery('');
-    navigate('/');
+    if (brand === 'all') {
+      navigate('/');
+    } else {
+      const slug = BRANDS.find((b) => b.name === brand)?.slug || brand.toLowerCase();
+      navigate(`/brand/${slug}`);
+    }
     window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  // Search: the URL carries the query (/search?q=iphone) so a shared
+  // search link restores the same results. `replace` keeps one history
+  // entry while typing.
+  const handleSearchChange = (query: string) => {
+    setSearchQuery(query);
+    setSelectedBrand(null);
+    const q = query.trim();
+    if (q) {
+      if (location.pathname !== '/search' || new URLSearchParams(location.search).get('q') !== q) {
+        navigate(`/search?q=${encodeURIComponent(q)}`, { replace: true });
+      }
+    } else if (location.pathname === '/search') {
+      navigate('/', { replace: true });
+    }
   };
 
   const handleSelectPhone = (phone: PhoneSpec) => {
@@ -255,14 +396,6 @@ export default function App() {
 
   const handleNavigateToNews = () => {
     navigate('/news');
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  };
-
-  const handleNavigateToPta = (phone?: PhoneSpec) => {
-    if (phone) {
-      setPtaTargetPhone(phone);
-    }
-    navigate('/pta');
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
@@ -304,11 +437,35 @@ export default function App() {
   const activeNavView: NavbarActiveView = useMemo(() => {
     if (location.pathname.startsWith('/news')) return 'news';
     if (location.pathname === '/compare') return 'compare';
-    if (location.pathname === '/pta' || location.pathname === '/pta-tax') return 'pta-tax';
     if (location.pathname.startsWith('/phone/')) return 'phone-detail';
+    if (location.pathname.startsWith('/brand/')) return 'brand';
     if (selectedBrand && selectedBrand !== 'all') return 'brand';
+    if (
+      ['/newly-launched', '/trending', '/budget-phones', '/top-deals', '/all-mobiles'].includes(
+        location.pathname
+      ) ||
+      location.pathname === '/search'
+    )
+      return 'section';
     return 'home';
   }, [location.pathname, selectedBrand]);
+
+  // Home element shared by '/' and '/search' so the same Home instance
+  // (and the search input focus) survives the route switch while typing.
+  const homeElement = (
+    <Home
+      activeFilter={activeFilter}
+      setActiveFilter={setActiveFilter}
+      searchQuery={searchQuery}
+      setSearchQuery={handleSearchChange}
+      selectedBrand={selectedBrand}
+      setSelectedBrand={setSelectedBrand}
+      onResetFilters={handleResetFilters}
+      onSelectPhone={handleSelectPhone}
+      onToggleCompare={handleToggleCompare}
+      comparedPhoneIds={comparedPhones.map((p) => p.id)}
+    />
+  );
 
   const showCompareDock =
     (location.pathname === '/' || location.pathname.startsWith('/brand')) && comparedPhones.length > 0;
@@ -319,7 +476,6 @@ export default function App() {
       <Navbar
         onNavigateToHome={handleNavigateToHome}
         onNavigateToCompare={handleNavigateToCompare}
-        onNavigateToPta={() => handleNavigateToPta()}
         onNavigateToNews={handleNavigateToNews}
         onSelectBrand={handleSelectBrand}
         compareCount={comparedPhones.length}
@@ -328,11 +484,7 @@ export default function App() {
         theme={theme}
         onToggleTheme={handleToggleTheme}
         searchQuery={searchQuery}
-        onSearchChange={(q) => {
-          setSearchQuery(q);
-          setSelectedBrand(null);
-          if (location.pathname !== '/') navigate('/');
-        }}
+        onSearchChange={handleSearchChange}
       />
 
       {/* 2. Routes & Page Body */}
@@ -344,7 +496,6 @@ export default function App() {
             element={
               <News
                 onNavigateToHome={handleNavigateToHome}
-                onNavigateToPta={() => handleNavigateToPta()}
                 onNavigateToCompare={handleNavigateToCompare}
               />
             }
@@ -354,7 +505,6 @@ export default function App() {
             element={
               <NewsDetail
                 onNavigateToHome={handleNavigateToHome}
-                onNavigateToPta={() => handleNavigateToPta()}
                 onNavigateToCompare={handleNavigateToCompare}
               />
             }
@@ -369,7 +519,6 @@ export default function App() {
                 onSelectBrand={handleSelectBrand}
                 onToggleCompare={handleToggleCompare}
                 comparedPhones={comparedPhones}
-                onNavigateToPta={handleNavigateToPta}
                 onNavigateToCompare={handleNavigateToCompare}
                 onSelectPhone={handleSelectPhone}
               />
@@ -385,33 +534,70 @@ export default function App() {
                 onRemovePhone={handleRemoveComparedPhone}
                 onAddPhone={handleAddComparedPhone}
                 onSelectPhone={handleSelectPhone}
-                onNavigateToPta={handleNavigateToPta}
                 onBackToHome={handleNavigateToHome}
               />
             }
           />
 
-          {/* PTA Tax Calculator Routes */}
+          {/* Home section pages — each with its own shareable URL */}
           <Route
-            path="/pta"
+            path="/newly-launched"
             element={
-              <PtaTaxPage
-                initialPhone={ptaTargetPhone}
+              <SectionPage
+                slug="newly-launched"
                 onSelectPhone={handleSelectPhone}
-                onBackToHome={handleNavigateToHome}
+                onToggleCompare={handleToggleCompare}
+                comparedPhoneIds={comparedPhones.map((p) => p.id)}
               />
             }
           />
           <Route
-            path="/pta-tax"
+            path="/trending"
             element={
-              <PtaTaxPage
-                initialPhone={ptaTargetPhone}
+              <SectionPage
+                slug="trending"
                 onSelectPhone={handleSelectPhone}
-                onBackToHome={handleNavigateToHome}
+                onToggleCompare={handleToggleCompare}
+                comparedPhoneIds={comparedPhones.map((p) => p.id)}
               />
             }
           />
+          <Route
+            path="/budget-phones"
+            element={
+              <SectionPage
+                slug="budget-phones"
+                onSelectPhone={handleSelectPhone}
+                onToggleCompare={handleToggleCompare}
+                comparedPhoneIds={comparedPhones.map((p) => p.id)}
+              />
+            }
+          />
+          <Route
+            path="/top-deals"
+            element={
+              <SectionPage
+                slug="top-deals"
+                onSelectPhone={handleSelectPhone}
+                onToggleCompare={handleToggleCompare}
+                comparedPhoneIds={comparedPhones.map((p) => p.id)}
+              />
+            }
+          />
+          <Route
+            path="/all-mobiles"
+            element={
+              <SectionPage
+                slug="all-mobiles"
+                onSelectPhone={handleSelectPhone}
+                onToggleCompare={handleToggleCompare}
+                comparedPhoneIds={comparedPhones.map((p) => p.id)}
+              />
+            }
+          />
+
+          {/* Search results — the URL carries the query (?q=) */}
+          <Route path="/search" element={homeElement} />
 
           {/* Optional Brand Route */}
           <Route
@@ -427,23 +613,7 @@ export default function App() {
           />
 
           {/* Home Catalog Route */}
-          <Route
-            path="/"
-            element={
-              <Home
-                activeFilter={activeFilter}
-                setActiveFilter={setActiveFilter}
-                searchQuery={searchQuery}
-                setSearchQuery={setSearchQuery}
-                selectedBrand={selectedBrand}
-                setSelectedBrand={setSelectedBrand}
-                onResetFilters={handleResetFilters}
-                onSelectPhone={handleSelectPhone}
-                onToggleCompare={handleToggleCompare}
-                comparedPhoneIds={comparedPhones.map((p) => p.id)}
-              />
-            }
-          />
+          <Route path="/" element={homeElement} />
 
           {/* Graceful 404 Catch-All Route */}
           <Route path="*" element={<NotFoundRoute onNavigateToHome={handleNavigateToHome} />} />
@@ -522,7 +692,6 @@ export default function App() {
       {/* 3. Trust strip + Footer */}
       <TrustStrip />
       <Footer
-        onNavigateToPta={() => handleNavigateToPta()}
         onNavigateToCompare={handleNavigateToCompare}
         onNavigateToNews={handleNavigateToNews}
         onSelectBrand={handleSelectBrand}

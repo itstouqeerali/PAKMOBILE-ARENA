@@ -202,7 +202,7 @@ export const ContactModal: React.FC<ContactModalProps> = ({ isOpen, onClose }) =
                 >
                   <option value="General Inquiry">General Consumer Inquiry</option>
                   <option value="Price Correction">Local Market Price Correction / Tip</option>
-                  <option value="PTA SRO Update">PTA Tax / SRO Rate Update</option>
+                  <option value="Regulatory Update">Regulatory Update</option>
                   <option value="Device Request">Request a New Smartphone Addition</option>
                   <option value="Business Partnership">Advertising & Commercial Partnership</option>
                 </select>

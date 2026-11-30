@@ -100,8 +100,9 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
       />
 
       <div className="relative z-10 max-w-7xl mx-auto py-6 md:py-10 grid md:grid-cols-5 gap-6 md:gap-8 items-center">
-        {/* Left: headline + search + chips */}
-        <div className="md:col-span-3 flex flex-col items-center md:items-start text-center md:text-left">
+        {/* Left: headline + search + chips (min-w-0 stops the grid track
+            blowing out to the chip rows' full content width on mobile) */}
+        <div className="md:col-span-3 flex flex-col items-center md:items-start text-center md:text-left min-w-0">
           <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-white/80 dark:bg-zinc-900/80 backdrop-blur-sm border border-orange-200/80 dark:border-orange-800/60 mb-3 shadow-xs">
             <span className="flex h-1.5 w-1.5 relative">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-orange-400 opacity-75"></span>
@@ -119,11 +120,11 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
             Pakistan&apos;s <span className="text-orange-600 dark:text-orange-500">Lowest Mobile Prices</span>
           </h1>
           <p className="text-xs sm:text-sm md:text-base text-gray-500 dark:text-zinc-400 max-w-xl mb-4 leading-relaxed">
-            Compare specs, check PTA tax and find the best price for every brand.
+            Compare specs and find the best price for every brand.
           </p>
 
           {/* Single unified search with live suggestions */}
-          <div ref={searchContainerRef} className="w-full max-w-2xl relative mb-4">
+          <div ref={searchContainerRef} className="w-full max-w-2xl relative mb-4 min-w-0">
             <div className="relative flex items-center w-full bg-white dark:bg-zinc-900 rounded-2xl shadow-md shadow-orange-500/5 border border-orange-500/20 p-1.5 transition-all focus-within:ring-2 focus-within:ring-orange-500 focus-within:border-orange-500">
               <div className="absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 dark:text-zinc-500 pointer-events-none flex items-center justify-center">
                 <Search
@@ -211,9 +212,6 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                         <div className="text-xs font-bold text-orange-700 dark:text-orange-400 font-mono">
                           {formatPKR(phone.pricePKR)}
                         </div>
-                        <div className="text-[10px] text-orange-800 dark:text-orange-400 font-medium">
-                          {phone.ptaTax.status.includes('Approved') ? 'PTA Approved' : 'Non-PTA'}
-                        </div>
                       </div>
                     </div>
                   ))}
@@ -222,8 +220,9 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
             )}
           </div>
 
-          {/* Shop by Price chips */}
-          <div className="w-full">
+          {/* Shop by Price chips (min-w-0: the row scrolls inside its own
+              container instead of widening the page) */}
+          <div className="w-full min-w-0">
             <div className="text-[11px] font-bold uppercase tracking-wider text-gray-500 dark:text-zinc-400 mb-1.5 text-left">
               Shop by Price
             </div>
@@ -251,8 +250,8 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
             </div>
           </div>
 
-          {/* Category filter chips */}
-          <div className="w-full mt-2">
+          {/* Category filter chips (min-w-0: same as above) */}
+          <div className="w-full min-w-0 mt-2">
             <div
               id="hero-quick-filters"
               className="flex items-center gap-2 overflow-x-auto no-scrollbar py-1 justify-start md:flex-wrap"

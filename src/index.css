@@ -10,6 +10,14 @@
   }
 }
 
+/* Horizontal-overflow backstop (never the only fix — the real fixes are
+   min-w-0 on the hero grid/chip rows so they shrink instead of blowing
+   the track out). `clip` (not `hidden`) keeps position: sticky working. */
+html,
+body {
+  overflow-x: clip;
+}
+
 /* Smooth theme transitions */
 html {
   transition: background-color 0.25s ease, color 0.25s ease;
