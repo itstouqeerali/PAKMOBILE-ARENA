@@ -9,7 +9,7 @@ const TRUST_ITEMS = [
   { icon: RefreshCw, title: 'Daily Updated Prices', sub: 'Fresh market rates' },
   { icon: BadgeCheck, title: '1 Year Brand Warranty', sub: 'Official warranty' },
   { icon: Truck, title: 'Fast Delivery', sub: 'All over Pakistan' },
-  { icon: Tag, title: 'Lowest Prices', sub: 'Daily market rates' },
+  { icon: Tag, title: 'Best Prices', sub: 'Daily market rates' },
 ];
 
 export const TrustStrip: React.FC = () => {
