@@ -21,13 +21,15 @@ import { getNewsArticleBySlug, getRelatedNews, NEWS_DATA } from '../data/news';
 interface NewsDetailProps {
   onNavigateToHome?: () => void;
   onNavigateToCompare?: () => void;
+  onGoBack?: () => void;
 }
 
 const FALLBACK_IMAGE = 'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1200&q=80';
 
 export const NewsDetail: React.FC<NewsDetailProps> = ({
   onNavigateToHome,
-  onNavigateToCompare
+  onNavigateToCompare,
+  onGoBack
 }) => {
   const { slug } = useParams<{ slug: string }>();
   const navigate = useNavigate();
@@ -121,9 +123,11 @@ export const NewsDetail: React.FC<NewsDetailProps> = ({
               to="/" 
               onClick={(e) => {
                 if (onNavigateToHome) {
+                  // onNavigateToHome already navigates to '/' once — the
+                  // old extra navigate('/') here pushed a SECOND home
+                  // entry, so browser Back stayed on home.
                   e.preventDefault();
                   onNavigateToHome();
-                  navigate('/');
                 }
               }}
               className="hover:text-orange-600 dark:hover:text-orange-400 transition-colors"
@@ -143,13 +147,18 @@ export const NewsDetail: React.FC<NewsDetailProps> = ({
             </span>
           </nav>
 
-          <Link
-            to="/news"
-            className="hidden md:inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl border border-gray-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 text-xs sm:text-sm font-bold text-gray-700 dark:text-zinc-300 hover:bg-gray-100 dark:hover:bg-zinc-800 transition-colors shadow-2xs group"
+          {/* Back, not a forward link: a Link to="/news" here would push
+              a new list entry, so browser Back would return to this article. */}
+          <button
+            onClick={() => {
+              if (onGoBack) onGoBack();
+              else navigate('/news');
+            }}
+            className="hidden md:inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl border border-gray-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 text-xs sm:text-sm font-bold text-gray-700 dark:text-zinc-300 hover:bg-gray-100 dark:hover:bg-zinc-800 transition-colors shadow-2xs group cursor-pointer"
           >
             <ArrowLeft className="w-4 h-4 text-orange-600 dark:text-orange-400 group-hover:-translate-x-0.5 transition-transform" />
             <span>Back to All News</span>
-          </Link>
+          </button>
         </div>
 
         {/* ========================================================================= */}
@@ -317,13 +326,16 @@ export const NewsDetail: React.FC<NewsDetailProps> = ({
         {/* BOTTOM NAVIGATION / BACK BUTTON                                          */}
         {/* ========================================================================= */}
         <div className="pt-6 border-t border-gray-200 dark:border-zinc-800 flex items-center justify-between">
-          <Link
-            to="/news"
-            className="inline-flex items-center gap-2 px-5 py-2.5 bg-orange-600 hover:bg-orange-700 text-white text-xs sm:text-sm font-bold rounded-xl transition-all shadow-xs"
+          <button
+            onClick={() => {
+              if (onGoBack) onGoBack();
+              else navigate('/news');
+            }}
+            className="inline-flex items-center gap-2 px-5 py-2.5 bg-orange-600 hover:bg-orange-700 text-white text-xs sm:text-sm font-bold rounded-xl transition-all shadow-xs cursor-pointer"
           >
             <ArrowLeft className="w-4 h-4" />
             <span>← Back to All News</span>
-          </Link>
+          </button>
 
           <button
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}

@@ -6,6 +6,7 @@ import { PhoneCard } from '../components/PhoneCard';
 
 interface SectionPageProps {
   slug: string;
+  onGoBack: () => void;
   onSelectPhone: (phone: PhoneSpec) => void;
   onToggleCompare: (phone: PhoneSpec) => void;
   comparedPhoneIds: string[];
@@ -18,6 +19,7 @@ interface SectionPageProps {
  */
 export const SectionPage: React.FC<SectionPageProps> = ({
   slug,
+  onGoBack,
   onSelectPhone,
   onToggleCompare,
   comparedPhoneIds,
@@ -43,9 +45,14 @@ export const SectionPage: React.FC<SectionPageProps> = ({
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-10">
       <div className="mb-5">
-        <Link to="/" className="text-xs font-bold text-orange-600 dark:text-orange-400">
+        {/* Back, not a forward link: a Link to="/" here would push a new
+            home entry, so browser Back would return to this section. */}
+        <button
+          onClick={onGoBack}
+          className="text-xs font-bold text-orange-600 dark:text-orange-400 cursor-pointer"
+        >
           ← Home
-        </Link>
+        </button>
         <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-gray-900 dark:text-white font-['Outfit'] mt-2">
           {meta.title}
         </h1>

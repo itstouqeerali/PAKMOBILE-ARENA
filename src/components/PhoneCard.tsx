@@ -77,6 +77,7 @@ export const PhoneCard: React.FC<PhoneCardProps> = ({
       <div className="p-2.5 sm:p-4 flex-1 flex flex-col justify-between space-y-2.5 sm:space-y-3">
         <div>
           {/* Rating */}
+          {hasReviews && (
           <div className="flex items-center gap-1 text-[10px] sm:text-xs text-gray-500 dark:text-zinc-400 mb-1">
             <Star
               className={`w-3 h-3 ${hasReviews ? 'fill-amber-400 text-amber-400' : 'text-gray-300 dark:text-zinc-600'}`}
@@ -88,6 +89,7 @@ export const PhoneCard: React.FC<PhoneCardProps> = ({
               ({totalReviews} {totalReviews === 1 ? 'review' : 'reviews'})
             </span>
           </div>
+          )}
 
           {/* Phone name */}
           <h3

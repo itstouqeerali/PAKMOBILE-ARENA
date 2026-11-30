@@ -11,7 +11,6 @@ export interface HomeProps {
   searchQuery: string;
   setSearchQuery: (query: string) => void;
   selectedBrand: string | null;
-  setSelectedBrand: (brand: string | null) => void;
   onResetFilters: () => void;
   onSelectPhone: (phone: PhoneSpec) => void;
   onToggleCompare: (phone: PhoneSpec) => void;
@@ -30,7 +29,6 @@ export const Home: React.FC<HomeProps> = ({
   searchQuery,
   setSearchQuery,
   selectedBrand,
-  setSelectedBrand,
   onResetFilters,
   onSelectPhone,
   onToggleCompare,
@@ -57,7 +55,6 @@ export const Home: React.FC<HomeProps> = ({
           activeFilter={activeFilter}
           onSelectFilter={(f) => {
             setActiveFilter(f);
-            setSelectedBrand(null);
           }}
           searchQuery={searchQuery}
           setSearchQuery={setSearchQuery}

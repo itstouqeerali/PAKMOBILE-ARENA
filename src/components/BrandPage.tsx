@@ -2,12 +2,12 @@ import React, { useState, useMemo } from 'react';
 import { PhoneSpec } from '../types';
 import { PHONES_DATA, BRANDS } from '../data/phones';
 import { PhoneCard } from './PhoneCard';
-import { ArrowLeft, ArrowUpDown, Smartphone, ShieldCheck } from 'lucide-react';
+import { ArrowLeft, ArrowUpDown, Smartphone } from 'lucide-react';
 import { getEffectivePhoneRating } from '../hooks/usePhoneReviewStats';
 
 interface BrandPageProps {
   brandName: string;
-  onBackToHome: () => void;
+  onBack: () => void;
   onSelectPhone: (phone: PhoneSpec) => void;
   onToggleCompare: (phone: PhoneSpec) => void;
   comparedPhoneIds: string[];
@@ -15,7 +15,7 @@ interface BrandPageProps {
 
 export const BrandPage: React.FC<BrandPageProps> = ({
   brandName,
-  onBackToHome,
+  onBack,
   onSelectPhone,
   onToggleCompare,
   comparedPhoneIds,
@@ -63,7 +63,7 @@ export const BrandPage: React.FC<BrandPageProps> = ({
             {/* Mobile Back Button: Minimal square icon */}
             <button
               id="brand-back-btn-mobile"
-              onClick={onBackToHome}
+              onClick={onBack}
               className="md:hidden p-2.5 rounded-xl border border-gray-200 dark:border-zinc-700 bg-gray-50/80 dark:bg-zinc-800/80 text-gray-700 dark:text-gray-200 shadow-sm active:scale-95 transition-all cursor-pointer flex-shrink-0"
               title="Back to All Phones"
               aria-label="Back to All Phones"
@@ -74,7 +74,7 @@ export const BrandPage: React.FC<BrandPageProps> = ({
             {/* Desktop Back Button: Full pill */}
             <button
               id="brand-back-btn-desktop"
-              onClick={onBackToHome}
+              onClick={onBack}
               className="hidden md:inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-gray-200 dark:border-zinc-700 bg-gray-50 dark:bg-zinc-800 text-xs font-semibold text-gray-700 dark:text-gray-200 shadow-sm hover:bg-gray-100 dark:hover:bg-zinc-700 transition-colors flex-shrink-0 cursor-pointer"
             >
               <ArrowLeft className="w-4 h-4 text-orange-600 dark:text-orange-400" />
@@ -95,58 +95,23 @@ export const BrandPage: React.FC<BrandPageProps> = ({
         </div>
       </div>
 
-      {/* Brand Hero Banner */}
-      <div className="bg-gradient-to-b from-orange-50/70 via-gray-50 to-gray-50 dark:from-orange-950/20 dark:via-zinc-950 dark:to-zinc-950 border-b border-gray-200 dark:border-white/10 py-10 sm:py-14">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
-            
-            <div className="space-y-3">
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white dark:bg-white/5 border border-orange-200 dark:border-white/10 shadow-2xs">
-                <span className="w-2 h-2 rounded-full bg-orange-500"></span>
-                <span className="text-xs font-bold text-orange-900 dark:text-orange-300 tracking-wide uppercase">
-                  Official Pakistan Catalog
-                </span>
-              </div>
+      {/* Short header: brand name + model count + sort — no intro text.
+          Users check specs and prices; the old hero paragraph + warranty
+          card pushed the cards below the fold. */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-5 sm:pt-6">
 
-              <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-gray-900 dark:text-white tracking-tight font-['Outfit']">
-                {brandName} <span className="text-orange-600 dark:text-orange-500">Mobile Prices</span> in Pakistan
-              </h1>
-
-              <p className="text-sm sm:text-base text-gray-600 dark:text-zinc-400 max-w-2xl leading-relaxed">
-                Explore the complete lineup of official {brandName} smartphones in Pakistan. Compare verified PKR retail market prices, camera & processor specifications.
-              </p>
-            </div>
-
-            {/* Quick Brand Trust Badge */}
-            <div className="bg-white dark:bg-white/5 dark:backdrop-blur-xl p-5 rounded-2xl border border-gray-200 dark:border-white/10 shadow-xs flex items-center gap-4 max-w-sm flex-shrink-0">
-              <div className="w-12 h-12 rounded-xl bg-orange-50 dark:bg-orange-950/60 flex items-center justify-center text-orange-600 dark:text-orange-400 flex-shrink-0 border border-orange-100 dark:border-orange-800/60">
-                <ShieldCheck className="w-6 h-6" />
-              </div>
-              <div className="text-xs">
-                <div className="font-bold text-gray-900 dark:text-white text-sm">1-Year Official Warranty</div>
-                <div className="text-gray-500 dark:text-zinc-400 mt-0.5">All {brandName} phones listed are available through authorized Pakistani retailers & distributors.</div>
-              </div>
-            </div>
-
-          </div>
-        </div>
-      </div>
-
-      {/* Main Phones Listing Container */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8">
-        
-        {/* Sort and Count Bar */}
-        <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 pb-6 mb-8 border-b border-gray-200 dark:border-white/10">
-          <div>
-            <h2 className="text-xl sm:text-2xl font-bold text-gray-900 dark:text-white font-['Outfit']">
-              All {brandName} Devices ({sortedPhones.length})
-            </h2>
-            <p className="text-xs text-gray-500 dark:text-zinc-400 mt-0.5">
-              Showing current market availability across Karachi, Lahore, Islamabad, and nationwide.
-            </p>
+        <div className="flex flex-wrap items-end justify-between gap-3 pb-5 mb-6 border-b border-gray-200 dark:border-white/10">
+          <div className="flex items-center gap-2.5 flex-wrap">
+            <h1 className="text-2xl sm:text-3xl font-extrabold text-gray-900 dark:text-white font-['Outfit'] tracking-tight">
+              {brandName} Smartphones
+            </h1>
+            <span className="inline-flex items-center gap-1 whitespace-nowrap px-2.5 py-0.5 rounded-full text-[11px] font-bold font-mono bg-orange-50 dark:bg-orange-950/60 text-orange-800 dark:text-orange-300 border border-orange-200/80 dark:border-orange-800/60 shadow-2xs">
+              <span>{sortedPhones.length}</span>
+              <span>models</span>
+            </span>
           </div>
 
-          <div className="flex items-center gap-2 self-end sm:self-auto">
+          <div className="flex items-center gap-2">
             <label htmlFor="brand-sort-select" className="text-xs font-bold text-gray-500 dark:text-zinc-400 flex items-center gap-1">
               <ArrowUpDown className="w-3.5 h-3.5 text-gray-400 dark:text-zinc-500" />
               <span>Sort:</span>
@@ -157,7 +122,7 @@ export const BrandPage: React.FC<BrandPageProps> = ({
               onChange={(e) => setSortBy(e.target.value as any)}
               className="bg-white dark:bg-zinc-900 border border-gray-200 dark:border-white/10 text-xs font-bold text-gray-800 dark:text-zinc-200 rounded-xl px-3.5 py-2 focus:outline-none focus:border-orange-600 dark:focus:border-orange-500 shadow-2xs cursor-pointer"
             >
-              <option value="featured">Featured & Popular</option>
+              <option value="featured">Featured & Trending</option>
               <option value="price-asc">Price: Low to High</option>
               <option value="price-desc">Price: High to Low</option>
               <option value="rating">Highest Rated</option>
@@ -174,7 +139,7 @@ export const BrandPage: React.FC<BrandPageProps> = ({
               There are currently no active models listed under this brand.
             </p>
             <button
-              onClick={onBackToHome}
+              onClick={onBack}
               className="px-5 py-2.5 rounded-xl bg-orange-600 text-white text-xs font-bold hover:bg-orange-700 transition-all shadow-xs"
             >
               Browse All Brands
