@@ -109,7 +109,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
               <span className="relative inline-flex rounded-full h-1.5 w-1.5 bg-orange-600 dark:bg-orange-500"></span>
             </span>
             <span className="text-[10px] sm:text-xs font-bold text-orange-900 dark:text-orange-300 tracking-wide">
-              Live Prices · {PHONES_DATA.length} Mobiles in Pakistan
+              Live Prices · Mobiles in Pakistan
             </span>
           </div>
 
@@ -117,7 +117,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
             id="hero-headline"
             className="text-2xl sm:text-3xl md:text-4xl lg:text-[2.75rem] font-extrabold tracking-tight leading-tight text-gray-900 dark:text-white font-['Outfit'] mb-2"
           >
-            Pakistan&apos;s <span className="text-orange-600 dark:text-orange-500">Lowest Mobile Prices</span>
+            Pakistan&apos;s <span className="text-orange-600 dark:text-orange-500">Best Mobile Prices</span>
           </h1>
           <p className="text-xs sm:text-sm md:text-base text-gray-500 dark:text-zinc-400 max-w-xl mb-4 leading-relaxed">
             Compare specs and find the best price for every brand.
