@@ -1,6 +1,7 @@
 import React, { useMemo } from 'react';
 import { PHONES_DATA } from '../data/phones';
 import { PhoneSpec } from '../types';
+import { Link } from 'react-router-dom';
 import { PhoneCard } from './PhoneCard';
 
 interface DealRowsProps {
@@ -17,6 +18,7 @@ const parseReleaseDate = (value: string): number => {
 interface DealRowProps {
   id: string;
   title: string;
+  viewAllHref?: string;
   phones: PhoneSpec[];
   onSelectPhone: (phone: PhoneSpec) => void;
   onToggleCompare: (phone: PhoneSpec) => void;
@@ -26,6 +28,7 @@ interface DealRowProps {
 const DealRow: React.FC<DealRowProps> = ({
   id,
   title,
+  viewAllHref,
   phones,
   onSelectPhone,
   onToggleCompare,
@@ -38,8 +41,18 @@ const DealRow: React.FC<DealRowProps> = ({
         <h2 className="text-xl sm:text-2xl font-extrabold tracking-tight text-gray-900 dark:text-white font-['Outfit']">
           {title}
         </h2>
-        <span className="text-xs font-bold text-orange-600 dark:text-orange-400 whitespace-nowrap">
-          {phones.length} phones
+        <span className="flex items-center gap-3">
+          <span className="text-xs font-bold text-orange-600 dark:text-orange-400 whitespace-nowrap">
+            {phones.length} phones
+          </span>
+          {viewAllHref && (
+            <Link
+              to={viewAllHref}
+              className="text-xs font-bold text-gray-700 dark:text-zinc-300 hover:text-orange-600 dark:hover:text-orange-400 whitespace-nowrap"
+            >
+              View all →
+            </Link>
+          )}
         </span>
       </div>
       <div className="flex gap-4 overflow-x-auto no-scrollbar pb-2 snap-x snap-mandatory">
@@ -60,9 +73,9 @@ const DealRow: React.FC<DealRowProps> = ({
 };
 
 /**
- * PriceOye-style home merchandising rows: New Arrivals, Best Sellers and
- * Top Deals as horizontal image-first carousels. Shown only while browsing
- * (no brand, filter, search or price range active).
+ * PriceOye-style home merchandising rows: Newly Launched, Trending Now,
+ * Budget Picks and Top Deals as horizontal image-first carousels. Shown
+ * only while browsing (no brand, filter, search or price range active).
  */
 export const DealRows: React.FC<DealRowsProps> = ({
   onSelectPhone,
@@ -85,6 +98,14 @@ export const DealRows: React.FC<DealRowsProps> = ({
     []
   );
 
+  const budgetPhones = useMemo(
+    () =>
+      PHONES_DATA.filter((p) => p.pricePKR < 80000)
+        .sort((a, b) => a.pricePKR - b.pricePKR)
+        .slice(0, 10),
+    []
+  );
+
   const topDeals = useMemo(
     () =>
       PHONES_DATA.filter((p) => (p.officialPricePKR ?? 0) > p.pricePKR)
@@ -102,7 +123,8 @@ export const DealRows: React.FC<DealRowsProps> = ({
     <div className="space-y-0">
       <DealRow
         id="new-arrivals-row"
-        title="New Arrivals"
+        title="Newly Launched"
+        viewAllHref="/newly-launched"
         phones={newArrivals}
         onSelectPhone={onSelectPhone}
         onToggleCompare={onToggleCompare}
@@ -110,8 +132,18 @@ export const DealRows: React.FC<DealRowsProps> = ({
       />
       <DealRow
         id="best-sellers-row"
-        title="Best Sellers"
+        title="Trending Now"
+        viewAllHref="/trending"
         phones={bestSellers}
+        onSelectPhone={onSelectPhone}
+        onToggleCompare={onToggleCompare}
+        comparedPhoneIds={comparedPhoneIds}
+      />
+      <DealRow
+        id="budget-phones-row"
+        title="Budget Picks"
+        viewAllHref="/budget-phones"
+        phones={budgetPhones}
         onSelectPhone={onSelectPhone}
         onToggleCompare={onToggleCompare}
         comparedPhoneIds={comparedPhoneIds}
@@ -119,6 +151,7 @@ export const DealRows: React.FC<DealRowsProps> = ({
       <DealRow
         id="top-deals-row"
         title="Top Deals"
+        viewAllHref="/top-deals"
         phones={topDeals}
         onSelectPhone={onSelectPhone}
         onToggleCompare={onToggleCompare}

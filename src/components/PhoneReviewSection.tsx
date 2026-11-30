@@ -39,22 +39,22 @@ export function getPhoneReviewData(phone: PhoneSpec): PhoneReview {
 
   if (isFlagship) {
     verdictScore = 9.2;
-    headline = `${phone.name}: Pinnacle tier engineering commanding a steep PTA custom duty premium in Pakistan.`;
-    pakistanMarketContext = `In Pakistan, the ${phone.name} retails at around Rs ${phone.pricePKR.toLocaleString()} official box-pack price with official warranty via local channels. For imported non-PTA units, the DIRBS customs registration slab adds approximately Rs ${phone.ptaTax.passportTaxPKR.toLocaleString()} on passport or Rs ${phone.ptaTax.cnicTaxPKR.toLocaleString()} on CNIC. While official distributor stock is readily available in major commercial hubs like Hafeez Centre (Lahore), Saddar (Karachi), and Blue Area (Islamabad), street cash discounts typically range between 3% to 6% below list price.`;
+    headline = `${phone.name}: Pinnacle tier engineering at a premium flagship price in Pakistan.`;
+    pakistanMarketContext = `In Pakistan, the ${phone.name} retails at around Rs ${phone.pricePKR.toLocaleString()} official box-pack price with official warranty via local channels. Official distributor stock is readily available in major commercial hubs like Hafeez Centre (Lahore), Saddar (Karachi), and Blue Area (Islamabad), street cash discounts typically range between 3% to 6% below list price.`;
     performanceAndCamera = `Powered by the ${phone.specs.processor}, the device effortlessly handles intensive sustained loads including high frame rate gaming, high-bitrate 4K UHD video scrubbing, and heavy multitasking without thermal throttling. The camera setup with ${phone.specs.mainCamera.split('+')[0].trim()} and advanced stabilization delivers studio-grade dynamic range and class-leading low-light fidelity under difficult lighting conditions.`;
-    finalVerdict = `If you have the budget and seek an uncompromising flagship with top-tier resale liquidity in Pakistan, the ${phone.name} is an exceptional investment. However, if PTA tax overhead stretches your target budget, consider official mid-premium alternatives that provide 90% of the flagship experience without the hefty customs tier.`;
+    finalVerdict = `If you have the budget and seek an uncompromising flagship with top-tier resale liquidity in Pakistan, the ${phone.name} is an exceptional investment. However, if the flagship price stretches your target budget, consider official mid-premium alternatives that provide 90% of the flagship experience for much less.`;
   } else if (isMidrange) {
     verdictScore = 8.6;
     headline = `${phone.name}: The sweet spot of modern specs, vibrant display, and competitive mid-range pricing in Pakistan.`;
-    pakistanMarketContext = `Positioned in the popular Rs 50,000 to Rs 200,000 segment, the ${phone.name} is a high-volume seller across PriceOye, Daraz, and retail hubs like Hall Road and Saddar. With full official PTA approval included in the box price, consumers face zero custom duty worries. Local authorized distributors (such as Airlink, M&P, or Core) offer a 1-year brand warranty with accessible service centers nationwide.`;
+    pakistanMarketContext = `Positioned in the popular Rs 50,000 to Rs 200,000 segment, the ${phone.name} is a high-volume seller across PriceOye, Daraz, and retail hubs like Hall Road and Saddar. With official warranty included in the box price, buyers get complete peace of mind. Local authorized distributors (such as Airlink, M&P, or Core) offer a 1-year brand warranty with accessible service centers nationwide.`;
     performanceAndCamera = `The ${phone.specs.processor} paired with ${phone.specs.ram} ensures butter-smooth daily navigation, responsive app launches, and consistent 60fps gaming in popular competitive titles. In warm Pakistani summer ambient temperatures, thermal dissipation remains stable. The camera array centered on ${phone.specs.mainCamera.split('+')[0].trim()} produces vivid colors tailored for social media, accompanied by a bright ${phone.specs.refreshRate} panel that maintains great readability under direct sunlight.`;
-    finalVerdict = `A standout recommendation for Pakistani university students, working professionals, and content creators looking for solid cameras and dependable battery longevity without crossing the 6-figure price barrier. You get verified PTA compliance, hassle-free warranty, and balanced day-to-day performance.`;
+    finalVerdict = `A standout recommendation for Pakistani university students, working professionals, and content creators looking for solid cameras and dependable battery longevity without crossing the 6-figure price barrier. You get hassle-free warranty and balanced day-to-day performance.`;
   } else {
     verdictScore = 8.1;
     headline = `${phone.name}: Reliable budget daily driver built for maximum battery endurance and essential everyday tasks.`;
-    pakistanMarketContext = `Priced competitively under Rs 50,000 at approximately Rs ${phone.pricePKR.toLocaleString()}, the ${phone.name} represents high-value accessibility for Pakistani buyers. Officially PTA approved out-of-the-box and manufactured under local CKD assembly lines in Pakistan, it avoids luxury import surcharges. Spare parts, back covers, tempered glass, and local warranty repairs are easily accessible even in tier-2 cities across Punjab, Sindh, and KPK.`;
+    pakistanMarketContext = `Priced competitively under Rs 50,000 at approximately Rs ${phone.pricePKR.toLocaleString()}, the ${phone.name} represents high-value accessibility for Pakistani buyers. Manufactured under local assembly lines in Pakistan, it delivers maximum value without a premium price tag. Spare parts, back covers, tempered glass, and local warranty repairs are easily accessible even in tier-2 cities across Punjab, Sindh, and KPK.`;
     performanceAndCamera = `Driven by the energy-efficient ${phone.specs.processor}, general day-to-day usability—such as WhatsApp, YouTube, banking apps, and light casual gaming—runs fluidly. The massive ${phone.specs.battery} battery easily delivers 1.5 to 2 days of real-world endurance on Jazz, Zong, or Ufone 4G networks. The ${phone.specs.mainCamera.split('+')[0].trim()} captures crisp daylight memories with respectable dynamic range for its price bracket.`;
-    finalVerdict = `Ideal for budget-conscious buyers, students, and riders who prioritize marathon battery life, sturdy build quality, and verified PTA peace of mind. While hardcore 3D mobile gaming is limited, it excels as an ultra-reliable primary smartphone for daily communication.`;
+    finalVerdict = `Ideal for budget-conscious buyers, students, and riders who prioritize marathon battery life, sturdy build quality, and complete peace of mind. While hardcore 3D mobile gaming is limited, it excels as an ultra-reliable primary smartphone for daily communication.`;
   }
 
   return {
@@ -103,7 +103,7 @@ export const PhoneReviewSection: React.FC<PhoneReviewSectionProps> = ({
             <span>Editorial Expert Review & Market Verdict</span>
           </h3>
           <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400 font-medium">
-            Tested & evaluated for Pakistani retail conditions, thermal durability, and PTA tax feasibility.
+            Tested & evaluated for Pakistani retail conditions, thermal durability, and real-world value.
           </p>
         </div>
 

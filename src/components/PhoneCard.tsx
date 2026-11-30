@@ -1,5 +1,5 @@
 import React from 'react';
-import { Scale, Eye, Check, ShieldCheck, Star } from 'lucide-react';
+import { Scale, Eye, Check, Star } from 'lucide-react';
 import { PhoneSpec } from '../types';
 import { usePhoneReviewStats } from '../hooks/usePhoneReviewStats';
 
@@ -37,25 +37,14 @@ export const PhoneCard: React.FC<PhoneCardProps> = ({
       id={`${cardIdPrefix}-${phone.id}`}
       className="group relative flex flex-col justify-between rounded-2xl sm:rounded-3xl bg-white dark:bg-white/5 dark:backdrop-blur-xl border border-gray-200 dark:border-white/10 shadow-2xs hover:shadow-lg dark:hover:shadow-orange-950/30 hover:border-orange-300 dark:hover:border-orange-500/50 transition-all duration-300 overflow-hidden scroll-mt-24 h-full"
     >
-      {/* Top badges: brand + discount / PTA */}
+      {/* Top badges: brand + discount */}
       <div className="absolute top-2 left-2 right-2 sm:top-3 sm:left-3 sm:right-3 z-10 flex items-center justify-between pointer-events-none gap-1">
         <span className="px-1.5 sm:px-2 py-0.5 text-[9px] sm:text-[10px] font-bold uppercase tracking-wider rounded-md sm:rounded-lg bg-white/95 dark:bg-zinc-900/90 backdrop-blur-md text-gray-700 dark:text-zinc-200 border border-gray-200 dark:border-white/10 shadow-2xs truncate">
           {phone.brand}
         </span>
-        {discountPercent > 0 ? (
+        {discountPercent > 0 && (
           <span className="px-1.5 sm:px-2 py-0.5 text-[9px] sm:text-[10px] font-bold rounded-md sm:rounded-lg bg-orange-600 text-white shadow-2xs flex-shrink-0">
             -{discountPercent}%
-          </span>
-        ) : (
-          <span
-            className={`px-1.5 sm:px-2 py-0.5 text-[9px] sm:text-[10px] font-bold uppercase tracking-wider rounded-md sm:rounded-lg backdrop-blur-md border flex items-center gap-0.5 sm:gap-1 shadow-2xs flex-shrink-0 ${
-              phone.ptaTax.status.includes('Approved')
-                ? 'bg-orange-50 dark:bg-orange-950/60 text-orange-800 dark:text-orange-300 border-orange-200 dark:border-orange-800/60'
-                : 'bg-amber-50 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 border-amber-200 dark:border-amber-800/60'
-            }`}
-          >
-            <ShieldCheck className="w-2.5 h-2.5 sm:w-3 sm:h-3" />
-            <span>{phone.ptaTax.status.includes('Approved') ? 'PTA' : 'Non-PTA'}</span>
           </span>
         )}
       </div>
@@ -125,21 +114,6 @@ export const PhoneCard: React.FC<PhoneCardProps> = ({
               {phone.officialPricePKR && phone.officialPricePKR > phone.pricePKR && (
                 <span className="text-[11px] sm:text-xs text-gray-400 dark:text-zinc-500 line-through">
                   {formatPKR(phone.officialPricePKR)}
-                </span>
-              )}
-            </div>
-            <div className="text-[9px] sm:text-[10px] text-gray-500 dark:text-zinc-400 mt-0.5 truncate">
-              PTA Tax:{' '}
-              <span className="font-mono font-semibold text-gray-700 dark:text-zinc-300">
-                {formatPKR(phone.ptaPassportTax ?? phone.ptaTax.passportTaxPKR)}
-              </span>
-              {(phone.isLocallyAssembled || phone.ptaTax.isLocallyAssembled) && (
-                <span className="ml-1 text-[9px] text-orange-600 dark:text-orange-400 font-semibold">(Pre-paid)</span>
-              )}
-              {phone.ptaTax.status.includes('Approved') && (
-                <span className="ml-1.5 inline-flex items-center gap-0.5 text-orange-700 dark:text-orange-400 font-semibold">
-                  <ShieldCheck className="w-3 h-3" />
-                  PTA Approved
                 </span>
               )}
             </div>

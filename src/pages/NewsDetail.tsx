@@ -13,7 +13,6 @@ import {
   BookOpen, 
   ArrowRight, 
   TrendingUp, 
-  Calculator, 
   Scale 
 } from 'lucide-react';
 import { NewsArticle } from '../types';
@@ -21,7 +20,6 @@ import { getNewsArticleBySlug, getRelatedNews, NEWS_DATA } from '../data/news';
 
 interface NewsDetailProps {
   onNavigateToHome?: () => void;
-  onNavigateToPta?: () => void;
   onNavigateToCompare?: () => void;
 }
 
@@ -29,7 +27,6 @@ const FALLBACK_IMAGE = 'https://images.unsplash.com/photo-1511707171634-5f897ff0
 
 export const NewsDetail: React.FC<NewsDetailProps> = ({
   onNavigateToHome,
-  onNavigateToPta,
   onNavigateToCompare
 }) => {
   const { slug } = useParams<{ slug: string }>();
@@ -61,8 +58,6 @@ export const NewsDetail: React.FC<NewsDetailProps> = ({
 
   const getCategoryBadgeClass = (category: string) => {
     switch (category) {
-      case 'PTA & Taxes':
-        return 'bg-amber-100 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 border-amber-200 dark:border-amber-800/60';
       case 'Market Trends':
         return 'bg-orange-100 dark:bg-orange-950/60 text-orange-800 dark:text-orange-300 border-orange-200 dark:border-orange-800/60';
       case 'Telecom':
@@ -280,19 +275,9 @@ export const NewsDetail: React.FC<NewsDetailProps> = ({
             <span>Pakistan Market Takeaway for Buyers & Retailers</span>
           </div>
           <p className="text-xs sm:text-sm text-gray-600 dark:text-zinc-300 leading-relaxed">
-            Always verify smartphone IMEI authenticity via PTA DIRBS (SMS 8484 or official website) prior to finalizing purchase in wholesale centers like Hafeez Centre, Hall Road, or Saddar Karachi. Ensure physical warranty cards bear authenticated local distributor holograms (Airlink, Mercantile, M&P, Carlcare).
+            Always verify smartphone IMEI authenticity via the official PTA website prior to finalizing purchase in wholesale centers like Hafeez Centre, Hall Road, or Saddar Karachi. Ensure physical warranty cards bear authenticated local distributor holograms (Airlink, Mercantile, M&P, Carlcare).
           </p>
           <div className="pt-2 flex flex-wrap items-center gap-3">
-            {onNavigateToPta && (
-              <button
-                onClick={onNavigateToPta}
-                className="inline-flex items-center gap-1.5 text-xs font-bold text-orange-600 dark:text-orange-400 hover:text-orange-700 dark:hover:text-orange-300 cursor-pointer"
-              >
-                <Calculator className="w-3.5 h-3.5" />
-                <span>Check Official PTA Tax Slabs</span>
-                <ArrowRight className="w-3 h-3" />
-              </button>
-            )}
             {onNavigateToCompare && (
               <button
                 onClick={onNavigateToCompare}

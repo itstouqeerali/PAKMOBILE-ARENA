@@ -1,18 +1,16 @@
 import React, { useState } from 'react';
-import { Smartphone, ShieldCheck, Calculator, Scale, Lock, FileText, Mail, Info, Newspaper } from 'lucide-react';
+import { Smartphone, Scale, Lock, FileText, Mail, Info, Newspaper } from 'lucide-react';
 import { BRANDS } from '../data/phones';
 import { LegalModals, LegalModalType } from './LegalModals';
 import { useExchangeRate } from '../hooks/useExchangeRate';
 
 interface FooterProps {
-  onNavigateToPta: () => void;
   onNavigateToCompare: () => void;
   onNavigateToNews?: () => void;
   onSelectBrand?: (brand: string) => void;
 }
 
 export const Footer: React.FC<FooterProps> = ({
-  onNavigateToPta,
   onNavigateToCompare,
   onNavigateToNews,
   onSelectBrand,
@@ -42,10 +40,6 @@ export const Footer: React.FC<FooterProps> = ({
                 Pakistan's premier smartphone database, specification comparison engine, and live retail price tracker across Karachi, Lahore, Islamabad, Rawalpindi, and Peshawar.
               </p>
 
-              <div className="flex items-center gap-2 text-xs text-orange-800 dark:text-orange-300 font-bold bg-orange-50 dark:bg-orange-950/50 px-3 py-1.5 rounded-xl border border-orange-200 dark:border-orange-800/50 w-fit">
-                <ShieldCheck className="w-4 h-4 text-orange-600 dark:text-orange-400 flex-shrink-0" />
-                <span>Official DIRBS FBR PTA Tax Compliance 2026</span>
-              </div>
             </div>
 
             {/* Links Container: 2-Column Grid on Mobile (< md), Nested Columns on Desktop */}
@@ -57,16 +51,6 @@ export const Footer: React.FC<FooterProps> = ({
                   Tools & Services
                 </h4>
                 <ul className="space-y-0.5 font-medium">
-                  <li>
-                    <button 
-                      id="footer-pta-tax-calculator-btn"
-                      onClick={onNavigateToPta}
-                      className="text-xs text-gray-600 dark:text-gray-400 hover:text-orange-700 dark:hover:text-orange-400 transition-colors py-1 flex items-center gap-1.5 cursor-pointer text-left"
-                    >
-                      <Calculator className="w-3.5 h-3.5 text-orange-600 dark:text-orange-400 flex-shrink-0" />
-                      <span>PTA Calculator</span>
-                    </button>
-                  </li>
                   <li>
                     <button 
                       id="footer-smartphone-comparison-btn"

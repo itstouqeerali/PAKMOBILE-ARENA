@@ -1,12 +1,12 @@
 import React from 'react';
-import { ShieldCheck, BadgeCheck, Truck, Tag } from 'lucide-react';
+import { RefreshCw, BadgeCheck, Truck, Tag } from 'lucide-react';
 
 /**
  * PriceOye-style trust strip: four visual promises with icons, no paragraphs.
  * Rendered above the footer on every page.
  */
 const TRUST_ITEMS = [
-  { icon: ShieldCheck, title: 'PTA Approved', sub: 'DIRBS verified devices' },
+  { icon: RefreshCw, title: 'Daily Updated Prices', sub: 'Fresh market rates' },
   { icon: BadgeCheck, title: '1 Year Brand Warranty', sub: 'Official warranty' },
   { icon: Truck, title: 'Fast Delivery', sub: 'All over Pakistan' },
   { icon: Tag, title: 'Lowest Prices', sub: 'Daily market rates' },
