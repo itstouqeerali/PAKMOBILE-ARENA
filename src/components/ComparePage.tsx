@@ -20,7 +20,7 @@ interface ComparePageProps {
   onRemovePhone: (phoneId: string) => void;
   onAddPhone: (phone: PhoneSpec) => void;
   onSelectPhone: (phone: PhoneSpec) => void;
-  onBackToHome: () => void;
+  onBack: () => void;
   onAskAi?: (prompt: string) => void;
 }
 
@@ -29,7 +29,7 @@ export const ComparePage: React.FC<ComparePageProps> = ({
   onRemovePhone,
   onAddPhone,
   onSelectPhone,
-  onBackToHome,
+  onBack,
   onAskAi,
 }) => {
   // Empty state search term & dropdown state
@@ -117,7 +117,7 @@ export const ComparePage: React.FC<ComparePageProps> = ({
             {/* Mobile Back Button: Minimal square icon */}
             <button
               id="compare-back-to-home-btn-mobile"
-              onClick={onBackToHome}
+              onClick={onBack}
               className="md:hidden absolute left-4 top-3.5 p-2.5 rounded-xl border border-gray-200 dark:border-zinc-700 bg-gray-50/80 dark:bg-zinc-800/80 text-gray-700 dark:text-gray-200 shadow-sm active:scale-95 transition-all cursor-pointer"
               title="Back to Home"
               aria-label="Back to Home"
@@ -128,7 +128,7 @@ export const ComparePage: React.FC<ComparePageProps> = ({
             {/* Desktop Back Button: Full pill */}
             <button
               id="compare-back-to-home-btn-desktop"
-              onClick={onBackToHome}
+              onClick={onBack}
               className="hidden md:inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-gray-200 dark:border-zinc-700 bg-gray-50 dark:bg-zinc-800 text-xs font-semibold text-gray-700 dark:text-gray-200 shadow-sm hover:bg-gray-100 dark:hover:bg-zinc-700 transition-colors flex-shrink-0 cursor-pointer"
               title="Back to Home"
               aria-label="Back to Home"

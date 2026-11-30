@@ -23,6 +23,9 @@ import {
   Sparkles,
   HardDrive,
   ChevronRight,
+  ChevronLeft,
+  Expand,
+  X,
   Home as HomeIcon
 } from 'lucide-react';
 import { PhoneSpec, UserReview } from '../types';
@@ -420,6 +423,13 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
   const [selectedColor, setSelectedColor] = useState<string>(phone.colors[0] || 'Default');
   const [imageError, setImageError] = useState(false);
 
+  // Photo gallery state: index into galleryImages, lightbox open, per-image load errors,
+  // and the touch x-position for swipe navigation inside the lightbox.
+  const [galleryIndex, setGalleryIndex] = useState(0);
+  const [lightboxOpen, setLightboxOpen] = useState(false);
+  const [thumbErrors, setThumbErrors] = useState<Record<string, boolean>>({});
+  const [touchStartX, setTouchStartX] = useState<number | null>(null);
+
   // User submitted reviews state
   const [userReviews, setUserReviews] = useState<UserReview[]>(() => {
     try {
@@ -452,6 +462,13 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
   useEffect(() => {
     setSelectedColor(phone.colors[0] || 'Default');
     setImageError(false);
+    // Gallery starts on the first color's photo (or the main photo when the
+    // phone has no per-color photos).
+    const firstColorImg = phone.colorImages?.[phone.colors[0] || ''];
+    const allImgs = phone.images && phone.images.length > 0 ? phone.images : [phone.image];
+    setGalleryIndex(firstColorImg ? Math.max(0, allImgs.indexOf(firstColorImg)) : 0);
+    setLightboxOpen(false);
+    setThumbErrors({});
     if (phone.variants && phone.variants.length > 0) {
       setSelectedVariantId(phone.variants[0].id);
     } else {
@@ -556,6 +573,29 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
   const activeMarketPriceRange = currentVariant ? currentVariant.marketPriceRangePKR : phone.marketPriceRangePKR;
   const activeRamSpec = currentVariant?.ram || phone.specs.ram;
   const activeStorageSpec = currentVariant?.storage || phone.specs.storage;
+
+  // Short RAM/Storage labels for the spec table only (JSON-LD keeps the full
+  // values above). The variant name ("8GB / 128GB") gives the cleanest pair;
+  // otherwise trim the long variant string at its first descriptive tail.
+  const shortSpec = (val: string): string => {
+    let out = val;
+    for (const sep of [';', ' (', ', ', ' with ', ' Unified', ' NVMe', ' UFS ', ' eMMC', ' high-speed', ' ultra-fast', ' internal storage']) {
+      const i = out.indexOf(sep);
+      if (i > 0) out = out.slice(0, i);
+    }
+    return out.trim();
+  };
+  const displayRamSpec = useMemo(() => {
+    const parts = currentVariant?.name?.split(' / ');
+    if (parts && parts.length === 2) return parts[0].trim();
+    return shortSpec(activeRamSpec);
+  }, [currentVariant, activeRamSpec]);
+  const displayStorageSpec = useMemo(() => {
+    const parts = currentVariant?.name?.split(' / ');
+    if (parts && parts.length === 2) return parts[1].trim();
+    if (currentVariant?.name) return shortSpec(currentVariant.name);
+    return shortSpec(activeStorageSpec);
+  }, [currentVariant, activeStorageSpec]);
 
   // Compute live review stats (combines official baseline or real user additions)
   const totalReviewsCount = phone.reviewCount + userReviews.length;
@@ -734,13 +774,46 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
     return phone.colorHexes?.[selectedColor] || '#475569';
   }, [phone.colorHexes, selectedColor]);
 
-  // Determine active display image based on selected color variant
+  // Gallery images: the phone's own photo set; a single-photo phone just
+  // shows its main image (the thumbnail row hides itself then).
+  const galleryImages = useMemo(() => {
+    return phone.images && phone.images.length > 0 ? phone.images : [phone.image];
+  }, [phone.images, phone.image]);
+
+  // Displayed photo follows the gallery index. Color clicks move the gallery
+  // to that color's photo (when the phone has one); thumbnails move it directly.
   const activeImage = useMemo(() => {
-    if (phone.colorImages && phone.colorImages[selectedColor]) {
-      return phone.colorImages[selectedColor];
+    return galleryImages[Math.min(galleryIndex, galleryImages.length - 1)] || phone.image;
+  }, [galleryImages, galleryIndex, phone.image]);
+
+  // Color selection: switch the colorway and jump the gallery to that color's
+  // photo. Phones without per-color photos keep their photo; the selected box
+  // and the color chip above still give clear feedback.
+  const handleColorSelect = (colorName: string) => {
+    setSelectedColor(colorName);
+    setImageError(false);
+    const colorImg = phone.colorImages?.[colorName];
+    if (colorImg) {
+      const idx = galleryImages.indexOf(colorImg);
+      if (idx >= 0) setGalleryIndex(idx);
     }
-    return phone.image;
-  }, [phone.colorImages, phone.image, selectedColor]);
+  };
+
+  // Lightbox keyboard navigation (Esc closes, arrows slide) + body scroll lock.
+  useEffect(() => {
+    if (!lightboxOpen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setLightboxOpen(false);
+      if (e.key === 'ArrowLeft') setGalleryIndex((i) => (i - 1 + galleryImages.length) % galleryImages.length);
+      if (e.key === 'ArrowRight') setGalleryIndex((i) => (i + 1) % galleryImages.length);
+    };
+    window.addEventListener('keydown', onKey);
+    document.body.style.overflow = 'hidden';
+    return () => {
+      window.removeEventListener('keydown', onKey);
+      document.body.style.overflow = '';
+    };
+  }, [lightboxOpen, galleryImages.length]);
 
   // Filter up to 3 related phones sharing brand OR similar price range (+/- 20%), excluding the active phone
   const relatedPhones = useMemo(() => {
@@ -860,14 +933,13 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
                 <div className="relative w-full h-full flex items-center justify-center">
                   <img 
                     id="main-product-display-image"
-                    key={`${activeImage}-${selectedColor}`}
+                    key={`${activeImage}-${galleryIndex}-${selectedColor}`}
                     src={activeImage} 
                     alt={`${phone.name} - ${selectedColor}`}
-                    className="max-h-64 sm:max-h-72 w-auto object-contain drop-shadow-md dark:drop-shadow-[0_10px_25px_rgba(0,0,0,0.6)] group-hover:scale-105 transition-all duration-300 animate-in fade-in zoom-in-95"
+                    className="max-h-64 sm:max-h-72 w-auto object-contain drop-shadow-md dark:drop-shadow-[0_10px_25px_rgba(0,0,0,0.6)] group-hover:scale-105 transition-all duration-300 animate-in fade-in zoom-in-95 cursor-zoom-in"
                     referrerPolicy="no-referrer"
-                    onError={(e) => {
-                      e.currentTarget.src = "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=80";
-                    }}
+                    onClick={() => setLightboxOpen(true)}
+                    onError={() => setImageError(true)}
                   />
                 </div>
               )}
@@ -877,7 +949,56 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
                 {phone.brand}
               </span>
 
+              {/* Enlarge photo button */}
+              {!imageError && (
+                <button
+                  type="button"
+                  onClick={() => setLightboxOpen(true)}
+                  aria-label="Enlarge photo"
+                  title="Enlarge photo"
+                  className="absolute top-3 right-3 p-1.5 rounded-md bg-white/95 dark:bg-slate-800 text-slate-700 dark:text-zinc-200 border border-slate-200 dark:border-slate-700 shadow-2xs hover:text-orange-600 dark:hover:text-orange-400 cursor-pointer"
+                >
+                  <Expand className="w-4 h-4" />
+                </button>
+              )}
+
             </div>
+
+            {/* Photo gallery thumbnails (hidden when the phone has a single photo) */}
+            {galleryImages.length > 1 && (
+              <div className="flex gap-2 overflow-x-auto pb-1" role="list" aria-label="Phone photos">
+                {galleryImages.map((imgSrc, idx) => {
+                  const isActive = idx === galleryIndex;
+                  const failed = !!thumbErrors[imgSrc];
+                  return (
+                    <button
+                      key={`${imgSrc}-${idx}`}
+                      type="button"
+                      role="listitem"
+                      aria-label={`Photo ${idx + 1} of ${galleryImages.length}`}
+                      onClick={() => setGalleryIndex(idx)}
+                      className={`relative w-14 h-14 sm:w-16 sm:h-16 shrink-0 rounded-lg border bg-white dark:bg-slate-900 overflow-hidden cursor-pointer transition-all ${
+                        isActive
+                          ? 'border-orange-500 ring-2 ring-orange-500/40'
+                          : 'border-slate-200 dark:border-slate-700 hover:border-orange-400'
+                      }`}
+                    >
+                      {failed ? (
+                        <span className="w-full h-full block" style={{ backgroundColor: activeColorHex }} aria-hidden="true" />
+                      ) : (
+                        <img
+                          src={imgSrc}
+                          alt={`${phone.name} photo ${idx + 1}`}
+                          className="w-full h-full object-contain p-1"
+                          loading="lazy"
+                          onError={() => setThumbErrors((prev) => ({ ...prev, [imgSrc]: true }))}
+                        />
+                      )}
+                    </button>
+                  );
+                })}
+              </div>
+            )}
 
             {/* Official Colorways Selection */}
             <div className="space-y-2">
@@ -890,31 +1011,44 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
                 </span>
               </div>
 
-              <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 w-full">
+              <div className="grid grid-cols-3 sm:grid-cols-4 gap-2 w-full">
                 {phone.colors.map((colorName) => {
                   const isSelected = selectedColor === colorName;
                   const hexCode = phone.colorHexes?.[colorName] || '#475569';
+                  const colorImg = phone.colorImages?.[colorName] || phone.image;
+                  const imgFailed = !!thumbErrors[colorImg];
 
                   return (
                     <button
                       key={colorName}
                       id={`colorway-btn-${colorName.toLowerCase().replace(/\s+/g, '-')}`}
-                      onClick={() => {
-                        setSelectedColor(colorName);
-                        setImageError(false);
-                      }}
-                      className={`w-full py-2 px-2.5 rounded-lg text-xs font-semibold transition-all flex items-center justify-start gap-2 border text-left truncate cursor-pointer ${
+                      onClick={() => handleColorSelect(colorName)}
+                      className={`w-full rounded-lg border overflow-hidden transition-all cursor-pointer ${
                         isSelected
-                          ? 'bg-orange-50 dark:bg-orange-950/60 border-orange-500 text-orange-900 dark:text-orange-300 ring-1 ring-orange-500/40 shadow-2xs font-bold'
-                          : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 text-slate-700 dark:text-zinc-300 hover:border-slate-300 dark:hover:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800/60'
+                          ? 'bg-orange-50 dark:bg-orange-950/60 border-orange-500 ring-2 ring-orange-500/40 shadow-2xs'
+                          : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 hover:border-orange-400 dark:hover:border-orange-500'
                       }`}
                       title={`Select ${colorName}`}
+                      aria-pressed={isSelected}
                     >
-                      <span 
-                        className={`w-3.5 h-3.5 rounded-full border border-black/20 dark:border-white/30 flex-shrink-0 shadow-2xs transition-transform ${isSelected ? 'scale-110 ring-2 ring-orange-500/50' : ''}`}
-                        style={{ backgroundColor: hexCode }}
-                      />
-                      <span className="truncate flex-1 font-medium">{colorName}</span>
+                      <span className="block w-full h-16 sm:h-20 bg-white dark:bg-slate-900 flex items-center justify-center p-1.5">
+                        {imgFailed ? (
+                          <span className="w-full h-full rounded-md block" style={{ backgroundColor: hexCode }} aria-hidden="true" />
+                        ) : (
+                          <img
+                            src={colorImg}
+                            alt={`${phone.name} in ${colorName}`}
+                            className="max-h-full w-auto object-contain"
+                            loading="lazy"
+                            onError={() => setThumbErrors((prev) => ({ ...prev, [colorImg]: true }))}
+                          />
+                        )}
+                      </span>
+                      <span className={`block px-1.5 py-1.5 text-[11px] leading-tight font-semibold text-center break-words ${
+                        isSelected ? 'text-orange-900 dark:text-orange-300' : 'text-slate-700 dark:text-zinc-300'
+                      }`}>
+                        {colorName}
+                      </span>
                     </button>
                   );
                 })}
@@ -934,18 +1068,22 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
                     {phone.brand} Official
                   </span>
 
-                  {/* Rating indicator */}
-                  <div className="flex items-center gap-1 font-bold text-[11px]">
-                    <Star className={`w-3.5 h-3.5 ${currentRating > 0 ? 'fill-amber-400 text-amber-400' : 'text-slate-300 dark:text-zinc-600'}`} />
-                    <span className={currentRating > 0 ? 'text-amber-600 dark:text-amber-400' : 'text-slate-700 dark:text-zinc-300'}>
-                      {currentRating.toFixed(1)}
-                    </span>
-                    <span className="text-slate-400 dark:text-zinc-500 font-normal">
-                      ({totalReviewsCount})
-                    </span>
-                  </div>
+                  {/* Rating indicator (hidden until real reviews exist) */}
+                  {totalReviewsCount > 0 && (
+                    <>
+                      <div className="flex items-center gap-1 font-bold text-[11px]">
+                        <Star className={`w-3.5 h-3.5 ${currentRating > 0 ? 'fill-amber-400 text-amber-400' : 'text-slate-300 dark:text-zinc-600'}`} />
+                        <span className={currentRating > 0 ? 'text-amber-600 dark:text-amber-400' : 'text-slate-700 dark:text-zinc-300'}>
+                          {currentRating.toFixed(1)}
+                        </span>
+                        <span className="text-slate-400 dark:text-zinc-500 font-normal">
+                          ({totalReviewsCount})
+                        </span>
+                      </div>
 
-                  <span>•</span>
+                      <span>•</span>
+                    </>
+                  )}
                   <span>Released: {phone.releaseDate}</span>
                 </div>
 
@@ -1190,11 +1328,11 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
                 </div>
                 <div className="flex flex-row items-baseline justify-between py-2.5 border-b border-gray-100 dark:border-white/5 gap-3 hover:bg-gray-50/50 dark:hover:bg-white/5 transition-colors">
                   <div className="w-[36%] shrink-0 text-[11px] font-semibold text-gray-500 dark:text-zinc-400 uppercase tracking-tight leading-snug break-words">RAM Capacity & Type</div>
-                  <div className="w-[64%] text-xs sm:text-sm font-semibold text-gray-900 dark:text-zinc-100 leading-snug break-words text-left">{activeRamSpec}</div>
+                  <div className="w-[64%] text-xs sm:text-sm font-semibold text-gray-900 dark:text-zinc-100 leading-snug break-words text-left">{displayRamSpec}</div>
                 </div>
                 <div className="flex flex-row items-baseline justify-between py-2.5 border-b border-gray-100 dark:border-white/5 gap-3 hover:bg-gray-50/50 dark:hover:bg-white/5 transition-colors">
                   <div className="w-[36%] shrink-0 text-[11px] font-semibold text-gray-500 dark:text-zinc-400 uppercase tracking-tight leading-snug break-words">Internal Storage</div>
-                  <div className="w-[64%] text-xs sm:text-sm font-semibold text-gray-900 dark:text-zinc-100 leading-snug break-words text-left">{activeStorageSpec}</div>
+                  <div className="w-[64%] text-xs sm:text-sm font-semibold text-gray-900 dark:text-zinc-100 leading-snug break-words text-left">{displayStorageSpec}</div>
                 </div>
                 <div className="flex flex-row items-baseline justify-between py-2.5 border-b border-gray-100 dark:border-white/5 gap-3 hover:bg-gray-50/50 dark:hover:bg-white/5 transition-colors">
                   <div className="w-[36%] shrink-0 text-[11px] font-semibold text-gray-500 dark:text-zinc-400 uppercase tracking-tight leading-snug break-words">Operating System</div>
@@ -1656,6 +1794,75 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
         </div>
 
       </div>
+
+      {/* Photo lightbox */}
+      {lightboxOpen && (
+        <div
+          className="fixed inset-0 z-50 bg-black/90 flex items-center justify-center p-3"
+          role="dialog"
+          aria-modal="true"
+          aria-label={`${phone.name} photo ${galleryIndex + 1} of ${galleryImages.length}`}
+          onClick={() => setLightboxOpen(false)}
+          onTouchStart={(e) => setTouchStartX(e.touches[0].clientX)}
+          onTouchEnd={(e) => {
+            if (touchStartX === null) return;
+            const dx = e.changedTouches[0].clientX - touchStartX;
+            if (Math.abs(dx) > 50) {
+              setGalleryIndex((i) => (dx < 0 ? (i + 1) % galleryImages.length : (i - 1 + galleryImages.length) % galleryImages.length));
+            }
+            setTouchStartX(null);
+          }}
+        >
+          {/* Close */}
+          <button
+            type="button"
+            onClick={() => setLightboxOpen(false)}
+            aria-label="Close photo viewer"
+            className="absolute top-3 right-3 p-2 rounded-full bg-white/10 text-white hover:bg-white/25 cursor-pointer"
+          >
+            <X className="w-5 h-5" />
+          </button>
+
+          {/* Counter */}
+          <span className="absolute top-4 left-4 px-2 py-0.5 rounded-md bg-white/10 text-white text-xs font-semibold">
+            {galleryIndex + 1} / {galleryImages.length}
+          </span>
+
+          {/* Previous */}
+          {galleryImages.length > 1 && (
+            <button
+              type="button"
+              onClick={(e) => { e.stopPropagation(); setGalleryIndex((i) => (i - 1 + galleryImages.length) % galleryImages.length); }}
+              aria-label="Previous photo"
+              className="absolute left-2 sm:left-4 top-1/2 -translate-y-1/2 p-2 rounded-full bg-black/50 text-white ring-1 ring-white/25 hover:bg-black/70 cursor-pointer"
+            >
+              <ChevronLeft className="w-6 h-6" />
+            </button>
+          )}
+
+          {/* Photo (clicking the photo itself does not close; the backdrop does) */}
+          <img
+            key={`${activeImage}-${galleryIndex}`}
+            src={activeImage}
+            alt={`${phone.name} - ${selectedColor} photo ${galleryIndex + 1}`}
+            className="max-w-full max-h-[85vh] w-auto h-auto object-contain rounded-lg"
+            onClick={(e) => e.stopPropagation()}
+            onError={() => { setImageError(true); setLightboxOpen(false); }}
+          />
+
+          {/* Next */}
+          {galleryImages.length > 1 && (
+            <button
+              type="button"
+              onClick={(e) => { e.stopPropagation(); setGalleryIndex((i) => (i + 1) % galleryImages.length); }}
+              aria-label="Next photo"
+              className="absolute right-2 sm:right-4 top-1/2 -translate-y-1/2 p-2 rounded-full bg-black/50 text-white ring-1 ring-white/25 hover:bg-black/70 cursor-pointer"
+            >
+              <ChevronRight className="w-6 h-6" />
+            </button>
+          )}
+        </div>
+      )}
 
     </div>
   );

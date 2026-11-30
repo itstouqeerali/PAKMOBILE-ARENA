@@ -21,6 +21,7 @@ export type AppView = 'home' | 'brand' | 'phone-detail' | 'compare' | 'section' 
 // Graceful Phone Detail Route with dynamic parameter lookup and friendly not-found state
 interface PhoneDetailRouteProps {
   onNavigateToHome: () => void;
+  onGoBack: () => void;
   onSelectBrand: (brand: string) => void;
   onToggleCompare: (phone: PhoneSpec) => void;
   comparedPhones: PhoneSpec[];
@@ -31,6 +32,7 @@ interface PhoneDetailRouteProps {
 
 const PhoneDetailRoute: React.FC<PhoneDetailRouteProps> = ({
   onNavigateToHome,
+  onGoBack,
   onSelectBrand,
   onToggleCompare,
   comparedPhones,
@@ -70,7 +72,7 @@ const PhoneDetailRoute: React.FC<PhoneDetailRouteProps> = ({
     <PhoneDetailPage
       key={phone.id}
       phone={phone}
-      onBack={() => navigate('/')}
+      onBack={onGoBack}
       onNavigateToHome={onNavigateToHome}
       onSelectBrand={onSelectBrand}
       onToggleCompare={onToggleCompare}
@@ -85,10 +87,11 @@ const PhoneDetailRoute: React.FC<PhoneDetailRouteProps> = ({
 // Brand Route supporting deep-linked /brand/:brand URLs
 const BrandRoute: React.FC<{
   onNavigateToHome: () => void;
+  onGoBack: () => void;
   onSelectPhone: (phone: PhoneSpec) => void;
   onToggleCompare: (phone: PhoneSpec) => void;
   comparedPhones: PhoneSpec[];
-}> = ({ onNavigateToHome, onSelectPhone, onToggleCompare, comparedPhones }) => {
+}> = ({ onNavigateToHome, onGoBack, onSelectPhone, onToggleCompare, comparedPhones }) => {
   const { brand } = useParams<{ brand: string }>();
   const matchedBrand = BRANDS.find(
     (b) => b.slug.toLowerCase() === brand?.toLowerCase() || b.name.toLowerCase() === brand?.toLowerCase()
@@ -117,7 +120,7 @@ const BrandRoute: React.FC<{
   return (
     <BrandPage
       brandName={matchedBrand.name}
-      onBackToHome={onNavigateToHome}
+      onBack={onGoBack}
       onSelectPhone={onSelectPhone}
       onToggleCompare={onToggleCompare}
       comparedPhoneIds={comparedPhones.map((p) => p.id)}
@@ -152,7 +155,18 @@ export default function App() {
   // Home filtering state preserved across views & back navigation
   const [activeFilter, setActiveFilter] = useState<FilterCategory>('all');
   const [searchQuery, setSearchQuery] = useState<string>('');
-  const [selectedBrand, setSelectedBrand] = useState<string | null>(null);
+
+  // The selected brand is DERIVED from the URL (/brand/:slug) — the URL
+  // is the single source of truth. The old dual state (selectedBrand
+  // state + route) drifted apart: a brand click pushed /brand/:slug AND
+  // set state, so browser Back to '/' rendered the brand-filtered
+  // catalog instead of home — a phantom intermediate view that took a
+  // second Back to escape. Deriving from the route kills that drift.
+  const selectedBrand = useMemo(() => {
+    const match = location.pathname.match(/^\/brand\/([^/]+)$/);
+    if (!match) return null;
+    return BRANDS.find((b) => b.slug.toLowerCase() === match[1].toLowerCase())?.name ?? null;
+  }, [location.pathname]);
 
   // Scroll & Back Restoration State
   const [lastViewedPhoneId, setLastViewedPhoneId] = useState<string | null>(null);
@@ -280,15 +294,6 @@ export default function App() {
     }
   }, [location.pathname, location.search]);
 
-  // Keep the brand filter in sync when a brand page is opened directly
-  useEffect(() => {
-    const match = location.pathname.match(/^\/brand\/([^/]+)$/);
-    if (match) {
-      const brand = BRANDS.find((b) => b.slug === match[1]);
-      if (brand && selectedBrand !== brand.name) setSelectedBrand(brand.name);
-    }
-  }, [location.pathname, selectedBrand]);
-
   // Restore the search query when a shared /search link is opened
   useEffect(() => {
     if (location.pathname === '/search') {
@@ -346,39 +351,61 @@ export default function App() {
 
   // Navigation handlers utilizing React Router routes
   const handleNavigateToHome = () => {
-    setSelectedBrand(null);
     setActiveFilter('all');
     setSearchQuery('');
     setLastViewedPhoneId(null);
-    navigate('/');
+    // Never push a duplicate '/' entry when already home.
+    if (location.pathname !== '/') navigate('/');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  // In-page "Back" buttons must behave like the browser Back button:
+  // one real step back, never a push to '/'. Pushing '/' here created a
+  // forward loop (brand page -> Back -> home -> browser Back -> brand
+  // page again). React Router stores the history position in
+  // window.history.state.idx (0 on the first entry): only go back when
+  // there really is a previous entry; a deep link (idx 0) falls back to
+  // home instead of exiting to the tab's blank page. (history.length
+  // alone can't tell — it counts the blank start page too.)
+  const handleGoBack = () => {
+    const idx = window.history.state?.idx;
+    if (typeof idx === 'number' ? idx > 0 : window.history.length > 1) {
+      navigate(-1);
+    } else {
+      navigate('/', { replace: true });
+    }
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   const handleSelectBrand = (brand: string) => {
-    setSelectedBrand(brand);
     setActiveFilter('all');
     setSearchQuery('');
     if (brand === 'all') {
-      navigate('/');
+      if (location.pathname !== '/') navigate('/');
     } else {
       const slug = BRANDS.find((b) => b.name === brand)?.slug || brand.toLowerCase();
-      navigate(`/brand/${slug}`);
+      // One push only — and never a duplicate entry for the brand already open.
+      if (location.pathname !== `/brand/${slug}`) navigate(`/brand/${slug}`);
     }
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   // Search: the URL carries the query (/search?q=iphone) so a shared
-  // search link restores the same results. `replace` keeps one history
-  // entry while typing.
+  // search link restores the same results. The FIRST step into /search
+  // is a PUSH so browser Back returns home; further keystrokes replace
+  // so typing adds no history entries. The push/replace decision reads
+  // window.location (live), not the render closure's location — with
+  // fast typing the closure is still stale from before the first push
+  // and a second keystroke would push a duplicate /search entry.
   const handleSearchChange = (query: string) => {
     setSearchQuery(query);
-    setSelectedBrand(null);
     const q = query.trim();
+    const onSearchPage = window.location.pathname === '/search';
     if (q) {
-      if (location.pathname !== '/search' || new URLSearchParams(location.search).get('q') !== q) {
-        navigate(`/search?q=${encodeURIComponent(q)}`, { replace: true });
+      if (!onSearchPage || new URLSearchParams(window.location.search).get('q') !== q) {
+        navigate(`/search?q=${encodeURIComponent(q)}`, { replace: onSearchPage });
       }
-    } else if (location.pathname === '/search') {
+    } else if (onSearchPage) {
       navigate('/', { replace: true });
     }
   };
@@ -390,12 +417,12 @@ export default function App() {
   };
 
   const handleNavigateToCompare = () => {
-    navigate('/compare');
+    if (location.pathname !== '/compare') navigate('/compare');
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   const handleNavigateToNews = () => {
-    navigate('/news');
+    if (location.pathname !== '/news') navigate('/news');
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
@@ -429,7 +456,6 @@ export default function App() {
 
   const handleResetFilters = () => {
     setActiveFilter('all');
-    setSelectedBrand(null);
     setSearchQuery('');
   };
 
@@ -459,7 +485,6 @@ export default function App() {
       searchQuery={searchQuery}
       setSearchQuery={handleSearchChange}
       selectedBrand={selectedBrand}
-      setSelectedBrand={setSelectedBrand}
       onResetFilters={handleResetFilters}
       onSelectPhone={handleSelectPhone}
       onToggleCompare={handleToggleCompare}
@@ -506,6 +531,7 @@ export default function App() {
               <NewsDetail
                 onNavigateToHome={handleNavigateToHome}
                 onNavigateToCompare={handleNavigateToCompare}
+                onGoBack={handleGoBack}
               />
             }
           />
@@ -516,6 +542,7 @@ export default function App() {
             element={
               <PhoneDetailRoute
                 onNavigateToHome={handleNavigateToHome}
+                onGoBack={handleGoBack}
                 onSelectBrand={handleSelectBrand}
                 onToggleCompare={handleToggleCompare}
                 comparedPhones={comparedPhones}
@@ -534,7 +561,7 @@ export default function App() {
                 onRemovePhone={handleRemoveComparedPhone}
                 onAddPhone={handleAddComparedPhone}
                 onSelectPhone={handleSelectPhone}
-                onBackToHome={handleNavigateToHome}
+                onBack={handleGoBack}
               />
             }
           />
@@ -545,6 +572,7 @@ export default function App() {
             element={
               <SectionPage
                 slug="newly-launched"
+                onGoBack={handleGoBack}
                 onSelectPhone={handleSelectPhone}
                 onToggleCompare={handleToggleCompare}
                 comparedPhoneIds={comparedPhones.map((p) => p.id)}
@@ -556,6 +584,7 @@ export default function App() {
             element={
               <SectionPage
                 slug="trending"
+                onGoBack={handleGoBack}
                 onSelectPhone={handleSelectPhone}
                 onToggleCompare={handleToggleCompare}
                 comparedPhoneIds={comparedPhones.map((p) => p.id)}
@@ -567,6 +596,7 @@ export default function App() {
             element={
               <SectionPage
                 slug="budget-phones"
+                onGoBack={handleGoBack}
                 onSelectPhone={handleSelectPhone}
                 onToggleCompare={handleToggleCompare}
                 comparedPhoneIds={comparedPhones.map((p) => p.id)}
@@ -578,6 +608,7 @@ export default function App() {
             element={
               <SectionPage
                 slug="top-deals"
+                onGoBack={handleGoBack}
                 onSelectPhone={handleSelectPhone}
                 onToggleCompare={handleToggleCompare}
                 comparedPhoneIds={comparedPhones.map((p) => p.id)}
@@ -589,6 +620,7 @@ export default function App() {
             element={
               <SectionPage
                 slug="all-mobiles"
+                onGoBack={handleGoBack}
                 onSelectPhone={handleSelectPhone}
                 onToggleCompare={handleToggleCompare}
                 comparedPhoneIds={comparedPhones.map((p) => p.id)}
@@ -605,6 +637,7 @@ export default function App() {
             element={
               <BrandRoute
                 onNavigateToHome={handleNavigateToHome}
+                onGoBack={handleGoBack}
                 onSelectPhone={handleSelectPhone}
                 onToggleCompare={handleToggleCompare}
                 comparedPhones={comparedPhones}
