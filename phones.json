@@ -154081,5 +154081,1014 @@
       "Multan",
       "Quetta"
     ]
+  },
+  {
+    "id": "honor-x9e-s",
+    "name": "Honor X9e S",
+    "brand": "Honor",
+    "model": "X9e S 5G (8GB/256GB)",
+    "pricePKR": 129995,
+    "officialPricePKR": 134999,
+    "marketPriceRangePKR": {
+      "min": 129995,
+      "max": 134999
+    },
+    "variants": [
+      {
+        "id": "x9e-s-8-256",
+        "name": "8GB / 256GB",
+        "ram": "8 GB",
+        "storage": "256 GB (UFS 3.1)",
+        "pricePKR": 129995,
+        "officialPricePKR": 134999,
+        "marketPriceRangePKR": {
+          "min": 129995,
+          "max": 134999
+        }
+      }
+    ],
+    "releaseDate": "November 2026",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/honor-x9e-s-main.webp",
+    "tags": [
+      "5g",
+      "battery",
+      "trending"
+    ],
+    "specs": {
+      "display": "6.79\" AMOLED, 1B colors, 120Hz, 3840Hz PWM, HDR, 1200 x 2640 pixels, 6000 nits peak brightness, aluminosilicate glass",
+      "refreshRate": "120Hz AMOLED",
+      "processor": "Qualcomm Snapdragon 6 Gen 4 (4nm) Octa-Core (1x2.3 GHz Cortex-A720s & 3x2.2 GHz Cortex-A720s & 4x1.8 GHz Cortex-A520s) with Adreno 810 GPU",
+      "ram": "8 GB",
+      "storage": "256 GB (UFS 3.1)",
+      "mainCamera": "50MP Main (f/1.8, OIS) + 5MP Ultra-Wide with LED flash",
+      "selfieCamera": "16MP Front Camera",
+      "battery": "8560 mAh Si/C (8100 mAh rated)",
+      "charging": "80W HONOR SuperCharge wired",
+      "os": "Android 16 with MagicOS 10",
+      "network": "5G Dual SIM (Nano-SIM, dual stand-by), 4G LTE",
+      "resolution": "AMOLED (2640 x 1200 pixels), ~427 ppi",
+      "peakBrightness": "6000 nits peak",
+      "hdrSupport": "HDR10, 1B colors",
+      "dimensions": "161.9 x 76.1 x 7.76 mm; 196 g",
+      "buildMaterials": "Plastic frame, plastic back, aluminosilicate glass front",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "IP68/IP69K dust and water resistant; drop resistant up to 2.5m",
+      "stabilization": "OIS on 50MP main sensor",
+      "videoRecording": "4K @ 30fps, 1080p @ 30fps",
+      "opticsFeatures": "50MP main with OIS, 5MP ultrawide, Night mode, HDR, panorama",
+      "frontVideoRecording": "1080p @ 30fps",
+      "wirelessCharging": "Not supported (80W wired HONOR SuperCharge)",
+      "wifiBluetooth": "Wi-Fi 6 (802.11ax dual-band), Bluetooth 5.2, NFC",
+      "specialHardware": "2.5m drop resistance, IP69K rating, under-display fingerprint",
+      "biometricsAudio": "In-display optical fingerprint scanner, face unlock, stereo speakers"
+    },
+    "colors": [
+      "Dawn Orange",
+      "Midnight Black",
+      "Glacier White"
+    ],
+    "colorHexes": {
+      "Dawn Orange": "#E8722A",
+      "Midnight Black": "#1A1A1A",
+      "Glacier White": "#F5F7FA"
+    },
+    "images": [
+      "/images/phones/honor-x9e-s-main.webp",
+      "/images/phones/honor-x9e-s-dawn-orange.webp",
+      "/images/phones/honor-x9e-s-midnight-black.webp",
+      "/images/phones/honor-x9e-s-glacier-white.webp"
+    ],
+    "price": 129995,
+    "metaTitle": "Honor X9e S Price in Pakistan & Specs",
+    "metaDescription": "Official Honor X9e S price in Pakistan starts at Rs. 129,995. Check full specifications (8 GB, 256 GB built-in, 50MP main with OIS, 8560 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Dawn Orange": "/images/phones/honor-x9e-s-dawn-orange.webp",
+      "Midnight Black": "/images/phones/honor-x9e-s-midnight-black.webp",
+      "Glacier White": "/images/phones/honor-x9e-s-glacier-white.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "tecno-camon-40-pro",
+    "name": "Tecno Camon 40 Pro",
+    "brand": "Tecno",
+    "model": "Camon 40 Pro (8GB/256GB)",
+    "pricePKR": 85999,
+    "officialPricePKR": 75999,
+    "marketPriceRangePKR": {
+      "min": 75999,
+      "max": 85999
+    },
+    "variants": [
+      {
+        "id": "camon40-pro-8-256",
+        "name": "8GB / 256GB",
+        "ram": "8 GB (+8GB Extended RAM)",
+        "storage": "256 GB (UFS 2.2)",
+        "pricePKR": 85999,
+        "officialPricePKR": 75999,
+        "marketPriceRangePKR": {
+          "min": 75999,
+          "max": 85999
+        }
+      }
+    ],
+    "releaseDate": "May 2025",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/tecno-camon-40-pro-main.webp",
+    "tags": [
+      "camera",
+      "trending"
+    ],
+    "specs": {
+      "display": "6.78\" AMOLED, 120Hz refresh rate, 1080 x 2436 pixels, Corning Gorilla Glass 7i, HDR image support",
+      "refreshRate": "120Hz AMOLED",
+      "processor": "MediaTek Helio G100 Ultimate (6nm) Octa-Core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55) with Mali-G57 MC2 GPU",
+      "ram": "8 GB (+8GB Extended RAM)",
+      "storage": "256 GB (UFS 2.2)",
+      "mainCamera": "50MP Main (f/1.9, 23mm wide, 1/1.56\", PDAF, OIS) + 8MP Ultrawide with Dual LED Flash",
+      "selfieCamera": "50MP Front Camera (f/2.5, 24mm wide, PDAF)",
+      "battery": "5200 mAh",
+      "charging": "45W wired fast charging, 50% in 23 min, 100% in 43 min",
+      "os": "Android 15 with HiOS 15 (up to 3 major Android upgrades)",
+      "network": "4G LTE Dual SIM (Nano-SIM + Nano-SIM)",
+      "resolution": "FHD+ AMOLED (1080 x 2436 pixels), ~393 ppi",
+      "peakBrightness": "Not specified",
+      "hdrSupport": "HDR image support",
+      "dimensions": "164.4 x 74.3 x 7.3 mm, 178 g",
+      "buildMaterials": "Glass front (Gorilla Glass 7i), plastic back, plastic frame",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "IP68/IP69 dust and water resistant (immersible up to 2m for 30 min)",
+      "stabilization": "OIS on 50MP main sensor + PDAF",
+      "videoRecording": "4K @ 30/60fps (HDR), 1080p @ 30fps",
+      "opticsFeatures": "50MP main with OIS, 8MP ultrawide, HDR, dual flash, panorama",
+      "frontVideoRecording": "4K @ 30fps, 1080p @ 30/60fps",
+      "wirelessCharging": "Not supported",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Bluetooth 5.3, NFC, infrared port",
+      "specialHardware": "Under-display optical fingerprint sensor, dual stereo speakers, Hi-Res audio",
+      "biometricsAudio": "Under-display optical fingerprint sensor, face recognition, dual stereo speakers"
+    },
+    "colors": [
+      "Galaxy Black",
+      "Emerald Lake Green",
+      "Glacier White",
+      "Sandy Titanium"
+    ],
+    "colorImages": {
+      "Galaxy Black": "/images/phones/tecno-camon-40-pro-galaxy-black.webp",
+      "Emerald Lake Green": "/images/phones/tecno-camon-40-pro-emerald-lake-green.webp",
+      "Glacier White": "/images/phones/tecno-camon-40-pro-glacier-white.webp",
+      "Sandy Titanium": "/images/phones/tecno-camon-40-pro-sandy-titanium.webp"
+    },
+    "colorHexes": {
+      "Galaxy Black": "#17181C",
+      "Emerald Lake Green": "#2FA8A0",
+      "Glacier White": "#E9F1F3",
+      "Sandy Titanium": "#D6CDBF"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ],
+    "images": [
+      "/images/phones/tecno-camon-40-pro-main.webp",
+      "/images/phones/tecno-camon-40-pro-galaxy-black.webp",
+      "/images/phones/tecno-camon-40-pro-emerald-lake-green.webp",
+      "/images/phones/tecno-camon-40-pro-glacier-white.webp",
+      "/images/phones/tecno-camon-40-pro-sandy-titanium.webp"
+    ],
+    "price": 85999,
+    "metaTitle": "Tecno Camon 40 Pro Price in Pakistan & Specs",
+    "metaDescription": "Official Tecno Camon 40 Pro price in Pakistan starts at Rs. 85,999. Check full specifications (8 GB, 256 GB built-in, 50MP main with OIS, 5200 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "tecno-camon-40-premier-5g",
+    "name": "Tecno Camon 40 Premier 5G",
+    "brand": "Tecno",
+    "model": "Camon 40 Premier 5G (12GB/256GB)",
+    "pricePKR": 119999,
+    "officialPricePKR": 119999,
+    "marketPriceRangePKR": {
+      "min": 119999,
+      "max": 119999
+    },
+    "variants": [
+      {
+        "id": "camon40-premier-12-256",
+        "name": "12GB / 256GB",
+        "ram": "12 GB",
+        "storage": "256 GB (UFS 4.0)",
+        "pricePKR": 119999,
+        "officialPricePKR": 119999,
+        "marketPriceRangePKR": {
+          "min": 119999,
+          "max": 119999
+        }
+      }
+    ],
+    "releaseDate": "May 2025",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/tecno-camon-40-premier-5g-main.webp",
+    "tags": [
+      "5g",
+      "camera",
+      "trending"
+    ],
+    "specs": {
+      "display": "6.67\" LTPO AMOLED, 1B colors, 144Hz refresh rate, 1260 x 2800 pixels, Corning Gorilla Glass 7i, HDR, 1600 nits (HBM)",
+      "refreshRate": "144Hz LTPO AMOLED",
+      "processor": "MediaTek Dimensity 8350 (4nm) Octa-Core (1x3.35 GHz Cortex-A715 & 3x3.20 GHz Cortex-A715 & 4x2.20 GHz Cortex-A510) with Mali-G615 MC6 GPU",
+      "ram": "12 GB",
+      "storage": "256 GB (UFS 4.0)",
+      "mainCamera": "50MP Main (f/1.9, 23mm wide, 1/1.56\", PDAF, OIS) + 50MP Periscope Telephoto (f/2.2, 70mm, 3x optical zoom, PDAF) + 50MP Ultrawide (f/2.2, 14mm, 114°) with Dual LED Flash",
+      "selfieCamera": "50MP Front Camera (PDAF)",
+      "battery": "5100 mAh Si/C Li-Ion",
+      "charging": "70W wired fast charging",
+      "os": "Android 15 with HiOS 15 (up to 3 major Android upgrades)",
+      "network": "5G Dual SIM (Nano-SIM + Nano-SIM)",
+      "resolution": "1.5K LTPO AMOLED (1260 x 2800 pixels), ~460 ppi",
+      "peakBrightness": "1600 nits (HBM)",
+      "hdrSupport": "HDR image support",
+      "dimensions": "161 x 75 x 7.7 mm, 193 g",
+      "buildMaterials": "Glass front (Gorilla Glass 7i), plastic back, plastic frame",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "IP68/IP69 dust and water resistant (immersible up to 2m for 30 min)",
+      "stabilization": "OIS on 50MP main sensor + PDAF",
+      "videoRecording": "4K @ 30/60fps (HDR), 1080p @ 30fps",
+      "opticsFeatures": "50MP main with OIS, 50MP 3x periscope telephoto, 50MP ultrawide, HDR, dual flash, panorama",
+      "frontVideoRecording": "4K @ 30fps, 1080p @ 30fps",
+      "wirelessCharging": "Not supported",
+      "wifiBluetooth": "Wi-Fi 6E (802.11ax), Bluetooth 5.3, NFC, infrared port",
+      "specialHardware": "Under-display optical fingerprint sensor, dual stereo speakers, Hi-Res audio",
+      "biometricsAudio": "Under-display optical fingerprint sensor, face recognition, dual stereo speakers"
+    },
+    "colors": [
+      "Galaxy Black",
+      "Emerald Lake Green"
+    ],
+    "colorImages": {
+      "Galaxy Black": "/images/phones/tecno-camon-40-premier-5g-galaxy-black.webp",
+      "Emerald Lake Green": "/images/phones/tecno-camon-40-premier-5g-emerald-lake-green.webp"
+    },
+    "colorHexes": {
+      "Galaxy Black": "#17181C",
+      "Emerald Lake Green": "#2FA8A0"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ],
+    "images": [
+      "/images/phones/tecno-camon-40-premier-5g-main.webp",
+      "/images/phones/tecno-camon-40-premier-5g-galaxy-black.webp",
+      "/images/phones/tecno-camon-40-premier-5g-emerald-lake-green.webp"
+    ],
+    "price": 119999,
+    "metaTitle": "Tecno Camon 40 Premier 5G Price in Pakistan & Specs",
+    "metaDescription": "Official Tecno Camon 40 Premier 5G price in Pakistan starts at Rs. 119,999. Check full specifications (12 GB, 256 GB built-in, triple 50MP cameras, 5100 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "infinix-note-50",
+    "name": "Infinix Note 50",
+    "brand": "Infinix",
+    "model": "Note 50 (8GB/256GB)",
+    "pricePKR": 64999,
+    "officialPricePKR": 74999,
+    "marketPriceRangePKR": {
+      "min": 64999,
+      "max": 74999
+    },
+    "variants": [
+      {
+        "id": "inf-n50-8-256",
+        "name": "8GB / 256GB",
+        "ram": "8 GB",
+        "storage": "256 GB (UFS 2.2)",
+        "pricePKR": 64999,
+        "officialPricePKR": 74999,
+        "marketPriceRangePKR": {
+          "min": 64999,
+          "max": 74999
+        }
+      }
+    ],
+    "releaseDate": "March 2025",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/infinix-note-50-main.webp",
+    "tags": [
+      "trending",
+      "budget",
+      "gaming"
+    ],
+    "specs": {
+      "display": "6.78\" AMOLED, 1B colors, 144Hz refresh rate, 1080 x 2436 pixels, 1300 nits peak brightness, Always-On Display",
+      "refreshRate": "144Hz AMOLED",
+      "processor": "MediaTek Helio G100 Ultimate (6nm) Octa-Core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55) with Mali-G57 MC2 GPU",
+      "ram": "8 GB",
+      "storage": "256 GB (UFS 2.2)",
+      "mainCamera": "50MP Main (f/1.9, 1/1.57\", PDAF, OIS) + 2MP Macro with Dual LED Flash",
+      "selfieCamera": "13MP Front Camera (f/2.2)",
+      "battery": "5200 mAh",
+      "charging": "45W wired fast charging (100% in 60 min) + 30W wireless MagCharge + 10W reverse wired",
+      "os": "Android 15 with XOS 15 (up to 2 major Android upgrades)",
+      "network": "4G LTE Dual SIM (Nano-SIM + Nano-SIM)",
+      "resolution": "FHD+ AMOLED (1080 x 2436 pixels), ~393 ppi",
+      "peakBrightness": "1300 nits peak, 2160Hz PWM dimming",
+      "hdrSupport": "HDR, 1B colors, Always-On Display",
+      "dimensions": "163.3 x 74.4 x 7.6 mm, 199 g",
+      "buildMaterials": "Glass front, aluminum frame",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "IP64 dust and splash resistant",
+      "stabilization": "OIS on 50MP main sensor",
+      "videoRecording": "1440p @ 30fps, 1080p @ 30/60/240fps",
+      "opticsFeatures": "50MP main with OIS, 2MP macro, RGB notification light, HDR, dual flash, panorama",
+      "frontVideoRecording": "1080p @ 30fps",
+      "wirelessCharging": "30W wireless MagCharge + 45W wired fast charging",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Bluetooth 5.4, NFC (market/region dependent), infrared port",
+      "specialHardware": "RGB notification light on back, under-display fingerprint, JBL-tuned stereo speakers",
+      "biometricsAudio": "Under-display optical fingerprint sensor, dual stereo speakers tuned by JBL with Hi-Res audio"
+    },
+    "colors": [
+      "Titanium Grey",
+      "Ruby Red",
+      "Mountain Shade",
+      "Shadow Black"
+    ],
+    "colorImages": {
+      "Titanium Grey": "/images/phones/infinix-note-50-titanium-grey.webp",
+      "Ruby Red": "/images/phones/infinix-note-50-ruby-red.webp",
+      "Mountain Shade": "/images/phones/infinix-note-50-mountain-shade.webp",
+      "Shadow Black": "/images/phones/infinix-note-50-shadow-black.webp"
+    },
+    "colorHexes": {
+      "Titanium Grey": "#9A938C",
+      "Ruby Red": "#C23B4A",
+      "Mountain Shade": "#1E8A7A",
+      "Shadow Black": "#23262B"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ],
+    "images": [
+      "/images/phones/infinix-note-50-main.webp",
+      "/images/phones/infinix-note-50-titanium-grey.webp",
+      "/images/phones/infinix-note-50-ruby-red.webp",
+      "/images/phones/infinix-note-50-mountain-shade.webp",
+      "/images/phones/infinix-note-50-shadow-black.webp"
+    ],
+    "price": 64999,
+    "metaTitle": "Infinix Note 50 Price in Pakistan & Specs",
+    "metaDescription": "Official Infinix Note 50 price in Pakistan starts at Rs. 64,999. Check full specifications (8 GB, 256 GB built-in, 50MP main with OIS, 5200 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "infinix-note-50-pro",
+    "name": "Infinix Note 50 Pro",
+    "brand": "Infinix",
+    "model": "Note 50 Pro (8GB/256GB, 12GB/256GB)",
+    "pricePKR": 82999,
+    "officialPricePKR": 89999,
+    "marketPriceRangePKR": {
+      "min": 82999,
+      "max": 89999
+    },
+    "variants": [
+      {
+        "id": "inf-n50p-8-256",
+        "name": "8GB / 256GB",
+        "ram": "8 GB",
+        "storage": "256 GB (UFS 2.2)",
+        "pricePKR": 82999,
+        "officialPricePKR": 89999,
+        "marketPriceRangePKR": {
+          "min": 82999,
+          "max": 89999
+        }
+      },
+      {
+        "id": "inf-n50p-12-256",
+        "name": "12GB / 256GB",
+        "ram": "12 GB",
+        "storage": "256 GB (UFS 2.2)",
+        "pricePKR": 89999,
+        "officialPricePKR": 89999,
+        "marketPriceRangePKR": {
+          "min": 89999,
+          "max": 89999
+        }
+      }
+    ],
+    "releaseDate": "March 2025",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/infinix-note-50-pro-main.webp",
+    "tags": [
+      "trending",
+      "gaming",
+      "camera"
+    ],
+    "specs": {
+      "display": "6.78\" AMOLED, 1B colors, 144Hz refresh rate, 1080 x 2436 pixels, 1300 nits peak brightness, Corning Gorilla Glass",
+      "refreshRate": "144Hz AMOLED",
+      "processor": "MediaTek Helio G100 Ultimate (6nm) Octa-Core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55) with Mali-G57 MC2 GPU",
+      "ram": "8 GB / 12 GB",
+      "storage": "256 GB (UFS 2.2)",
+      "mainCamera": "50MP Main (f/1.9, 1/1.57\", PDAF, OIS) + 8MP Ultrawide (112°) with Dual LED Flash",
+      "selfieCamera": "32MP Front Camera (f/2.2)",
+      "battery": "5200 mAh",
+      "charging": "90W wired fast charging (100% in 38 min) + 30W wireless MagCharge + 10W reverse wired",
+      "os": "Android 15 with XOS 15 (up to 2 major Android upgrades)",
+      "network": "4G LTE Dual SIM (Nano-SIM + Nano-SIM)",
+      "resolution": "FHD+ AMOLED (1080 x 2436 pixels), ~393 ppi",
+      "peakBrightness": "1300 nits peak, 2160Hz PWM dimming",
+      "hdrSupport": "HDR, 1B colors, Always-On Display",
+      "dimensions": "163.3 x 74.4 x 7.3 mm, 198 g",
+      "buildMaterials": "Glass front (Gorilla Glass), aluminum frame",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "IP64 dust and splash resistant",
+      "stabilization": "OIS on 50MP main sensor",
+      "videoRecording": "1440p @ 30fps, 1080p @ 30/60/240fps",
+      "opticsFeatures": "50MP main with OIS, 8MP ultrawide, RGB notification light, HDR, dual flash, panorama",
+      "frontVideoRecording": "1440p @ 30fps",
+      "wirelessCharging": "30W wireless MagCharge + 90W wired fast charging",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Bluetooth 5.4, NFC, infrared port",
+      "specialHardware": "RGB notification light on back, under-display fingerprint, JBL-tuned stereo speakers, heart rate + SpO2 sensors",
+      "biometricsAudio": "Under-display optical fingerprint sensor, dual stereo speakers tuned by JBL with Hi-Res audio"
+    },
+    "colors": [
+      "Titanium Grey",
+      "Enchanted Purple",
+      "Racing Grey"
+    ],
+    "colorImages": {
+      "Titanium Grey": "/images/phones/infinix-note-50-pro-titanium-grey.webp",
+      "Enchanted Purple": "/images/phones/infinix-note-50-pro-enchanted-purple.webp",
+      "Racing Grey": "/images/phones/infinix-note-50-pro-racing-grey.webp"
+    },
+    "colorHexes": {
+      "Titanium Grey": "#9A938C",
+      "Enchanted Purple": "#7B5EA7",
+      "Racing Grey": "#C8C8C8"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ],
+    "images": [
+      "/images/phones/infinix-note-50-pro-main.webp",
+      "/images/phones/infinix-note-50-pro-titanium-grey.webp",
+      "/images/phones/infinix-note-50-pro-enchanted-purple.webp",
+      "/images/phones/infinix-note-50-pro-racing-grey.webp"
+    ],
+    "price": 82999,
+    "metaTitle": "Infinix Note 50 Pro Price in Pakistan & Specs",
+    "metaDescription": "Official Infinix Note 50 Pro price in Pakistan starts at Rs. 82,999. Check full specifications (8 GB, 256 GB built-in, 50MP main with OIS, 5200 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "infinix-smart-10",
+    "name": "Infinix Smart 10",
+    "brand": "Infinix",
+    "model": "Smart 10 (4GB/64GB)",
+    "pricePKR": 33999,
+    "officialPricePKR": 33999,
+    "marketPriceRangePKR": {
+      "min": 33999,
+      "max": 33999
+    },
+    "variants": [
+      {
+        "id": "inf-s10-4-64",
+        "name": "4GB / 64GB",
+        "ram": "4 GB (+4GB Extended RAM)",
+        "storage": "64 GB (eMMC 5.1, dedicated microSD slot)",
+        "pricePKR": 33999,
+        "officialPricePKR": 33999,
+        "marketPriceRangePKR": {
+          "min": 33999,
+          "max": 33999
+        }
+      }
+    ],
+    "releaseDate": "June 2025",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/infinix-smart-10-main.webp",
+    "tags": [
+      "budget",
+      "battery",
+      "trending"
+    ],
+    "specs": {
+      "display": "6.67\" IPS LCD, 120Hz refresh rate, 720 x 1600 pixels, 700 nits (HBM)",
+      "refreshRate": "120Hz IPS LCD",
+      "processor": "Unisoc T7250 (12nm) Octa-Core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55) with Mali-G57 MP1 GPU",
+      "ram": "4 GB (+4GB Extended RAM)",
+      "storage": "64 GB (eMMC 5.1, dedicated microSD slot)",
+      "mainCamera": "8MP Main (f/2.0, wide, AF) with Dual LED Flash",
+      "selfieCamera": "8MP Front Camera (f/2.0)",
+      "battery": "5000 mAh",
+      "charging": "15W wired charging + reverse wired charging",
+      "os": "Android 15 (Go edition) with XOS 15.1",
+      "network": "4G LTE Dual SIM (Nano-SIM + Nano-SIM)",
+      "resolution": "HD+ IPS LCD (720 x 1600 pixels), ~263 ppi",
+      "peakBrightness": "700 nits (HBM)",
+      "hdrSupport": "Not specified",
+      "dimensions": "165.6 x 77 x 8.3 mm, 187 g",
+      "buildMaterials": "Glass front, plastic back, plastic frame",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by) + dedicated microSD slot",
+      "waterResistance": "IP64 dust and splash resistant, drop resistant up to 1.5m",
+      "stabilization": "Not specified",
+      "videoRecording": "1440p @ 30fps, 1080p @ 30fps",
+      "opticsFeatures": "8MP main with AF, dual flash, panorama",
+      "frontVideoRecording": "1440p @ 30fps, 1080p @ 30fps",
+      "wirelessCharging": "Not supported (15W wired)",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Bluetooth 5.4, NFC (data transfer only, market/region dependent), infrared port",
+      "specialHardware": "Side-mounted fingerprint sensor, stereo speakers, 3.5mm audio jack",
+      "biometricsAudio": "Side-mounted fingerprint sensor, face unlock, stereo speakers, 3.5mm jack"
+    },
+    "colors": [
+      "Titanium Silver",
+      "Sleek Black",
+      "Twilight Gold",
+      "Iris Blue"
+    ],
+    "colorImages": {
+      "Titanium Silver": "/images/phones/infinix-smart-10-titanium-silver.webp",
+      "Sleek Black": "/images/phones/infinix-smart-10-sleek-black.webp",
+      "Twilight Gold": "/images/phones/infinix-smart-10-twilight-gold.webp",
+      "Iris Blue": "/images/phones/infinix-smart-10-iris-blue.webp"
+    },
+    "colorHexes": {
+      "Titanium Silver": "#D9D9D9",
+      "Sleek Black": "#2A2A2E",
+      "Twilight Gold": "#D9B380",
+      "Iris Blue": "#7B9FE0"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ],
+    "images": [
+      "/images/phones/infinix-smart-10-main.webp",
+      "/images/phones/infinix-smart-10-titanium-silver.webp",
+      "/images/phones/infinix-smart-10-sleek-black.webp",
+      "/images/phones/infinix-smart-10-twilight-gold.webp",
+      "/images/phones/infinix-smart-10-iris-blue.webp"
+    ],
+    "price": 33999,
+    "metaTitle": "Infinix Smart 10 Price in Pakistan & Specs",
+    "metaDescription": "Official Infinix Smart 10 price in Pakistan starts at Rs. 33,999. Check full specifications (4 GB, 64 GB built-in, 8MP camera, 5000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "infinix-smart-10-hd",
+    "name": "Infinix Smart 10 HD",
+    "brand": "Infinix",
+    "model": "Smart 10 HD (2GB/64GB)",
+    "pricePKR": 22499,
+    "officialPricePKR": 23499,
+    "marketPriceRangePKR": {
+      "min": 22499,
+      "max": 23499
+    },
+    "variants": [
+      {
+        "id": "inf-s10hd-2-64",
+        "name": "2GB / 64GB",
+        "ram": "2 GB",
+        "storage": "64 GB (eMMC 5.1, dedicated microSD slot)",
+        "pricePKR": 22499,
+        "officialPricePKR": 23499,
+        "marketPriceRangePKR": {
+          "min": 22499,
+          "max": 23499
+        }
+      }
+    ],
+    "releaseDate": "June 2025",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/infinix-smart-10-hd-main.webp",
+    "tags": [
+      "budget",
+      "battery"
+    ],
+    "specs": {
+      "display": "6.6\" IPS LCD, 90Hz refresh rate, 720 x 1612 pixels, 500 nits",
+      "refreshRate": "90Hz IPS LCD",
+      "processor": "Unisoc T606 (12nm) Octa-Core (2x1.6 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55) with Mali-G57 MP1 GPU",
+      "ram": "2 GB",
+      "storage": "64 GB (eMMC 5.1, dedicated microSD slot)",
+      "mainCamera": "13MP Main (f/1.9, 27mm wide, AF) + AI Lens with Ring LED Flash",
+      "selfieCamera": "8MP Front Camera (f/2.0)",
+      "battery": "5000 mAh",
+      "charging": "10W wired charging",
+      "os": "Android 14 (Go edition) with XOS 13.6",
+      "network": "4G LTE Dual SIM (Nano-SIM + Nano-SIM)",
+      "resolution": "HD+ IPS LCD (720 x 1612 pixels), ~267 ppi",
+      "peakBrightness": "500 nits",
+      "hdrSupport": "Not specified",
+      "dimensions": "163.6 x 75.6 x 8.5 mm, 184 g",
+      "buildMaterials": "Glass front, plastic back, plastic frame",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by) + dedicated microSD slot",
+      "waterResistance": "Not specified",
+      "stabilization": "Not specified",
+      "videoRecording": "1080p @ 30fps, 720p @ 30fps",
+      "opticsFeatures": "13MP main with AF, AI lens, Ring LED flash, HDR, panorama",
+      "frontVideoRecording": "1080p @ 30fps",
+      "wirelessCharging": "Not supported (10W wired)",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Bluetooth, GPS, FM radio",
+      "specialHardware": "Side-mounted fingerprint sensor, DTS audio, dual speakers",
+      "biometricsAudio": "Side-mounted fingerprint sensor, face unlock, dual speakers with DTS audio, 3.5mm jack"
+    },
+    "colors": [
+      "Titanium Grey",
+      "Shiny Gold",
+      "Crystal Green",
+      "Galaxy White",
+      "Twilight Gold",
+      "Jelly Green"
+    ],
+    "colorImages": {
+      "Titanium Grey": "/images/phones/infinix-smart-10-hd-titanium-grey.webp",
+      "Shiny Gold": "/images/phones/infinix-smart-10-hd-shiny-gold.webp",
+      "Crystal Green": "/images/phones/infinix-smart-10-hd-crystal-green.webp",
+      "Galaxy White": "/images/phones/infinix-smart-10-hd-galaxy-white.webp",
+      "Twilight Gold": "/images/phones/infinix-smart-10-hd-twilight-gold.webp",
+      "Jelly Green": "/images/phones/infinix-smart-10-hd-jelly-green.webp"
+    },
+    "colorHexes": {
+      "Titanium Grey": "#4A4A4E",
+      "Shiny Gold": "#E3C893",
+      "Crystal Green": "#CDE8B0",
+      "Galaxy White": "#F2F2F2",
+      "Twilight Gold": "#D9A85C",
+      "Jelly Green": "#2FBF5A"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ],
+    "images": [
+      "/images/phones/infinix-smart-10-hd-main.webp",
+      "/images/phones/infinix-smart-10-hd-titanium-grey.webp",
+      "/images/phones/infinix-smart-10-hd-shiny-gold.webp",
+      "/images/phones/infinix-smart-10-hd-crystal-green.webp",
+      "/images/phones/infinix-smart-10-hd-galaxy-white.webp",
+      "/images/phones/infinix-smart-10-hd-twilight-gold.webp",
+      "/images/phones/infinix-smart-10-hd-jelly-green.webp"
+    ],
+    "price": 22499,
+    "metaTitle": "Infinix Smart 10 HD Price in Pakistan & Specs",
+    "metaDescription": "Official Infinix Smart 10 HD price in Pakistan starts at Rs. 22,499. Check full specifications (2 GB, 64 GB built-in, 13MP camera, 5000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "infinix-smart-9-hd",
+    "name": "Infinix Smart 9 HD",
+    "brand": "Infinix",
+    "model": "Smart 9 HD (4GB/64GB)",
+    "pricePKR": 21999,
+    "officialPricePKR": 22999,
+    "marketPriceRangePKR": {
+      "min": 21999,
+      "max": 22999
+    },
+    "variants": [
+      {
+        "id": "inf-s9hd-4-64",
+        "name": "4GB / 64GB",
+        "ram": "4 GB",
+        "storage": "64 GB (dedicated microSD slot)",
+        "pricePKR": 21999,
+        "officialPricePKR": 22999,
+        "marketPriceRangePKR": {
+          "min": 21999,
+          "max": 22999
+        }
+      }
+    ],
+    "releaseDate": "December 2024",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/infinix-smart-9-hd-main.webp",
+    "tags": [
+      "budget",
+      "battery"
+    ],
+    "specs": {
+      "display": "6.7\" IPS LCD, 90Hz refresh rate, 720 x 1600 pixels, 500 nits (peak)",
+      "refreshRate": "90Hz IPS LCD",
+      "processor": "MediaTek Helio G50 (12nm) Octa-Core (8x2.2 GHz Cortex-A53) with Mali-G57 MC1 GPU",
+      "ram": "4 GB",
+      "storage": "64 GB (dedicated microSD slot)",
+      "mainCamera": "13MP Main (f/1.9, 27mm wide, AF) + Auxiliary Lens with Ring LED Flash",
+      "selfieCamera": "8MP Front Camera (f/2.0)",
+      "battery": "5000 mAh",
+      "charging": "10W wired charging + reverse wired charging",
+      "os": "Android 14 (Go edition) with XOS 14",
+      "network": "4G LTE Dual SIM (Nano-SIM + Nano-SIM)",
+      "resolution": "HD+ IPS LCD (720 x 1600 pixels), ~262 ppi",
+      "peakBrightness": "500 nits (peak)",
+      "hdrSupport": "Not specified",
+      "dimensions": "165.7 x 77.1 x 8.4 mm, 188 g",
+      "buildMaterials": "Glass front, plastic back, plastic frame",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by) + dedicated microSD slot",
+      "waterResistance": "IP54 dust and splash resistant",
+      "stabilization": "Not specified",
+      "videoRecording": "1080p @ 30fps",
+      "opticsFeatures": "13MP main with AF, ring LED flash, HDR, panorama",
+      "frontVideoRecording": "1080p @ 30fps",
+      "wirelessCharging": "Not supported (10W wired)",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Bluetooth 5.0, GPS, FM radio",
+      "specialHardware": "Side-mounted fingerprint sensor, dual speakers",
+      "biometricsAudio": "Side-mounted fingerprint sensor, face unlock, dual stereo speakers, 3.5mm jack"
+    },
+    "colors": [
+      "Black",
+      "Green",
+      "Neo Titanium",
+      "Coral Gold"
+    ],
+    "colorImages": {
+      "Black": "/images/phones/infinix-smart-9-hd-black.webp",
+      "Green": "/images/phones/infinix-smart-9-hd-green.webp",
+      "Neo Titanium": "/images/phones/infinix-smart-9-hd-neo-titanium.webp",
+      "Coral Gold": "/images/phones/infinix-smart-9-hd-coral-gold.webp"
+    },
+    "colorHexes": {
+      "Black": "#23262B",
+      "Green": "#A8D8C8",
+      "Neo Titanium": "#D8D8D8",
+      "Coral Gold": "#E8C48A"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ],
+    "images": [
+      "/images/phones/infinix-smart-9-hd-main.webp",
+      "/images/phones/infinix-smart-9-hd-black.webp",
+      "/images/phones/infinix-smart-9-hd-green.webp",
+      "/images/phones/infinix-smart-9-hd-neo-titanium.webp",
+      "/images/phones/infinix-smart-9-hd-coral-gold.webp"
+    ],
+    "price": 21999,
+    "metaTitle": "Infinix Smart 9 HD Price in Pakistan & Specs",
+    "metaDescription": "Official Infinix Smart 9 HD price in Pakistan starts at Rs. 21,999. Check full specifications (4 GB, 64 GB built-in, 13MP camera, 5000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "infinix-zero-40-4g",
+    "name": "Infinix Zero 40 (4G)",
+    "brand": "Infinix",
+    "model": "Zero 40 4G (8GB/256GB)",
+    "pricePKR": 59999,
+    "officialPricePKR": 62999,
+    "marketPriceRangePKR": {
+      "min": 59999,
+      "max": 62999
+    },
+    "variants": [
+      {
+        "id": "inf-z40-4g-8-256",
+        "name": "8GB / 256GB",
+        "ram": "8 GB (LPDDR4X)",
+        "storage": "256 GB (UFS 2.2)",
+        "pricePKR": 59999,
+        "officialPricePKR": 62999,
+        "marketPriceRangePKR": {
+          "min": 59999,
+          "max": 62999
+        }
+      }
+    ],
+    "releaseDate": "September 2024",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/infinix-zero-40-4g-main.webp",
+    "tags": [
+      "camera",
+      "trending"
+    ],
+    "specs": {
+      "display": "6.78\" 3D Curved AMOLED, 1B colors, 120Hz refresh rate, 1080 x 2436 pixels, 1300 nits (HBM), Corning Gorilla Glass 5",
+      "refreshRate": "120Hz AMOLED",
+      "processor": "MediaTek Helio G100 (6nm) Octa-Core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55) with Mali-G57 MC2 GPU",
+      "ram": "8 GB (LPDDR4X)",
+      "storage": "256 GB (UFS 2.2)",
+      "mainCamera": "108MP Main (f/1.8, 1/1.67\", PDAF, OIS) + 50MP Ultrawide (f/2.0, 120°, PDAF) + 2MP Depth with Dual LED Flash",
+      "selfieCamera": "50MP Front Camera (f/2.5, 21mm wide, PDAF)",
+      "battery": "5000 mAh",
+      "charging": "45W wired fast charging (50% in 25 min) + 10W reverse wired",
+      "os": "Android 14 with XOS 14.5 (up to 2 major Android upgrades)",
+      "network": "4G LTE Dual SIM (Nano-SIM + Nano-SIM)",
+      "resolution": "FHD+ AMOLED (1080 x 2436 pixels), ~393 ppi",
+      "peakBrightness": "1300 nits (HBM)",
+      "hdrSupport": "HDR, 1B colors",
+      "dimensions": "164.3 x 74.6 x 7.7 mm, 180 g",
+      "buildMaterials": "Glass front (Gorilla Glass 5), plastic back, plastic frame",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "IP54 dust and splash resistant",
+      "stabilization": "OIS on 108MP main sensor + gyro-EIS",
+      "videoRecording": "1440p @ 30fps, 1080p @ 30/60fps with gyro-EIS and OIS",
+      "opticsFeatures": "108MP main with OIS, 50MP ultrawide, 2MP depth, HDR, dual flash, panorama",
+      "frontVideoRecording": "1440p @ 30fps, 1080p @ 30/60fps",
+      "wirelessCharging": "Not supported (45W wired)",
+      "wifiBluetooth": "Wi-Fi 5 (802.11ac), Bluetooth 5.2, NFC, infrared port",
+      "specialHardware": "Under-display optical fingerprint sensor, infrared remote control",
+      "biometricsAudio": "Under-display optical fingerprint sensor, loudspeaker"
+    },
+    "colors": [
+      "Rock Black",
+      "Misty Aqua",
+      "Blossom Glow"
+    ],
+    "colorImages": {
+      "Rock Black": "/images/phones/infinix-zero-40-4g-rock-black.webp",
+      "Misty Aqua": "/images/phones/infinix-zero-40-4g-misty-aqua.webp",
+      "Blossom Glow": "/images/phones/infinix-zero-40-4g-blossom-glow.webp"
+    },
+    "colorHexes": {
+      "Rock Black": "#3A3D42",
+      "Misty Aqua": "#C8E8E0",
+      "Blossom Glow": "#F2B8C6"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ],
+    "images": [
+      "/images/phones/infinix-zero-40-4g-main.webp",
+      "/images/phones/infinix-zero-40-4g-rock-black.webp",
+      "/images/phones/infinix-zero-40-4g-misty-aqua.webp",
+      "/images/phones/infinix-zero-40-4g-blossom-glow.webp"
+    ],
+    "price": 59999,
+    "metaTitle": "Infinix Zero 40 (4G) Price in Pakistan & Specs",
+    "metaDescription": "Official Infinix Zero 40 (4G) price in Pakistan starts at Rs. 59,999. Check full specifications (8 GB, 256 GB built-in, 108MP main with OIS, 5000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "infinix-note-60-edge-5g",
+    "name": "Infinix Note 60 Edge 5G",
+    "brand": "Infinix",
+    "model": "Note 60 Edge 5G (8GB/256GB)",
+    "pricePKR": 95995,
+    "officialPricePKR": 93999,
+    "marketPriceRangePKR": {
+      "min": 93999,
+      "max": 95995
+    },
+    "variants": [
+      {
+        "id": "inf-n60e-8-256",
+        "name": "8GB / 256GB",
+        "ram": "8 GB (+16GB Extended RAM)",
+        "storage": "256 GB (UFS 2.2)",
+        "pricePKR": 95995,
+        "officialPricePKR": 93999,
+        "marketPriceRangePKR": {
+          "min": 93999,
+          "max": 95995
+        }
+      }
+    ],
+    "releaseDate": "April 2026",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/infinix-note-60-edge-5g-main.webp",
+    "tags": [
+      "5g",
+      "trending",
+      "battery"
+    ],
+    "specs": {
+      "display": "6.78\" 3D Curved AMOLED, 1B colors, 120Hz refresh rate, 1208 x 2644 pixels, 4500 nits peak brightness, Corning Gorilla Glass 7i",
+      "refreshRate": "120Hz AMOLED",
+      "processor": "MediaTek Dimensity 7100 5G (6nm) Octa-Core (4x2.4 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55) with Mali-G610 MC2 GPU",
+      "ram": "8 GB (+16GB Extended RAM)",
+      "storage": "256 GB (UFS 2.2)",
+      "mainCamera": "50MP Main (f/1.8, PDAF) + Auxiliary Lens with Dual LED Flash",
+      "selfieCamera": "13MP Front Camera (f/2.2)",
+      "battery": "6500 mAh Si/C",
+      "charging": "45W wired fast charging (50% in ~27 min) + 10W reverse wired + bypass charging",
+      "os": "Android 16 with XOS 16 (up to 3 major Android upgrades)",
+      "network": "5G Dual SIM (Nano-SIM + Nano-SIM)",
+      "resolution": "1.5K AMOLED (1208 x 2644 pixels), ~429 ppi",
+      "peakBrightness": "4500 nits peak, 2160Hz PWM dimming",
+      "hdrSupport": "Not specified",
+      "dimensions": "163.1 x 77.4 x 7.2 mm, 185 g",
+      "buildMaterials": "Glass front (Gorilla Glass 7i), plastic back, plastic frame",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "IP65 dust and splash resistant",
+      "stabilization": "Not specified",
+      "videoRecording": "1440p @ 30fps",
+      "opticsFeatures": "50MP main with PDAF, HDR, dual flash, portrait, night mode",
+      "frontVideoRecording": "1440p @ 30fps, 1080p @ 30fps",
+      "wirelessCharging": "Not supported (45W wired)",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Bluetooth 5.4, NFC, infrared port",
+      "specialHardware": "Under-display optical fingerprint sensor, JBL stereo speakers, Hi-Res audio",
+      "biometricsAudio": "Under-display optical fingerprint sensor, dual stereo speakers tuned by JBL with Hi-Res audio"
+    },
+    "colors": [
+      "Lunar Titanium",
+      "Silk Green",
+      "Stellar Blue",
+      "Shadow Black",
+      "Solar Orange"
+    ],
+    "colorImages": {
+      "Lunar Titanium": "/images/phones/infinix-note-60-edge-5g-lunar-titanium.webp",
+      "Silk Green": "/images/phones/infinix-note-60-edge-5g-silk-green.webp",
+      "Stellar Blue": "/images/phones/infinix-note-60-edge-5g-stellar-blue.webp",
+      "Shadow Black": "/images/phones/infinix-note-60-edge-5g-shadow-black.webp",
+      "Solar Orange": "/images/phones/infinix-note-60-edge-5g-solar-orange.webp"
+    },
+    "colorHexes": {
+      "Lunar Titanium": "#C9C9C9",
+      "Silk Green": "#4A6B5A",
+      "Stellar Blue": "#2E3FA3",
+      "Shadow Black": "#23262B",
+      "Solar Orange": "#E8862E"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ],
+    "images": [
+      "/images/phones/infinix-note-60-edge-5g-main.webp",
+      "/images/phones/infinix-note-60-edge-5g-lunar-titanium.webp",
+      "/images/phones/infinix-note-60-edge-5g-silk-green.webp",
+      "/images/phones/infinix-note-60-edge-5g-stellar-blue.webp",
+      "/images/phones/infinix-note-60-edge-5g-shadow-black.webp"
+    ],
+    "price": 95995,
+    "metaTitle": "Infinix Note 60 Edge 5G Price in Pakistan & Specs",
+    "metaDescription": "Official Infinix Note 60 Edge 5G price in Pakistan starts at Rs. 95,995. Check full specifications (8 GB, 256 GB built-in, 50MP main camera, 6500 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   }
 ]
