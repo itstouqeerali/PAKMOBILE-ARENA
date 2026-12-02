@@ -1,4 +1,4 @@
-import React, { useState, useMemo, useEffect } from 'react';
+import React, { useState, useMemo, useEffect, useRef } from 'react';
 import { 
   ArrowLeft, 
   Scale, 
@@ -429,6 +429,15 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [thumbErrors, setThumbErrors] = useState<Record<string, boolean>>({});
   const [touchStartX, setTouchStartX] = useState<number | null>(null);
+  // Main-photo swipe: start point of the current touch, plus a flag that
+  // suppresses the tap-to-open-lightbox click right after a swipe.
+  const mainTouchRef = useRef<{ x: number; y: number } | null>(null);
+  const suppressMainClickRef = useRef(false);
+  const suppressClearTimerRef = useRef<number | null>(null);
+  // Auto-clears the suppress flag ~350ms after a swipe: the synthetic click
+  // fired right after touchend is still swallowed, but a deliberate tap a
+  // moment later (arrow, image, expand) must NOT be eaten — without this
+  // the first tap after any swipe did nothing.
 
   // User submitted reviews state
   const [userReviews, setUserReviews] = useState<UserReview[]>(() => {
@@ -775,16 +784,41 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
   }, [phone.colorHexes, selectedColor]);
 
   // Gallery images: the phone's own photo set; a single-photo phone just
-  // shows its main image (the thumbnail row hides itself then).
+  // shows its main image (no arrows, no swipe effect then).
   const galleryImages = useMemo(() => {
     return phone.images && phone.images.length > 0 ? phone.images : [phone.image];
   }, [phone.images, phone.image]);
 
   // Displayed photo follows the gallery index. Color clicks move the gallery
-  // to that color's photo (when the phone has one); thumbnails move it directly.
+  // to that color's photo (when the phone has one); swiping the main photo or
+  // the arrow buttons cycles through the photos.
   const activeImage = useMemo(() => {
     return galleryImages[Math.min(galleryIndex, galleryImages.length - 1)] || phone.image;
   }, [galleryImages, galleryIndex, phone.image]);
+
+  // Reverse lookup: photo URL -> colorway name, so swiping/arrowing to a
+  // photo that belongs to another color keeps the selected color box in sync.
+  const imageToColor = useMemo(() => {
+    const map: Record<string, string> = {};
+    if (phone.colorImages) {
+      for (const [colorName, img] of Object.entries(phone.colorImages)) {
+        if (img && !map[img]) map[img] = colorName;
+      }
+    }
+    return map;
+  }, [phone.colorImages]);
+
+  // Move the gallery to an index (wrapping around), syncing the selected
+  // color box when the new photo is a color's own photo. Photos with no
+  // color mapping leave the current color selected.
+  const goToGalleryIndex = (next: number) => {
+    const len = galleryImages.length;
+    if (len === 0) return;
+    const idx = ((next % len) + len) % len;
+    setGalleryIndex(idx);
+    const colorForPhoto = imageToColor[galleryImages[idx]];
+    if (colorForPhoto) setSelectedColor(colorForPhoto);
+  };
 
   // Color selection: switch the colorway and jump the gallery to that color's
   // photo. Phones without per-color photos keep their photo; the selected box
@@ -925,8 +959,35 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
           {/* Left Column: Visualizer & Colorways (Flat on page background) */}
           <div className="md:col-span-5 space-y-3">
             
-            {/* Phone Image Showcase (Directly on page background) */}
-            <div className="relative w-full aspect-square bg-white dark:bg-slate-900 rounded-xl p-4 flex items-center justify-center border border-slate-200 dark:border-slate-800 group overflow-hidden shadow-2xs">
+            {/* Phone Image Showcase (Directly on page background).
+                Swipeable: horizontal touch swipes cycle the photos; vertical
+                scrolling still works (touch-pan-y). */}
+            <div
+              className="relative w-full aspect-square bg-white dark:bg-slate-900 rounded-xl p-4 flex items-center justify-center border border-slate-200 dark:border-slate-800 group overflow-hidden shadow-2xs touch-pan-y select-none"
+              onTouchStart={(e) => {
+                const t = e.touches[0];
+                mainTouchRef.current = { x: t.clientX, y: t.clientY };
+                suppressMainClickRef.current = false;
+              }}
+              onTouchEnd={(e) => {
+                const start = mainTouchRef.current;
+                mainTouchRef.current = null;
+                if (!start || galleryImages.length <= 1) return;
+                const t = e.changedTouches[0];
+                const dx = t.clientX - start.x;
+                const dy = t.clientY - start.y;
+                if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) {
+                  suppressMainClickRef.current = true;
+                  if (suppressClearTimerRef.current !== null) {
+                    window.clearTimeout(suppressClearTimerRef.current);
+                  }
+                  suppressClearTimerRef.current = window.setTimeout(() => {
+                    suppressMainClickRef.current = false;
+                  }, 350);
+                  goToGalleryIndex(galleryIndex + (dx < 0 ? 1 : -1));
+                }
+              }}
+            >
               {imageError ? (
                 <DeviceVisual phone={phone} selectedColor={selectedColor} colorHex={activeColorHex} />
               ) : (
@@ -938,10 +999,42 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
                     alt={`${phone.name} - ${selectedColor}`}
                     className="max-h-64 sm:max-h-72 w-auto object-contain drop-shadow-md dark:drop-shadow-[0_10px_25px_rgba(0,0,0,0.6)] group-hover:scale-105 transition-all duration-300 animate-in fade-in zoom-in-95 cursor-zoom-in"
                     referrerPolicy="no-referrer"
-                    onClick={() => setLightboxOpen(true)}
+                    onClick={() => {
+                      if (suppressMainClickRef.current) {
+                        suppressMainClickRef.current = false;
+                        return;
+                      }
+                      setLightboxOpen(true);
+                    }}
                     onError={() => setImageError(true)}
                   />
-                </div>
+                  {/* Swipe arrows + photo counter (multi-photo phones only).
+                  Arrows sit at the far edges so they never cover the phone. */}
+              {!imageError && galleryImages.length > 1 && (
+                <>
+                  <button
+                    type="button"
+                    onClick={(e) => { e.stopPropagation(); if (suppressMainClickRef.current) { suppressMainClickRef.current = false; return; } goToGalleryIndex(galleryIndex - 1); }}
+                    aria-label="Previous photo"
+                    className="absolute left-2 top-1/2 -translate-y-1/2 z-10 p-1.5 rounded-full bg-white/90 dark:bg-slate-800/90 text-slate-700 dark:text-zinc-200 border border-slate-200 dark:border-slate-700 shadow hover:text-orange-600 dark:hover:text-orange-400 cursor-pointer"
+                  >
+                    <ChevronLeft className="w-4 h-4" />
+                  </button>
+                  <button
+                    type="button"
+                    onClick={(e) => { e.stopPropagation(); if (suppressMainClickRef.current) { suppressMainClickRef.current = false; return; } goToGalleryIndex(galleryIndex + 1); }}
+                    aria-label="Next photo"
+                    className="absolute right-2 top-1/2 -translate-y-1/2 z-10 p-1.5 rounded-full bg-white/90 dark:bg-slate-800/90 text-slate-700 dark:text-zinc-200 border border-slate-200 dark:border-slate-700 shadow hover:text-orange-600 dark:hover:text-orange-400 cursor-pointer"
+                  >
+                    <ChevronRight className="w-4 h-4" />
+                  </button>
+                  <span className="absolute bottom-2 left-1/2 -translate-x-1/2 px-2 py-0.5 rounded-md bg-slate-900/60 text-white text-[11px] font-semibold">
+                    {galleryIndex + 1} / {galleryImages.length}
+                  </span>
+                </>
+              )}
+
+            </div>
               )}
 
               {/* Brand Badge */}
@@ -953,7 +1046,13 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
               {!imageError && (
                 <button
                   type="button"
-                  onClick={() => setLightboxOpen(true)}
+                  onClick={() => {
+                    if (suppressMainClickRef.current) {
+                      suppressMainClickRef.current = false;
+                      return;
+                    }
+                    setLightboxOpen(true);
+                  }}
                   aria-label="Enlarge photo"
                   title="Enlarge photo"
                   className="absolute top-3 right-3 p-1.5 rounded-md bg-white/95 dark:bg-slate-800 text-slate-700 dark:text-zinc-200 border border-slate-200 dark:border-slate-700 shadow-2xs hover:text-orange-600 dark:hover:text-orange-400 cursor-pointer"
@@ -963,42 +1062,6 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
               )}
 
             </div>
-
-            {/* Photo gallery thumbnails (hidden when the phone has a single photo) */}
-            {galleryImages.length > 1 && (
-              <div className="flex gap-2 overflow-x-auto pb-1" role="list" aria-label="Phone photos">
-                {galleryImages.map((imgSrc, idx) => {
-                  const isActive = idx === galleryIndex;
-                  const failed = !!thumbErrors[imgSrc];
-                  return (
-                    <button
-                      key={`${imgSrc}-${idx}`}
-                      type="button"
-                      role="listitem"
-                      aria-label={`Photo ${idx + 1} of ${galleryImages.length}`}
-                      onClick={() => setGalleryIndex(idx)}
-                      className={`relative w-14 h-14 sm:w-16 sm:h-16 shrink-0 rounded-lg border bg-white dark:bg-slate-900 overflow-hidden cursor-pointer transition-all ${
-                        isActive
-                          ? 'border-orange-500 ring-2 ring-orange-500/40'
-                          : 'border-slate-200 dark:border-slate-700 hover:border-orange-400'
-                      }`}
-                    >
-                      {failed ? (
-                        <span className="w-full h-full block" style={{ backgroundColor: activeColorHex }} aria-hidden="true" />
-                      ) : (
-                        <img
-                          src={imgSrc}
-                          alt={`${phone.name} photo ${idx + 1}`}
-                          className="w-full h-full object-contain p-1"
-                          loading="lazy"
-                          onError={() => setThumbErrors((prev) => ({ ...prev, [imgSrc]: true }))}
-                        />
-                      )}
-                    </button>
-                  );
-                })}
-              </div>
-            )}
 
             {/* Official Colorways Selection */}
             <div className="space-y-2">
