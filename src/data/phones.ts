@@ -65,6 +65,86 @@ const BRAND_DEFINITIONS: Array<Omit<BrandInfo, 'count'>> = [
     "name": "Nubia",
     "logoText": "NUBIA",
     "slug": "nubia"
+  },
+  {
+    "name": "Huawei",
+    "logoText": "HUAWEI",
+    "slug": "huawei"
+  },
+  {
+    "name": "Nokia",
+    "logoText": "NOKIA",
+    "slug": "nokia"
+  },
+  {
+    "name": "Sparx",
+    "logoText": "SPARX",
+    "slug": "sparx"
+  },
+  {
+    "name": "Itel",
+    "logoText": "ITEL",
+    "slug": "itel"
+  },
+  {
+    "name": "Sego",
+    "logoText": "SEGO",
+    "slug": "sego"
+  },
+  {
+    "name": "Dcode",
+    "logoText": "DCODE",
+    "slug": "dcode"
+  },
+  {
+    "name": "Nothing",
+    "logoText": "NOTHING",
+    "slug": "nothing"
+  },
+  {
+    "name": "Sony",
+    "logoText": "SONY",
+    "slug": "sony"
+  },
+  {
+    "name": "LG",
+    "logoText": "LG",
+    "slug": "lg"
+  },
+  {
+    "name": "ZTE",
+    "logoText": "ZTE",
+    "slug": "zte"
+  },
+  {
+    "name": "Asus",
+    "logoText": "ASUS",
+    "slug": "asus"
+  },
+  {
+    "name": "Lenovo",
+    "logoText": "LENOVO",
+    "slug": "lenovo"
+  },
+  {
+    "name": "QMobile",
+    "logoText": "QMOBILE",
+    "slug": "qmobile"
+  },
+  {
+    "name": "HMD",
+    "logoText": "HMD",
+    "slug": "hmd"
+  },
+  {
+    "name": "GFive",
+    "logoText": "GFIVE",
+    "slug": "gfive"
+  },
+  {
+    "name": "VGO TEL",
+    "logoText": "VGO TEL",
+    "slug": "vgo-tel"
   }
 ];
 
