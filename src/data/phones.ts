@@ -169,18 +169,18 @@ export const PHONES_DATA: PhoneSpec[] = [
       "biometricsAudio": "Face ID TrueDepth facial recognition, Spatial Audio with Dolby Atmos stereo speakers"
     },
     "colors": [
-      "Silver Titanium",
-      "Dark Titanium",
+      "Silver",
+      "Deep Blue",
       "Cosmic Orange"
     ],
     "colorImages": {
-      "Silver Titanium": "/images/apple-iphone-17-pro-max-white-titanium.webp",
-      "Dark Titanium": "/images/apple-iphone-17-pro-max-dark-titanium.webp",
+      "Silver": "/images/apple-iphone-17-pro-max-white-titanium.webp",
+      "Deep Blue": "/images/apple-iphone-17-pro-max-dark-titanium.webp",
       "Cosmic Orange": "/images/apple-iphone-17-pro-max-copper-titanium.webp"
     },
     "colorHexes": {
-      "Silver Titanium": "#e5e7eb",
-      "Dark Titanium": "#2b2f38",
+      "Silver": "#e5e7eb",
+      "Deep Blue": "#2b2f38",
       "Cosmic Orange": "#d97736"
     },
     "popularInCities": [
@@ -419,13 +419,13 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "colorImages": {
       "Titanium Black": "/images/samsung-galaxy-s26-ultra-black.webp",
-      "Titanium Gray": "/images/samsung-galaxy-s26-ultra-gray.webp",
+      "Titanium Gray": "/images/phones/samsung-galaxy-s26-ultra-titanium-gray.webp",
       "Titanium Silver": "/images/samsung-galaxy-s26-ultra-silver.webp",
       "Titanium Blue": "/images/samsung-galaxy-s26-ultra-blue.webp"
     },
     "colorHexes": {
       "Titanium Black": "#2b2b2b",
-      "Titanium Gray": "#635a77",
+      "Titanium Gray": "#9a9a9a",
       "Titanium Silver": "#eceff1",
       "Titanium Blue": "#c2d7e5"
     },
@@ -441,7 +441,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "images": [
       "/images/samsung-galaxy-s26-ultra-black.webp",
-      "/images/samsung-galaxy-s26-ultra-gray.webp",
+      "/images/phones/samsung-galaxy-s26-ultra-titanium-gray.webp",
       "/images/samsung-galaxy-s26-ultra-silver.webp",
       "/images/samsung-galaxy-s26-ultra-blue.webp"
     ],
@@ -478,7 +478,7 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "12GB / 512GB",
         "ram": "12 GB LPDDR5X (+ 8 GB RAM Plus virtual memory)",
         "storage": "512 GB UFS 4.0 ultra-high-speed storage",
-        "pricePKR": 334999,
+        "pricePKR": 323999,
         "officialPricePKR": 469999,
         "marketPriceRangePKR": {
           "min": 330000,
@@ -810,7 +810,7 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "8GB / 256GB",
         "ram": "8 GB (+ 8 GB RAM Plus virtual memory = 16GB)",
         "storage": "256 GB built-in (microSD Card Slot supported up to 1TB via shared SIM slot)",
-        "pricePKR": 84999,
+        "pricePKR": 80499,
         "officialPricePKR": 140999,
         "marketPriceRangePKR": {
           "min": 83000,
@@ -991,10 +991,10 @@ export const PHONES_DATA: PhoneSpec[] = [
     "name": "Tecno Spark 40 Pro Plus",
     "brand": "Tecno",
     "model": "Spark 40 Pro+ (8GB/256GB)",
-    "pricePKR": 74795,
-    "officialPricePKR": 79999,
+    "pricePKR": 74995,
+    "officialPricePKR": 84999,
     "marketPriceRangePKR": {
-      "min": 74795,
+      "min": 74995,
       "max": 84999
     },
     "variants": [
@@ -1003,8 +1003,8 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "8GB / 256GB",
         "ram": "8 GB (+ 8 GB Extended Virtual RAM = 16GB)",
         "storage": "256 GB UFS 2.2 built-in (microSD Card Slot supported up to 1TB)",
-        "pricePKR": 74795,
-        "officialPricePKR": 79999,
+        "pricePKR": 74995,
+        "officialPricePKR": 84999,
         "marketPriceRangePKR": {
           "min": 74795,
           "max": 84999
@@ -1080,15 +1080,15 @@ export const PHONES_DATA: PhoneSpec[] = [
       "/images/phones/tecno-spark-40-pro-plus-pakistan-priceoye-oa58m-500x500.webp",
       "/images/phones/tecno-spark-40-pro-plus-pakistan-priceoye-ahqfm-500x500.webp"
     ],
-    "price": 74795,
+    "price": 74995,
     "metaTitle": "Tecno Spark 40 Pro Plus Price in Pakistan & Specs",
-    "metaDescription": "Official Tecno Spark 40 Pro Plus price in Pakistan starts at Rs. 74,795. Check full specifications (8 GB, 256 GB UFS 2.2 built-in, 50MP main with EIS and rear dual flash, 5200 mAh High-Density Long-Life Battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Tecno Spark 40 Pro Plus price in Pakistan starts at Rs. 74,995. Check full specifications (8 GB, 256 GB UFS 2.2 built-in, 50MP main with EIS and rear dual flash, 5200 mAh High-Density Long-Life Battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "infinix-note-40-pro",
     "name": "Infinix Note 40 Pro",
     "brand": "Infinix",
-    "model": "Note 40 Pro (8GB/256GB)",
+    "model": "Note 40 Pro (8GB/256GB, 12GB/256GB)",
     "pricePKR": 63899,
     "officialPricePKR": 79999,
     "marketPriceRangePKR": {
@@ -1107,6 +1107,18 @@ export const PHONES_DATA: PhoneSpec[] = [
           "min": 62500,
           "max": 65000
         }
+      },
+      {
+        "id": "inf-n40p-12-256",
+        "name": "12GB / 256GB",
+        "ram": "12 GB (+ 12 GB Extended RAM = 24GB)",
+        "storage": "256 GB UFS 2.2 storage",
+        "pricePKR": 63899,
+        "officialPricePKR": 79999,
+        "marketPriceRangePKR": {
+          "min": 63899,
+          "max": 79999
+        }
       }
     ],
     "releaseDate": "April 2024",
@@ -1122,7 +1134,7 @@ export const PHONES_DATA: PhoneSpec[] = [
       "display": "6.78\" 3D Curved AMOLED, 120Hz Refresh Rate, 1080 x 2436 pixels, 1300 nits Peak Brightness, Corning Gorilla Glass",
       "refreshRate": "120Hz 3D Curved AMOLED",
       "processor": "MediaTek Helio G99 Ultimate (6nm) Octa-Core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55) with Cheetah X1 power chip",
-      "ram": "8 GB (+ 8 GB Extended RAM = 16GB)",
+      "ram": "8 GB / 12 GB (+ 8 GB / 12 GB Extended RAM)",
       "storage": "256 GB Internal Storage",
       "mainCamera": "108MP OIS Main Camera (f/1.75, Superzoom 3x Lossless OIS) + 2MP Macro + 2MP Depth with Halo Light LED",
       "selfieCamera": "32MP Front Camera (f/2.2, Dual Flash, 1080p@30fps Video)",
@@ -1464,10 +1476,10 @@ export const PHONES_DATA: PhoneSpec[] = [
     "name": "Xiaomi Redmi Note 13 Pro",
     "brand": "Xiaomi",
     "model": "Redmi Note 13 Pro (8GB/256GB)",
-    "pricePKR": 86995,
-    "officialPricePKR": 74999,
+    "pricePKR": 73995,
+    "officialPricePKR": 84999,
     "marketPriceRangePKR": {
-      "min": 86995,
+      "min": 73995,
       "max": 99999
     },
     "variants": [
@@ -1476,8 +1488,8 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "8GB / 256GB",
         "ram": "8 GB (+ 8 GB Extended RAM = 16GB)",
         "storage": "256 GB UFS 2.2 built-in (microSD Card Slot supported)",
-        "pricePKR": 86995,
-        "officialPricePKR": 74999,
+        "pricePKR": 73995,
+        "officialPricePKR": 84999,
         "marketPriceRangePKR": {
           "min": 86995,
           "max": 99999
@@ -1488,8 +1500,8 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "12GB / 512GB",
         "ram": "12 GB (+ 12 GB Extended RAM = 24GB)",
         "storage": "512 GB UFS 2.2 built-in (microSD Card Slot supported)",
-        "pricePKR": 68999,
-        "officialPricePKR": 89999,
+        "pricePKR": 86995,
+        "officialPricePKR": 99999,
         "marketPriceRangePKR": {
           "min": 67500,
           "max": 71000
@@ -1561,9 +1573,9 @@ export const PHONES_DATA: PhoneSpec[] = [
       "/images/phones/xiaomi-redmi-note-13-pro-pakistan-priceoye-da8y9-500x500.webp",
       "/images/phones/xiaomi-redmi-note-13-pro-pakistan-priceoye-yunsm-500x500.webp"
     ],
-    "price": 86995,
+    "price": 73995,
     "metaTitle": "Xiaomi Redmi Note 13 Pro Price in Pakistan & Specs",
-    "metaDescription": "Official Xiaomi Redmi Note 13 Pro price in Pakistan starts at Rs. 86,995. Check full specifications (8 GB, 256 GB, 200MP Main Sensor, 5000 mAh High-Capacity Battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Xiaomi Redmi Note 13 Pro price in Pakistan starts at Rs. 73,995. Check full specifications (8 GB, 256 GB, 200MP Main Sensor, 5000 mAh High-Capacity Battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "xiaomi-redmi-13",
@@ -1574,7 +1586,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     "officialPricePKR": 44999,
     "marketPriceRangePKR": {
       "min": 39000,
-      "max": 44999
+      "max": 50999
     },
     "variants": [
       {
@@ -1582,8 +1594,8 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "8GB / 128GB",
         "ram": "8 GB (+ 8 GB Virtual Memory Extension = 16GB)",
         "storage": "128 GB built-in (microSD Card Slot supported up to 1TB)",
-        "pricePKR": 44999,
-        "officialPricePKR": 40999,
+        "pricePKR": 50999,
+        "officialPricePKR": 55995,
         "marketPriceRangePKR": {
           "min": 39000,
           "max": 44999
@@ -3545,21 +3557,33 @@ export const PHONES_DATA: PhoneSpec[] = [
     "id": "vivo-v80-lite-5g",
     "name": "Vivo V80 Lite 5G",
     "brand": "Vivo",
-    "model": "V80 Lite 5G (8GB/256GB)",
+    "model": "V80 Lite 5G (8GB/128GB, 8GB/256GB)",
     "pricePKR": 109995,
     "officialPricePKR": 124999,
     "marketPriceRangePKR": {
       "min": 109995,
-      "max": 124999
+      "max": 133495
     },
     "variants": [
+      {
+        "id": "vivo-v80-lite-5g-128gb",
+        "name": "8GB/128GB",
+        "ram": "8 GB LPDDR4X (+8GB Extended RAM)",
+        "storage": "128GB UFS 3.1",
+        "pricePKR": 109995,
+        "officialPricePKR": 124999,
+        "marketPriceRangePKR": {
+          "min": 109995,
+          "max": 124999
+        }
+      },
       {
         "id": "vivo-v80-lite-5g-256gb",
         "name": "8GB/256GB",
         "ram": "8 GB LPDDR4X (+8GB Extended RAM)",
         "storage": "256GB UFS 3.1",
-        "pricePKR": 109995,
-        "officialPricePKR": 124999,
+        "pricePKR": 133495,
+        "officialPricePKR": 149999,
         "marketPriceRangePKR": {
           "min": 109995,
           "max": 124999
@@ -3663,8 +3687,8 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "12GB/512GB",
         "ram": "12 GB LPDDR5X",
         "storage": "512 GB UFS 4.0 Storage",
-        "pricePKR": 485999,
-        "officialPricePKR": 635000,
+        "pricePKR": 469999,
+        "officialPricePKR": 604999,
         "marketPriceRangePKR": {
           "min": 475000,
           "max": 500000
@@ -3882,9 +3906,8 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "colors": [
       "Midnight Black",
-      "Mirror Porcelain White",
-      "Sand Star Green",
-      "Phantom Purple"
+      "Frost Blue",
+      "Lavender Purple"
     ],
     "specs": {
       "display": "6.67-inch CrystalRes AMOLED; 2712 x 1220; 120Hz; Gorilla Glass Victus 2",
@@ -3917,7 +3940,6 @@ export const PHONES_DATA: PhoneSpec[] = [
     "image": "/images/phones/xiaomi-redmi-note-14-pro-plus-pakistan-priceoye-dcuyr-500x500.webp",
     "images": [
       "/images/phones/xiaomi-redmi-note-14-pro-plus-pakistan-priceoye-dcuyr-500x500.webp",
-      "/images/phones/xiaomi-redmi-note-14-pro-plus-pakistan-priceoye-dh643-500x500.webp",
       "/images/phones/xiaomi-redmi-note-14-pro-plus-pakistan-priceoye-futbw-500x500.webp",
       "/images/phones/xiaomi-redmi-note-14-pro-plus-pakistan-priceoye-pqiez-500x500.webp"
     ],
@@ -3927,15 +3949,13 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "colorHexes": {
       "Midnight Black": "#000000",
-      "Mirror Porcelain White": "#FFFFFF",
-      "Sand Star Green": "#C4D8D1",
-      "Phantom Purple": "#8A2BE2"
+      "Frost Blue": "#A9C6DE",
+      "Lavender Purple": "#C3AED6"
     },
     "colorImages": {
       "Midnight Black": "/images/phones/xiaomi-redmi-note-14-pro-plus-pakistan-priceoye-dcuyr-500x500.webp",
-      "Mirror Porcelain White": "/images/phones/xiaomi-redmi-note-14-pro-plus-pakistan-priceoye-dh643-500x500.webp",
-      "Sand Star Green": "/images/phones/xiaomi-redmi-note-14-pro-plus-pakistan-priceoye-futbw-500x500.webp",
-      "Phantom Purple": "/images/phones/xiaomi-redmi-note-14-pro-plus-pakistan-priceoye-pqiez-500x500.webp"
+      "Frost Blue": "/images/phones/xiaomi-redmi-note-14-pro-plus-pakistan-priceoye-futbw-500x500.webp",
+      "Lavender Purple": "/images/phones/xiaomi-redmi-note-14-pro-plus-pakistan-priceoye-pqiez-500x500.webp"
     },
     "price": 139999,
     "popularInCities": [
@@ -4894,7 +4914,7 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "4GB / 128GB",
         "ram": "4GB RAM (+4GB Extended RAM = 8GB)",
         "storage": "128GB Storage",
-        "pricePKR": 26499,
+        "pricePKR": 24499,
         "officialPricePKR": 26499,
         "marketPriceRangePKR": {
           "min": 16999,
@@ -5227,7 +5247,7 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "8GB / 256GB",
         "ram": "8GB LPDDR4X RAM",
         "storage": "256GB Internal Storage",
-        "pricePKR": 52999,
+        "pricePKR": 56499,
         "officialPricePKR": 61999,
         "marketPriceRangePKR": {
           "min": 51500,
@@ -5533,8 +5553,8 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "4GB / 128GB",
         "ram": "4GB RAM + 4GB Expansion",
         "storage": "128GB Internal Storage",
-        "pricePKR": 32999,
-        "officialPricePKR": 36999,
+        "pricePKR": 30999,
+        "officialPricePKR": 31999,
         "marketPriceRangePKR": {
           "min": 32000,
           "max": 36999
@@ -5631,8 +5651,8 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "6GB / 128GB",
         "ram": "6GB LPDDR4X RAM",
         "storage": "128GB eMMC 5.1 Storage",
-        "pricePKR": 38499,
-        "officialPricePKR": 39999,
+        "pricePKR": 36500,
+        "officialPricePKR": 42999,
         "marketPriceRangePKR": {
           "min": 37500,
           "max": 39999
@@ -6008,7 +6028,7 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "4GB / 128GB",
         "ram": "4GB LPDDR4X RAM",
         "storage": "128GB Internal Storage",
-        "pricePKR": 24499,
+        "pricePKR": 23999,
         "officialPricePKR": 27499,
         "marketPriceRangePKR": {
           "min": 24000,
@@ -6106,8 +6126,8 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "12GB / 512GB",
         "ram": "12GB LPDDR5X",
         "storage": "512GB UFS 4.0",
-        "pricePKR": 414999,
-        "officialPricePKR": 439999,
+        "pricePKR": 354999,
+        "officialPricePKR": 459999,
         "marketPriceRangePKR": {
           "min": 414999,
           "max": 439999
@@ -6127,7 +6147,10 @@ export const PHONES_DATA: PhoneSpec[] = [
     "image": "/images/phones/samsung-galaxy-s25-ultra-pakistan-priceoye-bbrjh-500x500.webp",
     "images": [
       "/images/phones/samsung-galaxy-s25-ultra-pakistan-priceoye-bbrjh-500x500.webp",
-      "/images/phones/samsung-galaxy-s25-ultra-pakistan-priceoye-8rng7-500x500.webp"
+      "/images/phones/samsung-galaxy-s25-ultra-pakistan-priceoye-8rng7-500x500.webp",
+      "/images/phones/samsung-galaxy-s25-ultra-titanium-silverblue.webp",
+      "/images/phones/samsung-galaxy-s25-ultra-titanium-gray.webp",
+      "/images/phones/samsung-galaxy-s25-ultra-titanium-black.webp"
     ],
     "specs": {
       "display": "6.9-inch Dynamic LTPO AMOLED 2X, 120Hz, HDR10+, 2600 nits peak brightness, Corning Gorilla Armor 2",
@@ -6157,7 +6180,12 @@ export const PHONES_DATA: PhoneSpec[] = [
       "gaming"
     ],
     "metaTitle": "Samsung Galaxy S25 Ultra Price in Pakistan & Specs | Pak Mobile Arena",
-    "metaDescription": "Samsung Galaxy S25 Ultra price in Pakistan starts at Rs. 354,999. Features Snapdragon 8 Elite, 200MP Quad Camera, 6.9-inch Dynamic AMOLED 2X, and S-Pen."
+    "metaDescription": "Samsung Galaxy S25 Ultra price in Pakistan starts at Rs. 354,999. Features Snapdragon 8 Elite, 200MP Quad Camera, 6.9-inch Dynamic AMOLED 2X, and S-Pen.",
+    "colorImages": {
+      "Titanium Silverblue": "/images/phones/samsung-galaxy-s25-ultra-titanium-silverblue.webp",
+      "Titanium Gray": "/images/phones/samsung-galaxy-s25-ultra-titanium-gray.webp",
+      "Titanium Black": "/images/phones/samsung-galaxy-s25-ultra-titanium-black.webp"
+    }
   },
   {
     "id": "realme-c65",
@@ -6198,7 +6226,9 @@ export const PHONES_DATA: PhoneSpec[] = [
     "image": "/images/phones/realme-c65-pakistan-priceoye-2l7tg-500x500.webp",
     "images": [
       "/images/phones/realme-c65-pakistan-priceoye-2l7tg-500x500.webp",
-      "/images/phones/realme-c65-pakistan-priceoye-c4f59-500x500.webp"
+      "/images/phones/realme-c65-pakistan-priceoye-c4f59-500x500.webp",
+      "/images/phones/realme-c65-starlight-purple.webp",
+      "/images/phones/realme-c65-starlight-black.webp"
     ],
     "specs": {
       "display": "6.67-inch 90Hz Eye Comfort HD+ IPS Display, 625 nits peak, TÜV Rheinland Low Blue Light Certification",
@@ -6223,7 +6253,11 @@ export const PHONES_DATA: PhoneSpec[] = [
       "trending"
     ],
     "metaTitle": "Realme C65 Price in Pakistan & Specs | Pak Mobile Arena",
-    "metaDescription": "Realme C65 official price in Pakistan starts at Rs. 36,799. Features 45W Fast Charging, 5000mAh battery, 50MP AI camera, and 6.67-inch 90Hz display."
+    "metaDescription": "Realme C65 official price in Pakistan starts at Rs. 36,799. Features 45W Fast Charging, 5000mAh battery, 50MP AI camera, and 6.67-inch 90Hz display.",
+    "colorImages": {
+      "Starlight Purple": "/images/phones/realme-c65-starlight-purple.webp",
+      "Starlight Black": "/images/phones/realme-c65-starlight-black.webp"
+    }
   },
   {
     "id": "xiaomi-redmi-a3",
@@ -6232,7 +6266,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     "model": "Redmi A3",
     "pricePKR": 21999,
     "price": 21999,
-    "officialPricePKR": 25999,
+    "officialPricePKR": 23999,
     "marketPriceRangePKR": {
       "min": 21999,
       "max": 25999
@@ -6241,11 +6275,23 @@ export const PHONES_DATA: PhoneSpec[] = [
     "reviewCount": 0,
     "variants": [
       {
+        "id": "xiaomi-redmi-a3-4-64",
+        "name": "4GB / 64GB",
+        "ram": "4GB (+4GB Extended RAM)",
+        "storage": "64GB eMMC 5.1",
+        "pricePKR": 21999,
+        "officialPricePKR": 23999,
+        "marketPriceRangePKR": {
+          "min": 21999,
+          "max": 23999
+        }
+      },
+      {
         "id": "xiaomi-redmi-a3-4-128",
         "name": "4GB / 128GB",
         "ram": "4GB (+4GB Extended RAM)",
         "storage": "128GB eMMC 5.1",
-        "pricePKR": 21999,
+        "pricePKR": 23999,
         "officialPricePKR": 25999,
         "marketPriceRangePKR": {
           "min": 21999,
@@ -6266,7 +6312,10 @@ export const PHONES_DATA: PhoneSpec[] = [
     "image": "/images/phones/xiaomi-redmi-a3-pakistan-priceoye-0sexf-500x500.webp",
     "images": [
       "/images/phones/xiaomi-redmi-a3-pakistan-priceoye-0sexf-500x500.webp",
-      "/images/phones/xiaomi-redmi-a3-pakistan-priceoye-yvadt-500x500.webp"
+      "/images/phones/xiaomi-redmi-a3-pakistan-priceoye-yvadt-500x500.webp",
+      "/images/phones/xiaomi-redmi-a3-midnight-black.webp",
+      "/images/phones/xiaomi-redmi-a3-forest-green.webp",
+      "/images/phones/xiaomi-redmi-a3-star-blue.webp"
     ],
     "specs": {
       "display": "6.71-inch 90Hz Dot Drop HD+ Display, Corning Gorilla Glass 3, DC Dimming Eye Protection",
@@ -6290,7 +6339,12 @@ export const PHONES_DATA: PhoneSpec[] = [
       "battery"
     ],
     "metaTitle": "Xiaomi Redmi A3 Price in Pakistan & Specs | Pak Mobile Arena",
-    "metaDescription": "Xiaomi Redmi A3 official price in Pakistan starts at Rs. 21,999. Features premium circular glass design, 90Hz display, 5000mAh battery, and Type-C."
+    "metaDescription": "Xiaomi Redmi A3 official price in Pakistan starts at Rs. 21,999. Features premium circular glass design, 90Hz display, 5000mAh battery, and Type-C.",
+    "colorImages": {
+      "Midnight Black": "/images/phones/xiaomi-redmi-a3-midnight-black.webp",
+      "Forest Green": "/images/phones/xiaomi-redmi-a3-forest-green.webp",
+      "Star Blue": "/images/phones/xiaomi-redmi-a3-star-blue.webp"
+    }
   },
   {
     "id": "honor-x7b",
@@ -6333,7 +6387,10 @@ export const PHONES_DATA: PhoneSpec[] = [
     "image": "/images/phones/honor-x7b-pakistan-priceoye-e84gh-500x500.webp",
     "images": [
       "/images/phones/honor-x7b-pakistan-priceoye-e84gh-500x500.webp",
-      "/images/phones/honor-x7b-pakistan-priceoye-inzkg-500x500.webp"
+      "/images/phones/honor-x7b-pakistan-priceoye-inzkg-500x500.webp",
+      "/images/phones/honor-x7b-flowing-silver.webp",
+      "/images/phones/honor-x7b-emerald-green.webp",
+      "/images/phones/honor-x7b-midnight-black.webp"
     ],
     "specs": {
       "display": "6.8-inch 90Hz FHD+ TFT LCD Ultra-Large Sunlight Display, 850 nits peak, TÜV Rheinland Flicker Free",
@@ -6358,7 +6415,12 @@ export const PHONES_DATA: PhoneSpec[] = [
       "budget"
     ],
     "metaTitle": "Honor X7b Price in Pakistan & Specs | Pak Mobile Arena",
-    "metaDescription": "Honor X7b official price in Pakistan starts at Rs. 46,500. Features 6000mAh battery, 108MP matrix camera, 6.8-inch FHD+ 90Hz screen, and 35W SuperCharge."
+    "metaDescription": "Honor X7b official price in Pakistan starts at Rs. 46,500. Features 6000mAh battery, 108MP matrix camera, 6.8-inch FHD+ 90Hz screen, and 35W SuperCharge.",
+    "colorImages": {
+      "Flowing Silver": "/images/phones/honor-x7b-flowing-silver.webp",
+      "Emerald Green": "/images/phones/honor-x7b-emerald-green.webp",
+      "Midnight Black": "/images/phones/honor-x7b-midnight-black.webp"
+    }
   },
   {
     "id": "vivo-y03",
@@ -6399,7 +6461,9 @@ export const PHONES_DATA: PhoneSpec[] = [
     "image": "/images/phones/vivo-y03-pakistan-priceoye-k5v2s-500x500.webp",
     "images": [
       "/images/phones/vivo-y03-pakistan-priceoye-k5v2s-500x500.webp",
-      "/images/phones/vivo-y03-pakistan-priceoye-98169-500x500.webp"
+      "/images/phones/vivo-y03-pakistan-priceoye-98169-500x500.webp",
+      "/images/phones/vivo-y03-space-black.webp",
+      "/images/phones/vivo-y03-gem-green.webp"
     ],
     "specs": {
       "display": "6.56-inch 90Hz Sunlight IPS LCD Display, TÜV Rheinland Low Blue Light Certification",
@@ -6423,7 +6487,11 @@ export const PHONES_DATA: PhoneSpec[] = [
       "trending"
     ],
     "metaTitle": "Vivo Y03 Price in Pakistan & Specs | Pak Mobile Arena",
-    "metaDescription": "Vivo Y03 official price in Pakistan starts at Rs. 25,999. Features Helio G85 processor, 90Hz sunlight display, 5000mAh battery, and IP54 resistance."
+    "metaDescription": "Vivo Y03 official price in Pakistan starts at Rs. 25,999. Features Helio G85 processor, 90Hz sunlight display, 5000mAh battery, and IP54 resistance.",
+    "colorImages": {
+      "Space Black": "/images/phones/vivo-y03-space-black.webp",
+      "Gem Green": "/images/phones/vivo-y03-gem-green.webp"
+    }
   },
   {
     "id": "infinix-hot-50i",
@@ -6800,7 +6868,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     "model": "Y17s",
     "pricePKR": 32499,
     "price": 32499,
-    "officialPricePKR": 36999,
+    "officialPricePKR": 34999,
     "marketPriceRangePKR": {
       "min": 32499,
       "max": 36999
@@ -6809,12 +6877,24 @@ export const PHONES_DATA: PhoneSpec[] = [
     "reviewCount": 0,
     "variants": [
       {
+        "id": "vivo-y17s-4-128",
+        "name": "4GB / 128GB",
+        "ram": "4GB LPDDR4X (+4GB Extended RAM)",
+        "storage": "128GB eMMC 5.1",
+        "pricePKR": 32499,
+        "officialPricePKR": 34999,
+        "marketPriceRangePKR": {
+          "min": 32499,
+          "max": 34999
+        }
+      },
+      {
         "id": "vivo-y17s-6-128",
         "name": "6GB / 128GB",
         "ram": "6GB LPDDR4X (+6GB Extended RAM)",
         "storage": "128GB eMMC 5.1",
-        "pricePKR": 32499,
-        "officialPricePKR": 36999,
+        "pricePKR": 36499,
+        "officialPricePKR": 39999,
         "marketPriceRangePKR": {
           "min": 32499,
           "max": 36999
@@ -6994,7 +7074,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     "officialPricePKR": 30999,
     "marketPriceRangePKR": {
       "min": 29599,
-      "max": 30999
+      "max": 33999
     },
     "rating": 0,
     "reviewCount": 0,
@@ -7016,8 +7096,8 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "8GB / 256GB",
         "ram": "8GB LPDDR4X (+8GB Extended RAM = 16GB)",
         "storage": "256GB UFS 2.2 Storage",
-        "pricePKR": 31999,
-        "officialPricePKR": 34999,
+        "pricePKR": 33999,
+        "officialPricePKR": 36999,
         "marketPriceRangePKR": {
           "min": 31999,
           "max": 34999
@@ -7106,7 +7186,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     "model": "Smart 8",
     "pricePKR": 19999,
     "price": 19999,
-    "officialPricePKR": 23999,
+    "officialPricePKR": 19999,
     "marketPriceRangePKR": {
       "min": 19999,
       "max": 23999
@@ -7115,12 +7195,24 @@ export const PHONES_DATA: PhoneSpec[] = [
     "reviewCount": 0,
     "variants": [
       {
+        "id": "infinix-smart-8-3-64",
+        "name": "3GB / 64GB",
+        "ram": "3GB RAM (+3GB Extended RAM = 6GB)",
+        "storage": "64GB Built-in Storage",
+        "pricePKR": 19999,
+        "officialPricePKR": 19999,
+        "marketPriceRangePKR": {
+          "min": 19999,
+          "max": 19999
+        }
+      },
+      {
         "id": "infinix-smart-8-4-64",
         "name": "4GB / 64GB",
         "ram": "4GB RAM (+4GB Extended RAM = 8GB)",
         "storage": "64GB Built-in Storage",
-        "pricePKR": 19999,
-        "officialPricePKR": 23999,
+        "pricePKR": 22599,
+        "officialPricePKR": 24999,
         "marketPriceRangePKR": {
           "min": 19999,
           "max": 23999
@@ -7316,7 +7408,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     "model": "C51",
     "pricePKR": 23199,
     "price": 23199,
-    "officialPricePKR": 27999,
+    "officialPricePKR": 25999,
     "marketPriceRangePKR": {
       "min": 23199,
       "max": 25999
@@ -7325,12 +7417,24 @@ export const PHONES_DATA: PhoneSpec[] = [
     "reviewCount": 0,
     "variants": [
       {
+        "id": "realme-c51-3-64",
+        "name": "3GB / 64GB",
+        "ram": "3GB LPDDR4X (+3GB Dynamic RAM = 6GB)",
+        "storage": "64GB Built-in Storage",
+        "pricePKR": 23199,
+        "officialPricePKR": 25999,
+        "marketPriceRangePKR": {
+          "min": 23199,
+          "max": 25999
+        }
+      },
+      {
         "id": "realme-c51-4-64",
         "name": "4GB / 64GB",
         "ram": "4GB LPDDR4X (+4GB Dynamic RAM = 8GB)",
         "storage": "64GB Built-in Storage",
-        "pricePKR": 23199,
-        "officialPricePKR": 27999,
+        "pricePKR": 24999,
+        "officialPricePKR": 28999,
         "marketPriceRangePKR": {
           "min": 23199,
           "max": 25999
@@ -7518,20 +7622,32 @@ export const PHONES_DATA: PhoneSpec[] = [
     "model": "Spark 20",
     "pricePKR": 27499,
     "price": 27499,
-    "officialPricePKR": 34999,
+    "officialPricePKR": 32999,
     "marketPriceRangePKR": {
       "min": 27499,
-      "max": 32999
+      "max": 33100
     },
     "rating": 0,
     "reviewCount": 0,
     "variants": [
       {
+        "id": "tecno-spark-20-8-128",
+        "name": "8GB / 128GB",
+        "ram": "8GB LPDDR4X (+8GB Extended RAM = 16GB)",
+        "storage": "128GB Built-in Storage",
+        "pricePKR": 27499,
+        "officialPricePKR": 32999,
+        "marketPriceRangePKR": {
+          "min": 27499,
+          "max": 32999
+        }
+      },
+      {
         "id": "tecno-spark-20-8-256",
         "name": "8GB / 256GB",
         "ram": "8GB LPDDR4X (+8GB Extended RAM = 16GB)",
         "storage": "256GB Built-in Storage",
-        "pricePKR": 27499,
+        "pricePKR": 33100,
         "officialPricePKR": 34999,
         "marketPriceRangePKR": {
           "min": 27499,
@@ -7613,7 +7729,7 @@ export const PHONES_DATA: PhoneSpec[] = [
       "under-35k"
     ],
     "metaTitle": "Tecno Spark 20 Price in Pakistan & Detailed Specs | Pak Mobile Arena",
-    "metaDescription": "Tecno Spark 20 price in Pakistan is Rs. 27,499 for 256GB. Offers 32MP Glowing Selfie, 50MP camera, dual stereo speakers, 90Hz Dynamic Port display."
+    "metaDescription": "Tecno Spark 20 price in Pakistan is Rs. 27,499 for 128GB. Offers 32MP Glowing Selfie, 50MP camera, dual stereo speakers, 90Hz Dynamic Port display."
   },
   {
     "id": "vivo-y27s",
@@ -7728,9 +7844,9 @@ export const PHONES_DATA: PhoneSpec[] = [
     "name": "Vivo Y36",
     "brand": "Vivo",
     "model": "Y36",
-    "pricePKR": 48999,
-    "price": 48999,
-    "officialPricePKR": 52999,
+    "pricePKR": 48899,
+    "price": 48899,
+    "officialPricePKR": 49999,
     "marketPriceRangePKR": {
       "min": 48499,
       "max": 52999
@@ -7743,8 +7859,8 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "8GB / 128GB",
         "ram": "8GB LPDDR4X (+8GB Extended RAM 3.0 = 16GB)",
         "storage": "128GB UFS 2.2 Storage",
-        "pricePKR": 48999,
-        "officialPricePKR": 52999,
+        "pricePKR": 49999,
+        "officialPricePKR": 49999,
         "marketPriceRangePKR": {
           "min": 48499,
           "max": 52999
@@ -7755,8 +7871,8 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "8GB / 256GB",
         "ram": "8GB LPDDR4X (+8GB Extended RAM 3.0 = 16GB)",
         "storage": "256GB UFS 2.2 Storage",
-        "pricePKR": 54999,
-        "officialPricePKR": 58999,
+        "pricePKR": 48899,
+        "officialPricePKR": 54999,
         "marketPriceRangePKR": {
           "min": 54499,
           "max": 58999
@@ -7834,7 +7950,7 @@ export const PHONES_DATA: PhoneSpec[] = [
       "under-55k"
     ],
     "metaTitle": "Vivo Y36 Price in Pakistan & Authentic Specs | Pak Mobile Arena",
-    "metaDescription": "Vivo Y36 price in Pakistan is Rs. 48,999. Offers Fluorite AG Glass design, 44W FlashCharge, 50MP camera, 16MP selfie, 90Hz FHD+ screen, IP54 and verified official status."
+    "metaDescription": "Vivo Y36 price in Pakistan is Rs. 48,899. Offers Fluorite AG Glass design, 44W FlashCharge, 50MP camera, 16MP selfie, 90Hz FHD+ screen, IP54 and verified official status."
   },
   {
     "id": "xiaomi-redmi-12",
@@ -7843,20 +7959,32 @@ export const PHONES_DATA: PhoneSpec[] = [
     "model": "Redmi 12",
     "pricePKR": 33499,
     "price": 33499,
-    "officialPricePKR": 37999,
+    "officialPricePKR": 35999,
     "marketPriceRangePKR": {
       "min": 33499,
-      "max": 35999
+      "max": 37999
     },
     "rating": 0,
     "reviewCount": 0,
     "variants": [
       {
+        "id": "xiaomi-redmi-12-4-128",
+        "name": "4GB / 128GB",
+        "ram": "4GB LPDDR4X (+4GB Memory Extension = 8GB)",
+        "storage": "128GB eMMC 5.1 Storage",
+        "pricePKR": 33499,
+        "officialPricePKR": 35999,
+        "marketPriceRangePKR": {
+          "min": 33499,
+          "max": 35999
+        }
+      },
+      {
         "id": "xiaomi-redmi-12-8-128",
         "name": "8GB / 128GB",
         "ram": "8GB LPDDR4X (+8GB Memory Extension = 16GB)",
         "storage": "128GB eMMC 5.1 Storage",
-        "pricePKR": 33499,
+        "pricePKR": 33999,
         "officialPricePKR": 37999,
         "marketPriceRangePKR": {
           "min": 33499,
@@ -7868,7 +7996,7 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "8GB / 256GB",
         "ram": "8GB LPDDR4X (+8GB Memory Extension = 16GB)",
         "storage": "256GB eMMC 5.1 Storage",
-        "pricePKR": 38999,
+        "pricePKR": 37999,
         "officialPricePKR": 41999,
         "marketPriceRangePKR": {
           "min": 38499,
@@ -7950,693 +8078,6 @@ export const PHONES_DATA: PhoneSpec[] = [
     "metaDescription": "Xiaomi Redmi 12 price in Pakistan is Rs. 33,499. Featuring premium glass back, 50MP triple camera with 120° ultra-wide, 90Hz FHD+ screen, IP53 rating."
   },
   {
-    "id": "oppo-a7-pro",
-    "name": "Oppo A7 Pro",
-    "brand": "Oppo",
-    "model": "A7 Pro 5G (8GB/128GB)",
-    "pricePKR": 139999,
-    "officialPricePKR": 139999,
-    "marketPriceRangePKR": {
-      "min": 135999,
-      "max": 143999
-    },
-    "variants": [
-      {
-        "id": "a7-pro-8-128",
-        "name": "8GB / 128GB",
-        "ram": "8 GB LPDDR4X",
-        "storage": "128 GB (UFS 2.2, microSDXC supported)",
-        "pricePKR": 139999,
-        "officialPricePKR": 139999,
-        "marketPriceRangePKR": {
-          "min": 135999,
-          "max": 143999
-        }
-      },
-      {
-        "id": "a7-pro-8-256",
-        "name": "8GB / 256GB",
-        "ram": "8 GB LPDDR4X",
-        "storage": "256 GB (UFS 2.2, microSDXC supported)",
-        "pricePKR": 159999,
-        "officialPricePKR": 159999,
-        "marketPriceRangePKR": {
-          "min": 154999,
-          "max": 164999
-        }
-      }
-    ],
-    "releaseDate": "November 2026",
-    "rating": 0,
-    "reviewCount": 0,
-    "image": "/images/phones/oppo-a7-pro-5g-pakistan-priceoye-41bw2-500x500.webp",
-    "tags": [
-      "5g",
-      "battery",
-      "camera"
-    ],
-    "specs": {
-      "display": "6.57\" Flexible AMOLED, FHD+ 2372 x 1080 pixels, 120Hz Adaptive Refresh Rate, 1400 nits HBM Peak Brightness, 100% DCI-P3, Crystal Guard protection",
-      "refreshRate": "120Hz Flexible AMOLED",
-      "processor": "MediaTek Dimensity 6360 Max (6nm) Octa-Core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55) with Mali-G57 MC2 GPU",
-      "ram": "8 GB LPDDR4X",
-      "storage": "128 GB / 256 GB (UFS 2.2, microSDXC supported)",
-      "mainCamera": "50MP Main (f/1.9, PDAF, OIS) + 2MP Monochrome (f/2.4) with LED flash, HDR, panorama",
-      "selfieCamera": "8MP Front Camera (f/2.1, 25mm wide)",
-      "battery": "8000 mAh Si/C Li-Ion (rated 7820 mAh)",
-      "charging": "45W SUPERVOOC wired (45W UFCS/PPS, 13.5W PD), 10W reverse wired",
-      "os": "Android 16 with ColorOS 16.0",
-      "network": "5G Dual SIM (Nano-SIM, dual stand-by), 4G LTE, eSIM not supported",
-      "resolution": "FHD+ AMOLED (2372 x 1080 pixels), ~397 ppi",
-      "peakBrightness": "1400 nits HBM, 800 nits typical",
-      "hdrSupport": "Not specified",
-      "dimensions": "159.08 x 75.81 x 8.80 mm, 205g",
-      "buildMaterials": "Glass front, plastic frame, plastic back",
-      "simSlot": "Dual Nano-SIM + microSDXC (eSIM not supported)",
-      "waterResistance": "IP68/IP69K dust and water resistant (up to 1.5m for 30 mins)",
-      "stabilization": "OIS on 50MP main sensor + gyro-EIS",
-      "videoRecording": "2.5K @ 30fps (via OTA), 1080p @ 30/60fps with gyro-EIS",
-      "opticsFeatures": "50MP main with PDAF, 2MP monochrome, Night, Portrait, Underwater mode, dual-view video",
-      "frontVideoRecording": "1080p @ 30fps",
-      "wirelessCharging": "Not supported (45W wired SUPERVOOC)",
-      "wifiBluetooth": "Wi-Fi 5 (802.11ac dual-band), Bluetooth 5.4, NFC",
-      "specialHardware": "Infrared port, under-display optical fingerprint, face recognition",
-      "biometricsAudio": "Under-display optical fingerprint scanner, face recognition, loudspeaker (3.5mm jack: No)"
-    },
-    "colors": [
-      "Shine Titanium",
-      "Surfing Blue"
-    ],
-    "colorHexes": {
-      "Shine Titanium": "#C9CDD3",
-      "Surfing Blue": "#2E6FB7"
-    },
-    "images": [
-      "/images/phones/oppo-a7-pro-5g-pakistan-priceoye-41bw2-500x500.webp"
-    ],
-    "price": 139999,
-    "metaTitle": "Oppo A7 Pro Price in Pakistan & Specs",
-    "metaDescription": "Official Oppo A7 Pro price in Pakistan starts at Rs. 139,999. Check full specifications (8 GB, 128 GB built-in, 50MP main with OIS, 8000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
-  },
-  {
-    "id": "motorola-edge-70-pro",
-    "name": "Motorola Edge 70 Pro",
-    "brand": "Motorola",
-    "model": "Edge 70 Pro (12GB/512GB)",
-    "pricePKR": 169749,
-    "officialPricePKR": 174999,
-    "marketPriceRangePKR": {
-      "min": 164999,
-      "max": 174999
-    },
-    "variants": [
-      {
-        "id": "edge-70-pro-12-512",
-        "name": "12GB / 512GB",
-        "ram": "12 GB LPDDR5X",
-        "storage": "512 GB (UFS 4.1, no card slot)",
-        "pricePKR": 169749,
-        "officialPricePKR": 174999,
-        "marketPriceRangePKR": {
-          "min": 164999,
-          "max": 174999
-        }
-      }
-    ],
-    "releaseDate": "November 2026",
-    "rating": 0,
-    "reviewCount": 0,
-    "image": "/images/phones/motorola-edge-70-pro-pakistan-priceoye-qhfj0-500x500.webp",
-    "tags": [
-      "flagship",
-      "5g",
-      "camera"
-    ],
-    "specs": {
-      "display": "6.78\" Extreme AMOLED, 1.5K 1272 x 2772 pixels, 144Hz Refresh Rate, 5200 nits Peak Brightness, HDR, Corning Gorilla Glass 7i, Pantone Validated",
-      "refreshRate": "144Hz Extreme AMOLED",
-      "processor": "MediaTek Dimensity 8500 Extreme (4nm) Octa-Core (1x3.4 GHz + 3x3.2 GHz + 4x2.2 GHz Cortex-A725) with Mali-G720 MC8 GPU",
-      "ram": "12 GB LPDDR5X",
-      "storage": "512 GB (UFS 4.1, no card slot)",
-      "mainCamera": "50MP Main Sony LYTIA 710 (f/1.8, PDAF, OIS) + 50MP Periscope Telephoto (f/2.5, 3.5x optical zoom, OIS) + 50MP Ultra-Wide (f/2.0, 122°, macro) with LED flash, HDR, panorama, 50x Super Zoom Pro",
-      "selfieCamera": "50MP Front Camera (f/1.9, PDAF, Quad Pixel)",
-      "battery": "6500 mAh Si/C Li-Ion (rated 6300 mAh)",
-      "charging": "90W TurboPower wired (charger sold separately), 15W wireless (region-dependent), 10W reverse wireless",
-      "os": "Android 16 with Hello UI and moto ai (3 major Android upgrades)",
-      "network": "5G Dual SIM (Nano-SIM + eSIM / Nano-SIM + Nano-SIM, variant-dependent)",
-      "resolution": "1.5K Extreme AMOLED (1272 x 2772 pixels), ~450 ppi",
-      "peakBrightness": "5200 nits peak, 1800 nits HBM",
-      "hdrSupport": "HDR10+, Pantone Validated display",
-      "dimensions": "162.7 x 75.6 x 7.2 mm, 183g",
-      "buildMaterials": "Corning Gorilla Glass 7i front, plastic frame, silicone polymer (eco-leather) back",
-      "simSlot": "Nano-SIM + eSIM / Nano-SIM + Nano-SIM (variant-dependent)",
-      "waterResistance": "IP68/IP69 dust and water resistant, MIL-STD-810H compliant",
-      "stabilization": "OIS on main and periscope telephoto + gyro-EIS",
-      "videoRecording": "4K @ 30/60/120fps, 1080p @ 30/60/120/240fps with gyro-EIS, HDR10+",
-      "opticsFeatures": "50MP Sony LYTIA 710 main, 50MP periscope 3.5x optical zoom, 50MP ultrawide 122° macro, 50x Super Zoom Pro (AI), Pantone Validated colour",
-      "frontVideoRecording": "4K @ 30fps, 1080p @ 30/120fps",
-      "wirelessCharging": "15W wireless (region-dependent), 10W reverse wireless",
-      "wifiBluetooth": "Wi-Fi 7 (802.11be tri-band), Bluetooth 5.4, NFC",
-      "specialHardware": "MIL-STD-810H, Smart Connect, moto ai, vapour chamber cooling, Pantone Validated display",
-      "biometricsAudio": "Under-display optical fingerprint scanner, stereo speakers with Dolby Atmos (3.5mm jack: No)"
-    },
-    "colors": [
-      "Pantone Titan",
-      "Pantone Zinfandel",
-      "Pantone Chicory Coffee",
-      "Pantone Lily White"
-    ],
-    "colorHexes": {
-      "Pantone Titan": "#8A8D91",
-      "Pantone Zinfandel": "#7B2D43",
-      "Pantone Chicory Coffee": "#6B4A3A",
-      "Pantone Lily White": "#F5F2EA"
-    },
-    "images": [
-      "/images/phones/motorola-edge-70-pro-pakistan-priceoye-qhfj0-500x500.webp"
-    ],
-    "price": 169749,
-    "metaTitle": "Motorola Edge 70 Pro Price in Pakistan & Specs",
-    "metaDescription": "Official Motorola Edge 70 Pro price in Pakistan starts at Rs. 169,749. Check full specifications (12 GB, 512 GB built-in, 50MP triple camera with 3.5x periscope zoom, 6500 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
-  },
-  {
-    "id": "samsung-galaxy-a08",
-    "name": "Samsung Galaxy A08",
-    "brand": "Samsung",
-    "model": "Galaxy A08 (4GB/64GB)",
-    "pricePKR": 55999,
-    "officialPricePKR": 55999,
-    "marketPriceRangePKR": {
-      "min": 53999,
-      "max": 57999
-    },
-    "variants": [
-      {
-        "id": "a08-4-64",
-        "name": "4GB / 64GB",
-        "ram": "4 GB",
-        "storage": "64 GB (microSDXC dedicated slot up to 2TB)",
-        "pricePKR": 55999,
-        "officialPricePKR": 55999,
-        "marketPriceRangePKR": {
-          "min": 53999,
-          "max": 57999
-        }
-      },
-      {
-        "id": "a08-4-128",
-        "name": "4GB / 128GB",
-        "ram": "4 GB",
-        "storage": "128 GB (microSDXC dedicated slot up to 2TB)",
-        "pricePKR": 67999,
-        "officialPricePKR": 67999,
-        "marketPriceRangePKR": {
-          "min": 65999,
-          "max": 69999
-        }
-      },
-      {
-        "id": "a08-6-128",
-        "name": "6GB / 128GB",
-        "ram": "6 GB",
-        "storage": "128 GB (microSDXC dedicated slot up to 2TB)",
-        "pricePKR": 78999,
-        "officialPricePKR": 78999,
-        "marketPriceRangePKR": {
-          "min": 76999,
-          "max": 80999
-        }
-      }
-    ],
-    "releaseDate": "November 2026",
-    "rating": 0,
-    "reviewCount": 0,
-    "image": "/images/phones/samsung-galaxy-a08-pakistan-priceoye-wb3os-500x500.webp",
-    "tags": [
-      "budget",
-      "battery"
-    ],
-    "specs": {
-      "display": "6.7\" PLS LCD, HD+ 720 x 1600 pixels, 90Hz Refresh Rate, Infinity-U notch",
-      "refreshRate": "90Hz PLS LCD",
-      "processor": "MediaTek Helio G99 (6nm) Octa-Core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55) with Mali-G57 MC2 GPU",
-      "ram": "4 GB / 6 GB",
-      "storage": "64 GB / 128 GB (microSDXC dedicated slot up to 2TB)",
-      "mainCamera": "50MP Main (f/1.8, PDAF) + 2MP Depth (f/2.4) with LED flash, digital zoom up to 10x",
-      "selfieCamera": "8MP Front Camera (f/2.0)",
-      "battery": "6000 mAh Li-Ion (rated minimum 5830 mAh)",
-      "charging": "25W wired fast charging",
-      "os": "Android 17 with One UI 9 (6 major OS upgrades & 6 years security updates)",
-      "network": "4G LTE Dual SIM (Nano-SIM, dual stand-by), no 5G",
-      "resolution": "HD+ PLS LCD (1600 x 720 pixels), 20:9 ratio (~262 ppi)",
-      "peakBrightness": "Not specified",
-      "hdrSupport": "Not specified",
-      "dimensions": "167.4 x 77.4 x 8.0 mm, 197g",
-      "buildMaterials": "Glass front, plastic back, plastic frame",
-      "simSlot": "Dual Nano-SIM with dedicated microSD slot (SIM 1 + SIM 2 + MicroSD)",
-      "waterResistance": "IP64 dust and splash resistant",
-      "stabilization": "No OIS (Samsung official); EIS not specified",
-      "videoRecording": "1080p @ 30fps, slow motion 120fps @ HD",
-      "opticsFeatures": "50MP main with PDAF, 2MP depth sensor, LED flash",
-      "frontVideoRecording": "1080p @ 30fps",
-      "wirelessCharging": "Not supported (25W wired charging)",
-      "wifiBluetooth": "Wi-Fi 5 (802.11ac dual-band), Bluetooth 5.3, USB Type-C 2.0",
-      "specialHardware": "Samsung Knox Vault, Circle to Search, RAM Plus",
-      "biometricsAudio": "Side-mounted fingerprint scanner, mono loudspeaker, 3.5mm headphone jack"
-    },
-    "colors": [
-      "Dark Blue",
-      "Silver",
-      "Green"
-    ],
-    "colorHexes": {
-      "Dark Blue": "#1E3A8A",
-      "Silver": "#C0C0C0",
-      "Green": "#2E7D32"
-    },
-    "images": [
-      "/images/phones/samsung-galaxy-a08-pakistan-priceoye-wb3os-500x500.webp"
-    ],
-    "price": 55999,
-    "metaTitle": "Samsung Galaxy A08 Price in Pakistan & Specs",
-    "metaDescription": "Official Samsung Galaxy A08 price in Pakistan starts at Rs. 55,999. Check full specifications (4 GB, 64 GB built-in, 50MP main camera, 6000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
-  },
-  {
-    "id": "samsung-galaxy-a18",
-    "name": "Samsung Galaxy A18",
-    "brand": "Samsung",
-    "model": "Galaxy A18 (8GB/128GB)",
-    "pricePKR": 99999,
-    "officialPricePKR": 99999,
-    "marketPriceRangePKR": {
-      "min": 96999,
-      "max": 102999
-    },
-    "variants": [
-      {
-        "id": "a18-8-128",
-        "name": "8GB / 128GB",
-        "ram": "8 GB",
-        "storage": "128 GB (microSDXC up to 2TB via hybrid slot)",
-        "pricePKR": 99999,
-        "officialPricePKR": 99999,
-        "marketPriceRangePKR": {
-          "min": 96999,
-          "max": 102999
-        }
-      },
-      {
-        "id": "a18-8-256",
-        "name": "8GB / 256GB",
-        "ram": "8 GB",
-        "storage": "256 GB (microSDXC up to 2TB via hybrid slot)",
-        "pricePKR": 122500,
-        "officialPricePKR": 122500,
-        "marketPriceRangePKR": {
-          "min": 118999,
-          "max": 125999
-        }
-      }
-    ],
-    "releaseDate": "November 2026",
-    "rating": 0,
-    "reviewCount": 0,
-    "image": "/images/phones/samsung-galaxy-a18-pakistan-priceoye-iy9xk-500x500.webp",
-    "tags": [
-      "trending",
-      "camera"
-    ],
-    "specs": {
-      "display": "6.7\" Super AMOLED, FHD+ 1080 x 2340 pixels, 90Hz Refresh Rate, 800 nits HBM, Corning Gorilla Glass 3, Infinity-U notch",
-      "refreshRate": "90Hz Super AMOLED",
-      "processor": "Samsung Exynos 1610 (5nm) Octa-Core (2x2.4 GHz Cortex-A7X & 6x2.0 GHz Cortex-A55) with Mali-G68 GPU",
-      "ram": "8 GB",
-      "storage": "128 GB / 256 GB (microSDXC up to 2TB via hybrid slot)",
-      "mainCamera": "50MP Main (f/1.8, PDAF, OIS) + 5MP Ultra-Wide (f/2.2) + 2MP Macro (f/2.4) with LED flash, panorama, photo HDR",
-      "selfieCamera": "13MP Front Camera (f/2.0)",
-      "battery": "5000 mAh Li-Po",
-      "charging": "25W wired fast charging (50% in 30 mins)",
-      "os": "Android 17 with One UI 9 (6 major OS upgrades & 6 years security updates)",
-      "network": "4G LTE Dual SIM (Nano-SIM, dual stand-by), no 5G on Pakistan 4G variant",
-      "resolution": "FHD+ Super AMOLED (2340 x 1080 pixels), 19.5:9 ratio (~385 ppi)",
-      "peakBrightness": "800 nits HBM",
-      "hdrSupport": "Not specified",
-      "dimensions": "164.4 x 77.9 x 7.7 mm, 196g",
-      "buildMaterials": "Glass front (Corning Gorilla Glass 3), plastic back, plastic frame",
-      "simSlot": "Hybrid Dual SIM (Nano-SIM, dual stand-by, shares slot with microSD)",
-      "waterResistance": "IP64 dust and splash resistant",
-      "stabilization": "OIS on 50MP main sensor + gyro-EIS",
-      "videoRecording": "1080p @ 30fps, slow motion 120fps @ HD",
-      "opticsFeatures": "50MP main with PDAF, 5MP ultra-wide, 2MP macro, LED flash, panorama, photo HDR, gyro-EIS video",
-      "frontVideoRecording": "1080p @ 30fps",
-      "wirelessCharging": "Not supported (25W wired charging)",
-      "wifiBluetooth": "Wi-Fi 5 (802.11ac dual-band), Bluetooth 5.3, NFC, USB Type-C 2.0",
-      "specialHardware": "Samsung Knox Vault, Circle to Search, RAM Plus",
-      "biometricsAudio": "Side-mounted fingerprint scanner, mono loudspeaker (3.5mm jack: No)"
-    },
-    "colors": [
-      "Black",
-      "Silver",
-      "Light Blue"
-    ],
-    "colorHexes": {
-      "Black": "#111111",
-      "Silver": "#C0C0C0",
-      "Light Blue": "#7FB3D5"
-    },
-    "images": [
-      "/images/phones/samsung-galaxy-a18-pakistan-priceoye-iy9xk-500x500.webp"
-    ],
-    "price": 95995,
-    "metaTitle": "Samsung Galaxy A18 Price in Pakistan & Specs",
-    "metaDescription": "Official Samsung Galaxy A18 price in Pakistan starts at Rs. 99,999. Check full specifications (8 GB, 128 GB built-in, 50MP triple camera, 5000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
-  },
-  {
-    "id": "honor-x9e-pro",
-    "name": "Honor X9e Pro",
-    "brand": "Honor",
-    "model": "X9e Pro 5G (8GB/256GB)",
-    "pricePKR": 119999,
-    "officialPricePKR": 119999,
-    "marketPriceRangePKR": {
-      "min": 115999,
-      "max": 123999
-    },
-    "variants": [
-      {
-        "id": "x9e-pro-8-256",
-        "name": "8GB / 256GB",
-        "ram": "8 GB (RAM expansion up to 24GB virtual)",
-        "storage": "256 GB built-in (no microSD slot)",
-        "pricePKR": 119999,
-        "officialPricePKR": 119999,
-        "marketPriceRangePKR": {
-          "min": 115999,
-          "max": 123999
-        }
-      },
-      {
-        "id": "x9e-pro-12-256",
-        "name": "12GB / 256GB",
-        "ram": "12 GB (RAM expansion up to 24GB virtual)",
-        "storage": "256 GB built-in (no microSD slot)",
-        "pricePKR": 154999,
-        "officialPricePKR": 154999,
-        "marketPriceRangePKR": {
-          "min": 149999,
-          "max": 159999
-        }
-      }
-    ],
-    "releaseDate": "November 2026",
-    "rating": 0,
-    "reviewCount": 0,
-    "image": "/images/phones/honor-x9e-pro-pakistan-priceoye-phlpr-500x500.webp",
-    "tags": [
-      "5g",
-      "battery",
-      "camera"
-    ],
-    "specs": {
-      "display": "6.8\" LTPS AMOLED, 1.5K 2788 x 1280 pixels, 120Hz Adaptive Refresh Rate, 10000 nits Peak Brightness, 1 billion colours, 100% DCI-P3, Corning Gorilla Glass Victus 2",
-      "refreshRate": "120Hz LTPS AMOLED",
-      "processor": "Qualcomm Snapdragon 6 Gen 5 (4nm) Octa-Core (4x2.6 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55) with Adreno 812 GPU",
-      "ram": "8 GB / 12 GB (RAM expansion up to 24GB virtual)",
-      "storage": "256 GB built-in (no microSD slot)",
-      "mainCamera": "108MP Main (f/1.75, PDAF, OIS + EIS) + 5MP Ultra-Wide (f/2.2) with LED flash, panorama, HDR",
-      "selfieCamera": "16MP Front Camera (f/2.45)",
-      "battery": "11000 mAh Silicon-Carbon (rated 10510 mAh)",
-      "charging": "80W HONOR SuperCharge wired, 27W reverse wired charging",
-      "os": "Android 16 with MagicOS 10",
-      "network": "5G Dual SIM (Nano-SIM, dual stand-by)",
-      "resolution": "1.5K LTPS AMOLED (2788 x 1280 pixels), 19.5:9 ratio (~451 ppi)",
-      "peakBrightness": "10000 nits peak, 2000 nits HBM, 800 nits typical",
-      "hdrSupport": "HDR support, 1 billion colours, 100% DCI-P3",
-      "dimensions": "162.2 x 77 x 8.08 mm, 203g",
-      "buildMaterials": "Glass front (Corning Gorilla Glass Victus 2), plastic frame, plastic or silicone polymer (eco leather) back",
-      "simSlot": "Dual Nano-SIM (no microSD slot)",
-      "waterResistance": "IP66 + IP68 + IP69 + IP69K dust and water resistant, SGS 5-star drop resistance",
-      "stabilization": "OIS + EIS (CIPA 6.0 level)",
-      "videoRecording": "4K, 1080p (fps not specified)",
-      "opticsFeatures": "108MP HIGH-RES mode, AI Image, underwater camera mode",
-      "frontVideoRecording": "1080p @ 30fps",
-      "wirelessCharging": "Not specified",
-      "wifiBluetooth": "Wi-Fi 6e (802.11ax tri-band), Bluetooth 6.0, NFC, infrared port",
-      "specialHardware": "SGS 5-star drop/crush certification, underwater mode, AI FreeGrip, IR blaster, NFC",
-      "biometricsAudio": "Under-display optical fingerprint scanner, stereo speakers (3.5mm jack: No)"
-    },
-    "colors": [
-      "Deep Purple",
-      "Reddish Brown",
-      "Dawn Gold",
-      "Midnight Black"
-    ],
-    "colorHexes": {
-      "Deep Purple": "#5B2A86",
-      "Reddish Brown": "#8B4513",
-      "Dawn Gold": "#D4AF37",
-      "Midnight Black": "#0F172A"
-    },
-    "images": [
-      "/images/phones/honor-x9e-pro-pakistan-priceoye-phlpr-500x500.webp"
-    ],
-    "price": 119999,
-    "metaTitle": "Honor X9e Pro Price in Pakistan & Specs",
-    "metaDescription": "Official Honor X9e Pro price in Pakistan starts at Rs. 119,999. Check full specifications (8 GB, 256 GB built-in, 108MP main with OIS, 11000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
-  },
-  {
-    "id": "motorola-moto-g47",
-    "name": "Motorola Moto G47",
-    "brand": "Motorola",
-    "model": "Moto G47 5G (8GB/128GB)",
-    "pricePKR": 72495,
-    "officialPricePKR": 75999,
-    "marketPriceRangePKR": {
-      "min": 69999,
-      "max": 74999
-    },
-    "variants": [
-      {
-        "id": "g47-8-128",
-        "name": "8GB / 128GB",
-        "ram": "8 GB LPDDR4X (+ up to 16GB virtual RAM Boost)",
-        "storage": "128 GB (UFS 2.2, microSDXC up to 1TB)",
-        "pricePKR": 72495,
-        "officialPricePKR": 75999,
-        "marketPriceRangePKR": {
-          "min": 69999,
-          "max": 74999
-        }
-      }
-    ],
-    "releaseDate": "November 2026",
-    "rating": 0,
-    "reviewCount": 0,
-    "image": "/images/phones/motorola-moto-g47-5g-pakistan-priceoye-6e9fg-500x500.webp",
-    "tags": [
-      "5g",
-      "camera",
-      "battery"
-    ],
-    "specs": {
-      "display": "6.67\" IPS LCD, HD+ 720 x 1604 pixels, 120Hz Refresh Rate, 1050 nits (HBM), Corning Gorilla Glass 7i, Water Touch support",
-      "refreshRate": "120Hz IPS LCD",
-      "processor": "MediaTek Dimensity 6300 (6nm) Octa-Core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55) with Mali-G57 MC2 GPU",
-      "ram": "8 GB LPDDR4X (+ up to 16GB virtual RAM Boost)",
-      "storage": "128 GB (UFS 2.2, microSDXC up to 1TB)",
-      "mainCamera": "108MP Main (f/1.7, PDAF, 3x lossless zoom) + 2MP Macro (f/2.4) with LED flash, HDR, panorama",
-      "selfieCamera": "8MP Front Camera (f/2.0)",
-      "battery": "5200 mAh (rated 5100 mAh)",
-      "charging": "20W TurboPower wired, 6W reverse wired",
-      "os": "Android 16 with Hello UI",
-      "network": "5G Dual SIM (Nano-SIM, dual stand-by)",
-      "resolution": "HD+ IPS LCD (1604 x 720 pixels), 20:9 ratio (~264 ppi)",
-      "peakBrightness": "1050 nits (HBM)",
-      "hdrSupport": "Not specified",
-      "dimensions": "166.23 x 76.50 x 7.85 mm, 191g",
-      "buildMaterials": "Glass front (Corning Gorilla Glass 7i), plastic frame, silicone polymer (eco leather) back",
-      "simSlot": "Dual Nano-SIM + microSDXC",
-      "waterResistance": "IP64 dust and splash resistant, MIL-STD-810H compliant",
-      "stabilization": "Not specified",
-      "videoRecording": "1440p @ 30fps, 1080p @ 30/60fps",
-      "opticsFeatures": "108MP main with 3x lossless zoom, Macro Vision, 2-in-1 light sensor, AI imaging",
-      "frontVideoRecording": "1440p @ 30fps, 1080p @ 30/60fps",
-      "wirelessCharging": "Not specified",
-      "wifiBluetooth": "Wi-Fi 5 (802.11ac dual-band), Bluetooth 5.4, NFC, FM radio",
-      "specialHardware": "MIL-STD-810H durability, Water Touch display, Dolby Atmos, Circle to Search, Gemini AI, 3.5mm headphone jack",
-      "biometricsAudio": "Side-mounted fingerprint scanner, stereo speakers with Dolby Atmos, 3.5mm headphone jack"
-    },
-    "colors": [
-      "PANTONE Impenetrable",
-      "PANTONE Nautical Blue",
-      "PANTONE Fuchsia Red"
-    ],
-    "colorHexes": {
-      "PANTONE Impenetrable": "#3A3F44",
-      "PANTONE Nautical Blue": "#1F3A5F",
-      "PANTONE Fuchsia Red": "#D81B60"
-    },
-    "images": [
-      "/images/phones/motorola-moto-g47-5g-pakistan-priceoye-6e9fg-500x500.webp"
-    ],
-    "price": 72495,
-    "metaTitle": "Motorola Moto G47 Price in Pakistan & Specs",
-    "metaDescription": "Official Motorola Moto G47 price in Pakistan starts at Rs. 72,495. Check full specifications (8 GB, 128 GB built-in, 108MP main camera, 5200 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
-  },
-  {
-    "id": "nubia-neo-5-max",
-    "name": "Nubia Neo 5 Max",
-    "brand": "nubia",
-    "model": "Neo 5 Max PadPhone 5G (8GB/256GB)",
-    "pricePKR": 90495,
-    "officialPricePKR": 99999,
-    "marketPriceRangePKR": {
-      "min": 87999,
-      "max": 92999
-    },
-    "variants": [
-      {
-        "id": "neo-5-max-8-256",
-        "name": "8GB / 256GB",
-        "ram": "8 GB LPDDR5X (+ up to 12GB Dynamic RAM)",
-        "storage": "256 GB (UFS 2.2, no card slot)",
-        "pricePKR": 90495,
-        "officialPricePKR": 99999,
-        "marketPriceRangePKR": {
-          "min": 87999,
-          "max": 92999
-        }
-      }
-    ],
-    "releaseDate": "November 2026",
-    "rating": 0,
-    "reviewCount": 0,
-    "image": "/images/phones/zte-nubia-neo-5-max-pakistan-priceoye-91j6c-500x500.webp",
-    "tags": [
-      "gaming",
-      "5g",
-      "battery"
-    ],
-    "specs": {
-      "display": "7.5\" IPS LCD, 1.5K 1280 x 2772 pixels, 120Hz Refresh Rate, 1000 nits Peak Brightness, SGS hardware-level eye care",
-      "refreshRate": "120Hz IPS LCD (up to 144Hz in supported games)",
-      "processor": "MediaTek Dimensity 7100 (6nm) Octa-Core (4x2.4 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55) with Mali-G610 MC2 GPU",
-      "ram": "8 GB LPDDR5X (+ up to 12GB Dynamic RAM)",
-      "storage": "256 GB (UFS 2.2, no card slot)",
-      "mainCamera": "50MP Main (f/1.8, PDAF) + 2MP Depth with LED flash, HDR, panorama",
-      "selfieCamera": "16MP Front Camera (f/2.0)",
-      "battery": "7100 mAh dual-cell",
-      "charging": "45W wired (PD, 100% in ~70 mins), bypass charging, 10W reverse charging",
-      "os": "Android 16 with MyOS 16, Game Space 5.0",
-      "network": "5G Dual SIM (Nano-SIM, dual stand-by)",
-      "resolution": "1.5K IPS LCD (2772 x 1280 pixels), 19.5:9 ratio (~407 ppi)",
-      "peakBrightness": "1000 nits",
-      "hdrSupport": "Not specified",
-      "dimensions": "180.9 x 88.4 x 8.0 mm, 245g",
-      "buildMaterials": "Glass front, cyber-mecha polycarbonate back, composite frame",
-      "simSlot": "Dual Nano-SIM (no card slot)",
-      "waterResistance": "IP64 dust and splash resistant",
-      "stabilization": "Not specified",
-      "videoRecording": "1080p @ 30fps",
-      "opticsFeatures": "50MP main with PDAF, 2MP depth sensor, LED flash, HDR, panorama",
-      "frontVideoRecording": "1080p @ 30fps",
-      "wirelessCharging": "Not specified",
-      "wifiBluetooth": "Wi-Fi (802.11 a/b/g/n/ac dual-band), Bluetooth 5.2, NFC",
-      "specialHardware": "990Hz Neo Triggers 5.0 shoulder triggers, RGB light, dual-layer VC cooling, Z-axis linear motor, AI Copilot Demi 2.0",
-      "biometricsAudio": "Side-mounted fingerprint scanner, stereo speakers with Dolby Atmos (3.5mm jack: No)"
-    },
-    "colors": [
-      "Shadow Black",
-      "Titanium Gold",
-      "Cyber Silver"
-    ],
-    "colorHexes": {
-      "Shadow Black": "#1A1A1A",
-      "Titanium Gold": "#C9A227",
-      "Cyber Silver": "#C0C0C0"
-    },
-    "images": [
-      "/images/phones/zte-nubia-neo-5-max-pakistan-priceoye-91j6c-500x500.webp"
-    ],
-    "price": 99999,
-    "metaTitle": "Nubia Neo 5 Max Price in Pakistan & Specs",
-    "metaDescription": "Official Nubia Neo 5 Max price in Pakistan starts at Rs. 90,495. Check full specifications (8 GB, 256 GB built-in, 50MP main camera, 7100 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
-  },
-  {
-    "id": "nubia-neo-5-pro",
-    "name": "Nubia Neo 5 Pro",
-    "brand": "nubia",
-    "model": "Neo 5 Pro 5G (12GB/256GB)",
-    "pricePKR": 108495,
-    "officialPricePKR": 119999,
-    "marketPriceRangePKR": {
-      "min": 108495,
-      "max": 144999
-    },
-    "variants": [
-      {
-        "id": "neo-5-pro-12-256",
-        "name": "12GB / 256GB",
-        "ram": "12 GB",
-        "storage": "256 GB (no card slot)",
-        "pricePKR": 108495,
-        "officialPricePKR": 119999,
-        "marketPriceRangePKR": {
-          "min": 108495,
-          "max": 144999
-        }
-      }
-    ],
-    "releaseDate": "November 2026",
-    "rating": 0,
-    "reviewCount": 0,
-    "image": "/images/phones/zte-nubia-neo-5-pro-pakistan-priceoye-5jgtl-500x500.webp",
-    "tags": [
-      "gaming",
-      "5g"
-    ],
-    "specs": {
-      "display": "6.8\" OLED/AMOLED, FHD+ 1080 x 2392 pixels, 120Hz Refresh Rate, 1300 nits Peak Brightness",
-      "refreshRate": "120Hz OLED",
-      "processor": "Unisoc T9100 (6nm) Octa-Core (1x2.7 GHz Cortex-A76 + 3x2.3 GHz Cortex-A76 + 4x2.1 GHz Cortex-A55) with Mali-G57 MP4 GPU",
-      "ram": "12 GB",
-      "storage": "256 GB (no card slot)",
-      "mainCamera": "50MP Main (PDAF) + 2MP Depth with LED flash, HDR, panorama",
-      "selfieCamera": "16MP Front Camera",
-      "battery": "6000 mAh",
-      "charging": "80W wired, bypass charging",
-      "os": "Android 16 with MyOS 16",
-      "network": "5G Dual SIM (Nano-SIM + eSIM / Nano-SIM + Nano-SIM, variant-dependent)",
-      "resolution": "FHD+ OLED (2392 x 1080 pixels), 20:9 ratio (~387 ppi)",
-      "peakBrightness": "1300 nits (single source)",
-      "hdrSupport": "Not specified",
-      "dimensions": "166.1 x 78.8 x 8.5 mm, 210g",
-      "buildMaterials": "Not specified",
-      "simSlot": "Nano-SIM + eSIM / Nano-SIM + Nano-SIM (variant-dependent)",
-      "waterResistance": "IP64 dust and splash resistant",
-      "stabilization": "Not specified",
-      "videoRecording": "4K @ 30fps, 1080p @ 30fps",
-      "opticsFeatures": "50MP main with PDAF, 2MP depth sensor, LED flash, HDR, panorama",
-      "frontVideoRecording": "1080p @ 30fps",
-      "wirelessCharging": "Not specified",
-      "wifiBluetooth": "Wi-Fi (802.11 a/b/g/n/ac dual-band), Bluetooth 5.2, NFC",
-      "specialHardware": "550Hz Neo Triggers 5.0 shoulder triggers, RGB light, large cooling area",
-      "biometricsAudio": "Under-display optical fingerprint scanner, stereo speakers, 3.5mm jack: Not specified"
-    },
-    "colors": [
-      "Black"
-    ],
-    "colorHexes": {
-      "Black": "#111111"
-    },
-    "images": [
-      "/images/phones/zte-nubia-neo-5-pro-pakistan-priceoye-5jgtl-500x500.webp"
-    ],
-    "price": 108495,
-    "metaTitle": "Nubia Neo 5 Pro Price in Pakistan & Specs",
-    "metaDescription": "Official Nubia Neo 5 Pro price in Pakistan starts at Rs. 108,495. Check full specifications (12 GB, 256 GB built-in, 50MP main camera, 6000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
-  },
-  {
     "id": "samsung-galaxy-s24",
     "name": "Samsung Galaxy S24",
     "brand": "Samsung",
@@ -8704,7 +8145,7 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "8GB / 256GB",
         "ram": "8GB LPDDR5X",
         "storage": "256GB UFS 4.0",
-        "pricePKR": 224999,
+        "pricePKR": 207999,
         "officialPricePKR": 289999,
         "marketPriceRangePKR": {
           "min": 220000,
@@ -8959,9 +8400,9 @@ export const PHONES_DATA: PhoneSpec[] = [
     "name": "Vivo Y19s",
     "brand": "Vivo",
     "model": "Y19s (4GB/128GB)",
-    "pricePKR": 34499,
-    "price": 34499,
-    "officialPricePKR": 37999,
+    "pricePKR": 34500,
+    "price": 34500,
+    "officialPricePKR": 36999,
     "marketPriceRangePKR": {
       "min": 33999,
       "max": 35999
@@ -9010,8 +8451,8 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "4GB / 128GB",
         "ram": "4GB LPDDR4X",
         "storage": "128GB",
-        "pricePKR": 34499,
-        "officialPricePKR": 37999,
+        "pricePKR": 34500,
+        "officialPricePKR": 36999,
         "marketPriceRangePKR": {
           "min": 33999,
           "max": 35999
@@ -9046,7 +8487,7 @@ export const PHONES_DATA: PhoneSpec[] = [
       "Peshawar"
     ],
     "metaTitle": "Vivo Y19s Price in Pakistan & Specs",
-    "metaDescription": "Vivo Y19s price in Pakistan starts at Rs. 34,499. Features 5500mAh 4-year battery, 50MP camera, 90Hz display, Dynamic Light ring, and IP64 rating."
+    "metaDescription": "Vivo Y19s price in Pakistan starts at Rs. 34,500. Features 5500mAh 4-year battery, 50MP camera, 90Hz display, Dynamic Light ring, and IP64 rating."
   },
   {
     "id": "oppo-reno-12",
@@ -9143,9 +8584,9 @@ export const PHONES_DATA: PhoneSpec[] = [
     "name": "Realme C63",
     "brand": "Realme",
     "model": "C63 (8GB/128GB)",
-    "pricePKR": 50999,
-    "price": 50999,
-    "officialPricePKR": 54999,
+    "pricePKR": 51499,
+    "price": 51499,
+    "officialPricePKR": 50999,
     "marketPriceRangePKR": {
       "min": 49499,
       "max": 52999
@@ -9194,8 +8635,8 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "8GB / 128GB",
         "ram": "8GB LPDDR4X",
         "storage": "128GB",
-        "pricePKR": 50999,
-        "officialPricePKR": 54999,
+        "pricePKR": 51499,
+        "officialPricePKR": 50999,
         "marketPriceRangePKR": {
           "min": 49499,
           "max": 52999
@@ -9226,7 +8667,7 @@ export const PHONES_DATA: PhoneSpec[] = [
       "Gujranwala"
     ],
     "metaTitle": "Realme C63 Price in Pakistan & Specs",
-    "metaDescription": "Realme C63 price in Pakistan starts at Rs. 50,999. Features 45W fast charge, 50MP AI camera, vegan leather back, 90Hz display, and Air Gestures."
+    "metaDescription": "Realme C63 price in Pakistan starts at Rs. 51,499. Features 45W fast charge, 50MP AI camera, vegan leather back, 90Hz display, and Air Gestures."
   },
   {
     "id": "realme-note-60",
@@ -9238,7 +8679,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     "officialPricePKR": 26999,
     "marketPriceRangePKR": {
       "min": 23999,
-      "max": 25999
+      "max": 26799
     },
     "rating": 0,
     "reviewCount": 0,
@@ -9296,8 +8737,8 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "4GB / 128GB",
         "ram": "4GB LPDDR4X",
         "storage": "128GB",
-        "pricePKR": 27499,
-        "officialPricePKR": 29999,
+        "pricePKR": 26799,
+        "officialPricePKR": 26999,
         "marketPriceRangePKR": {
           "min": 26999,
           "max": 28999
@@ -9619,6 +9060,755 @@ export const PHONES_DATA: PhoneSpec[] = [
     ],
     "metaTitle": "Honor X5b Plus Price in Pakistan & Specs",
     "metaDescription": "Honor X5b Plus price in Pakistan starts at Rs. 26,499. Features 50MP camera, 5200mAh battery, 6.56-inch 90Hz display, and MagicOS 8.0."
+  },
+  {
+    "id": "oppo-a7-pro",
+    "name": "Oppo A7 Pro",
+    "brand": "Oppo",
+    "model": "A7 Pro 5G (8GB/128GB)",
+    "pricePKR": 139995,
+    "officialPricePKR": 139999,
+    "marketPriceRangePKR": {
+      "min": 135999,
+      "max": 143999
+    },
+    "variants": [
+      {
+        "id": "a7-pro-8-128",
+        "name": "8GB / 128GB",
+        "ram": "8 GB LPDDR4X",
+        "storage": "128 GB (UFS 2.2, microSDXC supported)",
+        "pricePKR": 139995,
+        "officialPricePKR": 139999,
+        "marketPriceRangePKR": {
+          "min": 135999,
+          "max": 143999
+        }
+      },
+      {
+        "id": "a7-pro-8-256",
+        "name": "8GB / 256GB",
+        "ram": "8 GB LPDDR4X",
+        "storage": "256 GB (UFS 2.2, microSDXC supported)",
+        "pricePKR": 159995,
+        "officialPricePKR": 159999,
+        "marketPriceRangePKR": {
+          "min": 154999,
+          "max": 164999
+        }
+      }
+    ],
+    "releaseDate": "November 2026",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/oppo-a7-pro-5g-pakistan-priceoye-41bw2-500x500.webp",
+    "tags": [
+      "5g",
+      "battery",
+      "camera"
+    ],
+    "specs": {
+      "display": "6.57\" Flexible AMOLED, FHD+ 2372 x 1080 pixels, 120Hz Adaptive Refresh Rate, 1400 nits HBM Peak Brightness, 100% DCI-P3, Crystal Guard protection",
+      "refreshRate": "120Hz Flexible AMOLED",
+      "processor": "MediaTek Dimensity 6360 Max (6nm) Octa-Core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55) with Mali-G57 MC2 GPU",
+      "ram": "8 GB LPDDR4X",
+      "storage": "128 GB / 256 GB (UFS 2.2, microSDXC supported)",
+      "mainCamera": "50MP Main (f/1.9, PDAF, OIS) + 2MP Monochrome (f/2.4) with LED flash, HDR, panorama",
+      "selfieCamera": "8MP Front Camera (f/2.1, 25mm wide)",
+      "battery": "8000 mAh Si/C Li-Ion (rated 7820 mAh)",
+      "charging": "45W SUPERVOOC wired (45W UFCS/PPS, 13.5W PD), 10W reverse wired",
+      "os": "Android 16 with ColorOS 16.0",
+      "network": "5G Dual SIM (Nano-SIM, dual stand-by), 4G LTE, eSIM not supported",
+      "resolution": "FHD+ AMOLED (2372 x 1080 pixels), ~397 ppi",
+      "peakBrightness": "1400 nits HBM, 800 nits typical",
+      "hdrSupport": "Not specified",
+      "dimensions": "159.08 x 75.81 x 8.80 mm, 205g",
+      "buildMaterials": "Glass front, plastic frame, plastic back",
+      "simSlot": "Dual Nano-SIM + microSDXC (eSIM not supported)",
+      "waterResistance": "IP68/IP69K dust and water resistant (up to 1.5m for 30 mins)",
+      "stabilization": "OIS on 50MP main sensor + gyro-EIS",
+      "videoRecording": "2.5K @ 30fps (via OTA), 1080p @ 30/60fps with gyro-EIS",
+      "opticsFeatures": "50MP main with PDAF, 2MP monochrome, Night, Portrait, Underwater mode, dual-view video",
+      "frontVideoRecording": "1080p @ 30fps",
+      "wirelessCharging": "Not supported (45W wired SUPERVOOC)",
+      "wifiBluetooth": "Wi-Fi 5 (802.11ac dual-band), Bluetooth 5.4, NFC",
+      "specialHardware": "Infrared port, under-display optical fingerprint, face recognition",
+      "biometricsAudio": "Under-display optical fingerprint scanner, face recognition, loudspeaker (3.5mm jack: No)"
+    },
+    "colors": [
+      "Shine Titanium",
+      "Surfing Blue"
+    ],
+    "colorHexes": {
+      "Shine Titanium": "#C9CDD3",
+      "Surfing Blue": "#2E6FB7"
+    },
+    "images": [
+      "/images/phones/oppo-a7-pro-5g-pakistan-priceoye-41bw2-500x500.webp",
+      "/images/phones/oppo-a7-pro-shine-titanium.webp",
+      "/images/phones/oppo-a7-pro-surfing-blue.webp"
+    ],
+    "price": 139995,
+    "metaTitle": "Oppo A7 Pro Price in Pakistan & Specs",
+    "metaDescription": "Official Oppo A7 Pro price in Pakistan starts at Rs. 139,995. Check full specifications (8 GB, 128 GB built-in, 50MP main with OIS, 8000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Shine Titanium": "/images/phones/oppo-a7-pro-shine-titanium.webp",
+      "Surfing Blue": "/images/phones/oppo-a7-pro-surfing-blue.webp"
+    }
+  },
+  {
+    "id": "motorola-edge-70-pro",
+    "name": "Motorola Edge 70 Pro",
+    "brand": "Motorola",
+    "model": "Edge 70 Pro (12GB/512GB)",
+    "pricePKR": 169749,
+    "officialPricePKR": 174999,
+    "marketPriceRangePKR": {
+      "min": 164999,
+      "max": 174999
+    },
+    "variants": [
+      {
+        "id": "edge-70-pro-12-512",
+        "name": "12GB / 512GB",
+        "ram": "12 GB LPDDR5X",
+        "storage": "512 GB (UFS 4.1, no card slot)",
+        "pricePKR": 169749,
+        "officialPricePKR": 174999,
+        "marketPriceRangePKR": {
+          "min": 164999,
+          "max": 174999
+        }
+      }
+    ],
+    "releaseDate": "November 2026",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/motorola-edge-70-pro-pakistan-priceoye-qhfj0-500x500.webp",
+    "tags": [
+      "flagship",
+      "5g",
+      "camera"
+    ],
+    "specs": {
+      "display": "6.78\" Extreme AMOLED, 1.5K 1272 x 2772 pixels, 144Hz Refresh Rate, 5200 nits Peak Brightness, HDR, Corning Gorilla Glass 7i, Pantone Validated",
+      "refreshRate": "144Hz Extreme AMOLED",
+      "processor": "MediaTek Dimensity 8500 Extreme (4nm) Octa-Core (1x3.4 GHz + 3x3.2 GHz + 4x2.2 GHz Cortex-A725) with Mali-G720 MC8 GPU",
+      "ram": "12 GB LPDDR5X",
+      "storage": "512 GB (UFS 4.1, no card slot)",
+      "mainCamera": "50MP Main Sony LYTIA 710 (f/1.8, PDAF, OIS) + 50MP Periscope Telephoto (f/2.5, 3.5x optical zoom, OIS) + 50MP Ultra-Wide (f/2.0, 122°, macro) with LED flash, HDR, panorama, 50x Super Zoom Pro",
+      "selfieCamera": "50MP Front Camera (f/1.9, PDAF, Quad Pixel)",
+      "battery": "6500 mAh Si/C Li-Ion (rated 6300 mAh)",
+      "charging": "90W TurboPower wired (charger sold separately), 15W wireless (region-dependent), 10W reverse wireless",
+      "os": "Android 16 with Hello UI and moto ai (3 major Android upgrades)",
+      "network": "5G Dual SIM (Nano-SIM + eSIM / Nano-SIM + Nano-SIM, variant-dependent)",
+      "resolution": "1.5K Extreme AMOLED (1272 x 2772 pixels), ~450 ppi",
+      "peakBrightness": "5200 nits peak, 1800 nits HBM",
+      "hdrSupport": "HDR10+, Pantone Validated display",
+      "dimensions": "162.7 x 75.6 x 7.2 mm, 183g",
+      "buildMaterials": "Corning Gorilla Glass 7i front, plastic frame, silicone polymer (eco-leather) back",
+      "simSlot": "Nano-SIM + eSIM / Nano-SIM + Nano-SIM (variant-dependent)",
+      "waterResistance": "IP68/IP69 dust and water resistant, MIL-STD-810H compliant",
+      "stabilization": "OIS on main and periscope telephoto + gyro-EIS",
+      "videoRecording": "4K @ 30/60/120fps, 1080p @ 30/60/120/240fps with gyro-EIS, HDR10+",
+      "opticsFeatures": "50MP Sony LYTIA 710 main, 50MP periscope 3.5x optical zoom, 50MP ultrawide 122° macro, 50x Super Zoom Pro (AI), Pantone Validated colour",
+      "frontVideoRecording": "4K @ 30fps, 1080p @ 30/120fps",
+      "wirelessCharging": "15W wireless (region-dependent), 10W reverse wireless",
+      "wifiBluetooth": "Wi-Fi 7 (802.11be tri-band), Bluetooth 5.4, NFC",
+      "specialHardware": "MIL-STD-810H, Smart Connect, moto ai, vapour chamber cooling, Pantone Validated display",
+      "biometricsAudio": "Under-display optical fingerprint scanner, stereo speakers with Dolby Atmos (3.5mm jack: No)"
+    },
+    "colors": [
+      "Pantone Titan",
+      "Pantone Zinfandel",
+      "Pantone Chicory Coffee",
+      "Pantone Lily White"
+    ],
+    "colorHexes": {
+      "Pantone Titan": "#8A8D91",
+      "Pantone Zinfandel": "#7B2D43",
+      "Pantone Chicory Coffee": "#6B4A3A",
+      "Pantone Lily White": "#F5F2EA"
+    },
+    "images": [
+      "/images/phones/motorola-edge-70-pro-pakistan-priceoye-qhfj0-500x500.webp",
+      "/images/phones/motorola-edge-70-pro-pantone-titan.webp",
+      "/images/phones/motorola-edge-70-pro-pantone-zinfandel.webp",
+      "/images/phones/motorola-edge-70-pro-pantone-chicory-coffee.webp",
+      "/images/phones/motorola-edge-70-pro-pantone-lily-white.webp"
+    ],
+    "price": 169749,
+    "metaTitle": "Motorola Edge 70 Pro Price in Pakistan & Specs",
+    "metaDescription": "Official Motorola Edge 70 Pro price in Pakistan starts at Rs. 169,749. Check full specifications (12 GB, 512 GB built-in, 50MP triple camera with 3.5x periscope zoom, 6500 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Pantone Titan": "/images/phones/motorola-edge-70-pro-pantone-titan.webp",
+      "Pantone Zinfandel": "/images/phones/motorola-edge-70-pro-pantone-zinfandel.webp",
+      "Pantone Chicory Coffee": "/images/phones/motorola-edge-70-pro-pantone-chicory-coffee.webp",
+      "Pantone Lily White": "/images/phones/motorola-edge-70-pro-pantone-lily-white.webp"
+    }
+  },
+  {
+    "id": "samsung-galaxy-a08",
+    "name": "Samsung Galaxy A08",
+    "brand": "Samsung",
+    "model": "Galaxy A08 (4GB/64GB)",
+    "pricePKR": 55999,
+    "officialPricePKR": 55999,
+    "marketPriceRangePKR": {
+      "min": 53999,
+      "max": 57999
+    },
+    "variants": [
+      {
+        "id": "a08-4-64",
+        "name": "4GB / 64GB",
+        "ram": "4 GB",
+        "storage": "64 GB (microSDXC dedicated slot up to 2TB)",
+        "pricePKR": 55999,
+        "officialPricePKR": 55999,
+        "marketPriceRangePKR": {
+          "min": 53999,
+          "max": 57999
+        }
+      },
+      {
+        "id": "a08-4-128",
+        "name": "4GB / 128GB",
+        "ram": "4 GB",
+        "storage": "128 GB (microSDXC dedicated slot up to 2TB)",
+        "pricePKR": 67999,
+        "officialPricePKR": 67999,
+        "marketPriceRangePKR": {
+          "min": 65999,
+          "max": 69999
+        }
+      },
+      {
+        "id": "a08-6-128",
+        "name": "6GB / 128GB",
+        "ram": "6 GB",
+        "storage": "128 GB (microSDXC dedicated slot up to 2TB)",
+        "pricePKR": 78999,
+        "officialPricePKR": 78999,
+        "marketPriceRangePKR": {
+          "min": 76999,
+          "max": 80999
+        }
+      }
+    ],
+    "releaseDate": "November 2026",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/samsung-galaxy-a08-pakistan-priceoye-wb3os-500x500.webp",
+    "tags": [
+      "budget",
+      "battery"
+    ],
+    "specs": {
+      "display": "6.7\" PLS LCD, HD+ 720 x 1600 pixels, 90Hz Refresh Rate, Infinity-U notch",
+      "refreshRate": "90Hz PLS LCD",
+      "processor": "MediaTek Helio G99 (6nm) Octa-Core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55) with Mali-G57 MC2 GPU",
+      "ram": "4 GB / 6 GB",
+      "storage": "64 GB / 128 GB (microSDXC dedicated slot up to 2TB)",
+      "mainCamera": "50MP Main (f/1.8, PDAF) + 2MP Depth (f/2.4) with LED flash, digital zoom up to 10x",
+      "selfieCamera": "8MP Front Camera (f/2.0)",
+      "battery": "6000 mAh Li-Ion (rated minimum 5830 mAh)",
+      "charging": "25W wired fast charging",
+      "os": "Android 17 with One UI 9 (6 major OS upgrades & 6 years security updates)",
+      "network": "4G LTE Dual SIM (Nano-SIM, dual stand-by), no 5G",
+      "resolution": "HD+ PLS LCD (1600 x 720 pixels), 20:9 ratio (~262 ppi)",
+      "peakBrightness": "Not specified",
+      "hdrSupport": "Not specified",
+      "dimensions": "167.4 x 77.4 x 8.0 mm, 197g",
+      "buildMaterials": "Glass front, plastic back, plastic frame",
+      "simSlot": "Dual Nano-SIM with dedicated microSD slot (SIM 1 + SIM 2 + MicroSD)",
+      "waterResistance": "IP64 dust and splash resistant",
+      "stabilization": "No OIS (Samsung official); EIS not specified",
+      "videoRecording": "1080p @ 30fps, slow motion 120fps @ HD",
+      "opticsFeatures": "50MP main with PDAF, 2MP depth sensor, LED flash",
+      "frontVideoRecording": "1080p @ 30fps",
+      "wirelessCharging": "Not supported (25W wired charging)",
+      "wifiBluetooth": "Wi-Fi 5 (802.11ac dual-band), Bluetooth 5.3, USB Type-C 2.0",
+      "specialHardware": "Samsung Knox Vault, Circle to Search, RAM Plus",
+      "biometricsAudio": "Side-mounted fingerprint scanner, mono loudspeaker, 3.5mm headphone jack"
+    },
+    "colors": [
+      "Dark Blue",
+      "Silver",
+      "Green"
+    ],
+    "colorHexes": {
+      "Dark Blue": "#1E3A8A",
+      "Silver": "#C0C0C0",
+      "Green": "#2E7D32"
+    },
+    "images": [
+      "/images/phones/samsung-galaxy-a08-pakistan-priceoye-wb3os-500x500.webp",
+      "/images/phones/samsung-galaxy-a08-dark-blue.webp",
+      "/images/phones/samsung-galaxy-a08-silver.webp",
+      "/images/phones/samsung-galaxy-a08-green.webp"
+    ],
+    "price": 55999,
+    "metaTitle": "Samsung Galaxy A08 Price in Pakistan & Specs",
+    "metaDescription": "Official Samsung Galaxy A08 price in Pakistan starts at Rs. 55,999. Check full specifications (4 GB, 64 GB built-in, 50MP main camera, 6000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Dark Blue": "/images/phones/samsung-galaxy-a08-dark-blue.webp",
+      "Silver": "/images/phones/samsung-galaxy-a08-silver.webp",
+      "Green": "/images/phones/samsung-galaxy-a08-green.webp"
+    }
+  },
+  {
+    "id": "samsung-galaxy-a18",
+    "name": "Samsung Galaxy A18",
+    "brand": "Samsung",
+    "model": "Galaxy A18 (8GB/128GB)",
+    "pricePKR": 99999,
+    "officialPricePKR": 99999,
+    "marketPriceRangePKR": {
+      "min": 96999,
+      "max": 102999
+    },
+    "variants": [
+      {
+        "id": "a18-8-128",
+        "name": "8GB / 128GB",
+        "ram": "8 GB",
+        "storage": "128 GB (microSDXC up to 2TB via hybrid slot)",
+        "pricePKR": 99999,
+        "officialPricePKR": 99999,
+        "marketPriceRangePKR": {
+          "min": 96999,
+          "max": 102999
+        }
+      },
+      {
+        "id": "a18-8-256",
+        "name": "8GB / 256GB",
+        "ram": "8 GB",
+        "storage": "256 GB (microSDXC up to 2TB via hybrid slot)",
+        "pricePKR": 122500,
+        "officialPricePKR": 122500,
+        "marketPriceRangePKR": {
+          "min": 118999,
+          "max": 125999
+        }
+      }
+    ],
+    "releaseDate": "November 2026",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/samsung-galaxy-a18-pakistan-priceoye-iy9xk-500x500.webp",
+    "tags": [
+      "trending",
+      "camera"
+    ],
+    "specs": {
+      "display": "6.7\" Super AMOLED, FHD+ 1080 x 2340 pixels, 90Hz Refresh Rate, 800 nits HBM, Corning Gorilla Glass 3, Infinity-U notch",
+      "refreshRate": "90Hz Super AMOLED",
+      "processor": "MediaTek Helio G99+ (6nm) Octa-Core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55) with Mali-G57 MC2 GPU",
+      "ram": "8 GB",
+      "storage": "128 GB / 256 GB (microSDXC up to 2TB via hybrid slot)",
+      "mainCamera": "50MP Main (f/1.8, PDAF, OIS) + 5MP Ultra-Wide (f/2.2) + 2MP Macro (f/2.4) with LED flash, panorama, photo HDR",
+      "selfieCamera": "13MP Front Camera (f/2.0)",
+      "battery": "5000 mAh Li-Po",
+      "charging": "25W wired fast charging (50% in 30 mins)",
+      "os": "Android 17 with One UI 9 (6 major OS upgrades & 6 years security updates)",
+      "network": "4G LTE Dual SIM (Nano-SIM, dual stand-by), no 5G on Pakistan 4G variant",
+      "resolution": "FHD+ Super AMOLED (2340 x 1080 pixels), 19.5:9 ratio (~385 ppi)",
+      "peakBrightness": "800 nits HBM",
+      "hdrSupport": "Not specified",
+      "dimensions": "164.4 x 77.9 x 7.7 mm, 196g",
+      "buildMaterials": "Glass front (Corning Gorilla Glass 3), plastic back, plastic frame",
+      "simSlot": "Hybrid Dual SIM (Nano-SIM, dual stand-by, shares slot with microSD)",
+      "waterResistance": "IP64 dust and splash resistant",
+      "stabilization": "OIS on 50MP main sensor + gyro-EIS",
+      "videoRecording": "1080p @ 30fps, slow motion 120fps @ HD",
+      "opticsFeatures": "50MP main with PDAF, 5MP ultra-wide, 2MP macro, LED flash, panorama, photo HDR, gyro-EIS video",
+      "frontVideoRecording": "1080p @ 30fps",
+      "wirelessCharging": "Not supported (25W wired charging)",
+      "wifiBluetooth": "Wi-Fi 5 (802.11ac dual-band), Bluetooth 5.3, NFC, USB Type-C 2.0",
+      "specialHardware": "Samsung Knox Vault, Circle to Search, RAM Plus",
+      "biometricsAudio": "Side-mounted fingerprint scanner, mono loudspeaker (3.5mm jack: No)"
+    },
+    "colors": [
+      "Black",
+      "Silver",
+      "Light Blue"
+    ],
+    "colorHexes": {
+      "Black": "#111111",
+      "Silver": "#C0C0C0",
+      "Light Blue": "#7FB3D5"
+    },
+    "images": [
+      "/images/phones/samsung-galaxy-a18-pakistan-priceoye-iy9xk-500x500.webp",
+      "/images/phones/samsung-galaxy-a18-black.webp",
+      "/images/phones/samsung-galaxy-a18-silver.webp",
+      "/images/phones/samsung-galaxy-a18-light-blue.webp"
+    ],
+    "price": 99999,
+    "metaTitle": "Samsung Galaxy A18 Price in Pakistan & Specs",
+    "metaDescription": "Official Samsung Galaxy A18 price in Pakistan starts at Rs. 99,999. Check full specifications (8 GB, 128 GB built-in, 50MP triple camera, 5000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Black": "/images/phones/samsung-galaxy-a18-black.webp",
+      "Silver": "/images/phones/samsung-galaxy-a18-silver.webp",
+      "Light Blue": "/images/phones/samsung-galaxy-a18-light-blue.webp"
+    }
+  },
+  {
+    "id": "honor-x9e-pro",
+    "name": "Honor X9e Pro",
+    "brand": "Honor",
+    "model": "X9e Pro 5G (8GB/128GB, 8GB/256GB)",
+    "pricePKR": 119999,
+    "officialPricePKR": 119999,
+    "marketPriceRangePKR": {
+      "min": 115999,
+      "max": 149495
+    },
+    "variants": [
+      {
+        "id": "x9e-pro-8-128",
+        "name": "8GB / 128GB",
+        "ram": "8 GB (RAM expansion up to 24GB virtual)",
+        "storage": "128 GB built-in (no microSD slot)",
+        "pricePKR": 119999,
+        "officialPricePKR": 119999,
+        "marketPriceRangePKR": {
+          "min": 119999,
+          "max": 119999
+        }
+      },
+      {
+        "id": "x9e-pro-8-256",
+        "name": "8GB / 256GB",
+        "ram": "8 GB (RAM expansion up to 24GB virtual)",
+        "storage": "256 GB built-in (no microSD slot)",
+        "pricePKR": 149495,
+        "officialPricePKR": 154999,
+        "marketPriceRangePKR": {
+          "min": 115999,
+          "max": 123999
+        }
+      }
+    ],
+    "releaseDate": "November 2026",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/honor-x9e-pro-pakistan-priceoye-phlpr-500x500.webp",
+    "tags": [
+      "5g",
+      "battery",
+      "camera"
+    ],
+    "specs": {
+      "display": "6.8\" LTPS AMOLED, 1.5K 2788 x 1280 pixels, 120Hz Adaptive Refresh Rate, 10000 nits Peak Brightness, 1 billion colours, 100% DCI-P3, Corning Gorilla Glass Victus 2",
+      "refreshRate": "120Hz LTPS AMOLED",
+      "processor": "Qualcomm Snapdragon 6 Gen 5 (4nm) Octa-Core (4x2.6 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55) with Adreno 812 GPU",
+      "ram": "8 GB / 12 GB (RAM expansion up to 24GB virtual)",
+      "storage": "256 GB built-in (no microSD slot)",
+      "mainCamera": "108MP Main (f/1.75, PDAF, OIS + EIS) + 5MP Ultra-Wide (f/2.2) with LED flash, panorama, HDR",
+      "selfieCamera": "16MP Front Camera (f/2.45)",
+      "battery": "11000 mAh Silicon-Carbon (rated 10510 mAh)",
+      "charging": "80W HONOR SuperCharge wired, 27W reverse wired charging",
+      "os": "Android 16 with MagicOS 10",
+      "network": "5G Dual SIM (Nano-SIM, dual stand-by)",
+      "resolution": "1.5K LTPS AMOLED (2788 x 1280 pixels), 19.5:9 ratio (~451 ppi)",
+      "peakBrightness": "10000 nits peak, 2000 nits HBM, 800 nits typical",
+      "hdrSupport": "HDR support, 1 billion colours, 100% DCI-P3",
+      "dimensions": "162.2 x 77 x 8.08 mm, 203g",
+      "buildMaterials": "Glass front (Corning Gorilla Glass Victus 2), plastic frame, plastic or silicone polymer (eco leather) back",
+      "simSlot": "Dual Nano-SIM (no microSD slot)",
+      "waterResistance": "IP66 + IP68 + IP69 + IP69K dust and water resistant, SGS 5-star drop resistance",
+      "stabilization": "OIS + EIS (CIPA 6.0 level)",
+      "videoRecording": "4K, 1080p (fps not specified)",
+      "opticsFeatures": "108MP HIGH-RES mode, AI Image, underwater camera mode",
+      "frontVideoRecording": "1080p @ 30fps",
+      "wirelessCharging": "Not specified",
+      "wifiBluetooth": "Wi-Fi 6e (802.11ax tri-band), Bluetooth 6.0, NFC, infrared port",
+      "specialHardware": "SGS 5-star drop/crush certification, underwater mode, AI FreeGrip, IR blaster, NFC",
+      "biometricsAudio": "Under-display optical fingerprint scanner, stereo speakers (3.5mm jack: No)"
+    },
+    "colors": [
+      "Deep Purple",
+      "Reddish Brown",
+      "Dawn Gold",
+      "Midnight Black"
+    ],
+    "colorHexes": {
+      "Deep Purple": "#5B2A86",
+      "Reddish Brown": "#8B4513",
+      "Dawn Gold": "#D4AF37",
+      "Midnight Black": "#0F172A"
+    },
+    "images": [
+      "/images/phones/honor-x9e-pro-pakistan-priceoye-phlpr-500x500.webp",
+      "/images/phones/honor-x9e-pro-deep-purple.webp",
+      "/images/phones/honor-x9e-pro-reddish-brown.webp",
+      "/images/phones/honor-x9e-pro-dawn-gold.webp",
+      "/images/phones/honor-x9e-pro-midnight-black.webp"
+    ],
+    "price": 119999,
+    "metaTitle": "Honor X9e Pro Price in Pakistan & Specs",
+    "metaDescription": "Official Honor X9e Pro price in Pakistan starts at Rs. 119,999. Check full specifications (8 GB, 128 GB built-in, 108MP main with OIS, 11000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Deep Purple": "/images/phones/honor-x9e-pro-deep-purple.webp",
+      "Reddish Brown": "/images/phones/honor-x9e-pro-reddish-brown.webp",
+      "Dawn Gold": "/images/phones/honor-x9e-pro-dawn-gold.webp",
+      "Midnight Black": "/images/phones/honor-x9e-pro-midnight-black.webp"
+    }
+  },
+  {
+    "id": "motorola-moto-g47",
+    "name": "Motorola Moto G47",
+    "brand": "Motorola",
+    "model": "Moto G47 5G (8GB/128GB)",
+    "pricePKR": 72495,
+    "officialPricePKR": 75999,
+    "marketPriceRangePKR": {
+      "min": 69999,
+      "max": 74999
+    },
+    "variants": [
+      {
+        "id": "g47-8-128",
+        "name": "8GB / 128GB",
+        "ram": "8 GB LPDDR4X (+ up to 16GB virtual RAM Boost)",
+        "storage": "128 GB (UFS 2.2, microSDXC up to 1TB)",
+        "pricePKR": 72495,
+        "officialPricePKR": 75999,
+        "marketPriceRangePKR": {
+          "min": 69999,
+          "max": 74999
+        }
+      }
+    ],
+    "releaseDate": "November 2026",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/motorola-moto-g47-5g-pakistan-priceoye-6e9fg-500x500.webp",
+    "tags": [
+      "5g",
+      "camera",
+      "battery"
+    ],
+    "specs": {
+      "display": "6.67\" IPS LCD, HD+ 720 x 1604 pixels, 120Hz Refresh Rate, 1050 nits (HBM), Corning Gorilla Glass 7i, Water Touch support",
+      "refreshRate": "120Hz IPS LCD",
+      "processor": "MediaTek Dimensity 6300 (6nm) Octa-Core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55) with Mali-G57 MC2 GPU",
+      "ram": "8 GB LPDDR4X (+ up to 16GB virtual RAM Boost)",
+      "storage": "128 GB (UFS 2.2, microSDXC up to 1TB)",
+      "mainCamera": "108MP Main (f/1.7, PDAF, 3x lossless zoom) + 2MP Macro (f/2.4) with LED flash, HDR, panorama",
+      "selfieCamera": "8MP Front Camera (f/2.0)",
+      "battery": "5200 mAh (rated 5100 mAh)",
+      "charging": "20W TurboPower wired, 6W reverse wired",
+      "os": "Android 16 with Hello UI",
+      "network": "5G Dual SIM (Nano-SIM, dual stand-by)",
+      "resolution": "HD+ IPS LCD (1604 x 720 pixels), 20:9 ratio (~264 ppi)",
+      "peakBrightness": "1050 nits (HBM)",
+      "hdrSupport": "Not specified",
+      "dimensions": "166.23 x 76.50 x 7.85 mm, 191g",
+      "buildMaterials": "Glass front (Corning Gorilla Glass 7i), plastic frame, silicone polymer (eco leather) back",
+      "simSlot": "Dual Nano-SIM + microSDXC",
+      "waterResistance": "IP64 dust and splash resistant, MIL-STD-810H compliant",
+      "stabilization": "Not specified",
+      "videoRecording": "1440p @ 30fps, 1080p @ 30/60fps",
+      "opticsFeatures": "108MP main with 3x lossless zoom, Macro Vision, 2-in-1 light sensor, AI imaging",
+      "frontVideoRecording": "1440p @ 30fps, 1080p @ 30/60fps",
+      "wirelessCharging": "Not specified",
+      "wifiBluetooth": "Wi-Fi 5 (802.11ac dual-band), Bluetooth 5.4, NFC, FM radio",
+      "specialHardware": "MIL-STD-810H durability, Water Touch display, Dolby Atmos, Circle to Search, Gemini AI, 3.5mm headphone jack",
+      "biometricsAudio": "Side-mounted fingerprint scanner, stereo speakers with Dolby Atmos, 3.5mm headphone jack"
+    },
+    "colors": [
+      "PANTONE Impenetrable",
+      "PANTONE Nautical Blue",
+      "PANTONE Fuchsia Red"
+    ],
+    "colorHexes": {
+      "PANTONE Impenetrable": "#3A3F44",
+      "PANTONE Nautical Blue": "#1F3A5F",
+      "PANTONE Fuchsia Red": "#D81B60"
+    },
+    "images": [
+      "/images/phones/motorola-moto-g47-5g-pakistan-priceoye-6e9fg-500x500.webp",
+      "/images/phones/motorola-moto-g47-pantone-impenetrable.webp",
+      "/images/phones/motorola-moto-g47-pantone-nautical-blue.webp",
+      "/images/phones/motorola-moto-g47-pantone-fuchsia-red.webp"
+    ],
+    "price": 72495,
+    "metaTitle": "Motorola Moto G47 Price in Pakistan & Specs",
+    "metaDescription": "Official Motorola Moto G47 price in Pakistan starts at Rs. 72,495. Check full specifications (8 GB, 128 GB built-in, 108MP main camera, 5200 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "PANTONE Impenetrable": "/images/phones/motorola-moto-g47-pantone-impenetrable.webp",
+      "PANTONE Nautical Blue": "/images/phones/motorola-moto-g47-pantone-nautical-blue.webp",
+      "PANTONE Fuchsia Red": "/images/phones/motorola-moto-g47-pantone-fuchsia-red.webp"
+    }
+  },
+  {
+    "id": "nubia-neo-5-max",
+    "name": "Nubia Neo 5 Max",
+    "brand": "nubia",
+    "model": "Neo 5 Max PadPhone 5G (8GB/256GB)",
+    "pricePKR": 90495,
+    "officialPricePKR": 99999,
+    "marketPriceRangePKR": {
+      "min": 87999,
+      "max": 92999
+    },
+    "variants": [
+      {
+        "id": "neo-5-max-8-256",
+        "name": "8GB / 256GB",
+        "ram": "8 GB LPDDR5X (+ up to 12GB Dynamic RAM)",
+        "storage": "256 GB (UFS 2.2, no card slot)",
+        "pricePKR": 90495,
+        "officialPricePKR": 99999,
+        "marketPriceRangePKR": {
+          "min": 87999,
+          "max": 92999
+        }
+      }
+    ],
+    "releaseDate": "November 2026",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/zte-nubia-neo-5-max-pakistan-priceoye-91j6c-500x500.webp",
+    "tags": [
+      "gaming",
+      "5g",
+      "battery"
+    ],
+    "specs": {
+      "display": "7.5\" IPS LCD, 1.5K 1280 x 2772 pixels, 120Hz Refresh Rate, 1000 nits Peak Brightness, SGS hardware-level eye care",
+      "refreshRate": "120Hz IPS LCD (up to 144Hz in supported games)",
+      "processor": "MediaTek Dimensity 7100 (6nm) Octa-Core (4x2.4 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55) with Mali-G610 MC2 GPU",
+      "ram": "8 GB LPDDR5X (+ up to 12GB Dynamic RAM)",
+      "storage": "256 GB (UFS 2.2, no card slot)",
+      "mainCamera": "50MP Main (f/1.8, PDAF) + 2MP Depth with LED flash, HDR, panorama",
+      "selfieCamera": "16MP Front Camera (f/2.0)",
+      "battery": "7100 mAh dual-cell",
+      "charging": "45W wired (PD, 100% in ~70 mins), bypass charging, 10W reverse charging",
+      "os": "Android 16 with MyOS 16, Game Space 5.0",
+      "network": "5G Dual SIM (Nano-SIM, dual stand-by)",
+      "resolution": "1.5K IPS LCD (2772 x 1280 pixels), 19.5:9 ratio (~407 ppi)",
+      "peakBrightness": "1000 nits",
+      "hdrSupport": "Not specified",
+      "dimensions": "180.9 x 88.4 x 8.0 mm, 245g",
+      "buildMaterials": "Glass front, cyber-mecha polycarbonate back, composite frame",
+      "simSlot": "Dual Nano-SIM (no card slot)",
+      "waterResistance": "IP64 dust and splash resistant",
+      "stabilization": "Not specified",
+      "videoRecording": "1080p @ 30fps",
+      "opticsFeatures": "50MP main with PDAF, 2MP depth sensor, LED flash, HDR, panorama",
+      "frontVideoRecording": "1080p @ 30fps",
+      "wirelessCharging": "Not specified",
+      "wifiBluetooth": "Wi-Fi (802.11 a/b/g/n/ac dual-band), Bluetooth 5.2, NFC",
+      "specialHardware": "990Hz Neo Triggers 5.0 shoulder triggers, RGB light, dual-layer VC cooling, Z-axis linear motor, AI Copilot Demi 2.0",
+      "biometricsAudio": "Side-mounted fingerprint scanner, stereo speakers with Dolby Atmos (3.5mm jack: No)"
+    },
+    "colors": [
+      "Shadow Black",
+      "Titanium Gold",
+      "Cyber Silver"
+    ],
+    "colorHexes": {
+      "Shadow Black": "#1A1A1A",
+      "Titanium Gold": "#C9A227",
+      "Cyber Silver": "#C0C0C0"
+    },
+    "images": [
+      "/images/phones/zte-nubia-neo-5-max-pakistan-priceoye-91j6c-500x500.webp",
+      "/images/phones/nubia-neo-5-max-shadow-black.webp",
+      "/images/phones/nubia-neo-5-max-titanium-gold.webp",
+      "/images/phones/nubia-neo-5-max-cyber-silver.webp"
+    ],
+    "price": 90495,
+    "metaTitle": "Nubia Neo 5 Max Price in Pakistan & Specs",
+    "metaDescription": "Official Nubia Neo 5 Max price in Pakistan starts at Rs. 90,495. Check full specifications (8 GB, 256 GB built-in, 50MP main camera, 7100 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Shadow Black": "/images/phones/nubia-neo-5-max-shadow-black.webp",
+      "Titanium Gold": "/images/phones/nubia-neo-5-max-titanium-gold.webp",
+      "Cyber Silver": "/images/phones/nubia-neo-5-max-cyber-silver.webp"
+    }
+  },
+  {
+    "id": "nubia-neo-5-pro",
+    "name": "Nubia Neo 5 Pro",
+    "brand": "nubia",
+    "model": "Neo 5 Pro 5G (12GB/256GB)",
+    "pricePKR": 108495,
+    "officialPricePKR": 119999,
+    "marketPriceRangePKR": {
+      "min": 108495,
+      "max": 144999
+    },
+    "variants": [
+      {
+        "id": "neo-5-pro-12-256",
+        "name": "12GB / 256GB",
+        "ram": "12 GB",
+        "storage": "256 GB (no card slot)",
+        "pricePKR": 108495,
+        "officialPricePKR": 119999,
+        "marketPriceRangePKR": {
+          "min": 108495,
+          "max": 144999
+        }
+      }
+    ],
+    "releaseDate": "November 2026",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/zte-nubia-neo-5-pro-pakistan-priceoye-5jgtl-500x500.webp",
+    "tags": [
+      "gaming",
+      "5g"
+    ],
+    "specs": {
+      "display": "6.8\" OLED/AMOLED, FHD+ 1080 x 2392 pixels, 120Hz Refresh Rate, 1300 nits Peak Brightness",
+      "refreshRate": "120Hz OLED",
+      "processor": "Unisoc T9100 (6nm) Octa-Core (1x2.7 GHz Cortex-A76 + 3x2.3 GHz Cortex-A76 + 4x2.1 GHz Cortex-A55) with Mali-G57 MP4 GPU",
+      "ram": "12 GB",
+      "storage": "256 GB (no card slot)",
+      "mainCamera": "50MP Main (PDAF) + 2MP Depth with LED flash, HDR, panorama",
+      "selfieCamera": "16MP Front Camera",
+      "battery": "6000 mAh",
+      "charging": "80W wired, bypass charging",
+      "os": "Android 16 with MyOS 16",
+      "network": "5G Dual SIM (Nano-SIM + eSIM / Nano-SIM + Nano-SIM, variant-dependent)",
+      "resolution": "FHD+ OLED (2392 x 1080 pixels), 20:9 ratio (~387 ppi)",
+      "peakBrightness": "1300 nits (single source)",
+      "hdrSupport": "Not specified",
+      "dimensions": "166.1 x 78.8 x 8.5 mm, 210g",
+      "buildMaterials": "Not specified",
+      "simSlot": "Nano-SIM + eSIM / Nano-SIM + Nano-SIM (variant-dependent)",
+      "waterResistance": "IP64 dust and splash resistant",
+      "stabilization": "Not specified",
+      "videoRecording": "4K @ 30fps, 1080p @ 30fps",
+      "opticsFeatures": "50MP main with PDAF, 2MP depth sensor, LED flash, HDR, panorama",
+      "frontVideoRecording": "1080p @ 30fps",
+      "wirelessCharging": "Not specified",
+      "wifiBluetooth": "Wi-Fi (802.11 a/b/g/n/ac dual-band), Bluetooth 5.2, NFC",
+      "specialHardware": "550Hz Neo Triggers 5.0 shoulder triggers, RGB light, large cooling area",
+      "biometricsAudio": "Under-display optical fingerprint scanner, stereo speakers, 3.5mm jack: Not specified"
+    },
+    "colors": [
+      "Black"
+    ],
+    "colorHexes": {
+      "Black": "#111111"
+    },
+    "images": [
+      "/images/phones/zte-nubia-neo-5-pro-pakistan-priceoye-5jgtl-500x500.webp",
+      "/images/phones/nubia-neo-5-pro-black.webp"
+    ],
+    "price": 108495,
+    "metaTitle": "Nubia Neo 5 Pro Price in Pakistan & Specs",
+    "metaDescription": "Official Nubia Neo 5 Pro price in Pakistan starts at Rs. 108,495. Check full specifications (12 GB, 256 GB built-in, 50MP main camera, 6000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Black": "/images/phones/nubia-neo-5-pro-black.webp"
+    }
   }
 ];
 
