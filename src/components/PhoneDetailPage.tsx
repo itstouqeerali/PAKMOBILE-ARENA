@@ -1,4 +1,4 @@
-import React, { useState, useMemo, useEffect, useRef } from 'react';
+import React, { useState, useMemo, useEffect, useRef, useCallback } from 'react';
 import { 
   ArrowLeft, 
   Scale, 
@@ -438,6 +438,82 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
   // fired right after touchend is still swallowed, but a deliberate tap a
   // moment later (arrow, image, expand) must NOT be eaten — without this
   // the first tap after any swipe did nothing.
+
+  // Colorways row: ONE horizontal scroll-snap row, never wrapped into 2 rows.
+  // 1–3 colors share the row (flex-1, all visible, no scroll); 4+ colors get
+  // fixed-width boxes (~3 visible at 390px) with the next box peeking at the
+  // right edge, and soft mask fades mark the scrollable ends. Touch swipes
+  // scroll natively (overflow-x); mouse drag + arrow keys are handled here.
+  const colorRowRef = useRef<HTMLDivElement>(null);
+  const colorDragRef = useRef<{ startX: number; startScroll: number; dragged: boolean; pointerId: number } | null>(null);
+  const suppressColorClickRef = useRef(false);
+  const [colorRowFades, setColorRowFades] = useState({ left: false, right: false });
+
+  // Which ends of the color row can still scroll (drives the edge fades).
+  const updateColorRowFades = useCallback(() => {
+    const el = colorRowRef.current;
+    if (!el) return;
+    const max = el.scrollWidth - el.clientWidth;
+    setColorRowFades({ left: el.scrollLeft > 4, right: el.scrollLeft < max - 4 });
+  }, []);
+
+  // Recompute the edge fades when the color list changes or the viewport resizes.
+  useEffect(() => {
+    updateColorRowFades();
+    window.addEventListener('resize', updateColorRowFades);
+    return () => window.removeEventListener('resize', updateColorRowFades);
+  }, [updateColorRowFades, phone.colors.length]);
+
+  // When the color changes (e.g. swiping the gallery to another color's
+  // photo), scroll the selected color box into view inside the row.
+  useEffect(() => {
+    const el = colorRowRef.current;
+    if (!el) return;
+    const btn = el.querySelector(`#colorway-btn-${selectedColor.toLowerCase().replace(/\s+/g, '-')}`);
+    if (btn) (btn as HTMLElement).scrollIntoView({ behavior: 'smooth', inline: 'nearest', block: 'nearest' });
+  }, [selectedColor]);
+
+  // Arrow keys scroll the color row one box at a time (focus may sit on the
+  // row itself or on one of its buttons — the event bubbles up either way).
+  const handleColorRowKeyDown = (e: React.KeyboardEvent<HTMLDivElement>) => {
+    const el = colorRowRef.current;
+    if (!el) return;
+    const first = el.querySelector('button');
+    const step = first ? (first as HTMLElement).offsetWidth + 8 : 112; // box + gap
+    if (e.key === 'ArrowRight') { e.preventDefault(); el.scrollBy({ left: step, behavior: 'smooth' }); }
+    else if (e.key === 'ArrowLeft') { e.preventDefault(); el.scrollBy({ left: -step, behavior: 'smooth' }); }
+    else if (e.key === 'Home') { e.preventDefault(); el.scrollTo({ left: 0, behavior: 'smooth' }); }
+    else if (e.key === 'End') { e.preventDefault(); el.scrollTo({ left: el.scrollWidth, behavior: 'smooth' }); }
+  };
+
+  // Mouse drag-to-scroll. Touch swipes are left to the browser (native
+  // overflow-x scrolling); no pointer capture is used here on purpose —
+  // capturing the pointer would retarget the click to the row and break
+  // color selection. A drag that ends on a box swallows that one click.
+  const onColorRowPointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
+    if (e.pointerType === 'touch') return;
+    const el = colorRowRef.current;
+    if (!el) return;
+    colorDragRef.current = { startX: e.clientX, startScroll: el.scrollLeft, dragged: false, pointerId: e.pointerId };
+  };
+  const onColorRowPointerMove = (e: React.PointerEvent<HTMLDivElement>) => {
+    const d = colorDragRef.current;
+    const el = colorRowRef.current;
+    if (!d || !el || e.pointerId !== d.pointerId) return;
+    const dx = e.clientX - d.startX;
+    if (Math.abs(dx) > 5) d.dragged = true;
+    if (d.dragged) el.scrollLeft = d.startScroll - dx;
+  };
+  const endColorRowDrag = () => {
+    const d = colorDragRef.current;
+    if (d?.dragged) {
+      suppressColorClickRef.current = true;
+      // The synthetic click fires right after pointerup; clear the flag
+      // after it so the next deliberate tap still works.
+      window.setTimeout(() => { suppressColorClickRef.current = false; }, 0);
+    }
+    colorDragRef.current = null;
+  };
 
   // User submitted reviews state
   const [userReviews, setUserReviews] = useState<UserReview[]>(() => {
@@ -1074,7 +1150,33 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
                 </span>
               </div>
 
-              <div className="grid grid-cols-3 sm:grid-cols-4 gap-2 w-full">
+              {/* Single horizontal scroll-snap row — NEVER a wrapping grid.
+                  1–3 colors share the row, all visible, no scroll. 4+ colors
+                  = fixed boxes, 3 visible + next peeking, swipe/scroll to the
+                  rest. Soft mask fades at the ends mark that more colors exist. */}
+              <div
+                ref={colorRowRef}
+                tabIndex={0}
+                role="region"
+                aria-label={`Phone colors — ${phone.colors.length} colors, swipe left or right to see more`}
+                onScroll={updateColorRowFades}
+                onKeyDown={handleColorRowKeyDown}
+                onPointerDown={onColorRowPointerDown}
+                onPointerMove={onColorRowPointerMove}
+                onPointerUp={endColorRowDrag}
+                onPointerLeave={endColorRowDrag}
+                onPointerCancel={endColorRowDrag}
+                onDragStart={(e) => e.preventDefault()}
+                style={{
+                  maskImage: colorRowFades.left || colorRowFades.right
+                    ? `linear-gradient(to right, ${colorRowFades.left ? 'transparent' : 'black'} 0, black 28px, black calc(100% - 28px), ${colorRowFades.right ? 'transparent' : 'black'} 100%)`
+                    : undefined,
+                  WebkitMaskImage: colorRowFades.left || colorRowFades.right
+                    ? `linear-gradient(to right, ${colorRowFades.left ? 'transparent' : 'black'} 0, black 28px, black calc(100% - 28px), ${colorRowFades.right ? 'transparent' : 'black'} 100%)`
+                    : undefined,
+                }}
+                className="flex flex-nowrap gap-2 w-full overflow-x-auto no-scrollbar snap-x snap-mandatory select-none py-1 focus:outline-none focus-visible:ring-2 focus-visible:ring-orange-500/60 rounded-lg"
+              >
                 {phone.colors.map((colorName) => {
                   const isSelected = selectedColor === colorName;
                   const hexCode = phone.colorHexes?.[colorName] || '#475569';
@@ -1085,8 +1187,11 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
                     <button
                       key={colorName}
                       id={`colorway-btn-${colorName.toLowerCase().replace(/\s+/g, '-')}`}
-                      onClick={() => handleColorSelect(colorName)}
-                      className={`w-full rounded-lg border overflow-hidden transition-all cursor-pointer ${
+                      onClick={() => {
+                        if (suppressColorClickRef.current) return;
+                        handleColorSelect(colorName);
+                      }}
+                      className={`${phone.colors.length <= 3 ? 'flex-1 min-w-0 max-w-[180px]' : 'w-[104px] sm:w-[112px] shrink-0'} snap-start rounded-lg border overflow-hidden transition-all cursor-pointer ${
                         isSelected
                           ? 'bg-orange-50 dark:bg-orange-950/60 border-orange-500 ring-2 ring-orange-500/40 shadow-2xs'
                           : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 hover:border-orange-400 dark:hover:border-orange-500'
@@ -1103,6 +1208,7 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
                             alt={`${phone.name} in ${colorName}`}
                             className="max-h-full w-auto object-contain"
                             loading="lazy"
+                            draggable={false}
                             onError={() => setThumbErrors((prev) => ({ ...prev, [colorImg]: true }))}
                           />
                         )}
