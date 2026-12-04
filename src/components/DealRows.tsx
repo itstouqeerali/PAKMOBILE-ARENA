@@ -55,7 +55,11 @@ const DealRow: React.FC<DealRowProps> = ({
           )}
         </span>
       </div>
-      <div className="flex gap-4 overflow-x-auto no-scrollbar pb-2 snap-x snap-mandatory">
+      {/* snap-proximity, NOT mandatory: mandatory snap fights the finger on
+          mobile — the row sticks mid-swipe and the next card arrives with a
+          jolt. Proximity only settles gently when the swipe stops near a
+          card. overscroll-x-contain stops the swipe chaining into the page. */}
+      <div className="flex gap-4 overflow-x-auto no-scrollbar pb-2 snap-x snap-proximity overscroll-x-contain">
         {phones.map((phone) => (
           <div key={phone.id} className="w-44 sm:w-60 shrink-0 snap-start">
             <PhoneCard
