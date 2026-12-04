@@ -547,11 +547,11 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
   useEffect(() => {
     setSelectedColor(phone.colors[0] || 'Default');
     setImageError(false);
-    // Gallery starts on the first color's photo (or the main photo when the
-    // phone has no per-color photos).
-    const firstColorImg = phone.colorImages?.[phone.colors[0] || ''];
-    const allImgs = phone.images && phone.images.length > 0 ? phone.images : [phone.image];
-    setGalleryIndex(firstColorImg ? Math.max(0, allImgs.indexOf(firstColorImg)) : 0);
+    // Gallery starts on the first color's FIRST photo. The gallery is scoped
+    // to the selected color (owner rule 2026-12-04), so its index is always
+    // 0 here — the old code positioned inside the flat all-colors array and
+    // produced an out-of-range index (S25 Ultra showed "3 / 2" on load).
+    setGalleryIndex(0);
     setLightboxOpen(false);
     setThumbErrors({});
     if (phone.variants && phone.variants.length > 0) {
