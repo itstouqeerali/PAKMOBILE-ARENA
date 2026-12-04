@@ -464,8 +464,8 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
     return () => window.removeEventListener('resize', updateColorRowFades);
   }, [updateColorRowFades, phone.colors.length]);
 
-  // When the color changes (e.g. swiping the gallery to another color's
-  // photo), scroll the selected color box into view inside the row.
+  // When the color changes (tapping a color box — the ONLY way a color
+  // changes), scroll the selected color box into view inside the row.
   useEffect(() => {
     const el = colorRowRef.current;
     if (!el) return;
@@ -547,11 +547,11 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
   useEffect(() => {
     setSelectedColor(phone.colors[0] || 'Default');
     setImageError(false);
-    // Gallery starts on the first color's photo (or the main photo when the
-    // phone has no per-color photos).
-    const firstColorImg = phone.colorImages?.[phone.colors[0] || ''];
-    const allImgs = phone.images && phone.images.length > 0 ? phone.images : [phone.image];
-    setGalleryIndex(firstColorImg ? Math.max(0, allImgs.indexOf(firstColorImg)) : 0);
+    // Gallery starts on the first color's FIRST photo. The gallery is scoped
+    // to the selected color (owner rule 2026-12-04), so its index is always
+    // 0 here — the old code positioned inside the flat all-colors array and
+    // produced an out-of-range index (S25 Ultra showed "3 / 2" on load).
+    setGalleryIndex(0);
     setLightboxOpen(false);
     setThumbErrors({});
     if (phone.variants && phone.variants.length > 0) {
@@ -859,54 +859,66 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
     return phone.colorHexes?.[selectedColor] || '#475569';
   }, [phone.colorHexes, selectedColor]);
 
-  // Gallery images: the phone's own photo set; a single-photo phone just
-  // shows its main image (no arrows, no swipe effect then).
-  const galleryImages = useMemo(() => {
-    return phone.images && phone.images.length > 0 ? phone.images : [phone.image];
-  }, [phone.images, phone.image]);
+  // OWNER RULE (2026-12-04): the big photo belongs to the SELECTED color
+  // only. It swipes ONLY when that color has MULTIPLE photos — and then it
+  // cycles through THAT COLOR's photos, never into another color. A color
+  // with a single photo has NO swipe, NO arrows, NO counter. Colors change
+  // ONLY by tapping the color boxes below the photo.
+  //
+  // Data shape (verified 2026-12-04 on all 1,583 phones): every color has
+  // exactly ONE photo in colorImages. phone.image is a byte-copy of some
+  // color's photo on 1,399 phones, so the main shot must NOT be added to a
+  // color's set — swiping would show the same frame twice and look like a
+  // stuck glitch. The only genuine multi-photo case is a handful of phones
+  // (e.g. S25 Ultra) whose images list carries extra generic angles: those
+  // belong to the default (first) color's view.
+  const colorPhotos = useMemo(() => {
+    const firstColor = phone.colors[0];
+    const colorImgs = new Set(Object.values(phone.colorImages || {}));
+    const genericExtras = (phone.images || []).filter(
+      (img) => img && img !== phone.image && !colorImgs.has(img)
+    );
+    const dedup = (list: (string | undefined)[]) => {
+      const out: string[] = [];
+      for (const img of list) if (img && !out.includes(img)) out.push(img);
+      return out;
+    };
+    const map: Record<string, string[]> = {};
+    for (const colorName of phone.colors) {
+      const photos = dedup([phone.colorImages?.[colorName] || phone.image]);
+      if (colorName === firstColor) {
+        for (const extra of genericExtras) if (!photos.includes(extra)) photos.push(extra);
+      }
+      map[colorName] = photos.length > 0 ? photos : [phone.image];
+    }
+    return map;
+  }, [phone.colors, phone.colorImages, phone.images, phone.image]);
 
-  // Displayed photo follows the gallery index. Color clicks move the gallery
-  // to that color's photo (when the phone has one); swiping the main photo or
-  // the arrow buttons cycles through the photos.
+  // Photos of the currently selected color — the ONLY swipeable set.
+  const galleryImages = useMemo(() => {
+    return colorPhotos[selectedColor] || [phone.image];
+  }, [colorPhotos, selectedColor, phone.image]);
+
+  // Displayed photo follows the index INSIDE the selected color's photos.
   const activeImage = useMemo(() => {
     return galleryImages[Math.min(galleryIndex, galleryImages.length - 1)] || phone.image;
   }, [galleryImages, galleryIndex, phone.image]);
 
-  // Reverse lookup: photo URL -> colorway name, so swiping/arrowing to a
-  // photo that belongs to another color keeps the selected color box in sync.
-  const imageToColor = useMemo(() => {
-    const map: Record<string, string> = {};
-    if (phone.colorImages) {
-      for (const [colorName, img] of Object.entries(phone.colorImages)) {
-        if (img && !map[img]) map[img] = colorName;
-      }
-    }
-    return map;
-  }, [phone.colorImages]);
-
-  // Move the gallery to an index (wrapping around), syncing the selected
-  // color box when the new photo is a color's own photo. Photos with no
-  // color mapping leave the current color selected.
+  // Move WITHIN the selected color's photos (wrapping around). The selected
+  // color NEVER changes here — that is the color boxes' job only.
   const goToGalleryIndex = (next: number) => {
     const len = galleryImages.length;
-    if (len === 0) return;
-    const idx = ((next % len) + len) % len;
-    setGalleryIndex(idx);
-    const colorForPhoto = imageToColor[galleryImages[idx]];
-    if (colorForPhoto) setSelectedColor(colorForPhoto);
+    if (len <= 1) return;
+    setGalleryIndex(((next % len) + len) % len);
   };
 
-  // Color selection: switch the colorway and jump the gallery to that color's
-  // photo. Phones without per-color photos keep their photo; the selected box
-  // and the color chip above still give clear feedback.
+  // Color selection: switch the colorway and show that color's first photo.
+  // The within-color index resets so the new color always opens on its own
+  // photo, never on a stale index from the previous color.
   const handleColorSelect = (colorName: string) => {
     setSelectedColor(colorName);
+    setGalleryIndex(0);
     setImageError(false);
-    const colorImg = phone.colorImages?.[colorName];
-    if (colorImg) {
-      const idx = galleryImages.indexOf(colorImg);
-      if (idx >= 0) setGalleryIndex(idx);
-    }
   };
 
   // Lightbox keyboard navigation (Esc closes, arrows slide) + body scroll lock.
@@ -1036,7 +1048,10 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
           <div className="md:col-span-5 space-y-3">
             
             {/* Phone Image Showcase (Directly on page background).
-                Swipeable: horizontal touch swipes cycle the photos; vertical
+                Swipeable ONLY when the selected color has multiple photos:
+                horizontal touch swipes then cycle THAT COLOR's photos.
+                A single-photo color does not swipe at all (no arrows, no
+                counter) and swiping never changes the color. Vertical
                 scrolling still works (touch-pan-y). */}
             <div
               className="relative w-full aspect-square bg-white dark:bg-slate-900 rounded-xl p-4 flex items-center justify-center border border-slate-200 dark:border-slate-800 group overflow-hidden shadow-2xs touch-pan-y select-none"
@@ -1153,7 +1168,9 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
               {/* Single horizontal scroll-snap row — NEVER a wrapping grid.
                   1–3 colors share the row, all visible, no scroll. 4+ colors
                   = fixed boxes, 3 visible + next peeking, swipe/scroll to the
-                  rest. Soft mask fades at the ends mark that more colors exist. */}
+                  rest. Soft mask fades at the ends mark that more colors exist.
+                  snap-proximity, NOT mandatory: mandatory snap fights the
+                  finger on mobile and makes the row stick/jolt mid-swipe. */}
               <div
                 ref={colorRowRef}
                 tabIndex={0}
@@ -1175,7 +1192,7 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
                     ? `linear-gradient(to right, ${colorRowFades.left ? 'transparent' : 'black'} 0, black 28px, black calc(100% - 28px), ${colorRowFades.right ? 'transparent' : 'black'} 100%)`
                     : undefined,
                 }}
-                className="flex flex-nowrap gap-2 w-full overflow-x-auto no-scrollbar snap-x snap-mandatory select-none py-1 focus:outline-none focus-visible:ring-2 focus-visible:ring-orange-500/60 rounded-lg"
+                className="flex flex-nowrap gap-2 w-full overflow-x-auto no-scrollbar snap-x snap-proximity overscroll-x-contain select-none py-1 focus:outline-none focus-visible:ring-2 focus-visible:ring-orange-500/60 rounded-lg"
               >
                 {phone.colors.map((colorName) => {
                   const isSelected = selectedColor === colorName;
