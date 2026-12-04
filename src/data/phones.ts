@@ -134095,7 +134095,7 @@ export const PHONES_DATA: PhoneSpec[] = [
   },
   {
     "id": "oppo-reno-5-5g",
-    "name": "Oppo Reno 5",
+    "name": "Oppo Reno 5 5G",
     "brand": "Oppo",
     "model": "Reno 5 (8GB/128GB)",
     "pricePKR": 54599,
@@ -134182,8 +134182,8 @@ export const PHONES_DATA: PhoneSpec[] = [
       "/images/phones/oppo-reno-5-5g-fantasy-silver.webp"
     ],
     "price": 54599,
-    "metaTitle": "Oppo Reno 5 Price in Pakistan & Specs",
-    "metaDescription": "Official Oppo Reno 5 price in Pakistan starts at Rs. 54,599. Check full specifications (8 GB, 128 GB built-in, 64MP main, Li-Po 4300 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaTitle": "Oppo Reno 5 5G Price in Pakistan & Specs",
+    "metaDescription": "Official Oppo Reno 5 5G price in Pakistan starts at Rs. 54,599. Check full specifications (8 GB, 128 GB built-in, 64MP main, Li-Po 4300 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "oppo-a74",
@@ -155242,6 +155242,206 @@ export const PHONES_DATA: PhoneSpec[] = [
     "price": 95995,
     "metaTitle": "Infinix Note 60 Edge 5G Price in Pakistan & Specs",
     "metaDescription": "Official Infinix Note 60 Edge 5G price in Pakistan starts at Rs. 95,995. Check full specifications (8 GB, 256 GB built-in, 50MP main camera, 6500 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "oppo-a16",
+    "name": "Oppo A16",
+    "brand": "Oppo",
+    "model": "A16 (3GB/32GB, 4GB/64GB)",
+    "pricePKR": 23999,
+    "officialPricePKR": 24999,
+    "marketPriceRangePKR": {
+      "min": 23999,
+      "max": 26999
+    },
+    "variants": [
+      {
+        "id": "a16-3-32",
+        "name": "3GB / 32 GB",
+        "ram": "3 GB",
+        "storage": "32 GB (microSDXC dedicated slot)",
+        "pricePKR": 23999,
+        "officialPricePKR": 24999,
+        "marketPriceRangePKR": {
+          "min": 23999,
+          "max": 24999
+        }
+      },
+      {
+        "id": "a16-4-64",
+        "name": "4GB / 64 GB",
+        "ram": "4 GB",
+        "storage": "64 GB (microSDXC dedicated slot)",
+        "pricePKR": 26999,
+        "officialPricePKR": 26999,
+        "marketPriceRangePKR": {
+          "min": 26999,
+          "max": 26999
+        }
+      }
+    ],
+    "releaseDate": "July 2021",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/oppo-a16-main.webp",
+    "tags": [
+      "budget",
+      "battery"
+    ],
+    "specs": {
+      "display": "6.52\" IPS LCD, 480 nits (typ), 720 x 1600 pixels, 20:9 ratio (~269 ppi density)",
+      "refreshRate": "60Hz",
+      "processor": "MediaTek MT6765G Helio G35 (12 nm) Octa-core (4x2.3 GHz Cortex-A53 & 4x1.8 GHz Cortex-A53) with PowerVR GE8320 GPU",
+      "ram": "3 GB / 4 GB",
+      "storage": "32 GB / 64 GB (microSDXC dedicated slot)",
+      "mainCamera": "13 MP, f/2.2, 26mm (wide), 1/3.06\", 1.12µm, PDAF + 2 MP, f/2.4 (macro) + 2 MP, f/2.4 (depth) with LED flash, HDR, panorama",
+      "selfieCamera": "8 MP, f/2.0, 26mm (wide), 1/4.0\", 1.12µm, HDR",
+      "battery": "Li-Po 5000 mAh, non-removable",
+      "charging": "10W wired charging, microUSB 2.0",
+      "os": "Android 11, ColorOS 11.1",
+      "network": "GSM / HSPA / LTE, Dual SIM (Nano-SIM, dual stand-by)",
+      "resolution": "720 x 1600 pixels, 20:9 ratio (~269 ppi density)",
+      "peakBrightness": "480 nits (typ)",
+      "hdrSupport": "Not supported",
+      "dimensions": "163.8 x 75.6 x 8.4 mm, 190 g",
+      "buildMaterials": "Glass front, plastic frame, plastic back",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "Not specified",
+      "stabilization": "Not supported",
+      "videoRecording": "1080p@30fps",
+      "opticsFeatures": "LED flash, HDR, panorama",
+      "frontVideoRecording": "1080p@30fps",
+      "wirelessCharging": "Not supported",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct, Bluetooth 5.0, A2DP, LE, GPS, GLONASS, GALILEO, BDS",
+      "specialHardware": "Side-mounted fingerprint sensor, accelerometer, proximity, compass",
+      "biometricsAudio": "Side-mounted fingerprint sensor, loudspeaker, 3.5mm jack: Yes"
+    },
+    "colors": [
+      "Pearl Blue",
+      "Space Silver",
+      "Crystal Black"
+    ],
+    "colorImages": {
+      "Pearl Blue": "/images/phones/oppo-a16-main.webp",
+      "Space Silver": "/images/phones/oppo-a16-space-silver.webp",
+      "Crystal Black": "/images/phones/oppo-a16-crystal-black.webp"
+    },
+    "colorHexes": {
+      "Pearl Blue": "#7fb3d5",
+      "Space Silver": "#c8c8d0",
+      "Crystal Black": "#171717"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ],
+    "images": [
+      "/images/phones/oppo-a16-main.webp",
+      "/images/phones/oppo-a16-pearl-blue.webp",
+      "/images/phones/oppo-a16-space-silver.webp",
+      "/images/phones/oppo-a16-crystal-black.webp"
+    ],
+    "price": 23999,
+    "metaTitle": "Oppo A16 Price in Pakistan & Specs",
+    "metaDescription": "Oppo A16 price in Pakistan starts at Rs. 23,999. Check full specifications (3 GB, 32 GB built-in, 13MP triple camera, 5000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "oppo-reno-5",
+    "name": "Oppo Reno 5",
+    "brand": "Oppo",
+    "model": "Reno 5 (8GB/128GB)",
+    "pricePKR": 55999,
+    "officialPricePKR": 59999,
+    "marketPriceRangePKR": {
+      "min": 55999,
+      "max": 59999
+    },
+    "variants": [
+      {
+        "id": "reno-5-8-128",
+        "name": "8GB / 128 GB",
+        "ram": "8 GB",
+        "storage": "128 GB (microSDXC dedicated slot)",
+        "pricePKR": 55999,
+        "officialPricePKR": 59999,
+        "marketPriceRangePKR": {
+          "min": 55999,
+          "max": 59999
+        }
+      }
+    ],
+    "releaseDate": "January 2021",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/oppo-reno-5-main.webp",
+    "tags": [
+      "camera",
+      "gaming"
+    ],
+    "specs": {
+      "display": "6.43\" AMOLED, 90Hz, 430 nits (typ), 600 nits (peak), 1080 x 2400 pixels, 20:9 ratio (~409 ppi density), Corning Gorilla Glass 3",
+      "refreshRate": "90Hz AMOLED",
+      "processor": "Qualcomm SM7125 Snapdragon 720G (8 nm) Octa-core (2x2.3 GHz Kryo 465 Gold & 6x1.8 GHz Kryo 465 Silver) with Adreno 618 GPU",
+      "ram": "8 GB",
+      "storage": "128 GB (microSDXC dedicated slot)",
+      "mainCamera": "64 MP, f/1.7, 26mm (wide), 1/1.73\", 0.8µm, PDAF + 8 MP, f/2.2, 119˚ (ultrawide), 1/4.0\", 1.12µm + 2 MP, f/2.4 (macro) + 2 MP, f/2.4 (depth) with LED flash, HDR, panorama",
+      "selfieCamera": "44 MP, f/2.4, 24mm (wide), HDR",
+      "battery": "Li-Po 4310 mAh, non-removable",
+      "charging": "50W wired fast charging (100% in 48 min), reverse wired, SuperVOOC",
+      "os": "Android 11, ColorOS 11.1",
+      "network": "GSM / HSPA / LTE, Dual SIM (Nano-SIM, dual stand-by)",
+      "resolution": "1080 x 2400 pixels, 20:9 ratio (~409 ppi density)",
+      "peakBrightness": "430 nits (typ), 600 nits (peak)",
+      "hdrSupport": "Not specified",
+      "dimensions": "159.1 x 73.3 x 7.7 mm, 171 g",
+      "buildMaterials": "Glass front (Gorilla Glass 3), plastic frame, plastic back",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "Not specified",
+      "stabilization": "gyro-EIS",
+      "videoRecording": "4K@30fps, 1080p@30/60/120fps, gyro-EIS",
+      "opticsFeatures": "LED flash, HDR, panorama",
+      "frontVideoRecording": "1080p@30fps, gyro-EIS",
+      "wirelessCharging": "Not supported (50W wired fast charging)",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct, Bluetooth 5.1, A2DP, LE, aptX HD, NFC (market dependent), GPS, GLONASS, GALILEO, BDS, QZSS",
+      "specialHardware": "Under-display optical fingerprint sensor, accelerometer, gyro, proximity, compass",
+      "biometricsAudio": "Under-display optical fingerprint sensor, loudspeaker, 3.5mm jack: Yes"
+    },
+    "colors": [
+      "Fantasy Silver",
+      "Starry Black"
+    ],
+    "colorImages": {
+      "Fantasy Silver": "/images/phones/oppo-reno-5-main.webp",
+      "Starry Black": "/images/phones/oppo-reno-5-starry-black.webp"
+    },
+    "colorHexes": {
+      "Fantasy Silver": "#c0c0c0",
+      "Starry Black": "#1a1a1a"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ],
+    "images": [
+      "/images/phones/oppo-reno-5-main.webp",
+      "/images/phones/oppo-reno-5-fantasy-silver.webp",
+      "/images/phones/oppo-reno-5-starry-black.webp"
+    ],
+    "price": 55999,
+    "metaTitle": "Oppo Reno 5 Price in Pakistan & Specs",
+    "metaDescription": "Oppo Reno 5 price in Pakistan starts at Rs. 55,999. Check full specifications (8 GB, 128 GB built-in, 64MP quad camera, 44MP selfie, 4310 mAh battery with 50W fast charging), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   }
 ];
 
