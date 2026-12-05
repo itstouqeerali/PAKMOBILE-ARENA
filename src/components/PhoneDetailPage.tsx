@@ -1088,7 +1088,8 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
                     key={`${activeImage}-${galleryIndex}-${selectedColor}`}
                     src={activeImage} 
                     alt={`${phone.name} - ${selectedColor}`}
-                    className="max-h-64 sm:max-h-72 w-auto object-contain drop-shadow-md dark:drop-shadow-[0_10px_25px_rgba(0,0,0,0.6)] group-hover:scale-105 transition-all duration-300 animate-in fade-in zoom-in-95 cursor-zoom-in"
+                    draggable={false}
+                    className="no-drag max-h-64 sm:max-h-72 w-auto object-contain drop-shadow-md dark:drop-shadow-[0_10px_25px_rgba(0,0,0,0.6)] group-hover:scale-105 transition-all duration-300 animate-in fade-in zoom-in-95 cursor-zoom-in"
                     referrerPolicy="no-referrer"
                     onClick={() => {
                       if (suppressMainClickRef.current) {
@@ -2031,7 +2032,8 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
             key={`${activeImage}-${galleryIndex}`}
             src={activeImage}
             alt={`${phone.name} - ${selectedColor} photo ${galleryIndex + 1}`}
-            className="max-w-full max-h-[85vh] w-auto h-auto object-contain rounded-lg"
+            draggable={false}
+            className="no-drag max-w-full max-h-[85vh] w-auto h-auto object-contain rounded-lg"
             onClick={(e) => e.stopPropagation()}
             onError={() => { setImageError(true); setLightboxOpen(false); }}
           />
