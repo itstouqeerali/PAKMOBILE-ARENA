@@ -162908,5 +162908,1673 @@
       "Multan",
       "Quetta"
     ]
+  },
+  {
+    "id": "vivo-v80-fe",
+    "name": "Vivo V80 FE",
+    "brand": "Vivo",
+    "model": "V80 FE (8GB/128GB, 8GB/256GB)",
+    "pricePKR": 159999,
+    "officialPricePKR": 159999,
+    "marketPriceRangePKR": {
+      "min": 159999,
+      "max": 159999
+    },
+    "variants": [
+      {
+        "id": "v80-fe-8-128",
+        "name": "8GB / 128GB",
+        "ram": "8 GB",
+        "storage": "128 GB",
+        "pricePKR": 159999,
+        "officialPricePKR": 159999,
+        "marketPriceRangePKR": {
+          "min": 159999,
+          "max": 159999
+        }
+      },
+      {
+        "id": "v80-fe-8-256",
+        "name": "8GB / 256GB",
+        "ram": "8 GB",
+        "storage": "256 GB",
+        "pricePKR": 179999,
+        "officialPricePKR": 179999,
+        "marketPriceRangePKR": {
+          "min": 179999,
+          "max": 179999
+        }
+      }
+    ],
+    "releaseDate": "December 2026",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/vivo-v80-fe-main.webp",
+    "tags": [
+      "5g",
+      "battery",
+      "camera"
+    ],
+    "specs": {
+      "network": "5G, 4G LTE, 3G, 2G, Dual SIM",
+      "peakBrightness": "Not specified",
+      "hdrSupport": "Not specified",
+      "dimensions": "157.8 x 74.5 x 7.8 mm, 201 g",
+      "buildMaterials": "Not specified",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "IP68/IP69 dust and water resistant",
+      "stabilization": "OIS (main camera)",
+      "videoRecording": "4K@30fps, 1080p@30fps",
+      "opticsFeatures": "ZEISS optics, LED flash, panorama, HDR",
+      "frontVideoRecording": "Not specified",
+      "wirelessCharging": "Not supported",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac/6, Bluetooth 5.4, GPS, NFC",
+      "specialHardware": "Sensors: Fingerprint (under display, optical), accelerometer, gyro, proximity, compass, stereo speakers",
+      "biometricsAudio": "Fingerprint (under display, optical), stereo speakers",
+      "display": "6.59\" AMOLED, 120Hz, 1260 x 2750 pixels, punch-hole display",
+      "refreshRate": "120Hz",
+      "processor": "MediaTek Dimensity 7400 Turbo octa-core (4x 2.6GHz Cortex-A78 + 4x 2.0GHz Cortex-A55), Mali-G615 MC2",
+      "ram": "8 GB",
+      "storage": "128 GB / 256 GB",
+      "mainCamera": "50MP main camera with OIS + 50MP ultrawide camera, ZEISS optics, LED flash",
+      "selfieCamera": "50MP front camera with autofocus",
+      "battery": "7000 mAh Si/C, non-removable",
+      "charging": "90W wired fast charging, USB Type-C",
+      "os": "Android 17, OriginOS 7",
+      "resolution": "1.5K (1260 x 2750 pixels)"
+    },
+    "colors": [
+      "Elite Red",
+      "Aspire Green",
+      "Bold Black"
+    ],
+    "colorHexes": {
+      "Elite Red": "#C8102E",
+      "Aspire Green": "#2E8B74",
+      "Bold Black": "#111111"
+    },
+    "images": [
+      "/images/phones/vivo-v80-fe-main.webp",
+      "/images/phones/vivo-v80-fe-aspire-green.webp",
+      "/images/phones/vivo-v80-fe-bold-black.webp"
+    ],
+    "price": 159999,
+    "metaTitle": "Vivo V80 FE Price in Pakistan & Specs",
+    "metaDescription": "Official Vivo V80 FE price in Pakistan starts at Rs. 159,999. Check full specifications (8 GB, 128 GB built-in, 50MP ZEISS camera, 7000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Elite Red": "/images/phones/vivo-v80-fe-main.webp",
+      "Aspire Green": "/images/phones/vivo-v80-fe-aspire-green.webp",
+      "Bold Black": "/images/phones/vivo-v80-fe-bold-black.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "vivo-v19",
+    "name": "Vivo V19",
+    "brand": "Vivo",
+    "model": "V19 (8GB/128GB)",
+    "pricePKR": 53799,
+    "officialPricePKR": 59999,
+    "marketPriceRangePKR": {
+      "min": 53799,
+      "max": 56489
+    },
+    "variants": [
+      {
+        "id": "v19-8-128",
+        "name": "8GB / 128GB",
+        "ram": "8 GB",
+        "storage": "128 GB",
+        "pricePKR": 53799,
+        "officialPricePKR": 59999,
+        "marketPriceRangePKR": {
+          "min": 53799,
+          "max": 56489
+        }
+      }
+    ],
+    "releaseDate": "April 2020",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/vivo-v19-main.webp",
+    "tags": [
+      "camera",
+      "battery"
+    ],
+    "specs": {
+      "network": "4G LTE, 3G, Dual SIM",
+      "peakBrightness": "Not specified",
+      "hdrSupport": "Not specified",
+      "dimensions": "159.6 x 75.0 x 8.5 mm, 186.5 g",
+      "buildMaterials": "Not specified",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "Not specified",
+      "stabilization": "Not specified",
+      "videoRecording": "4K@30fps, 1080p@30fps",
+      "opticsFeatures": "LED flash, panorama, HDR",
+      "frontVideoRecording": "1080p@30fps",
+      "wirelessCharging": "Not supported",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac, Bluetooth 5.0, GPS",
+      "specialHardware": "Sensors: Fingerprint (under display, optical), accelerometer, gyro, proximity, compass",
+      "biometricsAudio": "Fingerprint (under display, optical), 3.5mm jack",
+      "display": "6.44\" Super AMOLED, 1080 x 2400 pixels, dual punch-hole display",
+      "refreshRate": "60Hz",
+      "processor": "Qualcomm Snapdragon 712 octa-core (2x 2.3GHz Kryo 360 Gold + 6x 1.7GHz Kryo 360 Silver), Adreno 616",
+      "ram": "8 GB",
+      "storage": "128 GB",
+      "mainCamera": "48MP main camera + 8MP ultrawide + 2MP macro + 2MP depth sensor, LED flash",
+      "selfieCamera": "32MP + 8MP dual front camera",
+      "battery": "4500 mAh Li-Po, non-removable",
+      "charging": "33W wired fast charging, USB Type-C",
+      "os": "Android 10, Funtouch 10",
+      "resolution": "FHD+ (1080 x 2400 pixels)"
+    },
+    "colors": [
+      "Sleek Silver",
+      "Gleam Black"
+    ],
+    "colorHexes": {
+      "Sleek Silver": "#C0C8D0",
+      "Gleam Black": "#1A1A1A"
+    },
+    "images": [
+      "/images/phones/vivo-v19-main.webp",
+      "/images/phones/vivo-v19-gleam-black.webp"
+    ],
+    "price": 53799,
+    "metaTitle": "Vivo V19 Price in Pakistan & Specs",
+    "metaDescription": "Official Vivo V19 price in Pakistan starts at Rs. 53,799. Check full specifications (8 GB, 128 GB built-in, 48MP quad camera, 4500 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Sleek Silver": "/images/phones/vivo-v19-main.webp",
+      "Gleam Black": "/images/phones/vivo-v19-gleam-black.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "vivo-y20a",
+    "name": "Vivo Y20A",
+    "brand": "Vivo",
+    "model": "Y20A (3GB/64GB)",
+    "pricePKR": 25000,
+    "officialPricePKR": 27999,
+    "marketPriceRangePKR": {
+      "min": 25000,
+      "max": 26250
+    },
+    "variants": [
+      {
+        "id": "y20a-3-64",
+        "name": "3GB / 64GB",
+        "ram": "3 GB",
+        "storage": "64 GB",
+        "pricePKR": 25000,
+        "officialPricePKR": 27999,
+        "marketPriceRangePKR": {
+          "min": 25000,
+          "max": 26250
+        }
+      }
+    ],
+    "releaseDate": "December 2020",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/vivo-y20a-main.webp",
+    "tags": [
+      "budget",
+      "battery"
+    ],
+    "specs": {
+      "network": "4G LTE, 3G, Dual SIM",
+      "peakBrightness": "Not specified",
+      "hdrSupport": "Not specified",
+      "dimensions": "164.4 x 76.3 x 8.4 mm, 192 g",
+      "buildMaterials": "Not specified",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "Not specified",
+      "stabilization": "Not specified",
+      "videoRecording": "1080p@30fps",
+      "opticsFeatures": "LED flash, panorama, HDR",
+      "frontVideoRecording": "1080p@30fps",
+      "wirelessCharging": "Not supported",
+      "wifiBluetooth": "Wi-Fi 802.11 b/g/n, Bluetooth 5.0, GPS",
+      "specialHardware": "Sensors: Fingerprint (side-mounted), accelerometer, gyro, proximity, compass",
+      "biometricsAudio": "Fingerprint (side-mounted), 3.5mm jack",
+      "display": "6.51\" IPS LCD, 720 x 1600 pixels, waterdrop notch display",
+      "refreshRate": "60Hz",
+      "processor": "Qualcomm Snapdragon 439 octa-core (4x 1.95GHz Cortex-A53 + 4x 1.45GHz Cortex-A53), Adreno 505",
+      "ram": "3 GB",
+      "storage": "64 GB",
+      "mainCamera": "13MP main camera + 2MP macro + 2MP depth sensor, LED flash",
+      "selfieCamera": "8MP front camera",
+      "battery": "5000 mAh Li-Po, non-removable",
+      "charging": "10W wired charging, microUSB 2.0",
+      "os": "Android 10, Funtouch 11",
+      "resolution": "HD+ (720 x 1600 pixels)"
+    },
+    "colors": [
+      "Dawn White",
+      "Nebula Blue"
+    ],
+    "colorHexes": {
+      "Dawn White": "#F2F0EB",
+      "Nebula Blue": "#1F2A5A"
+    },
+    "images": [
+      "/images/phones/vivo-y20a-main.webp",
+      "/images/phones/vivo-y20a-nebula-blue.webp"
+    ],
+    "price": 25000,
+    "metaTitle": "Vivo Y20A Price in Pakistan & Specs",
+    "metaDescription": "Official Vivo Y20A price in Pakistan starts at Rs. 25,000. Check full specifications (3 GB, 64 GB built-in, 13MP triple camera, 5000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Dawn White": "/images/phones/vivo-y20a-main.webp",
+      "Nebula Blue": "/images/phones/vivo-y20a-nebula-blue.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "vivo-y21s",
+    "name": "Vivo Y21s",
+    "brand": "Vivo",
+    "model": "Y21s (4GB/128GB)",
+    "pricePKR": 34999,
+    "officialPricePKR": 34999,
+    "marketPriceRangePKR": {
+      "min": 34999,
+      "max": 36749
+    },
+    "variants": [
+      {
+        "id": "y21s-4-128",
+        "name": "4GB / 128GB",
+        "ram": "4 GB",
+        "storage": "128 GB",
+        "pricePKR": 34999,
+        "officialPricePKR": 34999,
+        "marketPriceRangePKR": {
+          "min": 34999,
+          "max": 36749
+        }
+      }
+    ],
+    "releaseDate": "September 2021",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/vivo-y21s-main.webp",
+    "tags": [
+      "budget",
+      "camera",
+      "battery"
+    ],
+    "specs": {
+      "network": "4G LTE, 3G, Dual SIM",
+      "peakBrightness": "Not specified",
+      "hdrSupport": "Not specified",
+      "dimensions": "164.3 x 76.1 x 8.0 mm, 182 g",
+      "buildMaterials": "Not specified",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "Not specified",
+      "stabilization": "Not specified",
+      "videoRecording": "1080p@30fps",
+      "opticsFeatures": "LED flash, panorama, HDR",
+      "frontVideoRecording": "1080p@30fps",
+      "wirelessCharging": "Not supported",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac, Bluetooth 5.0, GPS",
+      "specialHardware": "Sensors: Fingerprint (side-mounted), accelerometer, gyro, proximity, compass",
+      "biometricsAudio": "Fingerprint (side-mounted), 3.5mm jack",
+      "display": "6.51\" IPS LCD, 720 x 1600 pixels, waterdrop notch display",
+      "refreshRate": "60Hz",
+      "processor": "MediaTek Helio G80 octa-core (2x 2.0GHz Cortex-A75 + 6x 1.8GHz Cortex-A55), Mali-G52 MC2",
+      "ram": "4 GB",
+      "storage": "128 GB",
+      "mainCamera": "50MP main camera + 2MP macro + 2MP depth sensor, LED flash",
+      "selfieCamera": "8MP front camera",
+      "battery": "5000 mAh Li-Po, non-removable",
+      "charging": "18W wired fast charging, USB Type-C",
+      "os": "Android 11, Funtouch 11.1",
+      "resolution": "HD+ (720 x 1600 pixels)"
+    },
+    "colors": [
+      "Midnight Blue",
+      "Pearl White"
+    ],
+    "colorHexes": {
+      "Midnight Blue": "#1B2A4A",
+      "Pearl White": "#F5F5F0"
+    },
+    "images": [
+      "/images/phones/vivo-y21s-main.webp"
+    ],
+    "price": 34999,
+    "metaTitle": "Vivo Y21s Price in Pakistan & Specs",
+    "metaDescription": "Official Vivo Y21s price in Pakistan starts at Rs. 34,999. Check full specifications (4 GB, 128 GB built-in, 50MP triple camera, 5000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Midnight Blue": "/images/phones/vivo-y21s-main.webp",
+      "Pearl White": "/images/phones/vivo-y21s-main.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "vivo-y31s",
+    "name": "Vivo Y31s",
+    "brand": "Vivo",
+    "model": "Y31s (4GB/128GB)",
+    "pricePKR": 44999,
+    "officialPricePKR": 44999,
+    "marketPriceRangePKR": {
+      "min": 44999,
+      "max": 47249
+    },
+    "variants": [
+      {
+        "id": "y31s-4-128",
+        "name": "4GB / 128GB",
+        "ram": "4 GB",
+        "storage": "128 GB",
+        "pricePKR": 44999,
+        "officialPricePKR": 44999,
+        "marketPriceRangePKR": {
+          "min": 44999,
+          "max": 47249
+        }
+      }
+    ],
+    "releaseDate": "January 2021",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/vivo-y31s-main.webp",
+    "tags": [
+      "5g",
+      "budget"
+    ],
+    "specs": {
+      "network": "5G, 4G LTE, 3G, 2G, Dual SIM",
+      "peakBrightness": "Not specified",
+      "hdrSupport": "Not specified",
+      "dimensions": "164.2 x 75.4 x 8.4 mm, 185.5 g",
+      "buildMaterials": "Not specified",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "Not specified",
+      "stabilization": "Not specified",
+      "videoRecording": "1080p@30fps",
+      "opticsFeatures": "LED flash, panorama, HDR",
+      "frontVideoRecording": "1080p@30fps",
+      "wirelessCharging": "Not supported",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac, Bluetooth 5.1, GPS",
+      "specialHardware": "Sensors: Fingerprint (side-mounted), accelerometer, gyro, proximity, compass",
+      "biometricsAudio": "Fingerprint (side-mounted), 3.5mm jack",
+      "display": "6.58\" IPS LCD, 1080 x 2408 pixels, waterdrop notch display",
+      "refreshRate": "60Hz",
+      "processor": "Qualcomm Snapdragon 480 5G octa-core (2x 2.0GHz Kryo 460 + 6x 1.8GHz Kryo 460), Adreno 619",
+      "ram": "4 GB",
+      "storage": "128 GB",
+      "mainCamera": "13MP main camera + 2MP depth sensor, LED flash",
+      "selfieCamera": "8MP front camera",
+      "battery": "5000 mAh Li-Po, non-removable",
+      "charging": "18W wired fast charging, USB Type-C",
+      "os": "Android 11, Funtouch 11",
+      "resolution": "FHD+ (1080 x 2408 pixels)"
+    },
+    "colors": [
+      "Red",
+      "Gray",
+      "Aurora"
+    ],
+    "colorHexes": {
+      "Red": "#C8102E",
+      "Gray": "#6B7280",
+      "Aurora": "#7C9CD4"
+    },
+    "images": [
+      "/images/phones/vivo-y31s-main.webp",
+      "/images/phones/vivo-y31s-gray.webp",
+      "/images/phones/vivo-y31s-aurora.webp"
+    ],
+    "price": 44999,
+    "metaTitle": "Vivo Y31s Price in Pakistan & Specs",
+    "metaDescription": "Official Vivo Y31s price in Pakistan starts at Rs. 44,999. Check full specifications (4 GB, 128 GB built-in, 13MP dual camera, 5000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Red": "/images/phones/vivo-y31s-main.webp",
+      "Gray": "/images/phones/vivo-y31s-gray.webp",
+      "Aurora": "/images/phones/vivo-y31s-aurora.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "vivo-y33",
+    "name": "Vivo Y33",
+    "brand": "Vivo",
+    "model": "Y33 (4GB/128GB)",
+    "pricePKR": 59799,
+    "officialPricePKR": 49999,
+    "marketPriceRangePKR": {
+      "min": 59799,
+      "max": 62789
+    },
+    "variants": [
+      {
+        "id": "y33-4-128",
+        "name": "4GB / 128GB",
+        "ram": "4 GB",
+        "storage": "128 GB",
+        "pricePKR": 59799,
+        "officialPricePKR": 49999,
+        "marketPriceRangePKR": {
+          "min": 59799,
+          "max": 62789
+        }
+      }
+    ],
+    "releaseDate": "October 2021",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/vivo-y33-main.webp",
+    "tags": [
+      "budget",
+      "camera",
+      "battery"
+    ],
+    "specs": {
+      "network": "4G LTE, 3G, Dual SIM",
+      "peakBrightness": "Not specified",
+      "hdrSupport": "Not specified",
+      "dimensions": "164.0 x 75.5 x 8.4 mm, 191 g",
+      "buildMaterials": "Not specified",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "Not specified",
+      "stabilization": "Not specified",
+      "videoRecording": "1080p@30fps",
+      "opticsFeatures": "LED flash, panorama, HDR",
+      "frontVideoRecording": "1080p@30fps",
+      "wirelessCharging": "Not supported",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac, Bluetooth 5.0, GPS",
+      "specialHardware": "Sensors: Fingerprint (side-mounted), accelerometer, gyro, proximity, compass",
+      "biometricsAudio": "Fingerprint (side-mounted), 3.5mm jack",
+      "display": "6.58\" IPS LCD, 1080 x 2408 pixels, waterdrop notch display",
+      "refreshRate": "60Hz",
+      "processor": "MediaTek Helio G80 octa-core (2x 2.0GHz Cortex-A75 + 6x 1.8GHz Cortex-A55), Mali-G52 MC2",
+      "ram": "4 GB",
+      "storage": "128 GB",
+      "mainCamera": "48MP main camera + 2MP macro + 2MP depth sensor, LED flash",
+      "selfieCamera": "16MP front camera",
+      "battery": "5000 mAh Li-Po, non-removable",
+      "charging": "18W wired fast charging, USB Type-C",
+      "os": "Android 11, Funtouch 11.1",
+      "resolution": "FHD+ (1080 x 2408 pixels)"
+    },
+    "colors": [
+      "Mirror Black",
+      "Midnight Blue"
+    ],
+    "colorHexes": {
+      "Mirror Black": "#111111",
+      "Midnight Blue": "#1B2A4A"
+    },
+    "images": [
+      "/images/phones/vivo-y33-main.webp"
+    ],
+    "price": 59799,
+    "metaTitle": "Vivo Y33 Price in Pakistan & Specs",
+    "metaDescription": "Official Vivo Y33 price in Pakistan starts at Rs. 59,799. Check full specifications (4 GB, 128 GB built-in, 48MP triple camera, 5000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Mirror Black": "/images/phones/vivo-y33-main.webp",
+      "Midnight Blue": "/images/phones/vivo-y33-main.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "vivo-y51a",
+    "name": "Vivo Y51A",
+    "brand": "Vivo",
+    "model": "Y51A (8GB/128GB)",
+    "pricePKR": 39999,
+    "officialPricePKR": 39999,
+    "marketPriceRangePKR": {
+      "min": 39999,
+      "max": 41999
+    },
+    "variants": [
+      {
+        "id": "y51a-8-128",
+        "name": "8GB / 128GB",
+        "ram": "8 GB",
+        "storage": "128 GB",
+        "pricePKR": 39999,
+        "officialPricePKR": 39999,
+        "marketPriceRangePKR": {
+          "min": 39999,
+          "max": 41999
+        }
+      }
+    ],
+    "releaseDate": "January 2021",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/vivo-y51a-main.webp",
+    "tags": [
+      "budget",
+      "camera",
+      "battery"
+    ],
+    "specs": {
+      "network": "4G LTE, 3G, Dual SIM",
+      "peakBrightness": "Not specified",
+      "hdrSupport": "Not specified",
+      "dimensions": "163.9 x 75.3 x 8.4 mm, 188 g",
+      "buildMaterials": "Not specified",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "Not specified",
+      "stabilization": "Not specified",
+      "videoRecording": "1080p@30fps",
+      "opticsFeatures": "LED flash, panorama, HDR",
+      "frontVideoRecording": "1080p@30fps",
+      "wirelessCharging": "Not supported",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac, Bluetooth 5.0, GPS",
+      "specialHardware": "Sensors: Fingerprint (side-mounted), accelerometer, gyro, proximity, compass",
+      "biometricsAudio": "Fingerprint (side-mounted), 3.5mm jack",
+      "display": "6.58\" IPS LCD, 1080 x 2408 pixels, punch-hole display",
+      "refreshRate": "60Hz",
+      "processor": "Qualcomm Snapdragon 662 octa-core (4x 2.0GHz Kryo 260 Gold + 4x 1.8GHz Kryo 260 Silver), Adreno 610",
+      "ram": "8 GB",
+      "storage": "128 GB",
+      "mainCamera": "48MP main camera + 8MP ultrawide + 2MP macro, LED flash",
+      "selfieCamera": "16MP front camera",
+      "battery": "5000 mAh Li-Po, non-removable",
+      "charging": "18W wired fast charging, USB Type-C",
+      "os": "Android 11, Funtouch 11",
+      "resolution": "FHD+ (1080 x 2408 pixels)"
+    },
+    "colors": [
+      "Titanium Sapphire",
+      "Crystal Symphony"
+    ],
+    "colorHexes": {
+      "Titanium Sapphire": "#1F3A93",
+      "Crystal Symphony": "#D6E4F0"
+    },
+    "images": [
+      "/images/phones/vivo-y51a-main.webp",
+      "/images/phones/vivo-y51a-titanium-sapphire.webp"
+    ],
+    "price": 39999,
+    "metaTitle": "Vivo Y51A Price in Pakistan & Specs",
+    "metaDescription": "Official Vivo Y51A price in Pakistan starts at Rs. 39,999. Check full specifications (8 GB, 128 GB built-in, 48MP triple camera, 5000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Titanium Sapphire": "/images/phones/vivo-y51a-titanium-sapphire.webp",
+      "Crystal Symphony": "/images/phones/vivo-y51a-main.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "vivo-y52-5g",
+    "name": "Vivo Y52 5G",
+    "brand": "Vivo",
+    "model": "Y52 5G (4GB/128GB)",
+    "pricePKR": 43999,
+    "officialPricePKR": 43999,
+    "marketPriceRangePKR": {
+      "min": 43999,
+      "max": 46199
+    },
+    "variants": [
+      {
+        "id": "y52-5g-4-128",
+        "name": "4GB / 128GB",
+        "ram": "4 GB",
+        "storage": "128 GB",
+        "pricePKR": 43999,
+        "officialPricePKR": 43999,
+        "marketPriceRangePKR": {
+          "min": 43999,
+          "max": 46199
+        }
+      }
+    ],
+    "releaseDate": "May 2021",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/vivo-y52-5g-main.webp",
+    "tags": [
+      "5g",
+      "budget",
+      "battery"
+    ],
+    "specs": {
+      "network": "5G, 4G LTE, 3G, 2G, Dual SIM",
+      "peakBrightness": "Not specified",
+      "hdrSupport": "Not specified",
+      "dimensions": "163.9 x 75.3 x 8.5 mm, 193 g",
+      "buildMaterials": "Not specified",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "Not specified",
+      "stabilization": "Not specified",
+      "videoRecording": "1080p@30fps",
+      "opticsFeatures": "LED flash, panorama, HDR",
+      "frontVideoRecording": "1080p@30fps",
+      "wirelessCharging": "Not supported",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac, Bluetooth 5.1, GPS",
+      "specialHardware": "Sensors: Fingerprint (side-mounted), accelerometer, gyro, proximity, compass",
+      "biometricsAudio": "Fingerprint (side-mounted), 3.5mm jack",
+      "display": "6.58\" IPS LCD, 1080 x 2408 pixels, waterdrop notch display",
+      "refreshRate": "60Hz",
+      "processor": "MediaTek Dimensity 700 octa-core (2x 2.2GHz Cortex-A76 + 6x 2.0GHz Cortex-A55), Mali-G57 MC2",
+      "ram": "4 GB",
+      "storage": "128 GB",
+      "mainCamera": "48MP main camera + 8MP ultrawide + 2MP macro, LED flash",
+      "selfieCamera": "16MP front camera",
+      "battery": "5000 mAh Li-Po, non-removable",
+      "charging": "18W wired fast charging, USB Type-C",
+      "os": "Android 11, Funtouch 11.1",
+      "resolution": "FHD+ (1080 x 2408 pixels)"
+    },
+    "colors": [
+      "Shiny Black",
+      "Glacier Blue"
+    ],
+    "colorHexes": {
+      "Shiny Black": "#111111",
+      "Glacier Blue": "#7FB3D5"
+    },
+    "images": [
+      "/images/phones/vivo-y52-5g-main.webp"
+    ],
+    "price": 43999,
+    "metaTitle": "Vivo Y52 5G Price in Pakistan & Specs",
+    "metaDescription": "Official Vivo Y52 5G price in Pakistan starts at Rs. 43,999. Check full specifications (4 GB, 128 GB built-in, 48MP triple camera, 5000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Shiny Black": "/images/phones/vivo-y52-5g-main.webp",
+      "Glacier Blue": "/images/phones/vivo-y52-5g-main.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "vivo-y85",
+    "name": "Vivo Y85",
+    "brand": "Vivo",
+    "model": "Y85 (4GB/64GB)",
+    "pricePKR": 26000,
+    "officialPricePKR": 26000,
+    "marketPriceRangePKR": {
+      "min": 26000,
+      "max": 27300
+    },
+    "variants": [
+      {
+        "id": "y85-4-64",
+        "name": "4GB / 64GB",
+        "ram": "4 GB",
+        "storage": "64 GB",
+        "pricePKR": 26000,
+        "officialPricePKR": 26000,
+        "marketPriceRangePKR": {
+          "min": 26000,
+          "max": 27300
+        }
+      }
+    ],
+    "releaseDate": "April 2018",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/vivo-y85-main.webp",
+    "tags": [
+      "budget"
+    ],
+    "specs": {
+      "network": "4G LTE, 3G, Dual SIM",
+      "peakBrightness": "Not specified",
+      "hdrSupport": "Not specified",
+      "dimensions": "155.1 x 75.1 x 7.6 mm, 152 g",
+      "buildMaterials": "Not specified",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "Not specified",
+      "stabilization": "Not specified",
+      "videoRecording": "1080p@30fps",
+      "opticsFeatures": "LED flash, panorama, HDR",
+      "frontVideoRecording": "1080p@30fps",
+      "wirelessCharging": "Not supported",
+      "wifiBluetooth": "Wi-Fi 802.11 b/g/n, Bluetooth 4.2, GPS",
+      "specialHardware": "Sensors: Fingerprint (rear-mounted), accelerometer, gyro, proximity, compass",
+      "biometricsAudio": "Fingerprint (rear-mounted), 3.5mm jack",
+      "display": "6.22\" IPS LCD, 720 x 1520 pixels, notch display",
+      "refreshRate": "60Hz",
+      "processor": "Qualcomm Snapdragon 450 octa-core (8x 1.8GHz Cortex-A53), Adreno 506",
+      "ram": "4 GB",
+      "storage": "64 GB",
+      "mainCamera": "13MP main camera + 2MP depth sensor, LED flash",
+      "selfieCamera": "16MP front camera",
+      "battery": "3260 mAh Li-Ion, non-removable",
+      "charging": "10W wired charging, microUSB 2.0",
+      "os": "Android 8.1 Oreo, Funtouch 4.0",
+      "resolution": "HD+ (720 x 1520 pixels)"
+    },
+    "colors": [
+      "Champagne Gold",
+      "Black",
+      "Red"
+    ],
+    "colorHexes": {
+      "Champagne Gold": "#E3C98F",
+      "Black": "#111111",
+      "Red": "#C8102E"
+    },
+    "images": [
+      "/images/phones/vivo-y85-main.webp"
+    ],
+    "price": 26000,
+    "metaTitle": "Vivo Y85 Price in Pakistan & Specs",
+    "metaDescription": "Official Vivo Y85 price in Pakistan starts at Rs. 26,000. Check full specifications (4 GB, 64 GB built-in, 13MP dual camera, 3260 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Champagne Gold": "/images/phones/vivo-y85-main.webp",
+      "Black": "/images/phones/vivo-y85-main.webp",
+      "Red": "/images/phones/vivo-y85-main.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "vivo-y89",
+    "name": "Vivo Y89",
+    "brand": "Vivo",
+    "model": "Y89 (4GB/64GB)",
+    "pricePKR": 42999,
+    "officialPricePKR": 42999,
+    "marketPriceRangePKR": {
+      "min": 42999,
+      "max": 45149
+    },
+    "variants": [
+      {
+        "id": "y89-4-64",
+        "name": "4GB / 64GB",
+        "ram": "4 GB",
+        "storage": "64 GB",
+        "pricePKR": 42999,
+        "officialPricePKR": 42999,
+        "marketPriceRangePKR": {
+          "min": 42999,
+          "max": 45149
+        }
+      }
+    ],
+    "releaseDate": "January 2019",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/vivo-y89-main.webp",
+    "tags": [
+      "budget",
+      "camera"
+    ],
+    "specs": {
+      "network": "4G LTE, 3G, Dual SIM",
+      "peakBrightness": "Not specified",
+      "hdrSupport": "Not specified",
+      "dimensions": "154.8 x 75.0 x 7.9 mm, 149.3 g",
+      "buildMaterials": "Not specified",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "Not specified",
+      "stabilization": "Not specified",
+      "videoRecording": "1080p@30fps",
+      "opticsFeatures": "LED flash, panorama, HDR",
+      "frontVideoRecording": "1080p@30fps",
+      "wirelessCharging": "Not supported",
+      "wifiBluetooth": "Wi-Fi 802.11 b/g/n, Bluetooth 4.2, GPS",
+      "specialHardware": "Sensors: Fingerprint (rear-mounted), accelerometer, gyro, proximity, compass",
+      "biometricsAudio": "Fingerprint (rear-mounted), 3.5mm jack",
+      "display": "6.26\" IPS LCD, 1080 x 2280 pixels, notch display",
+      "refreshRate": "60Hz",
+      "processor": "Qualcomm Snapdragon 626 octa-core (8x 2.2GHz Cortex-A53), Adreno 506",
+      "ram": "4 GB",
+      "storage": "64 GB",
+      "mainCamera": "16MP main camera + 2MP depth sensor, LED flash",
+      "selfieCamera": "16MP front camera",
+      "battery": "3260 mAh Li-Ion, non-removable",
+      "charging": "10W wired charging, microUSB 2.0",
+      "os": "Android 8.1 Oreo, Funtouch 4.5",
+      "resolution": "FHD+ (1080 x 2280 pixels)"
+    },
+    "colors": [
+      "Black",
+      "Aurora"
+    ],
+    "colorHexes": {
+      "Black": "#111111",
+      "Aurora": "#5B4B8A"
+    },
+    "images": [
+      "/images/phones/vivo-y89-main.webp"
+    ],
+    "price": 42999,
+    "metaTitle": "Vivo Y89 Price in Pakistan & Specs",
+    "metaDescription": "Official Vivo Y89 price in Pakistan starts at Rs. 42,999. Check full specifications (4 GB, 64 GB built-in, 16MP dual camera, 3260 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Black": "/images/phones/vivo-y89-main.webp",
+      "Aurora": "/images/phones/vivo-y89-main.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "vivo-y97",
+    "name": "Vivo Y97",
+    "brand": "Vivo",
+    "model": "Y97 (4GB/128GB)",
+    "pricePKR": 34500,
+    "officialPricePKR": 34500,
+    "marketPriceRangePKR": {
+      "min": 34500,
+      "max": 36225
+    },
+    "variants": [
+      {
+        "id": "y97-4-128",
+        "name": "4GB / 128GB",
+        "ram": "4 GB",
+        "storage": "128 GB",
+        "pricePKR": 34500,
+        "officialPricePKR": 34500,
+        "marketPriceRangePKR": {
+          "min": 34500,
+          "max": 36225
+        }
+      }
+    ],
+    "releaseDate": "September 2018",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/vivo-y97-main.webp",
+    "tags": [
+      "budget",
+      "camera"
+    ],
+    "specs": {
+      "network": "4G LTE, 3G, Dual SIM",
+      "peakBrightness": "Not specified",
+      "hdrSupport": "Not specified",
+      "dimensions": "156.1 x 75.6 x 8.1 mm, 162 g",
+      "buildMaterials": "Not specified",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "Not specified",
+      "stabilization": "Not specified",
+      "videoRecording": "1080p@30fps",
+      "opticsFeatures": "LED flash, panorama, HDR",
+      "frontVideoRecording": "1080p@30fps",
+      "wirelessCharging": "Not supported",
+      "wifiBluetooth": "Wi-Fi 802.11 b/g/n, Bluetooth 5.0, GPS",
+      "specialHardware": "Sensors: Fingerprint (rear-mounted), accelerometer, gyro, proximity, compass",
+      "biometricsAudio": "Fingerprint (rear-mounted), 3.5mm jack",
+      "display": "6.3\" IPS LCD, 1080 x 2280 pixels, notch display",
+      "refreshRate": "60Hz",
+      "processor": "MediaTek Helio P60 octa-core (4x 2.0GHz Cortex-A73 + 4x 2.0GHz Cortex-A53), Mali-G72 MP3",
+      "ram": "4 GB",
+      "storage": "128 GB",
+      "mainCamera": "16MP main camera + 2MP depth sensor, LED flash",
+      "selfieCamera": "16MP front camera",
+      "battery": "3315 mAh Li-Ion, non-removable",
+      "charging": "10W wired charging, microUSB 2.0",
+      "os": "Android 8.1 Oreo, Funtouch 4.5",
+      "resolution": "FHD+ (1080 x 2280 pixels)"
+    },
+    "colors": [
+      "Starry Night",
+      "Nebula",
+      "Pink"
+    ],
+    "colorHexes": {
+      "Starry Night": "#1A1A2E",
+      "Nebula": "#4A3B8C",
+      "Pink": "#F4A7C3"
+    },
+    "images": [
+      "/images/phones/vivo-y97-main.webp"
+    ],
+    "price": 34500,
+    "metaTitle": "Vivo Y97 Price in Pakistan & Specs",
+    "metaDescription": "Official Vivo Y97 price in Pakistan starts at Rs. 34,500. Check full specifications (4 GB, 128 GB built-in, 16MP dual camera, 3315 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Starry Night": "/images/phones/vivo-y97-main.webp",
+      "Nebula": "/images/phones/vivo-y97-main.webp",
+      "Pink": "/images/phones/vivo-y97-main.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "vivo-v5s",
+    "name": "Vivo V5s",
+    "brand": "Vivo",
+    "model": "V5s (4GB/64GB)",
+    "pricePKR": 24650,
+    "officialPricePKR": 29999,
+    "marketPriceRangePKR": {
+      "min": 24650,
+      "max": 25882
+    },
+    "variants": [
+      {
+        "id": "v5s-4-64",
+        "name": "4GB / 64GB",
+        "ram": "4 GB",
+        "storage": "64 GB",
+        "pricePKR": 24650,
+        "officialPricePKR": 29999,
+        "marketPriceRangePKR": {
+          "min": 24650,
+          "max": 25882
+        }
+      }
+    ],
+    "releaseDate": "April 2017",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/vivo-v5s-main.webp",
+    "tags": [
+      "budget",
+      "camera"
+    ],
+    "specs": {
+      "network": "4G LTE, 3G, Dual SIM",
+      "peakBrightness": "Not specified",
+      "hdrSupport": "Not specified",
+      "dimensions": "153.8 x 75.5 x 7.6 mm, 154 g",
+      "buildMaterials": "Not specified",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "Not specified",
+      "stabilization": "Not specified",
+      "videoRecording": "1080p@30fps",
+      "opticsFeatures": "LED flash, panorama, HDR",
+      "frontVideoRecording": "1080p@30fps",
+      "wirelessCharging": "Not supported",
+      "wifiBluetooth": "Wi-Fi 802.11 b/g/n, Bluetooth 4.2, GPS",
+      "specialHardware": "Sensors: Fingerprint (front-mounted), accelerometer, gyro, proximity, compass",
+      "biometricsAudio": "Fingerprint (front-mounted), 3.5mm jack",
+      "display": "5.5\" IPS LCD, 720 x 1280 pixels",
+      "refreshRate": "60Hz",
+      "processor": "MediaTek MT6750 octa-core (4x 1.5GHz Cortex-A53 + 4x 1.0GHz Cortex-A53), Mali-T860MP2",
+      "ram": "4 GB",
+      "storage": "64 GB",
+      "mainCamera": "13MP rear camera, LED flash",
+      "selfieCamera": "20MP front camera",
+      "battery": "3000 mAh Li-Ion, non-removable",
+      "charging": "10W wired charging, microUSB 2.0",
+      "os": "Android 6.0 Marshmallow, Funtouch 3.0",
+      "resolution": "HD (720 x 1280 pixels)"
+    },
+    "colors": [
+      "Crown Gold",
+      "Matte Black"
+    ],
+    "colorHexes": {
+      "Crown Gold": "#D4AF37",
+      "Matte Black": "#1A1A1A"
+    },
+    "images": [
+      "/images/phones/vivo-v5s-main.webp"
+    ],
+    "price": 24650,
+    "metaTitle": "Vivo V5s Price in Pakistan & Specs",
+    "metaDescription": "Official Vivo V5s price in Pakistan starts at Rs. 24,650. Check full specifications (4 GB, 64 GB built-in, 13MP rear camera, 3000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Crown Gold": "/images/phones/vivo-v5s-main.webp",
+      "Matte Black": "/images/phones/vivo-v5s-main.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "vivo-y50t",
+    "name": "Vivo Y50T",
+    "brand": "Vivo",
+    "model": "Y50T (8GB/128GB)",
+    "pricePKR": 37499,
+    "officialPricePKR": 37499,
+    "marketPriceRangePKR": {
+      "min": 37499,
+      "max": 39374
+    },
+    "variants": [
+      {
+        "id": "y50t-8-128",
+        "name": "8GB / 128GB",
+        "ram": "8 GB",
+        "storage": "128 GB",
+        "pricePKR": 37499,
+        "officialPricePKR": 37499,
+        "marketPriceRangePKR": {
+          "min": 37499,
+          "max": 39374
+        }
+      }
+    ],
+    "releaseDate": "November 2021",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/vivo-y50t-main.webp",
+    "tags": [
+      "budget",
+      "camera",
+      "battery"
+    ],
+    "specs": {
+      "network": "4G LTE, 3G, Dual SIM",
+      "peakBrightness": "Not specified",
+      "hdrSupport": "Not specified",
+      "dimensions": "162.0 x 76.6 x 8.5 mm, 190 g",
+      "buildMaterials": "Not specified",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "Not specified",
+      "stabilization": "Not specified",
+      "videoRecording": "4K@30fps, 1080p@30fps",
+      "opticsFeatures": "LED flash, panorama, HDR",
+      "frontVideoRecording": "1080p@30fps",
+      "wirelessCharging": "Not supported",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac, Bluetooth 5.1, GPS",
+      "specialHardware": "Sensors: Fingerprint (side-mounted), accelerometer, gyro, proximity, compass",
+      "biometricsAudio": "Fingerprint (side-mounted), 3.5mm jack",
+      "display": "6.53\" IPS LCD, 1080 x 2340 pixels, punch-hole display",
+      "refreshRate": "60Hz",
+      "processor": "Qualcomm Snapdragon 720G octa-core (2x 2.3GHz Kryo 465 Gold + 6x 1.8GHz Kryo 465 Silver), Adreno 618",
+      "ram": "8 GB",
+      "storage": "128 GB",
+      "mainCamera": "48MP main camera + 2MP macro + 2MP depth sensor, LED flash",
+      "selfieCamera": "8MP front camera",
+      "battery": "4500 mAh Li-Po, non-removable",
+      "charging": "18W wired fast charging, USB Type-C",
+      "os": "Android 10, OriginOS 1.0",
+      "resolution": "FHD+ (1080 x 2340 pixels)"
+    },
+    "colors": [
+      "Gradient Blue",
+      "Black"
+    ],
+    "colorHexes": {
+      "Gradient Blue": "#2E6FB7",
+      "Black": "#111111"
+    },
+    "images": [
+      "/images/phones/vivo-y50t-main.webp"
+    ],
+    "price": 37499,
+    "metaTitle": "Vivo Y50T Price in Pakistan & Specs",
+    "metaDescription": "Official Vivo Y50T price in Pakistan starts at Rs. 37,499. Check full specifications (8 GB, 128 GB built-in, 48MP triple camera, 4500 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Gradient Blue": "/images/phones/vivo-y50t-main.webp",
+      "Black": "/images/phones/vivo-y50t-main.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "vivo-y52s",
+    "name": "Vivo Y52s",
+    "brand": "Vivo",
+    "model": "Y52s (8GB/128GB)",
+    "pricePKR": 49999,
+    "officialPricePKR": 49999,
+    "marketPriceRangePKR": {
+      "min": 49999,
+      "max": 52499
+    },
+    "variants": [
+      {
+        "id": "y52s-8-128",
+        "name": "8GB / 128GB",
+        "ram": "8 GB",
+        "storage": "128 GB",
+        "pricePKR": 49999,
+        "officialPricePKR": 49999,
+        "marketPriceRangePKR": {
+          "min": 49999,
+          "max": 52499
+        }
+      }
+    ],
+    "releaseDate": "December 2020",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/vivo-y52s-main.webp",
+    "tags": [
+      "5g",
+      "budget",
+      "battery"
+    ],
+    "specs": {
+      "network": "5G, 4G LTE, 3G, 2G, Dual SIM",
+      "peakBrightness": "Not specified",
+      "hdrSupport": "Not specified",
+      "dimensions": "164.2 x 75.4 x 8.4 mm, 185.5 g",
+      "buildMaterials": "Not specified",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "Not specified",
+      "stabilization": "Not specified",
+      "videoRecording": "1080p@30fps",
+      "opticsFeatures": "LED flash, panorama, HDR",
+      "frontVideoRecording": "1080p@30fps",
+      "wirelessCharging": "Not supported",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac, Bluetooth 5.1, GPS",
+      "specialHardware": "Sensors: Fingerprint (side-mounted), accelerometer, gyro, proximity, compass",
+      "biometricsAudio": "Fingerprint (side-mounted), 3.5mm jack",
+      "display": "6.58\" IPS LCD, 1080 x 2400 pixels, waterdrop notch display",
+      "refreshRate": "60Hz",
+      "processor": "MediaTek Dimensity 720 octa-core (2x 2.0GHz Cortex-A76 + 6x 2.0GHz Cortex-A55), Mali-G57 MC3",
+      "ram": "8 GB",
+      "storage": "128 GB",
+      "mainCamera": "48MP main camera + 2MP depth sensor, LED flash",
+      "selfieCamera": "8MP front camera",
+      "battery": "5000 mAh Li-Po, non-removable",
+      "charging": "18W wired fast charging, USB Type-C",
+      "os": "Android 10, Funtouch 10.5",
+      "resolution": "FHD+ (1080 x 2400 pixels)"
+    },
+    "colors": [
+      "Coral Sea",
+      "Monet",
+      "Titanium Gray"
+    ],
+    "colorHexes": {
+      "Coral Sea": "#4A90C2",
+      "Monet": "#8E7CC3",
+      "Titanium Gray": "#6B7280"
+    },
+    "images": [
+      "/images/phones/vivo-y52s-main.webp"
+    ],
+    "price": 49999,
+    "metaTitle": "Vivo Y52s Price in Pakistan & Specs",
+    "metaDescription": "Official Vivo Y52s price in Pakistan starts at Rs. 49,999. Check full specifications (8 GB, 128 GB built-in, 48MP dual camera, 5000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Coral Sea": "/images/phones/vivo-y52s-main.webp",
+      "Monet": "/images/phones/vivo-y52s-main.webp",
+      "Titanium Gray": "/images/phones/vivo-y52s-main.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "vivo-y81s",
+    "name": "Vivo Y81s",
+    "brand": "Vivo",
+    "model": "Y81s (3GB/64GB)",
+    "pricePKR": 22999,
+    "officialPricePKR": 22999,
+    "marketPriceRangePKR": {
+      "min": 22999,
+      "max": 24149
+    },
+    "variants": [
+      {
+        "id": "y81s-3-64",
+        "name": "3GB / 64GB",
+        "ram": "3 GB",
+        "storage": "64 GB",
+        "pricePKR": 22999,
+        "officialPricePKR": 22999,
+        "marketPriceRangePKR": {
+          "min": 22999,
+          "max": 24149
+        }
+      }
+    ],
+    "releaseDate": "September 2018",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/vivo-y81s-main.webp",
+    "tags": [
+      "budget"
+    ],
+    "specs": {
+      "network": "4G LTE, 3G, Dual SIM",
+      "peakBrightness": "Not specified",
+      "hdrSupport": "Not specified",
+      "dimensions": "155.8 x 75.1 x 7.8 mm, 146 g",
+      "buildMaterials": "Not specified",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "Not specified",
+      "stabilization": "Not specified",
+      "videoRecording": "1080p@30fps",
+      "opticsFeatures": "LED flash, panorama, HDR",
+      "frontVideoRecording": "1080p@30fps",
+      "wirelessCharging": "Not supported",
+      "wifiBluetooth": "Wi-Fi 802.11 b/g/n, Bluetooth 5.0, GPS",
+      "specialHardware": "Sensors: Fingerprint (rear-mounted), accelerometer, gyro, proximity, compass",
+      "biometricsAudio": "Fingerprint (rear-mounted), 3.5mm jack",
+      "display": "6.22\" IPS LCD, 720 x 1520 pixels, notch display",
+      "refreshRate": "60Hz",
+      "processor": "MediaTek Helio P22 octa-core (8x 2.0GHz Cortex-A53), PowerVR GE8320",
+      "ram": "3 GB",
+      "storage": "64 GB",
+      "mainCamera": "13MP rear camera, LED flash",
+      "selfieCamera": "5MP front camera",
+      "battery": "3260 mAh Li-Ion, non-removable",
+      "charging": "10W wired charging, microUSB 2.0",
+      "os": "Android 8.1 Oreo, Funtouch 4.0",
+      "resolution": "HD+ (720 x 1520 pixels)"
+    },
+    "colors": [
+      "Black",
+      "Red"
+    ],
+    "colorHexes": {
+      "Black": "#111111",
+      "Red": "#C8102E"
+    },
+    "images": [
+      "/images/phones/vivo-y81s-main.webp"
+    ],
+    "price": 22999,
+    "metaTitle": "Vivo Y81s Price in Pakistan & Specs",
+    "metaDescription": "Official Vivo Y81s price in Pakistan starts at Rs. 22,999. Check full specifications (3 GB, 64 GB built-in, 13MP rear camera, 3260 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Black": "/images/phones/vivo-y81s-main.webp",
+      "Red": "/images/phones/vivo-y81s-main.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "vivo-y91i",
+    "name": "Vivo Y91i",
+    "brand": "Vivo",
+    "model": "Y91i (2GB/16GB)",
+    "pricePKR": 17700,
+    "officialPricePKR": 17700,
+    "marketPriceRangePKR": {
+      "min": 17700,
+      "max": 18585
+    },
+    "variants": [
+      {
+        "id": "y91i-2-16",
+        "name": "2GB / 16GB",
+        "ram": "2 GB",
+        "storage": "16 GB",
+        "pricePKR": 17700,
+        "officialPricePKR": 17700,
+        "marketPriceRangePKR": {
+          "min": 17700,
+          "max": 18585
+        }
+      }
+    ],
+    "releaseDate": "November 2018",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/vivo-y91i-main.webp",
+    "tags": [
+      "budget",
+      "battery"
+    ],
+    "specs": {
+      "network": "4G LTE, 3G, Dual SIM",
+      "peakBrightness": "Not specified",
+      "hdrSupport": "Not specified",
+      "dimensions": "155.1 x 75.1 x 8.3 mm, 163 g",
+      "buildMaterials": "Not specified",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "Not specified",
+      "stabilization": "Not specified",
+      "videoRecording": "1080p@30fps",
+      "opticsFeatures": "LED flash, panorama, HDR",
+      "frontVideoRecording": "1080p@30fps",
+      "wirelessCharging": "Not supported",
+      "wifiBluetooth": "Wi-Fi 802.11 b/g/n, Bluetooth 4.2, GPS",
+      "specialHardware": "Sensors: Fingerprint (rear-mounted), accelerometer, gyro, proximity, compass",
+      "biometricsAudio": "Fingerprint (rear-mounted), 3.5mm jack",
+      "display": "6.22\" IPS LCD, 720 x 1520 pixels, notch display",
+      "refreshRate": "60Hz",
+      "processor": "Qualcomm Snapdragon 439 octa-core (4x 1.95GHz Cortex-A53 + 4x 1.45GHz Cortex-A53), Adreno 505",
+      "ram": "2 GB",
+      "storage": "16 GB",
+      "mainCamera": "13MP rear camera, LED flash",
+      "selfieCamera": "5MP front camera",
+      "battery": "4030 mAh Li-Ion, non-removable",
+      "charging": "10W wired charging, microUSB 2.0",
+      "os": "Android 8.1 Oreo, Funtouch 4.5",
+      "resolution": "HD+ (720 x 1520 pixels)"
+    },
+    "colors": [
+      "Fusion Black",
+      "Ocean Blue"
+    ],
+    "colorHexes": {
+      "Fusion Black": "#111111",
+      "Ocean Blue": "#1E6FB8"
+    },
+    "images": [
+      "/images/phones/vivo-y91i-main.webp"
+    ],
+    "price": 17700,
+    "metaTitle": "Vivo Y91i Price in Pakistan & Specs",
+    "metaDescription": "Official Vivo Y91i price in Pakistan starts at Rs. 17,700. Check full specifications (2 GB, 16 GB built-in, 13MP rear camera, 4030 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Fusion Black": "/images/phones/vivo-y91i-main.webp",
+      "Ocean Blue": "/images/phones/vivo-y91i-main.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "vivo-y93s",
+    "name": "Vivo Y93s",
+    "brand": "Vivo",
+    "model": "Y93s (4GB/128GB)",
+    "pricePKR": 35400,
+    "officialPricePKR": 35400,
+    "marketPriceRangePKR": {
+      "min": 35400,
+      "max": 37170
+    },
+    "variants": [
+      {
+        "id": "y93s-4-128",
+        "name": "4GB / 128GB",
+        "ram": "4 GB",
+        "storage": "128 GB",
+        "pricePKR": 35400,
+        "officialPricePKR": 35400,
+        "marketPriceRangePKR": {
+          "min": 35400,
+          "max": 37170
+        }
+      }
+    ],
+    "releaseDate": "December 2018",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/vivo-y93s-main.webp",
+    "tags": [
+      "budget",
+      "battery"
+    ],
+    "specs": {
+      "network": "4G LTE, 3G, Dual SIM",
+      "peakBrightness": "Not specified",
+      "hdrSupport": "Not specified",
+      "dimensions": "155.1 x 75.1 x 8.3 mm, 165 g",
+      "buildMaterials": "Not specified",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "Not specified",
+      "stabilization": "Not specified",
+      "videoRecording": "1080p@30fps",
+      "opticsFeatures": "LED flash, panorama, HDR",
+      "frontVideoRecording": "1080p@30fps",
+      "wirelessCharging": "Not supported",
+      "wifiBluetooth": "Wi-Fi 802.11 b/g/n, Bluetooth 5.0, GPS",
+      "specialHardware": "Sensors: Fingerprint (rear-mounted), accelerometer, gyro, proximity, compass",
+      "biometricsAudio": "Fingerprint (rear-mounted), 3.5mm jack",
+      "display": "6.2\" IPS LCD, 720 x 1520 pixels, notch display",
+      "refreshRate": "60Hz",
+      "processor": "MediaTek Helio P22 octa-core (8x 2.0GHz Cortex-A53), PowerVR GE8320",
+      "ram": "4 GB",
+      "storage": "128 GB",
+      "mainCamera": "13MP rear camera, LED flash",
+      "selfieCamera": "8MP front camera",
+      "battery": "4030 mAh Li-Ion, non-removable",
+      "charging": "10W wired charging, microUSB 2.0",
+      "os": "Android 8.1 Oreo, Funtouch 4.5",
+      "resolution": "HD+ (720 x 1520 pixels)"
+    },
+    "colors": [
+      "Starry Black",
+      "Aurora Red",
+      "Zixia Red"
+    ],
+    "colorHexes": {
+      "Starry Black": "#111111",
+      "Aurora Red": "#C8102E",
+      "Zixia Red": "#9B1B30"
+    },
+    "images": [
+      "/images/phones/vivo-y93s-main.webp"
+    ],
+    "price": 35400,
+    "metaTitle": "Vivo Y93s Price in Pakistan & Specs",
+    "metaDescription": "Official Vivo Y93s price in Pakistan starts at Rs. 35,400. Check full specifications (4 GB, 128 GB built-in, 13MP rear camera, 4030 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Starry Black": "/images/phones/vivo-y93s-main.webp",
+      "Aurora Red": "/images/phones/vivo-y93s-main.webp",
+      "Zixia Red": "/images/phones/vivo-y93s-main.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "vivo-y70t",
+    "name": "Vivo Y70T",
+    "brand": "Vivo",
+    "model": "Y70T (6GB/128GB)",
+    "pricePKR": 35999,
+    "officialPricePKR": 35999,
+    "marketPriceRangePKR": {
+      "min": 35999,
+      "max": 37799
+    },
+    "variants": [
+      {
+        "id": "y70t-6-128",
+        "name": "6GB / 128GB",
+        "ram": "6 GB",
+        "storage": "128 GB",
+        "pricePKR": 35999,
+        "officialPricePKR": 35999,
+        "marketPriceRangePKR": {
+          "min": 35999,
+          "max": 37799
+        }
+      }
+    ],
+    "releaseDate": "June 2021",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/vivo-y70t-main.webp",
+    "tags": [
+      "budget",
+      "camera",
+      "battery"
+    ],
+    "specs": {
+      "network": "4G LTE, 3G, Dual SIM",
+      "peakBrightness": "Not specified",
+      "hdrSupport": "Not specified",
+      "dimensions": "162.0 x 76.6 x 8.5 mm, 190 g",
+      "buildMaterials": "Not specified",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "Not specified",
+      "stabilization": "Not specified",
+      "videoRecording": "1080p@30fps",
+      "opticsFeatures": "LED flash, panorama, HDR",
+      "frontVideoRecording": "1080p@30fps",
+      "wirelessCharging": "Not supported",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac, Bluetooth 5.1, GPS",
+      "specialHardware": "Sensors: Fingerprint (side-mounted), accelerometer, gyro, proximity, compass",
+      "biometricsAudio": "Fingerprint (side-mounted), 3.5mm jack",
+      "display": "6.53\" IPS LCD, 1080 x 2340 pixels, punch-hole display",
+      "refreshRate": "60Hz",
+      "processor": "Samsung Exynos 880 octa-core (2x 2.0GHz Cortex-A77 + 6x 1.8GHz Cortex-A55), Mali-G76 MP5",
+      "ram": "6 GB",
+      "storage": "128 GB",
+      "mainCamera": "48MP main camera + 2MP macro + 2MP depth sensor, LED flash",
+      "selfieCamera": "8MP front camera",
+      "battery": "4500 mAh Li-Po, non-removable",
+      "charging": "18W wired fast charging, USB Type-C",
+      "os": "Android 10, Funtouch 10.5",
+      "resolution": "FHD+ (1080 x 2340 pixels)"
+    },
+    "colors": [
+      "Black",
+      "Blue",
+      "White"
+    ],
+    "colorHexes": {
+      "Black": "#111111",
+      "Blue": "#2E6FB7",
+      "White": "#F5F5F5"
+    },
+    "images": [
+      "/images/phones/vivo-y70t-main.webp",
+      "/images/phones/vivo-y70t-blue.webp",
+      "/images/phones/vivo-y70t-white.webp"
+    ],
+    "price": 35999,
+    "metaTitle": "Vivo Y70T Price in Pakistan & Specs",
+    "metaDescription": "Official Vivo Y70T price in Pakistan starts at Rs. 35,999. Check full specifications (6 GB, 128 GB built-in, 48MP triple camera, 4500 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Black": "/images/phones/vivo-y70t-main.webp",
+      "Blue": "/images/phones/vivo-y70t-blue.webp",
+      "White": "/images/phones/vivo-y70t-white.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
   }
 ]
