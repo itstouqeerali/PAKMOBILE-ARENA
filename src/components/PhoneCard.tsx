@@ -57,7 +57,8 @@ export const PhoneCard: React.FC<PhoneCardProps> = ({
         <img
           src={phone.image}
           alt={phone.name}
-          className="h-32 sm:h-44 max-w-[85%] object-contain mx-auto drop-shadow-sm dark:drop-shadow-[0_8px_16px_rgba(0,0,0,0.5)] group-hover/img:scale-105 transition-transform duration-300"
+          draggable={false}
+          className="no-drag select-none h-32 sm:h-44 max-w-[85%] object-contain mx-auto drop-shadow-sm dark:drop-shadow-[0_8px_16px_rgba(0,0,0,0.5)] group-hover/img:scale-105 transition-transform duration-300"
           referrerPolicy="no-referrer"
           loading="lazy"
           onError={(e) => {
