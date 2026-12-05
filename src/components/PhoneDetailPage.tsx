@@ -547,9 +547,21 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
   const [reviewComment, setReviewComment] = useState('');
   const [reviewSubmitted, setReviewSubmitted] = useState(false);
 
-  // Selected RAM/Storage variant state
+  // Selected RAM/Storage variant state. Default to the variant whose price
+  // matches the phone's headline price (pricePKR = min variant) so the
+  // detail page shows the SAME price as the cards. variants[0] is NOT
+  // always the cheapest — e.g. iPhone 11's first variant is 64GB @ 144,900
+  // while pricePKR is the 128GB @ 135,500, so the page showed 144,900
+  // while its card showed 135,500 (found 2026-12-05; 15 of 16 affected
+  // phones have a matching variant). Falls back to variants[0] when no
+  // variant's price equals pricePKR.
+  const defaultVariantId = (variants?: PhoneSpec['variants']): string => {
+    if (!variants || variants.length === 0) return '';
+    const match = variants.find((v) => v.pricePKR === phone.pricePKR);
+    return (match || variants[0]).id;
+  };
   const [selectedVariantId, setSelectedVariantId] = useState<string>(() => {
-    return phone.variants && phone.variants.length > 0 ? phone.variants[0].id : '';
+    return defaultVariantId(phone.variants);
   });
 
   // Reset selected color, variant, and image status when phone changes
@@ -564,7 +576,7 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
     setLightboxOpen(false);
     setThumbErrors({});
     if (phone.variants && phone.variants.length > 0) {
-      setSelectedVariantId(phone.variants[0].id);
+      setSelectedVariantId(defaultVariantId(phone.variants));
     } else {
       setSelectedVariantId('');
     }
