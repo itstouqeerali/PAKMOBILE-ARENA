@@ -155442,6 +155442,7624 @@ export const PHONES_DATA: PhoneSpec[] = [
     "price": 55999,
     "metaTitle": "Oppo Reno 5 Price in Pakistan & Specs",
     "metaDescription": "Oppo Reno 5 price in Pakistan starts at Rs. 55,999. Check full specifications (8 GB, 128 GB built-in, 64MP quad camera, 44MP selfie, 4310 mAh battery with 50W fast charging), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "apple-iphone-11",
+    "name": "Apple iPhone 11",
+    "brand": "Apple",
+    "model": "iPhone 11 (64GB)",
+    "pricePKR": 135500,
+    "officialPricePKR": 131999,
+    "marketPriceRangePKR": {
+      "min": 131999,
+      "max": 135500
+    },
+    "variants": [
+      {
+        "id": "iphone11-64gb",
+        "name": "64GB",
+        "storage": "64 GB NVMe flash storage",
+        "pricePKR": 144900,
+        "officialPricePKR": 144900,
+        "marketPriceRangePKR": {
+          "min": 142000,
+          "max": 148000
+        }
+      },
+      {
+        "id": "iphone11-128gb",
+        "name": "128GB",
+        "storage": "128 GB NVMe flash storage",
+        "pricePKR": 135500,
+        "officialPricePKR": 131999,
+        "marketPriceRangePKR": {
+          "min": 131999,
+          "max": 135500
+        }
+      },
+      {
+        "id": "iphone11-256gb",
+        "name": "256GB",
+        "storage": "256 GB NVMe flash storage",
+        "pricePKR": 202999,
+        "officialPricePKR": 202999,
+        "marketPriceRangePKR": {
+          "min": 199000,
+          "max": 207000
+        }
+      }
+    ],
+    "releaseDate": "September 2019",
+    "rating": 4.5,
+    "reviewCount": 2400,
+    "image": "/images/phones/apple-iphone-11-product-red.webp",
+    "tags": [
+      "trending",
+      "camera"
+    ],
+    "specs": {
+      "processor": "Apple A13 Bionic (7nm+) Hexa-Core (2x2.65 GHz Lightning + 4x1.8 GHz Thunder) with Apple 4-Core GPU",
+      "display": "6.1\" Liquid Retina IPS LCD, 828 x 1792 pixels, 326 ppi, 625 nits, Scratch-resistant glass",
+      "refreshRate": "60Hz",
+      "resolution": "Liquid Retina IPS LCD (828 x 1792 pixels), 19.5:9 ratio (~326 ppi)",
+      "ram": "4 GB",
+      "storage": "64 GB / 128 GB / 256 GB",
+      "battery": "3110 mAh Li-Ion",
+      "peakBrightness": "625 nits max brightness",
+      "hdrSupport": "HDR10",
+      "charging": "18W fast charging (50% in 30 mins) + 7.5W Qi wireless charging",
+      "waterResistance": "IP68 dust/water resistant (up to 2m for 30 mins)",
+      "network": "4G LTE, 3G HSPA, 2G GSM; Nano-SIM + eSIM; VoLTE, Wi-Fi Calling, Lightning connector, Stereo speakers, Dolby Atmos",
+      "wifiBluetooth": "Wi-Fi 6 (802.11ax), Bluetooth 5.0, NFC, Ultra Wideband (UWB)",
+      "specialHardware": "Face ID, TrueDepth camera, Haptic Touch, Stereo speakers, Dolby Atmos",
+      "biometricsAudio": "Face ID 3D facial scanner, stereo speakers with Spatial Audio",
+      "stabilization": "OIS (optical image stabilization)",
+      "videoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120/240fps, HDR, stereo sound rec.",
+      "frontVideoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120fps, gyro-EIS",
+      "opticsFeatures": "Night mode, Deep Fusion, Smart HDR, Portrait mode with Depth Control, Quad-LED dual-tone flash",
+      "wirelessCharging": "7.5W Qi wireless charging",
+      "buildMaterials": "Aluminum frame, glass front and back",
+      "simSlot": "Nano-SIM + eSIM",
+      "mainCamera": "12MP Wide (f/1.8, 26mm, PDAF, OIS) + 12MP Ultra-Wide (f/2.4, 13mm, 120° FOV)",
+      "selfieCamera": "12MP TrueDepth (f/2.2, 4K@60fps, slofies)",
+      "os": "iOS 13",
+      "dimensions": "150.9 x 75.7 x 8.3 mm, 194g"
+    },
+    "colors": [
+      "(PRODUCT)RED",
+      "Yellow",
+      "Green",
+      "Purple",
+      "Black",
+      "White"
+    ],
+    "colorImages": {
+      "(PRODUCT)RED": "/images/phones/apple-iphone-11-product-red.webp",
+      "Yellow": "/images/phones/apple-iphone-11-yellow.webp",
+      "Green": "/images/phones/apple-iphone-11-green.webp",
+      "Purple": "/images/phones/apple-iphone-11-purple.webp",
+      "Black": "/images/phones/apple-iphone-11-black.webp",
+      "White": "/images/phones/apple-iphone-11-white.webp"
+    },
+    "colorHexes": {
+      "(PRODUCT)RED": "#d12825",
+      "Yellow": "#f7e8a0",
+      "Green": "#a8d5a2",
+      "Purple": "#c8b8d9",
+      "Black": "#1d1d1f",
+      "White": "#f5f5f7"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad"
+    ],
+    "images": [
+      "/images/phones/apple-iphone-11-product-red.webp",
+      "/images/phones/apple-iphone-11-yellow.webp",
+      "/images/phones/apple-iphone-11-green.webp",
+      "/images/phones/apple-iphone-11-purple.webp",
+      "/images/phones/apple-iphone-11-black.webp",
+      "/images/phones/apple-iphone-11-white.webp"
+    ],
+    "price": 135500,
+    "metaTitle": "Apple iPhone 11 Price in Pakistan - Rs 135,500 | PakMobileArena",
+    "metaDescription": "Apple iPhone 11 price in Pakistan is Rs 135,500. Check full specifications, features, colours, variants, and camera details — updated daily on PakMobileArena."
+  },
+  {
+    "id": "apple-iphone-11-pro",
+    "name": "Apple iPhone 11 Pro",
+    "brand": "Apple",
+    "model": "iPhone 11 Pro (64GB)",
+    "pricePKR": 207800,
+    "officialPricePKR": 176999,
+    "marketPriceRangePKR": {
+      "min": 176999,
+      "max": 207800
+    },
+    "variants": [
+      {
+        "id": "iphone11pro-64gb",
+        "name": "64GB",
+        "storage": "64 GB NVMe flash storage",
+        "pricePKR": 207800,
+        "officialPricePKR": 176999,
+        "marketPriceRangePKR": {
+          "min": 176999,
+          "max": 207800
+        }
+      },
+      {
+        "id": "iphone11pro-256gb",
+        "name": "256GB",
+        "storage": "256 GB NVMe flash storage",
+        "pricePKR": 235800,
+        "officialPricePKR": 235800,
+        "marketPriceRangePKR": {
+          "min": 231000,
+          "max": 240500
+        }
+      },
+      {
+        "id": "iphone11pro-512gb",
+        "name": "512GB",
+        "storage": "512 GB NVMe flash storage",
+        "pricePKR": 273400,
+        "officialPricePKR": 273400,
+        "marketPriceRangePKR": {
+          "min": 268000,
+          "max": 279000
+        }
+      }
+    ],
+    "releaseDate": "September 2019",
+    "rating": 4.6,
+    "reviewCount": 1500,
+    "image": "/images/phones/apple-iphone-11-pro-gold.webp",
+    "tags": [
+      "flagship",
+      "camera"
+    ],
+    "specs": {
+      "processor": "Apple A13 Bionic (7nm+) Hexa-Core (2x2.65 GHz Lightning + 4x1.8 GHz Thunder) with Apple 4-Core GPU",
+      "display": "5.8\" Super Retina XDR OLED, 1125 x 2436 pixels, 458 ppi, HDR10, Dolby Vision, 800 nits (typ), 1200 nits (peak)",
+      "refreshRate": "60Hz",
+      "resolution": "Super Retina XDR OLED (1125 x 2436 pixels), 19.5:9 ratio (~458 ppi)",
+      "ram": "4 GB",
+      "storage": "64 GB / 256 GB / 512 GB",
+      "battery": "3046 mAh Li-Ion",
+      "peakBrightness": "800 nits typical, 1200 nits peak",
+      "hdrSupport": "HDR10, Dolby Vision",
+      "charging": "18W fast charging (50% in 30 mins) + 7.5W Qi wireless charging",
+      "waterResistance": "IP68 dust/water resistant (up to 4m for 30 mins)",
+      "network": "4G LTE, 3G HSPA, 2G GSM; Nano-SIM + eSIM; VoLTE, Wi-Fi Calling, Lightning connector, Stereo speakers, Dolby Atmos",
+      "wifiBluetooth": "Wi-Fi 6 (802.11ax), Bluetooth 5.0, NFC, Ultra Wideband (UWB)",
+      "specialHardware": "Face ID, TrueDepth camera, Super Retina XDR display, Stereo speakers, Dolby Atmos",
+      "biometricsAudio": "Face ID 3D facial scanner, stereo speakers with Spatial Audio",
+      "stabilization": "Dual OIS (optical image stabilization)",
+      "videoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120/240fps, HDR, stereo sound rec.",
+      "frontVideoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120fps, gyro-EIS",
+      "opticsFeatures": "Night mode, Deep Fusion, Smart HDR, Portrait mode with Depth Control, Quad-LED dual-tone flash, 2x optical zoom",
+      "wirelessCharging": "7.5W Qi wireless charging",
+      "buildMaterials": "Stainless steel frame, textured matte glass back, glass front",
+      "simSlot": "Nano-SIM + eSIM",
+      "mainCamera": "12MP Wide (f/1.8, 26mm, PDAF, OIS) + 12MP Ultra-Wide (f/2.4, 13mm, 120°) + 12MP Telephoto (f/2.0, 52mm, PDAF, OIS, 2x optical zoom)",
+      "selfieCamera": "12MP TrueDepth (f/2.2, 4K@60fps)",
+      "os": "iOS 13",
+      "dimensions": "144.0 x 71.4 x 8.1 mm, 188g"
+    },
+    "colors": [
+      "Gold",
+      "Silver",
+      "Space Grey",
+      "Midnight Green"
+    ],
+    "colorImages": {
+      "Gold": "/images/phones/apple-iphone-11-pro-gold.webp",
+      "Silver": "/images/phones/apple-iphone-11-pro-silver.webp",
+      "Space Grey": "/images/phones/apple-iphone-11-pro-space-grey.webp",
+      "Midnight Green": "/images/phones/apple-iphone-11-pro-midnight-green.webp"
+    },
+    "colorHexes": {
+      "Gold": "#f4e8ce",
+      "Silver": "#e3e4e6",
+      "Space Grey": "#535150",
+      "Midnight Green": "#4a5d3a"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad"
+    ],
+    "images": [
+      "/images/phones/apple-iphone-11-pro-gold.webp",
+      "/images/phones/apple-iphone-11-pro-silver.webp",
+      "/images/phones/apple-iphone-11-pro-space-grey.webp",
+      "/images/phones/apple-iphone-11-pro-midnight-green.webp"
+    ],
+    "price": 207800,
+    "metaTitle": "Apple iPhone 11 Pro Price in Pakistan - Rs 207,800 | PakMobileArena",
+    "metaDescription": "Apple iPhone 11 Pro price in Pakistan is Rs 207,800. Check full specifications, features, colours, variants, and camera details — updated daily on PakMobileArena."
+  },
+  {
+    "id": "apple-iphone-11-pro-max",
+    "name": "Apple iPhone 11 Pro Max",
+    "brand": "Apple",
+    "model": "iPhone 11 Pro Max (64GB)",
+    "pricePKR": 226600,
+    "officialPricePKR": 199899,
+    "marketPriceRangePKR": {
+      "min": 199899,
+      "max": 226600
+    },
+    "variants": [
+      {
+        "id": "iphone11promax-64gb",
+        "name": "64GB",
+        "storage": "64 GB NVMe flash storage",
+        "pricePKR": 226600,
+        "officialPricePKR": 199899,
+        "marketPriceRangePKR": {
+          "min": 199899,
+          "max": 226600
+        }
+      },
+      {
+        "id": "iphone11promax-256gb",
+        "name": "256GB",
+        "storage": "256 GB NVMe flash storage",
+        "pricePKR": 254600,
+        "officialPricePKR": 254600,
+        "marketPriceRangePKR": {
+          "min": 249500,
+          "max": 259500
+        }
+      },
+      {
+        "id": "iphone11promax-512gb",
+        "name": "512GB",
+        "storage": "512 GB NVMe flash storage",
+        "pricePKR": 292250,
+        "officialPricePKR": 292250,
+        "marketPriceRangePKR": {
+          "min": 286500,
+          "max": 298000
+        }
+      }
+    ],
+    "releaseDate": "September 2019",
+    "rating": 4.6,
+    "reviewCount": 1900,
+    "image": "/images/phones/apple-iphone-11-pro-max-space-grey.webp",
+    "tags": [
+      "flagship",
+      "camera"
+    ],
+    "specs": {
+      "processor": "Apple A13 Bionic (7nm+) Hexa-Core (2x2.65 GHz Lightning + 4x1.8 GHz Thunder) with Apple 4-Core GPU",
+      "display": "6.5\" Super Retina XDR OLED, 1242 x 2688 pixels, 458 ppi, HDR10, Dolby Vision, 800 nits (typ), 1200 nits (peak)",
+      "refreshRate": "60Hz",
+      "resolution": "Super Retina XDR OLED (1242 x 2688 pixels), 19.5:9 ratio (~458 ppi)",
+      "ram": "4 GB",
+      "storage": "64 GB / 256 GB / 512 GB",
+      "battery": "3969 mAh Li-Ion",
+      "peakBrightness": "800 nits typical, 1200 nits peak",
+      "hdrSupport": "HDR10, Dolby Vision",
+      "charging": "18W fast charging (50% in 30 mins) + 7.5W Qi wireless charging",
+      "waterResistance": "IP68 dust/water resistant (up to 4m for 30 mins)",
+      "network": "4G LTE, 3G HSPA, 2G GSM; Nano-SIM + eSIM; VoLTE, Wi-Fi Calling, Lightning connector, Stereo speakers, Dolby Atmos",
+      "wifiBluetooth": "Wi-Fi 6 (802.11ax), Bluetooth 5.0, NFC, Ultra Wideband (UWB)",
+      "specialHardware": "Face ID, TrueDepth camera, Super Retina XDR display, Stereo speakers, Dolby Atmos",
+      "biometricsAudio": "Face ID 3D facial scanner, stereo speakers with Spatial Audio",
+      "stabilization": "Dual OIS (optical image stabilization)",
+      "videoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120/240fps, HDR, stereo sound rec.",
+      "frontVideoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120fps, gyro-EIS",
+      "opticsFeatures": "Night mode, Deep Fusion, Smart HDR, Portrait mode with Depth Control, Quad-LED dual-tone flash, 2x optical zoom",
+      "wirelessCharging": "7.5W Qi wireless charging",
+      "buildMaterials": "Stainless steel frame, textured matte glass back, glass front",
+      "simSlot": "Nano-SIM + eSIM",
+      "mainCamera": "12MP Wide (f/1.8, 26mm, PDAF, OIS) + 12MP Ultra-Wide (f/2.4, 13mm, 120°) + 12MP Telephoto (f/2.0, 52mm, PDAF, OIS, 2x optical zoom)",
+      "selfieCamera": "12MP TrueDepth (f/2.2, 4K@60fps)",
+      "os": "iOS 13",
+      "dimensions": "158.0 x 77.8 x 8.1 mm, 226g"
+    },
+    "colors": [
+      "Space Grey",
+      "Silver",
+      "Midnight Green",
+      "Gold"
+    ],
+    "colorImages": {
+      "Space Grey": "/images/phones/apple-iphone-11-pro-max-space-grey.webp",
+      "Silver": "/images/phones/apple-iphone-11-pro-max-silver.webp",
+      "Midnight Green": "/images/phones/apple-iphone-11-pro-max-midnight-green.webp",
+      "Gold": "/images/phones/apple-iphone-11-pro-max-gold.webp"
+    },
+    "colorHexes": {
+      "Space Grey": "#535150",
+      "Silver": "#e3e4e6",
+      "Midnight Green": "#4a5d3a",
+      "Gold": "#f4e8ce"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad"
+    ],
+    "images": [
+      "/images/phones/apple-iphone-11-pro-max-space-grey.webp",
+      "/images/phones/apple-iphone-11-pro-max-silver.webp",
+      "/images/phones/apple-iphone-11-pro-max-midnight-green.webp",
+      "/images/phones/apple-iphone-11-pro-max-gold.webp"
+    ],
+    "price": 226600,
+    "metaTitle": "Apple iPhone 11 Pro Max Price in Pakistan - Rs 226,600 | PakMobileArena",
+    "metaDescription": "Apple iPhone 11 Pro Max price in Pakistan is Rs 226,600. Check full specifications, features, colours, variants, and camera details — updated daily on PakMobileArena."
+  },
+  {
+    "id": "apple-iphone-12",
+    "name": "Apple iPhone 12",
+    "brand": "Apple",
+    "model": "iPhone 12 (64GB)",
+    "pricePKR": 175599,
+    "officialPricePKR": 201500,
+    "marketPriceRangePKR": {
+      "min": 175599,
+      "max": 201500
+    },
+    "variants": [
+      {
+        "id": "iphone12-64gb",
+        "name": "64GB",
+        "storage": "64 GB NVMe flash storage",
+        "pricePKR": 175599,
+        "officialPricePKR": 201500,
+        "marketPriceRangePKR": {
+          "min": 175599,
+          "max": 201500
+        }
+      },
+      {
+        "id": "iphone12-128gb",
+        "name": "128GB",
+        "storage": "128 GB NVMe flash storage",
+        "pricePKR": 179999,
+        "officialPricePKR": 179999,
+        "marketPriceRangePKR": {
+          "min": 176500,
+          "max": 183500
+        }
+      },
+      {
+        "id": "iphone12-256gb",
+        "name": "256GB",
+        "storage": "256 GB NVMe flash storage",
+        "pricePKR": 202999,
+        "officialPricePKR": 202999,
+        "marketPriceRangePKR": {
+          "min": 199000,
+          "max": 207000
+        }
+      }
+    ],
+    "releaseDate": "October 2020",
+    "rating": 4.5,
+    "reviewCount": 2100,
+    "image": "/images/phones/apple-iphone-12-black.webp",
+    "tags": [
+      "trending",
+      "camera"
+    ],
+    "specs": {
+      "processor": "Apple A14 Bionic (5nm) Hexa-Core (2x3.1 GHz Firestorm + 4x1.8 GHz Icestorm) with Apple 4-Core GPU",
+      "display": "6.1\" Super Retina XDR OLED, 1170 x 2532 pixels, 460 ppi, HDR10, Dolby Vision, 625 nits (typ), 1200 nits (peak), Ceramic Shield",
+      "refreshRate": "60Hz",
+      "resolution": "Super Retina XDR OLED (1170 x 2532 pixels), 19.5:9 ratio (~460 ppi)",
+      "ram": "4 GB",
+      "storage": "64 GB / 128 GB / 256 GB",
+      "battery": "2815 mAh Li-Ion",
+      "peakBrightness": "625 nits typical, 1200 nits peak",
+      "hdrSupport": "HDR10, Dolby Vision",
+      "charging": "20W fast charging (50% in 30 mins) + 15W MagSafe wireless + 7.5W Qi wireless charging",
+      "waterResistance": "IP68 dust/water resistant (up to 6m for 30 mins)",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM; Nano-SIM + eSIM; VoLTE, Wi-Fi Calling, Lightning connector, Stereo speakers, Dolby Atmos",
+      "wifiBluetooth": "Wi-Fi 6 (802.11ax), Bluetooth 5.0, NFC, Ultra Wideband (UWB)",
+      "specialHardware": "Face ID, MagSafe, Ceramic Shield, Stereo speakers, Dolby Atmos",
+      "biometricsAudio": "Face ID 3D facial scanner, stereo speakers with Spatial Audio",
+      "stabilization": "OIS (optical image stabilization)",
+      "videoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120/240fps, HDR, Dolby Vision HDR (up to 30fps), stereo sound rec.",
+      "frontVideoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120fps, Dolby Vision HDR, gyro-EIS",
+      "opticsFeatures": "Night mode, Deep Fusion, Smart HDR 3, Portrait mode with Depth Control, Dolby Vision HDR",
+      "wirelessCharging": "15W MagSafe wireless, 7.5W Qi wireless charging",
+      "buildMaterials": "Aluminum frame, Ceramic Shield front, glass back",
+      "simSlot": "Nano-SIM + eSIM (Dual eSIM support)",
+      "mainCamera": "12MP Wide (f/1.6, 26mm, PDAF, OIS) + 12MP Ultra-Wide (f/2.4, 13mm, 120°)",
+      "selfieCamera": "12MP TrueDepth (f/2.2, 4K Dolby Vision HDR)",
+      "os": "iOS 14",
+      "dimensions": "146.7 x 71.5 x 7.4 mm, 164g"
+    },
+    "colors": [
+      "Black",
+      "Green",
+      "(PRODUCT)RED",
+      "White",
+      "Blue",
+      "Purple"
+    ],
+    "colorImages": {
+      "Black": "/images/phones/apple-iphone-12-black.webp",
+      "Green": "/images/phones/apple-iphone-12-green.webp",
+      "(PRODUCT)RED": "/images/phones/apple-iphone-12-product-red.webp",
+      "White": "/images/phones/apple-iphone-12-white.webp",
+      "Blue": "/images/phones/apple-iphone-12-blue.webp",
+      "Purple": "/images/phones/apple-iphone-12-purple.webp"
+    },
+    "colorHexes": {
+      "Black": "#1d1d1f",
+      "Green": "#a8d5a2",
+      "(PRODUCT)RED": "#d12825",
+      "White": "#f5f5f7",
+      "Blue": "#3e6b9e",
+      "Purple": "#c8b8d9"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad"
+    ],
+    "images": [
+      "/images/phones/apple-iphone-12-black.webp",
+      "/images/phones/apple-iphone-12-green.webp",
+      "/images/phones/apple-iphone-12-product-red.webp",
+      "/images/phones/apple-iphone-12-white.webp",
+      "/images/phones/apple-iphone-12-blue.webp",
+      "/images/phones/apple-iphone-12-purple.webp"
+    ],
+    "price": 175599,
+    "metaTitle": "Apple iPhone 12 Price in Pakistan - Rs 175,599 | PakMobileArena",
+    "metaDescription": "Apple iPhone 12 price in Pakistan is Rs 175,599. Check full specifications, features, colours, variants, and camera details — updated daily on PakMobileArena."
+  },
+  {
+    "id": "apple-iphone-12-mini",
+    "name": "Apple iPhone 12 mini",
+    "brand": "Apple",
+    "model": "iPhone 12 mini (64GB)",
+    "pricePKR": 157399,
+    "officialPricePKR": 156999,
+    "marketPriceRangePKR": {
+      "min": 156999,
+      "max": 157399
+    },
+    "variants": [
+      {
+        "id": "iphone12mini-64gb",
+        "name": "64GB",
+        "storage": "64 GB NVMe flash storage",
+        "pricePKR": 157399,
+        "officialPricePKR": 156999,
+        "marketPriceRangePKR": {
+          "min": 156999,
+          "max": 157399
+        }
+      },
+      {
+        "id": "iphone12mini-128gb",
+        "name": "128GB",
+        "storage": "128 GB NVMe flash storage",
+        "pricePKR": 166299,
+        "officialPricePKR": 166299,
+        "marketPriceRangePKR": {
+          "min": 163000,
+          "max": 169500
+        }
+      },
+      {
+        "id": "iphone12mini-256gb",
+        "name": "256GB",
+        "storage": "256 GB NVMe flash storage",
+        "pricePKR": 187299,
+        "officialPricePKR": 187299,
+        "marketPriceRangePKR": {
+          "min": 183500,
+          "max": 191000
+        }
+      }
+    ],
+    "releaseDate": "November 2020",
+    "rating": 4.5,
+    "reviewCount": 900,
+    "image": "/images/phones/apple-iphone-12-mini-black.webp",
+    "tags": [
+      "trending",
+      "camera"
+    ],
+    "specs": {
+      "processor": "Apple A14 Bionic (5nm) Hexa-Core (2x3.1 GHz Firestorm + 4x1.8 GHz Icestorm) with Apple 4-Core GPU",
+      "display": "5.4\" Super Retina XDR OLED, 1080 x 2340 pixels, 476 ppi, HDR10, Dolby Vision, 625 nits (typ), 1200 nits (peak), Ceramic Shield",
+      "refreshRate": "60Hz",
+      "resolution": "Super Retina XDR OLED (1080 x 2340 pixels), 19.5:9 ratio (~476 ppi)",
+      "ram": "4 GB",
+      "storage": "64 GB / 128 GB / 256 GB",
+      "battery": "2227 mAh Li-Ion",
+      "peakBrightness": "625 nits typical, 1200 nits peak",
+      "hdrSupport": "HDR10, Dolby Vision",
+      "charging": "20W fast charging (50% in 30 mins) + 15W MagSafe wireless + 7.5W Qi wireless charging",
+      "waterResistance": "IP68 dust/water resistant (up to 6m for 30 mins)",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM; Nano-SIM + eSIM; VoLTE, Wi-Fi Calling, Lightning connector, Stereo speakers, Dolby Atmos",
+      "wifiBluetooth": "Wi-Fi 6 (802.11ax), Bluetooth 5.0, NFC, Ultra Wideband (UWB)",
+      "specialHardware": "Face ID, MagSafe, Ceramic Shield, Stereo speakers, Dolby Atmos",
+      "biometricsAudio": "Face ID 3D facial scanner, stereo speakers with Spatial Audio",
+      "stabilization": "OIS (optical image stabilization)",
+      "videoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120/240fps, HDR, Dolby Vision HDR (up to 30fps), stereo sound rec.",
+      "frontVideoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120fps, Dolby Vision HDR, gyro-EIS",
+      "opticsFeatures": "Night mode, Deep Fusion, Smart HDR 3, Portrait mode with Depth Control, Dolby Vision HDR",
+      "wirelessCharging": "15W MagSafe wireless, 7.5W Qi wireless charging",
+      "buildMaterials": "Aluminum frame, Ceramic Shield front, glass back",
+      "simSlot": "Nano-SIM + eSIM (Dual eSIM support)",
+      "mainCamera": "12MP Wide (f/1.6, 26mm, PDAF, OIS) + 12MP Ultra-Wide (f/2.4, 13mm, 120°)",
+      "selfieCamera": "12MP TrueDepth (f/2.2, 4K Dolby Vision HDR)",
+      "os": "iOS 14",
+      "dimensions": "131.5 x 64.2 x 7.4 mm, 135g"
+    },
+    "colors": [
+      "Black",
+      "Green",
+      "(PRODUCT)RED",
+      "White",
+      "Blue",
+      "Purple"
+    ],
+    "colorImages": {
+      "Black": "/images/phones/apple-iphone-12-mini-black.webp",
+      "Green": "/images/phones/apple-iphone-12-mini-green.webp",
+      "(PRODUCT)RED": "/images/phones/apple-iphone-12-mini-product-red.webp",
+      "White": "/images/phones/apple-iphone-12-mini-white.webp",
+      "Blue": "/images/phones/apple-iphone-12-mini-blue.webp",
+      "Purple": "/images/phones/apple-iphone-12-mini-purple.webp"
+    },
+    "colorHexes": {
+      "Black": "#1d1d1f",
+      "Green": "#a8d5a2",
+      "(PRODUCT)RED": "#d12825",
+      "White": "#f5f5f7",
+      "Blue": "#3e6b9e",
+      "Purple": "#c8b8d9"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad"
+    ],
+    "images": [
+      "/images/phones/apple-iphone-12-mini-black.webp",
+      "/images/phones/apple-iphone-12-mini-green.webp",
+      "/images/phones/apple-iphone-12-mini-product-red.webp",
+      "/images/phones/apple-iphone-12-mini-white.webp",
+      "/images/phones/apple-iphone-12-mini-blue.webp",
+      "/images/phones/apple-iphone-12-mini-purple.webp"
+    ],
+    "price": 157399,
+    "metaTitle": "Apple iPhone 12 mini Price in Pakistan - Rs 157,399 | PakMobileArena",
+    "metaDescription": "Apple iPhone 12 mini price in Pakistan is Rs 157,399. Check full specifications, features, colours, variants, and camera details — updated daily on PakMobileArena."
+  },
+  {
+    "id": "apple-iphone-12-pro",
+    "name": "Apple iPhone 12 Pro",
+    "brand": "Apple",
+    "model": "iPhone 12 Pro (128GB)",
+    "pricePKR": 220899,
+    "officialPricePKR": 244999,
+    "marketPriceRangePKR": {
+      "min": 220899,
+      "max": 244999
+    },
+    "variants": [
+      {
+        "id": "iphone12pro-128gb",
+        "name": "128GB",
+        "storage": "128 GB NVMe flash storage",
+        "pricePKR": 220899,
+        "officialPricePKR": 244999,
+        "marketPriceRangePKR": {
+          "min": 220899,
+          "max": 244999
+        }
+      },
+      {
+        "id": "iphone12pro-256gb",
+        "name": "256GB",
+        "storage": "256 GB NVMe flash storage",
+        "pricePKR": 237799,
+        "officialPricePKR": 237799,
+        "marketPriceRangePKR": {
+          "min": 233000,
+          "max": 242500
+        }
+      },
+      {
+        "id": "iphone12pro-512gb",
+        "name": "512GB",
+        "storage": "512 GB NVMe flash storage",
+        "pricePKR": 283999,
+        "officialPricePKR": 283999,
+        "marketPriceRangePKR": {
+          "min": 278500,
+          "max": 289500
+        }
+      }
+    ],
+    "releaseDate": "October 2020",
+    "rating": 4.6,
+    "reviewCount": 1400,
+    "image": "/images/phones/apple-iphone-12-pro-silver.webp",
+    "tags": [
+      "flagship",
+      "camera"
+    ],
+    "specs": {
+      "processor": "Apple A14 Bionic (5nm) Hexa-Core (2x3.1 GHz Firestorm + 4x1.8 GHz Icestorm) with Apple 4-Core GPU",
+      "display": "6.1\" Super Retina XDR OLED, 1170 x 2532 pixels, 460 ppi, HDR10, Dolby Vision, 800 nits (typ), 1200 nits (peak), Ceramic Shield",
+      "refreshRate": "60Hz",
+      "resolution": "Super Retina XDR OLED (1170 x 2532 pixels), 19.5:9 ratio (~460 ppi)",
+      "ram": "6 GB",
+      "storage": "128 GB / 256 GB / 512 GB",
+      "battery": "2815 mAh Li-Ion",
+      "peakBrightness": "800 nits typical, 1200 nits peak",
+      "hdrSupport": "HDR10, Dolby Vision",
+      "charging": "20W fast charging (50% in 30 mins) + 15W MagSafe wireless + 7.5W Qi wireless charging",
+      "waterResistance": "IP68 dust/water resistant (up to 6m for 30 mins)",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM; Nano-SIM + eSIM; VoLTE, Wi-Fi Calling, Lightning connector, Stereo speakers, Dolby Atmos",
+      "wifiBluetooth": "Wi-Fi 6 (802.11ax), Bluetooth 5.0, NFC, Ultra Wideband (UWB)",
+      "specialHardware": "Face ID, MagSafe, LiDAR Scanner, Ceramic Shield, Stereo speakers, Dolby Atmos",
+      "biometricsAudio": "Face ID 3D facial scanner, stereo speakers with Spatial Audio",
+      "stabilization": "Sensor-shift OIS",
+      "videoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120/240fps, HDR, Dolby Vision HDR (up to 60fps), stereo sound rec.",
+      "frontVideoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120fps, Dolby Vision HDR, gyro-EIS",
+      "opticsFeatures": "Night mode portraits, Deep Fusion, Smart HDR 3, Portrait mode, LiDAR Scanner, Dolby Vision HDR",
+      "wirelessCharging": "15W MagSafe wireless, 7.5W Qi wireless charging",
+      "buildMaterials": "Stainless steel frame, Ceramic Shield front, textured matte glass back",
+      "simSlot": "Nano-SIM + eSIM (Dual eSIM support)",
+      "mainCamera": "12MP Wide (f/1.6, 26mm, sensor-shift OIS) + 12MP Ultra-Wide (f/2.4, 13mm, 120°) + 12MP Telephoto (f/2.0, 52mm, PDAF, OIS, 2x optical zoom) + LiDAR Scanner",
+      "selfieCamera": "12MP TrueDepth (f/2.2, 4K Dolby Vision HDR)",
+      "os": "iOS 14",
+      "dimensions": "146.7 x 71.5 x 7.4 mm, 189g"
+    },
+    "colors": [
+      "Silver",
+      "Gold",
+      "Pacific Blue",
+      "Graphite"
+    ],
+    "colorImages": {
+      "Silver": "/images/phones/apple-iphone-12-pro-silver.webp",
+      "Gold": "/images/phones/apple-iphone-12-pro-gold.webp",
+      "Pacific Blue": "/images/phones/apple-iphone-12-pro-pacific-blue.webp",
+      "Graphite": "/images/phones/apple-iphone-12-pro-graphite.webp"
+    },
+    "colorHexes": {
+      "Silver": "#e3e4e6",
+      "Gold": "#f4e8ce",
+      "Pacific Blue": "#2e5d7a",
+      "Graphite": "#4b4b4d"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad"
+    ],
+    "images": [
+      "/images/phones/apple-iphone-12-pro-silver.webp",
+      "/images/phones/apple-iphone-12-pro-gold.webp",
+      "/images/phones/apple-iphone-12-pro-pacific-blue.webp",
+      "/images/phones/apple-iphone-12-pro-graphite.webp"
+    ],
+    "price": 220899,
+    "metaTitle": "Apple iPhone 12 Pro Price in Pakistan - Rs 220,899 | PakMobileArena",
+    "metaDescription": "Apple iPhone 12 Pro price in Pakistan is Rs 220,899. Check full specifications, features, colours, variants, and camera details — updated daily on PakMobileArena."
+  },
+  {
+    "id": "apple-iphone-12-pro-max",
+    "name": "Apple iPhone 12 Pro Max",
+    "brand": "Apple",
+    "model": "iPhone 12 Pro Max (128GB)",
+    "pricePKR": 235999,
+    "officialPricePKR": 264999,
+    "marketPriceRangePKR": {
+      "min": 235999,
+      "max": 264999
+    },
+    "variants": [
+      {
+        "id": "iphone12promax-128gb",
+        "name": "128GB",
+        "storage": "128 GB NVMe flash storage",
+        "pricePKR": 235999,
+        "officialPricePKR": 264999,
+        "marketPriceRangePKR": {
+          "min": 235999,
+          "max": 264999
+        }
+      },
+      {
+        "id": "iphone12promax-256gb",
+        "name": "256GB",
+        "storage": "256 GB NVMe flash storage",
+        "pricePKR": 253299,
+        "officialPricePKR": 253299,
+        "marketPriceRangePKR": {
+          "min": 248000,
+          "max": 258500
+        }
+      },
+      {
+        "id": "iphone12promax-512gb",
+        "name": "512GB",
+        "storage": "512 GB NVMe flash storage",
+        "pricePKR": 297299,
+        "officialPricePKR": 297299,
+        "marketPriceRangePKR": {
+          "min": 291500,
+          "max": 303000
+        }
+      }
+    ],
+    "releaseDate": "November 2020",
+    "rating": 4.6,
+    "reviewCount": 1700,
+    "image": "/images/phones/apple-iphone-12-pro-max-gold.webp",
+    "tags": [
+      "flagship",
+      "camera"
+    ],
+    "specs": {
+      "processor": "Apple A14 Bionic (5nm) Hexa-Core (2x3.1 GHz Firestorm + 4x1.8 GHz Icestorm) with Apple 4-Core GPU",
+      "display": "6.7\" Super Retina XDR OLED, 1284 x 2778 pixels, 458 ppi, HDR10, Dolby Vision, 800 nits (typ), 1200 nits (peak), Ceramic Shield",
+      "refreshRate": "60Hz",
+      "resolution": "Super Retina XDR OLED (1284 x 2778 pixels), 19.5:9 ratio (~458 ppi)",
+      "ram": "6 GB",
+      "storage": "128 GB / 256 GB / 512 GB",
+      "battery": "3687 mAh Li-Ion",
+      "peakBrightness": "800 nits typical, 1200 nits peak",
+      "hdrSupport": "HDR10, Dolby Vision",
+      "charging": "20W fast charging (50% in 30 mins) + 15W MagSafe wireless + 7.5W Qi wireless charging",
+      "waterResistance": "IP68 dust/water resistant (up to 6m for 30 mins)",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM; Nano-SIM + eSIM; VoLTE, Wi-Fi Calling, Lightning connector, Stereo speakers, Dolby Atmos",
+      "wifiBluetooth": "Wi-Fi 6 (802.11ax), Bluetooth 5.0, NFC, Ultra Wideband (UWB)",
+      "specialHardware": "Face ID, MagSafe, LiDAR Scanner, Ceramic Shield, Stereo speakers, Dolby Atmos",
+      "biometricsAudio": "Face ID 3D facial scanner, stereo speakers with Spatial Audio",
+      "stabilization": "Sensor-shift OIS",
+      "videoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120/240fps, HDR, Dolby Vision HDR (up to 60fps), stereo sound rec.",
+      "frontVideoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120fps, Dolby Vision HDR, gyro-EIS",
+      "opticsFeatures": "Night mode portraits, Deep Fusion, Smart HDR 3, Portrait mode, LiDAR Scanner, Dolby Vision HDR",
+      "wirelessCharging": "15W MagSafe wireless, 7.5W Qi wireless charging",
+      "buildMaterials": "Stainless steel frame, Ceramic Shield front, textured matte glass back",
+      "simSlot": "Nano-SIM + eSIM (Dual eSIM support)",
+      "mainCamera": "12MP Wide (f/1.6, 26mm, sensor-shift OIS) + 12MP Ultra-Wide (f/2.4, 13mm, 120°) + 12MP Telephoto (f/2.2, 65mm, PDAF, OIS, 2.5x optical zoom) + LiDAR Scanner",
+      "selfieCamera": "12MP TrueDepth (f/2.2, 4K Dolby Vision HDR)",
+      "os": "iOS 14",
+      "dimensions": "160.8 x 78.1 x 7.4 mm, 228g"
+    },
+    "colors": [
+      "Gold",
+      "Silver",
+      "Pacific Blue",
+      "Graphite"
+    ],
+    "colorImages": {
+      "Gold": "/images/phones/apple-iphone-12-pro-max-gold.webp",
+      "Silver": "/images/phones/apple-iphone-12-pro-max-silver.webp",
+      "Pacific Blue": "/images/phones/apple-iphone-12-pro-max-pacific-blue.webp",
+      "Graphite": "/images/phones/apple-iphone-12-pro-max-graphite.webp"
+    },
+    "colorHexes": {
+      "Gold": "#f4e8ce",
+      "Silver": "#e3e4e6",
+      "Pacific Blue": "#2e5d7a",
+      "Graphite": "#4b4b4d"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad"
+    ],
+    "images": [
+      "/images/phones/apple-iphone-12-pro-max-gold.webp",
+      "/images/phones/apple-iphone-12-pro-max-silver.webp",
+      "/images/phones/apple-iphone-12-pro-max-pacific-blue.webp",
+      "/images/phones/apple-iphone-12-pro-max-graphite.webp"
+    ],
+    "price": 235999,
+    "metaTitle": "Apple iPhone 12 Pro Max Price in Pakistan - Rs 235,999 | PakMobileArena",
+    "metaDescription": "Apple iPhone 12 Pro Max price in Pakistan is Rs 235,999. Check full specifications, features, colours, variants, and camera details — updated daily on PakMobileArena."
+  },
+  {
+    "id": "apple-iphone-13",
+    "name": "Apple iPhone 13",
+    "brand": "Apple",
+    "model": "iPhone 13 (128GB)",
+    "pricePKR": 171500,
+    "officialPricePKR": 194999,
+    "marketPriceRangePKR": {
+      "min": 171500,
+      "max": 194999
+    },
+    "variants": [
+      {
+        "id": "iphone13-128gb",
+        "name": "128GB",
+        "storage": "128 GB NVMe flash storage",
+        "pricePKR": 171500,
+        "officialPricePKR": 194999,
+        "marketPriceRangePKR": {
+          "min": 171500,
+          "max": 194999
+        }
+      },
+      {
+        "id": "iphone13-256gb",
+        "name": "256GB",
+        "storage": "256 GB NVMe flash storage",
+        "pricePKR": 357000,
+        "officialPricePKR": 357000,
+        "marketPriceRangePKR": {
+          "min": 350000,
+          "max": 364000
+        }
+      },
+      {
+        "id": "iphone13-512gb",
+        "name": "512GB",
+        "storage": "512 GB NVMe flash storage",
+        "pricePKR": 367600,
+        "officialPricePKR": 367600,
+        "marketPriceRangePKR": {
+          "min": 360000,
+          "max": 375000
+        }
+      }
+    ],
+    "releaseDate": "September 2021",
+    "rating": 4.5,
+    "reviewCount": 2600,
+    "image": "/images/phones/apple-iphone-13-midnight.webp",
+    "tags": [
+      "trending",
+      "camera"
+    ],
+    "specs": {
+      "processor": "Apple A15 Bionic (5nm) Hexa-Core (2x3.24 GHz Avalanche + 4x2.02 GHz Blizzard) with Apple 4-Core GPU",
+      "display": "6.1\" Super Retina XDR OLED, 1170 x 2532 pixels, 460 ppi, HDR10, Dolby Vision, 800 nits (typ), 1200 nits (peak), Ceramic Shield",
+      "refreshRate": "60Hz",
+      "resolution": "Super Retina XDR OLED (1170 x 2532 pixels), 19.5:9 ratio (~460 ppi)",
+      "ram": "4 GB",
+      "storage": "128 GB / 256 GB / 512 GB",
+      "battery": "3240 mAh Li-Ion",
+      "peakBrightness": "800 nits typical, 1200 nits peak",
+      "hdrSupport": "HDR10, Dolby Vision",
+      "charging": "20W fast charging (50% in 30 mins) + 15W MagSafe wireless + 7.5W Qi wireless charging",
+      "waterResistance": "IP68 dust/water resistant (up to 6m for 30 mins)",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM; Nano-SIM + eSIM; VoLTE, Wi-Fi Calling, Lightning connector, Stereo speakers, Dolby Atmos",
+      "wifiBluetooth": "Wi-Fi 6 (802.11ax), Bluetooth 5.0, NFC, Ultra Wideband (UWB)",
+      "specialHardware": "Face ID, MagSafe, Ceramic Shield, Cinematic mode, Stereo speakers, Dolby Atmos",
+      "biometricsAudio": "Face ID 3D facial scanner, stereo speakers with Spatial Audio",
+      "stabilization": "Sensor-shift OIS",
+      "videoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120/240fps, HDR, Dolby Vision HDR (up to 60fps), Cinematic mode (1080p@30fps), stereo sound rec.",
+      "frontVideoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120fps, Dolby Vision HDR, Cinematic mode, gyro-EIS",
+      "opticsFeatures": "Night mode, Deep Fusion, Smart HDR 4, Photonic Engine, Portrait mode, Cinematic mode",
+      "wirelessCharging": "15W MagSafe wireless, 7.5W Qi wireless charging",
+      "buildMaterials": "Aluminum frame, Ceramic Shield front, glass back",
+      "simSlot": "Nano-SIM + eSIM (Dual eSIM support)",
+      "mainCamera": "12MP Wide (f/1.6, 26mm, sensor-shift OIS) + 12MP Ultra-Wide (f/2.4, 13mm, 120°)",
+      "selfieCamera": "12MP TrueDepth (f/2.2, 4K Dolby Vision HDR, Cinematic mode)",
+      "os": "iOS 15",
+      "dimensions": "146.7 x 71.5 x 7.7 mm, 174g"
+    },
+    "colors": [
+      "Midnight",
+      "Blue",
+      "Pink",
+      "(PRODUCT)RED",
+      "Starlight",
+      "Alpine Green"
+    ],
+    "colorImages": {
+      "Midnight": "/images/phones/apple-iphone-13-midnight.webp",
+      "Blue": "/images/phones/apple-iphone-13-blue.webp",
+      "Pink": "/images/phones/apple-iphone-13-pink.webp",
+      "(PRODUCT)RED": "/images/phones/apple-iphone-13-product-red.webp",
+      "Starlight": "/images/phones/apple-iphone-13-starlight.webp",
+      "Alpine Green": "/images/phones/apple-iphone-13-alpine-green.webp"
+    },
+    "colorHexes": {
+      "Midnight": "#2e3642",
+      "Blue": "#3e6b9e",
+      "Pink": "#f8d7d5",
+      "(PRODUCT)RED": "#d12825",
+      "Starlight": "#f2ede6",
+      "Alpine Green": "#5d7a64"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad"
+    ],
+    "images": [
+      "/images/phones/apple-iphone-13-midnight.webp",
+      "/images/phones/apple-iphone-13-blue.webp",
+      "/images/phones/apple-iphone-13-pink.webp",
+      "/images/phones/apple-iphone-13-product-red.webp",
+      "/images/phones/apple-iphone-13-starlight.webp",
+      "/images/phones/apple-iphone-13-alpine-green.webp"
+    ],
+    "price": 171500,
+    "metaTitle": "Apple iPhone 13 Price in Pakistan - Rs 171,500 | PakMobileArena",
+    "metaDescription": "Apple iPhone 13 price in Pakistan is Rs 171,500. Check full specifications, features, colours, variants, and camera details — updated daily on PakMobileArena."
+  },
+  {
+    "id": "apple-iphone-13-mini",
+    "name": "Apple iPhone 13 mini",
+    "brand": "Apple",
+    "model": "iPhone 13 mini (128GB)",
+    "pricePKR": 223400,
+    "officialPricePKR": 327500,
+    "marketPriceRangePKR": {
+      "min": 223400,
+      "max": 327500
+    },
+    "variants": [
+      {
+        "id": "iphone13mini-128gb",
+        "name": "128GB",
+        "storage": "128 GB NVMe flash storage",
+        "pricePKR": 223400,
+        "officialPricePKR": 327500,
+        "marketPriceRangePKR": {
+          "min": 223400,
+          "max": 327500
+        }
+      },
+      {
+        "id": "iphone13mini-256gb",
+        "name": "256GB",
+        "storage": "256 GB NVMe flash storage",
+        "pricePKR": 270400,
+        "officialPricePKR": 270400,
+        "marketPriceRangePKR": {
+          "min": 265000,
+          "max": 276000
+        }
+      },
+      {
+        "id": "iphone13mini-512gb",
+        "name": "512GB",
+        "storage": "512 GB NVMe flash storage",
+        "pricePKR": 327500,
+        "officialPricePKR": 327500,
+        "marketPriceRangePKR": {
+          "min": 321000,
+          "max": 334000
+        }
+      }
+    ],
+    "releaseDate": "September 2021",
+    "rating": 4.5,
+    "reviewCount": 800,
+    "image": "/images/phones/apple-iphone-13-mini-midnight.webp",
+    "tags": [
+      "trending",
+      "camera"
+    ],
+    "specs": {
+      "processor": "Apple A15 Bionic (5nm) Hexa-Core (2x3.24 GHz Avalanche + 4x2.02 GHz Blizzard) with Apple 4-Core GPU",
+      "display": "5.4\" Super Retina XDR OLED, 1080 x 2340 pixels, 476 ppi, HDR10, Dolby Vision, 800 nits (typ), 1200 nits (peak), Ceramic Shield",
+      "refreshRate": "60Hz",
+      "resolution": "Super Retina XDR OLED (1080 x 2340 pixels), 19.5:9 ratio (~476 ppi)",
+      "ram": "4 GB",
+      "storage": "128 GB / 256 GB / 512 GB",
+      "battery": "2438 mAh Li-Ion",
+      "peakBrightness": "800 nits typical, 1200 nits peak",
+      "hdrSupport": "HDR10, Dolby Vision",
+      "charging": "20W fast charging (50% in 30 mins) + 15W MagSafe wireless + 7.5W Qi wireless charging",
+      "waterResistance": "IP68 dust/water resistant (up to 6m for 30 mins)",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM; Nano-SIM + eSIM; VoLTE, Wi-Fi Calling, Lightning connector, Stereo speakers, Dolby Atmos",
+      "wifiBluetooth": "Wi-Fi 6 (802.11ax), Bluetooth 5.0, NFC, Ultra Wideband (UWB)",
+      "specialHardware": "Face ID, MagSafe, Ceramic Shield, Cinematic mode, Stereo speakers, Dolby Atmos",
+      "biometricsAudio": "Face ID 3D facial scanner, stereo speakers with Spatial Audio",
+      "stabilization": "Sensor-shift OIS",
+      "videoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120/240fps, HDR, Dolby Vision HDR (up to 60fps), Cinematic mode (1080p@30fps), stereo sound rec.",
+      "frontVideoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120fps, Dolby Vision HDR, Cinematic mode, gyro-EIS",
+      "opticsFeatures": "Night mode, Deep Fusion, Smart HDR 4, Photonic Engine, Portrait mode, Cinematic mode",
+      "wirelessCharging": "15W MagSafe wireless, 7.5W Qi wireless charging",
+      "buildMaterials": "Aluminum frame, Ceramic Shield front, glass back",
+      "simSlot": "Nano-SIM + eSIM (Dual eSIM support)",
+      "mainCamera": "12MP Wide (f/1.6, 26mm, sensor-shift OIS) + 12MP Ultra-Wide (f/2.4, 13mm, 120°)",
+      "selfieCamera": "12MP TrueDepth (f/2.2, 4K Dolby Vision HDR, Cinematic mode)",
+      "os": "iOS 15",
+      "dimensions": "131.5 x 64.2 x 7.7 mm, 141g"
+    },
+    "colors": [
+      "Midnight",
+      "Blue",
+      "Pink",
+      "(PRODUCT)RED",
+      "Starlight"
+    ],
+    "colorImages": {
+      "Midnight": "/images/phones/apple-iphone-13-mini-midnight.webp",
+      "Blue": "/images/phones/apple-iphone-13-mini-blue.webp",
+      "Pink": "/images/phones/apple-iphone-13-mini-pink.webp",
+      "(PRODUCT)RED": "/images/phones/apple-iphone-13-mini-product-red.webp",
+      "Starlight": "/images/phones/apple-iphone-13-mini-starlight.webp"
+    },
+    "colorHexes": {
+      "Midnight": "#2e3642",
+      "Blue": "#3e6b9e",
+      "Pink": "#f8d7d5",
+      "(PRODUCT)RED": "#d12825",
+      "Starlight": "#f2ede6"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad"
+    ],
+    "images": [
+      "/images/phones/apple-iphone-13-mini-midnight.webp",
+      "/images/phones/apple-iphone-13-mini-blue.webp",
+      "/images/phones/apple-iphone-13-mini-pink.webp",
+      "/images/phones/apple-iphone-13-mini-product-red.webp",
+      "/images/phones/apple-iphone-13-mini-starlight.webp"
+    ],
+    "price": 223400,
+    "metaTitle": "Apple iPhone 13 mini Price in Pakistan - Rs 223,400 | PakMobileArena",
+    "metaDescription": "Apple iPhone 13 mini price in Pakistan is Rs 223,400. Check full specifications, features, colours, variants, and camera details — updated daily on PakMobileArena."
+  },
+  {
+    "id": "apple-iphone-13-pro",
+    "name": "Apple iPhone 13 Pro",
+    "brand": "Apple",
+    "model": "iPhone 13 Pro (128GB)",
+    "pricePKR": 342000,
+    "officialPricePKR": 484400,
+    "marketPriceRangePKR": {
+      "min": 342000,
+      "max": 484400
+    },
+    "variants": [
+      {
+        "id": "iphone13pro-128gb",
+        "name": "128GB",
+        "storage": "128 GB NVMe flash storage",
+        "pricePKR": 342000,
+        "officialPricePKR": 484400,
+        "marketPriceRangePKR": {
+          "min": 342000,
+          "max": 484400
+        }
+      },
+      {
+        "id": "iphone13pro-256gb",
+        "name": "256GB",
+        "storage": "256 GB NVMe flash storage",
+        "pricePKR": 372000,
+        "officialPricePKR": 372000,
+        "marketPriceRangePKR": {
+          "min": 364500,
+          "max": 379500
+        }
+      },
+      {
+        "id": "iphone13pro-512gb",
+        "name": "512GB",
+        "storage": "512 GB NVMe flash storage",
+        "pricePKR": 392000,
+        "officialPricePKR": 392000,
+        "marketPriceRangePKR": {
+          "min": 384000,
+          "max": 400000
+        }
+      },
+      {
+        "id": "iphone13pro-1tb",
+        "name": "1TB",
+        "storage": "1 TB NVMe flash storage",
+        "pricePKR": 484400,
+        "officialPricePKR": 484400,
+        "marketPriceRangePKR": {
+          "min": 474500,
+          "max": 494000
+        }
+      }
+    ],
+    "releaseDate": "September 2021",
+    "rating": 4.6,
+    "reviewCount": 1800,
+    "image": "/images/phones/apple-iphone-13-pro-graphite.webp",
+    "tags": [
+      "flagship",
+      "camera"
+    ],
+    "specs": {
+      "processor": "Apple A15 Bionic (5nm) Hexa-Core (2x3.24 GHz Avalanche + 4x2.02 GHz Blizzard) with Apple 5-Core GPU",
+      "display": "6.1\" Super Retina XDR OLED, 1170 x 2532 pixels, 460 ppi, 120Hz ProMotion, HDR10, Dolby Vision, 1000 nits (typ), 1200 nits (peak), Ceramic Shield",
+      "refreshRate": "120Hz ProMotion",
+      "resolution": "Super Retina XDR OLED (1170 x 2532 pixels), 19.5:9 ratio (~460 ppi)",
+      "ram": "6 GB",
+      "storage": "128 GB / 256 GB / 512 GB / 1 TB",
+      "battery": "3095 mAh Li-Ion",
+      "peakBrightness": "1000 nits typical, 1200 nits peak",
+      "hdrSupport": "HDR10, Dolby Vision, 120Hz ProMotion",
+      "charging": "20W fast charging (50% in 30 mins) + 15W MagSafe wireless + 7.5W Qi wireless charging",
+      "waterResistance": "IP68 dust/water resistant (up to 6m for 30 mins)",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM; Nano-SIM + eSIM; VoLTE, Wi-Fi Calling, Lightning connector, Stereo speakers, Dolby Atmos",
+      "wifiBluetooth": "Wi-Fi 6 (802.11ax), Bluetooth 5.0, NFC, Ultra Wideband (UWB)",
+      "specialHardware": "Face ID, MagSafe, LiDAR Scanner, ProMotion 120Hz, Ceramic Shield, Stereo speakers, Dolby Atmos",
+      "biometricsAudio": "Face ID 3D facial scanner, stereo speakers with Spatial Audio",
+      "stabilization": "Sensor-shift OIS (2nd generation)",
+      "videoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120/240fps, 10-bit HDR, Dolby Vision HDR (up to 60fps), ProRes, Cinematic mode (1080p@30fps)",
+      "frontVideoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120fps, Dolby Vision HDR, Cinematic mode, gyro-EIS",
+      "opticsFeatures": "Night mode, Deep Fusion, Smart HDR 4, Photonic Engine, Portrait mode, Macro mode, LiDAR Scanner, ProRes",
+      "wirelessCharging": "15W MagSafe wireless, 7.5W Qi wireless charging",
+      "buildMaterials": "Stainless steel frame, Ceramic Shield front, textured matte glass back",
+      "simSlot": "Nano-SIM + eSIM (Dual eSIM support)",
+      "mainCamera": "12MP Wide (f/1.5, 26mm, sensor-shift OIS) + 12MP Ultra-Wide (f/1.8, 13mm, 120°, macro) + 12MP Telephoto (f/2.8, 77mm, PDAF, OIS, 3x optical zoom) + LiDAR Scanner",
+      "selfieCamera": "12MP TrueDepth (f/2.2, 4K Dolby Vision HDR, Cinematic mode)",
+      "os": "iOS 15",
+      "dimensions": "146.7 x 71.5 x 7.7 mm, 204g"
+    },
+    "colors": [
+      "Graphite",
+      "Gold",
+      "Silver",
+      "Sierra Blue",
+      "Alpine Green"
+    ],
+    "colorImages": {
+      "Graphite": "/images/phones/apple-iphone-13-pro-graphite.webp",
+      "Gold": "/images/phones/apple-iphone-13-pro-gold.webp",
+      "Silver": "/images/phones/apple-iphone-13-pro-silver.webp",
+      "Sierra Blue": "/images/phones/apple-iphone-13-pro-sierra-blue.webp",
+      "Alpine Green": "/images/phones/apple-iphone-13-pro-alpine-green.webp"
+    },
+    "colorHexes": {
+      "Graphite": "#4b4b4d",
+      "Gold": "#f4e8ce",
+      "Silver": "#e3e4e6",
+      "Sierra Blue": "#a7c1d9",
+      "Alpine Green": "#5d7a64"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad"
+    ],
+    "images": [
+      "/images/phones/apple-iphone-13-pro-graphite.webp",
+      "/images/phones/apple-iphone-13-pro-gold.webp",
+      "/images/phones/apple-iphone-13-pro-silver.webp",
+      "/images/phones/apple-iphone-13-pro-sierra-blue.webp",
+      "/images/phones/apple-iphone-13-pro-alpine-green.webp"
+    ],
+    "price": 342000,
+    "metaTitle": "Apple iPhone 13 Pro Price in Pakistan - Rs 342,000 | PakMobileArena",
+    "metaDescription": "Apple iPhone 13 Pro price in Pakistan is Rs 342,000. Check full specifications, features, colours, variants, and camera details — updated daily on PakMobileArena."
+  },
+  {
+    "id": "apple-iphone-13-pro-max",
+    "name": "Apple iPhone 13 Pro Max",
+    "brand": "Apple",
+    "model": "iPhone 13 Pro Max (128GB)",
+    "pricePKR": 369600,
+    "officialPricePKR": 465000,
+    "marketPriceRangePKR": {
+      "min": 369600,
+      "max": 465000
+    },
+    "variants": [
+      {
+        "id": "iphone13promax-128gb",
+        "name": "128GB",
+        "storage": "128 GB NVMe flash storage",
+        "pricePKR": 369600,
+        "officialPricePKR": 465000,
+        "marketPriceRangePKR": {
+          "min": 369600,
+          "max": 465000
+        }
+      },
+      {
+        "id": "iphone13promax-256gb",
+        "name": "256GB",
+        "storage": "256 GB NVMe flash storage",
+        "pricePKR": 398100,
+        "officialPricePKR": 398100,
+        "marketPriceRangePKR": {
+          "min": 390000,
+          "max": 406000
+        }
+      },
+      {
+        "id": "iphone13promax-512gb",
+        "name": "512GB",
+        "storage": "512 GB NVMe flash storage",
+        "pricePKR": 452000,
+        "officialPricePKR": 452000,
+        "marketPriceRangePKR": {
+          "min": 443000,
+          "max": 461000
+        }
+      },
+      {
+        "id": "iphone13promax-1tb",
+        "name": "1TB",
+        "storage": "1 TB NVMe flash storage",
+        "pricePKR": 465000,
+        "officialPricePKR": 465000,
+        "marketPriceRangePKR": {
+          "min": 455500,
+          "max": 474500
+        }
+      }
+    ],
+    "releaseDate": "September 2021",
+    "rating": 4.6,
+    "reviewCount": 2100,
+    "image": "/images/phones/apple-iphone-13-pro-max-graphite.webp",
+    "tags": [
+      "flagship",
+      "camera"
+    ],
+    "specs": {
+      "processor": "Apple A15 Bionic (5nm) Hexa-Core (2x3.24 GHz Avalanche + 4x2.02 GHz Blizzard) with Apple 5-Core GPU",
+      "display": "6.7\" Super Retina XDR OLED, 1284 x 2778 pixels, 458 ppi, 120Hz ProMotion, HDR10, Dolby Vision, 1000 nits (typ), 1200 nits (peak), Ceramic Shield",
+      "refreshRate": "120Hz ProMotion",
+      "resolution": "Super Retina XDR OLED (1284 x 2778 pixels), 19.5:9 ratio (~458 ppi)",
+      "ram": "6 GB",
+      "storage": "128 GB / 256 GB / 512 GB / 1 TB",
+      "battery": "4352 mAh Li-Ion",
+      "peakBrightness": "1000 nits typical, 1200 nits peak",
+      "hdrSupport": "HDR10, Dolby Vision, 120Hz ProMotion",
+      "charging": "20W fast charging (50% in 30 mins) + 15W MagSafe wireless + 7.5W Qi wireless charging",
+      "waterResistance": "IP68 dust/water resistant (up to 6m for 30 mins)",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM; Nano-SIM + eSIM; VoLTE, Wi-Fi Calling, Lightning connector, Stereo speakers, Dolby Atmos",
+      "wifiBluetooth": "Wi-Fi 6 (802.11ax), Bluetooth 5.0, NFC, Ultra Wideband (UWB)",
+      "specialHardware": "Face ID, MagSafe, LiDAR Scanner, ProMotion 120Hz, Ceramic Shield, Stereo speakers, Dolby Atmos",
+      "biometricsAudio": "Face ID 3D facial scanner, stereo speakers with Spatial Audio",
+      "stabilization": "Sensor-shift OIS (2nd generation)",
+      "videoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120/240fps, 10-bit HDR, Dolby Vision HDR (up to 60fps), ProRes, Cinematic mode (1080p@30fps)",
+      "frontVideoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120fps, Dolby Vision HDR, Cinematic mode, gyro-EIS",
+      "opticsFeatures": "Night mode, Deep Fusion, Smart HDR 4, Photonic Engine, Portrait mode, Macro mode, LiDAR Scanner, ProRes",
+      "wirelessCharging": "15W MagSafe wireless, 7.5W Qi wireless charging",
+      "buildMaterials": "Stainless steel frame, Ceramic Shield front, textured matte glass back",
+      "simSlot": "Nano-SIM + eSIM (Dual eSIM support)",
+      "mainCamera": "12MP Wide (f/1.5, 26mm, sensor-shift OIS) + 12MP Ultra-Wide (f/1.8, 13mm, 120°, macro) + 12MP Telephoto (f/2.8, 77mm, PDAF, OIS, 3x optical zoom) + LiDAR Scanner",
+      "selfieCamera": "12MP TrueDepth (f/2.2, 4K Dolby Vision HDR, Cinematic mode)",
+      "os": "iOS 15",
+      "dimensions": "160.8 x 78.1 x 7.7 mm, 240g"
+    },
+    "colors": [
+      "Graphite",
+      "Gold",
+      "Silver",
+      "Sierra Blue",
+      "Alpine Green"
+    ],
+    "colorImages": {
+      "Graphite": "/images/phones/apple-iphone-13-pro-max-graphite.webp",
+      "Gold": "/images/phones/apple-iphone-13-pro-max-gold.webp",
+      "Silver": "/images/phones/apple-iphone-13-pro-max-silver.webp",
+      "Sierra Blue": "/images/phones/apple-iphone-13-pro-max-sierra-blue.webp",
+      "Alpine Green": "/images/phones/apple-iphone-13-pro-max-alpine-green.webp"
+    },
+    "colorHexes": {
+      "Graphite": "#4b4b4d",
+      "Gold": "#f4e8ce",
+      "Silver": "#e3e4e6",
+      "Sierra Blue": "#a7c1d9",
+      "Alpine Green": "#5d7a64"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad"
+    ],
+    "images": [
+      "/images/phones/apple-iphone-13-pro-max-graphite.webp",
+      "/images/phones/apple-iphone-13-pro-max-gold.webp",
+      "/images/phones/apple-iphone-13-pro-max-silver.webp",
+      "/images/phones/apple-iphone-13-pro-max-sierra-blue.webp",
+      "/images/phones/apple-iphone-13-pro-max-alpine-green.webp"
+    ],
+    "price": 369600,
+    "metaTitle": "Apple iPhone 13 Pro Max Price in Pakistan - Rs 369,600 | PakMobileArena",
+    "metaDescription": "Apple iPhone 13 Pro Max price in Pakistan is Rs 369,600. Check full specifications, features, colours, variants, and camera details — updated daily on PakMobileArena."
+  },
+  {
+    "id": "apple-iphone-14",
+    "name": "Apple iPhone 14",
+    "brand": "Apple",
+    "model": "iPhone 14 (128GB)",
+    "pricePKR": 183999,
+    "officialPricePKR": 435000,
+    "marketPriceRangePKR": {
+      "min": 183999,
+      "max": 435000
+    },
+    "variants": [
+      {
+        "id": "iphone14-128gb",
+        "name": "128GB",
+        "storage": "128 GB NVMe flash storage",
+        "pricePKR": 183999,
+        "officialPricePKR": 435000,
+        "marketPriceRangePKR": {
+          "min": 183999,
+          "max": 435000
+        }
+      },
+      {
+        "id": "iphone14-256gb",
+        "name": "256GB",
+        "storage": "256 GB NVMe flash storage",
+        "pricePKR": 420999,
+        "officialPricePKR": 420999,
+        "marketPriceRangePKR": {
+          "min": 412500,
+          "max": 429500
+        }
+      },
+      {
+        "id": "iphone14-512gb",
+        "name": "512GB",
+        "storage": "512 GB NVMe flash storage",
+        "pricePKR": 490999,
+        "officialPricePKR": 490999,
+        "marketPriceRangePKR": {
+          "min": 481000,
+          "max": 501000
+        }
+      }
+    ],
+    "releaseDate": "September 2022",
+    "rating": 4.5,
+    "reviewCount": 2200,
+    "image": "/images/phones/apple-iphone-14-blue.webp",
+    "tags": [
+      "trending",
+      "camera"
+    ],
+    "specs": {
+      "processor": "Apple A15 Bionic (5nm) Hexa-Core (2x3.24 GHz Avalanche + 4x2.02 GHz Blizzard) with Apple 5-Core GPU",
+      "display": "6.1\" Super Retina XDR OLED, 1170 x 2532 pixels, 460 ppi, HDR10, Dolby Vision, 800 nits (HBM), 1200 nits (peak), Ceramic Shield",
+      "refreshRate": "60Hz",
+      "resolution": "Super Retina XDR OLED (1170 x 2532 pixels), 19.5:9 ratio (~460 ppi)",
+      "ram": "6 GB",
+      "storage": "128 GB / 256 GB / 512 GB",
+      "battery": "3279 mAh Li-Ion",
+      "peakBrightness": "800 nits HBM, 1200 nits peak",
+      "hdrSupport": "HDR10, Dolby Vision",
+      "charging": "20W fast charging (50% in 30 mins) + 15W MagSafe wireless + 7.5W Qi wireless charging",
+      "waterResistance": "IP68 dust/water resistant (up to 6m for 30 mins)",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM; Nano-SIM + eSIM; VoLTE, Wi-Fi Calling, Lightning connector, Stereo speakers, Dolby Atmos",
+      "wifiBluetooth": "Wi-Fi 6 (802.11ax), Bluetooth 5.3, NFC, Ultra Wideband (UWB)",
+      "specialHardware": "Face ID, MagSafe, Ceramic Shield, Photonic Engine, Crash Detection, Emergency SOS via satellite, Stereo speakers",
+      "biometricsAudio": "Face ID 3D facial scanner, stereo speakers with Spatial Audio",
+      "stabilization": "Sensor-shift OIS",
+      "videoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120/240fps, HDR, Dolby Vision HDR (up to 60fps), Cinematic mode (4K HDR@30fps), Action mode",
+      "frontVideoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120fps, Dolby Vision HDR, Cinematic mode, gyro-EIS",
+      "opticsFeatures": "Night mode, Deep Fusion, Smart HDR 4, Photonic Engine, Portrait mode, Cinematic mode",
+      "wirelessCharging": "15W MagSafe wireless, 7.5W Qi wireless charging",
+      "buildMaterials": "Aluminum frame, Ceramic Shield front, glass back",
+      "simSlot": "Nano-SIM + eSIM (Dual eSIM support)",
+      "mainCamera": "12MP Wide (f/1.5, 26mm, sensor-shift OIS, Photonic Engine) + 12MP Ultra-Wide (f/2.4, 13mm, 120°)",
+      "selfieCamera": "12MP TrueDepth (f/1.9, autofocus, 4K Dolby Vision HDR, Cinematic mode)",
+      "os": "iOS 16",
+      "dimensions": "146.7 x 71.5 x 7.8 mm, 172g"
+    },
+    "colors": [
+      "Blue",
+      "Midnight",
+      "Purple",
+      "Starlight",
+      "(PRODUCT)RED",
+      "Yellow"
+    ],
+    "colorImages": {
+      "Blue": "/images/phones/apple-iphone-14-blue.webp",
+      "Midnight": "/images/phones/apple-iphone-14-midnight.webp",
+      "Purple": "/images/phones/apple-iphone-14-purple.webp",
+      "Starlight": "/images/phones/apple-iphone-14-starlight.webp",
+      "(PRODUCT)RED": "/images/phones/apple-iphone-14-product-red.webp",
+      "Yellow": "/images/phones/apple-iphone-14-main.webp"
+    },
+    "colorHexes": {
+      "Blue": "#3e6b9e",
+      "Midnight": "#2e3642",
+      "Purple": "#c8b8d9",
+      "Starlight": "#f2ede6",
+      "(PRODUCT)RED": "#d12825",
+      "Yellow": "#f7e8a0"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad"
+    ],
+    "images": [
+      "/images/phones/apple-iphone-14-blue.webp",
+      "/images/phones/apple-iphone-14-midnight.webp",
+      "/images/phones/apple-iphone-14-purple.webp",
+      "/images/phones/apple-iphone-14-starlight.webp",
+      "/images/phones/apple-iphone-14-product-red.webp",
+      "/images/phones/apple-iphone-14-main.webp"
+    ],
+    "price": 183999,
+    "metaTitle": "Apple iPhone 14 Price in Pakistan - Rs 183,999 | PakMobileArena",
+    "metaDescription": "Apple iPhone 14 price in Pakistan is Rs 183,999. Check full specifications, features, colours, variants, and camera details — updated daily on PakMobileArena."
+  },
+  {
+    "id": "apple-iphone-14-plus",
+    "name": "Apple iPhone 14 Plus",
+    "brand": "Apple",
+    "model": "iPhone 14 Plus (128GB)",
+    "pricePKR": 420999,
+    "officialPricePKR": 450000,
+    "marketPriceRangePKR": {
+      "min": 420999,
+      "max": 450000
+    },
+    "variants": [
+      {
+        "id": "iphone14plus-128gb",
+        "name": "128GB",
+        "storage": "128 GB NVMe flash storage",
+        "pricePKR": 420999,
+        "officialPricePKR": 450000,
+        "marketPriceRangePKR": {
+          "min": 420999,
+          "max": 450000
+        }
+      },
+      {
+        "id": "iphone14plus-256gb",
+        "name": "256GB",
+        "storage": "256 GB NVMe flash storage",
+        "pricePKR": 455999,
+        "officialPricePKR": 455999,
+        "marketPriceRangePKR": {
+          "min": 447000,
+          "max": 465000
+        }
+      },
+      {
+        "id": "iphone14plus-512gb",
+        "name": "512GB",
+        "storage": "512 GB NVMe flash storage",
+        "pricePKR": 499999,
+        "officialPricePKR": 499999,
+        "marketPriceRangePKR": {
+          "min": 490000,
+          "max": 510000
+        }
+      }
+    ],
+    "releaseDate": "October 2022",
+    "rating": 4.5,
+    "reviewCount": 900,
+    "image": "/images/phones/apple-iphone-14-plus-midnight.webp",
+    "tags": [
+      "trending",
+      "camera"
+    ],
+    "specs": {
+      "processor": "Apple A15 Bionic (5nm) Hexa-Core (2x3.24 GHz Avalanche + 4x2.02 GHz Blizzard) with Apple 5-Core GPU",
+      "display": "6.7\" Super Retina XDR OLED, 1284 x 2778 pixels, 458 ppi, HDR10, Dolby Vision, 800 nits (HBM), 1200 nits (peak), Ceramic Shield",
+      "refreshRate": "60Hz",
+      "resolution": "Super Retina XDR OLED (1284 x 2778 pixels), 19.5:9 ratio (~458 ppi)",
+      "ram": "6 GB",
+      "storage": "128 GB / 256 GB / 512 GB",
+      "battery": "4323 mAh Li-Ion",
+      "peakBrightness": "800 nits HBM, 1200 nits peak",
+      "hdrSupport": "HDR10, Dolby Vision",
+      "charging": "20W fast charging (50% in 30 mins) + 15W MagSafe wireless + 7.5W Qi wireless charging",
+      "waterResistance": "IP68 dust/water resistant (up to 6m for 30 mins)",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM; Nano-SIM + eSIM; VoLTE, Wi-Fi Calling, Lightning connector, Stereo speakers, Dolby Atmos",
+      "wifiBluetooth": "Wi-Fi 6 (802.11ax), Bluetooth 5.3, NFC, Ultra Wideband (UWB)",
+      "specialHardware": "Face ID, MagSafe, Ceramic Shield, Photonic Engine, Crash Detection, Emergency SOS via satellite, Stereo speakers",
+      "biometricsAudio": "Face ID 3D facial scanner, stereo speakers with Spatial Audio",
+      "stabilization": "Sensor-shift OIS",
+      "videoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120/240fps, HDR, Dolby Vision HDR (up to 60fps), Cinematic mode (4K HDR@30fps), Action mode",
+      "frontVideoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120fps, Dolby Vision HDR, Cinematic mode, gyro-EIS",
+      "opticsFeatures": "Night mode, Deep Fusion, Smart HDR 4, Photonic Engine, Portrait mode, Cinematic mode",
+      "wirelessCharging": "15W MagSafe wireless, 7.5W Qi wireless charging",
+      "buildMaterials": "Aluminum frame, Ceramic Shield front, glass back",
+      "simSlot": "Nano-SIM + eSIM (Dual eSIM support)",
+      "mainCamera": "12MP Wide (f/1.5, 26mm, sensor-shift OIS, Photonic Engine) + 12MP Ultra-Wide (f/2.4, 13mm, 120°)",
+      "selfieCamera": "12MP TrueDepth (f/1.9, autofocus, 4K Dolby Vision HDR, Cinematic mode)",
+      "os": "iOS 16",
+      "dimensions": "160.8 x 78.1 x 7.8 mm, 203g"
+    },
+    "colors": [
+      "Midnight",
+      "Purple",
+      "Starlight",
+      "Blue",
+      "(PRODUCT)RED",
+      "Yellow"
+    ],
+    "colorImages": {
+      "Midnight": "/images/phones/apple-iphone-14-plus-midnight.webp",
+      "Purple": "/images/phones/apple-iphone-14-plus-purple.webp",
+      "Starlight": "/images/phones/apple-iphone-14-plus-starlight.webp",
+      "Blue": "/images/phones/apple-iphone-14-plus-blue.webp",
+      "(PRODUCT)RED": "/images/phones/apple-iphone-14-plus-product-red.webp",
+      "Yellow": "/images/phones/apple-iphone-14-plus-main.webp"
+    },
+    "colorHexes": {
+      "Midnight": "#2e3642",
+      "Purple": "#c8b8d9",
+      "Starlight": "#f2ede6",
+      "Blue": "#3e6b9e",
+      "(PRODUCT)RED": "#d12825",
+      "Yellow": "#f7e8a0"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad"
+    ],
+    "images": [
+      "/images/phones/apple-iphone-14-plus-midnight.webp",
+      "/images/phones/apple-iphone-14-plus-purple.webp",
+      "/images/phones/apple-iphone-14-plus-starlight.webp",
+      "/images/phones/apple-iphone-14-plus-blue.webp",
+      "/images/phones/apple-iphone-14-plus-product-red.webp",
+      "/images/phones/apple-iphone-14-plus-main.webp"
+    ],
+    "price": 420999,
+    "metaTitle": "Apple iPhone 14 Plus Price in Pakistan - Rs 420,999 | PakMobileArena",
+    "metaDescription": "Apple iPhone 14 Plus price in Pakistan is Rs 420,999. Check full specifications, features, colours, variants, and camera details — updated daily on PakMobileArena."
+  },
+  {
+    "id": "apple-iphone-14-pro",
+    "name": "Apple iPhone 14 Pro",
+    "brand": "Apple",
+    "model": "iPhone 14 Pro (128GB)",
+    "pricePKR": 505999,
+    "officialPricePKR": 500000,
+    "marketPriceRangePKR": {
+      "min": 500000,
+      "max": 505999
+    },
+    "variants": [
+      {
+        "id": "iphone14pro-128gb",
+        "name": "128GB",
+        "storage": "128 GB NVMe flash storage",
+        "pricePKR": 505999,
+        "officialPricePKR": 500000,
+        "marketPriceRangePKR": {
+          "min": 500000,
+          "max": 505999
+        }
+      },
+      {
+        "id": "iphone14pro-256gb",
+        "name": "256GB",
+        "storage": "256 GB NVMe flash storage",
+        "pricePKR": 535999,
+        "officialPricePKR": 535999,
+        "marketPriceRangePKR": {
+          "min": 525500,
+          "max": 546500
+        }
+      },
+      {
+        "id": "iphone14pro-512gb",
+        "name": "512GB",
+        "storage": "512 GB NVMe flash storage",
+        "pricePKR": 555999,
+        "officialPricePKR": 555999,
+        "marketPriceRangePKR": {
+          "min": 545000,
+          "max": 567000
+        }
+      },
+      {
+        "id": "iphone14pro-1tb",
+        "name": "1TB",
+        "storage": "1 TB NVMe flash storage",
+        "pricePKR": 570999,
+        "officialPricePKR": 570999,
+        "marketPriceRangePKR": {
+          "min": 559500,
+          "max": 582500
+        }
+      }
+    ],
+    "releaseDate": "September 2022",
+    "rating": 4.6,
+    "reviewCount": 2000,
+    "image": "/images/phones/apple-iphone-14-pro-deep-purple.webp",
+    "tags": [
+      "flagship",
+      "camera"
+    ],
+    "specs": {
+      "processor": "Apple A16 Bionic (4nm) Hexa-Core (2x3.46 GHz Everest + 4x2.02 GHz Sawtooth) with Apple 5-Core GPU",
+      "display": "6.1\" LTPO Super Retina XDR OLED, 1179 x 2556 pixels, 460 ppi, 120Hz ProMotion, Always-On Display, Dynamic Island, HDR10, Dolby Vision, 1000 nits (typ), 2000 nits (peak), Ceramic Shield",
+      "refreshRate": "120Hz ProMotion",
+      "resolution": "LTPO Super Retina XDR OLED (1179 x 2556 pixels), 19.5:9 ratio (~460 ppi)",
+      "ram": "6 GB",
+      "storage": "128 GB / 256 GB / 512 GB / 1 TB",
+      "battery": "3200 mAh Li-Ion",
+      "peakBrightness": "1000 nits typical, 2000 nits peak",
+      "hdrSupport": "HDR10, Dolby Vision, 120Hz ProMotion",
+      "charging": "20W fast charging (50% in 30 mins) + 15W MagSafe wireless + 7.5W Qi wireless charging",
+      "waterResistance": "IP68 dust/water resistant (up to 6m for 30 mins)",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM; Nano-SIM + eSIM; VoLTE, Wi-Fi Calling, Lightning connector, Stereo speakers, Dolby Atmos",
+      "wifiBluetooth": "Wi-Fi 6 (802.11ax), Bluetooth 5.3, NFC, Ultra Wideband (UWB)",
+      "specialHardware": "Face ID, Dynamic Island, Always-On Display, MagSafe, LiDAR Scanner, Photonic Engine, Crash Detection, Emergency SOS via satellite, Stereo speakers",
+      "biometricsAudio": "Face ID 3D facial scanner, stereo speakers with Spatial Audio",
+      "stabilization": "2nd-generation Sensor-shift OIS",
+      "videoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120/240fps, 10-bit HDR, Dolby Vision HDR (up to 60fps), ProRes, Cinematic mode (4K HDR@30fps), Action mode",
+      "frontVideoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120fps, Dolby Vision HDR, Cinematic mode, gyro-EIS",
+      "opticsFeatures": "Night mode, Deep Fusion, Smart HDR 4, Photonic Engine, Portrait mode, Macro mode, LiDAR Scanner, ProRes",
+      "wirelessCharging": "15W MagSafe wireless, 7.5W Qi wireless charging",
+      "buildMaterials": "Stainless steel frame, Ceramic Shield front, textured matte glass back",
+      "simSlot": "Nano-SIM + eSIM (Dual eSIM support)",
+      "mainCamera": "48MP Main (f/1.78, 24mm, 2nd-gen sensor-shift OIS) + 12MP Ultra-Wide (f/2.2, 13mm, 120°, macro) + 12MP Telephoto (f/2.8, 77mm, PDAF, OIS, 3x optical zoom) + LiDAR Scanner",
+      "selfieCamera": "12MP TrueDepth (f/1.9, autofocus, 4K Dolby Vision HDR, Cinematic mode)",
+      "os": "iOS 16",
+      "dimensions": "147.5 x 71.5 x 7.9 mm, 206g"
+    },
+    "colors": [
+      "Deep Purple",
+      "Space Black",
+      "Silver",
+      "Gold"
+    ],
+    "colorImages": {
+      "Deep Purple": "/images/phones/apple-iphone-14-pro-deep-purple.webp",
+      "Space Black": "/images/phones/apple-iphone-14-pro-space-black.webp",
+      "Silver": "/images/phones/apple-iphone-14-pro-silver.webp",
+      "Gold": "/images/phones/apple-iphone-14-pro-gold.webp"
+    },
+    "colorHexes": {
+      "Deep Purple": "#5d4a6b",
+      "Space Black": "#1f1f21",
+      "Silver": "#e3e4e6",
+      "Gold": "#f4e8ce"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad"
+    ],
+    "images": [
+      "/images/phones/apple-iphone-14-pro-deep-purple.webp",
+      "/images/phones/apple-iphone-14-pro-space-black.webp",
+      "/images/phones/apple-iphone-14-pro-silver.webp",
+      "/images/phones/apple-iphone-14-pro-gold.webp"
+    ],
+    "price": 505999,
+    "metaTitle": "Apple iPhone 14 Pro Price in Pakistan - Rs 505,999 | PakMobileArena",
+    "metaDescription": "Apple iPhone 14 Pro price in Pakistan is Rs 505,999. Check full specifications, features, colours, variants, and camera details — updated daily on PakMobileArena."
+  },
+  {
+    "id": "apple-iphone-14-pro-max",
+    "name": "Apple iPhone 14 Pro Max",
+    "brand": "Apple",
+    "model": "iPhone 14 Pro Max (128GB)",
+    "pricePKR": 499999,
+    "officialPricePKR": 550000,
+    "marketPriceRangePKR": {
+      "min": 499999,
+      "max": 550000
+    },
+    "variants": [
+      {
+        "id": "iphone14promax-128gb",
+        "name": "128GB",
+        "storage": "128 GB NVMe flash storage",
+        "pricePKR": 499999,
+        "officialPricePKR": 550000,
+        "marketPriceRangePKR": {
+          "min": 499999,
+          "max": 550000
+        }
+      },
+      {
+        "id": "iphone14promax-256gb",
+        "name": "256GB",
+        "storage": "256 GB NVMe flash storage",
+        "pricePKR": 545999,
+        "officialPricePKR": 545999,
+        "marketPriceRangePKR": {
+          "min": 535000,
+          "max": 557000
+        }
+      },
+      {
+        "id": "iphone14promax-512gb",
+        "name": "512GB",
+        "storage": "512 GB NVMe flash storage",
+        "pricePKR": 560000,
+        "officialPricePKR": 560000,
+        "marketPriceRangePKR": {
+          "min": 549000,
+          "max": 571000
+        }
+      },
+      {
+        "id": "iphone14promax-1tb",
+        "name": "1TB",
+        "storage": "1 TB NVMe flash storage",
+        "pricePKR": 575000,
+        "officialPricePKR": 575000,
+        "marketPriceRangePKR": {
+          "min": 563500,
+          "max": 586500
+        }
+      }
+    ],
+    "releaseDate": "September 2022",
+    "rating": 4.6,
+    "reviewCount": 2300,
+    "image": "/images/phones/apple-iphone-14-pro-max-deep-purple.webp",
+    "tags": [
+      "flagship",
+      "camera"
+    ],
+    "specs": {
+      "processor": "Apple A16 Bionic (4nm) Hexa-Core (2x3.46 GHz Everest + 4x2.02 GHz Sawtooth) with Apple 5-Core GPU",
+      "display": "6.7\" LTPO Super Retina XDR OLED, 1290 x 2796 pixels, 460 ppi, 120Hz ProMotion, Always-On Display, Dynamic Island, HDR10, Dolby Vision, 1000 nits (typ), 2000 nits (peak), Ceramic Shield",
+      "refreshRate": "120Hz ProMotion",
+      "resolution": "LTPO Super Retina XDR OLED (1290 x 2796 pixels), 19.5:9 ratio (~460 ppi)",
+      "ram": "6 GB",
+      "storage": "128 GB / 256 GB / 512 GB / 1 TB",
+      "battery": "4323 mAh Li-Ion",
+      "peakBrightness": "1000 nits typical, 2000 nits peak",
+      "hdrSupport": "HDR10, Dolby Vision, 120Hz ProMotion",
+      "charging": "20W fast charging (50% in 30 mins) + 15W MagSafe wireless + 7.5W Qi wireless charging",
+      "waterResistance": "IP68 dust/water resistant (up to 6m for 30 mins)",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM; Nano-SIM + eSIM; VoLTE, Wi-Fi Calling, Lightning connector, Stereo speakers, Dolby Atmos",
+      "wifiBluetooth": "Wi-Fi 6 (802.11ax), Bluetooth 5.3, NFC, Ultra Wideband (UWB)",
+      "specialHardware": "Face ID, Dynamic Island, Always-On Display, MagSafe, LiDAR Scanner, Photonic Engine, Crash Detection, Emergency SOS via satellite, Stereo speakers",
+      "biometricsAudio": "Face ID 3D facial scanner, stereo speakers with Spatial Audio",
+      "stabilization": "2nd-generation Sensor-shift OIS",
+      "videoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120/240fps, 10-bit HDR, Dolby Vision HDR (up to 60fps), ProRes, Cinematic mode (4K HDR@30fps), Action mode",
+      "frontVideoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120fps, Dolby Vision HDR, Cinematic mode, gyro-EIS",
+      "opticsFeatures": "Night mode, Deep Fusion, Smart HDR 4, Photonic Engine, Portrait mode, Macro mode, LiDAR Scanner, ProRes",
+      "wirelessCharging": "15W MagSafe wireless, 7.5W Qi wireless charging",
+      "buildMaterials": "Stainless steel frame, Ceramic Shield front, textured matte glass back",
+      "simSlot": "Nano-SIM + eSIM (Dual eSIM support)",
+      "mainCamera": "48MP Main (f/1.78, 24mm, 2nd-gen sensor-shift OIS) + 12MP Ultra-Wide (f/2.2, 13mm, 120°, macro) + 12MP Telephoto (f/2.8, 77mm, PDAF, OIS, 3x optical zoom) + LiDAR Scanner",
+      "selfieCamera": "12MP TrueDepth (f/1.9, autofocus, 4K Dolby Vision HDR, Cinematic mode)",
+      "os": "iOS 16",
+      "dimensions": "160.7 x 77.6 x 7.9 mm, 240g"
+    },
+    "colors": [
+      "Deep Purple",
+      "Space Black",
+      "Silver",
+      "Gold"
+    ],
+    "colorImages": {
+      "Deep Purple": "/images/phones/apple-iphone-14-pro-max-deep-purple.webp",
+      "Space Black": "/images/phones/apple-iphone-14-pro-max-space-black.webp",
+      "Silver": "/images/phones/apple-iphone-14-pro-max-silver.webp",
+      "Gold": "/images/phones/apple-iphone-14-pro-max-gold.webp"
+    },
+    "colorHexes": {
+      "Deep Purple": "#5d4a6b",
+      "Space Black": "#1f1f21",
+      "Silver": "#e3e4e6",
+      "Gold": "#f4e8ce"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad"
+    ],
+    "images": [
+      "/images/phones/apple-iphone-14-pro-max-deep-purple.webp",
+      "/images/phones/apple-iphone-14-pro-max-space-black.webp",
+      "/images/phones/apple-iphone-14-pro-max-silver.webp",
+      "/images/phones/apple-iphone-14-pro-max-gold.webp"
+    ],
+    "price": 499999,
+    "metaTitle": "Apple iPhone 14 Pro Max Price in Pakistan - Rs 499,999 | PakMobileArena",
+    "metaDescription": "Apple iPhone 14 Pro Max price in Pakistan is Rs 499,999. Check full specifications, features, colours, variants, and camera details — updated daily on PakMobileArena."
+  },
+  {
+    "id": "apple-iphone-15-plus",
+    "name": "Apple iPhone 15 Plus",
+    "brand": "Apple",
+    "model": "iPhone 15 Plus (128GB)",
+    "pricePKR": 377100,
+    "officialPricePKR": 454999,
+    "marketPriceRangePKR": {
+      "min": 377100,
+      "max": 454999
+    },
+    "variants": [
+      {
+        "id": "iphone15plus-128gb",
+        "name": "128GB",
+        "storage": "128 GB NVMe flash storage",
+        "pricePKR": 377100,
+        "officialPricePKR": 454999,
+        "marketPriceRangePKR": {
+          "min": 377100,
+          "max": 454999
+        }
+      },
+      {
+        "id": "iphone15plus-256gb",
+        "name": "256GB",
+        "storage": "256 GB NVMe flash storage",
+        "pricePKR": 399999,
+        "officialPricePKR": 399999,
+        "marketPriceRangePKR": {
+          "min": 392000,
+          "max": 408000
+        }
+      },
+      {
+        "id": "iphone15plus-512gb",
+        "name": "512GB",
+        "storage": "512 GB NVMe flash storage",
+        "pricePKR": 473999,
+        "officialPricePKR": 473999,
+        "marketPriceRangePKR": {
+          "min": 464500,
+          "max": 483500
+        }
+      }
+    ],
+    "releaseDate": "September 2023",
+    "rating": 4.5,
+    "reviewCount": 1300,
+    "image": "/images/phones/apple-iphone-15-plus-black.webp",
+    "tags": [
+      "trending",
+      "camera"
+    ],
+    "specs": {
+      "processor": "Apple A16 Bionic (4nm) Hexa-Core (2x3.46 GHz Everest + 4x2.02 GHz Sawtooth) with Apple 5-Core GPU",
+      "display": "6.7\" Super Retina XDR OLED, 1290 x 2796 pixels, 460 ppi, Dynamic Island, HDR10, Dolby Vision, 1000 nits (typ), 2000 nits (peak), Ceramic Shield",
+      "refreshRate": "60Hz",
+      "resolution": "Super Retina XDR OLED (1290 x 2796 pixels), 19.5:9 ratio (~460 ppi)",
+      "ram": "6 GB",
+      "storage": "128 GB / 256 GB / 512 GB",
+      "battery": "4383 mAh Li-Ion",
+      "peakBrightness": "1000 nits typical, 2000 nits peak",
+      "hdrSupport": "HDR10, Dolby Vision",
+      "charging": "20W fast charging (50% in 30 mins) + 15W MagSafe wireless + 15W Qi2 wireless charging, USB-C",
+      "waterResistance": "IP68 dust/water resistant (up to 6m for 30 mins)",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM; Nano-SIM + eSIM; VoLTE, Wi-Fi Calling, USB-C, Stereo speakers, Dolby Atmos",
+      "wifiBluetooth": "Wi-Fi 6E (802.11ax), Bluetooth 5.3, NFC, Second-gen Ultra Wideband (UWB)",
+      "specialHardware": "Face ID, Dynamic Island, MagSafe, USB-C, Crash Detection, Emergency SOS via satellite, Stereo speakers",
+      "biometricsAudio": "Face ID 3D facial scanner, stereo speakers with Spatial Audio",
+      "stabilization": "Sensor-shift OIS",
+      "videoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120/240fps, HDR, Dolby Vision HDR (up to 60fps), Cinematic mode (4K HDR@30fps), Action mode",
+      "frontVideoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120fps, Dolby Vision HDR, gyro-EIS",
+      "opticsFeatures": "Night mode, Deep Fusion, Smart HDR 5, Photonic Engine, Portrait mode, 2x optical-quality zoom",
+      "wirelessCharging": "15W MagSafe wireless, 15W Qi2 wireless charging",
+      "buildMaterials": "Aluminum frame, Ceramic Shield front, color-infused glass back",
+      "simSlot": "Nano-SIM + eSIM (Dual eSIM support)",
+      "mainCamera": "48MP Main (f/1.6, 26mm, sensor-shift OIS) + 12MP Ultra-Wide (f/2.4, 13mm, 120°)",
+      "selfieCamera": "12MP TrueDepth (f/1.9, autofocus, 4K Dolby Vision HDR)",
+      "os": "iOS 17",
+      "dimensions": "160.9 x 77.8 x 7.8 mm, 201g"
+    },
+    "colors": [
+      "Black",
+      "Blue",
+      "Green",
+      "Yellow",
+      "Pink"
+    ],
+    "colorImages": {
+      "Black": "/images/phones/apple-iphone-15-plus-black.webp",
+      "Blue": "/images/phones/apple-iphone-15-plus-blue.webp",
+      "Green": "/images/phones/apple-iphone-15-plus-green.webp",
+      "Yellow": "/images/phones/apple-iphone-15-plus-yellow.webp",
+      "Pink": "/images/phones/apple-iphone-15-plus-pink.webp"
+    },
+    "colorHexes": {
+      "Black": "#1d1d1f",
+      "Blue": "#3e6b9e",
+      "Green": "#a8d5a2",
+      "Yellow": "#f7e8a0",
+      "Pink": "#f8d7d5"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad"
+    ],
+    "images": [
+      "/images/phones/apple-iphone-15-plus-black.webp",
+      "/images/phones/apple-iphone-15-plus-blue.webp",
+      "/images/phones/apple-iphone-15-plus-green.webp",
+      "/images/phones/apple-iphone-15-plus-yellow.webp",
+      "/images/phones/apple-iphone-15-plus-pink.webp"
+    ],
+    "price": 377100,
+    "metaTitle": "Apple iPhone 15 Plus Price in Pakistan - Rs 377,100 | PakMobileArena",
+    "metaDescription": "Apple iPhone 15 Plus price in Pakistan is Rs 377,100. Check full specifications, features, colours, variants, and camera details — updated daily on PakMobileArena."
+  },
+  {
+    "id": "apple-iphone-15-pro",
+    "name": "Apple iPhone 15 Pro",
+    "brand": "Apple",
+    "model": "iPhone 15 Pro (128GB)",
+    "pricePKR": 322000,
+    "officialPricePKR": 543999,
+    "marketPriceRangePKR": {
+      "min": 322000,
+      "max": 543999
+    },
+    "variants": [
+      {
+        "id": "iphone15pro-128gb",
+        "name": "128GB",
+        "storage": "128 GB NVMe flash storage",
+        "pricePKR": 322000,
+        "officialPricePKR": 543999,
+        "marketPriceRangePKR": {
+          "min": 322000,
+          "max": 543999
+        }
+      },
+      {
+        "id": "iphone15pro-256gb",
+        "name": "256GB",
+        "storage": "256 GB NVMe flash storage",
+        "pricePKR": 337000,
+        "officialPricePKR": 337000,
+        "marketPriceRangePKR": {
+          "min": 330500,
+          "max": 343500
+        }
+      },
+      {
+        "id": "iphone15pro-512gb",
+        "name": "512GB",
+        "storage": "512 GB NVMe flash storage",
+        "pricePKR": 523400,
+        "officialPricePKR": 523400,
+        "marketPriceRangePKR": {
+          "min": 513000,
+          "max": 534000
+        }
+      },
+      {
+        "id": "iphone15pro-1tb",
+        "name": "1TB",
+        "storage": "1 TB NVMe flash storage",
+        "pricePKR": 412000,
+        "officialPricePKR": 412000,
+        "marketPriceRangePKR": {
+          "min": 404000,
+          "max": 420000
+        }
+      }
+    ],
+    "releaseDate": "September 2023",
+    "rating": 4.6,
+    "reviewCount": 2100,
+    "image": "/images/phones/apple-iphone-15-pro-black-titanium.webp",
+    "tags": [
+      "flagship",
+      "camera"
+    ],
+    "specs": {
+      "processor": "Apple A17 Pro (3nm) Hexa-Core (2x3.78 GHz Performance + 4x2.11 GHz Efficiency) with 6-Core Apple GPU and Hardware-Accelerated Ray Tracing",
+      "display": "6.1\" LTPO Super Retina XDR OLED, 1179 x 2556 pixels, 460 ppi, 120Hz ProMotion, Always-On Display, Dynamic Island, HDR10, Dolby Vision, 1000 nits (typ), 2000 nits (peak), Ceramic Shield",
+      "refreshRate": "120Hz ProMotion",
+      "resolution": "LTPO Super Retina XDR OLED (1179 x 2556 pixels), 19.5:9 ratio (~460 ppi)",
+      "ram": "8 GB",
+      "storage": "128 GB / 256 GB / 512 GB / 1 TB",
+      "battery": "3274 mAh Li-Ion",
+      "peakBrightness": "1000 nits typical, 2000 nits peak",
+      "hdrSupport": "HDR10, Dolby Vision, 120Hz ProMotion",
+      "charging": "20W fast charging (50% in 30 mins) + 15W MagSafe wireless + 15W Qi2 wireless charging, USB-C",
+      "waterResistance": "IP68 dust/water resistant (up to 6m for 30 mins)",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM; Nano-SIM + eSIM; VoLTE, Wi-Fi Calling, USB-C 3 (up to 10Gbps), Stereo speakers, Dolby Atmos",
+      "wifiBluetooth": "Wi-Fi 6E (802.11ax), Bluetooth 5.3, NFC, Second-gen Ultra Wideband (UWB)",
+      "specialHardware": "Face ID, Dynamic Island, Action Button, MagSafe, LiDAR Scanner, USB-C 3 (10Gbps), Titanium frame, Stereo speakers",
+      "biometricsAudio": "Face ID 3D facial scanner, stereo speakers with Spatial Audio",
+      "stabilization": "2nd-generation Sensor-shift OIS",
+      "videoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120/240fps, 10-bit HDR, Dolby Vision HDR (up to 60fps), ProRes, Log, Cinematic mode (4K HDR@30fps), Action mode",
+      "frontVideoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120fps, Dolby Vision HDR, gyro-EIS",
+      "opticsFeatures": "Night mode, Deep Fusion, Smart HDR 5, Photonic Engine, Portrait mode, Macro mode, LiDAR Scanner, ProRes, 3x optical zoom",
+      "wirelessCharging": "15W MagSafe wireless, 15W Qi2 wireless charging",
+      "buildMaterials": "Grade 5 Titanium frame, Ceramic Shield front, textured matte glass back",
+      "simSlot": "Nano-SIM + eSIM (Dual eSIM support)",
+      "mainCamera": "48MP Main (f/1.78, 24mm, 2nd-gen sensor-shift OIS) + 12MP Ultra-Wide (f/2.2, 13mm, 120°, macro) + 12MP Telephoto (f/2.8, 77mm, PDAF, OIS, 3x optical zoom) + LiDAR Scanner",
+      "selfieCamera": "12MP TrueDepth (f/1.9, autofocus, 4K Dolby Vision HDR)",
+      "os": "iOS 17",
+      "dimensions": "146.6 x 70.6 x 8.3 mm, 187g"
+    },
+    "colors": [
+      "Black Titanium",
+      "Blue Titanium",
+      "White Titanium",
+      "Natural Titanium"
+    ],
+    "colorImages": {
+      "Black Titanium": "/images/phones/apple-iphone-15-pro-black-titanium.webp",
+      "Blue Titanium": "/images/phones/apple-iphone-15-pro-blue-titanium.webp",
+      "White Titanium": "/images/phones/apple-iphone-15-pro-white-titanium.webp",
+      "Natural Titanium": "/images/phones/apple-iphone-15-pro-natural-titanium.webp"
+    },
+    "colorHexes": {
+      "Black Titanium": "#363538",
+      "Blue Titanium": "#39424e",
+      "White Titanium": "#e3e4e6",
+      "Natural Titanium": "#9a9893"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad"
+    ],
+    "images": [
+      "/images/phones/apple-iphone-15-pro-black-titanium.webp",
+      "/images/phones/apple-iphone-15-pro-blue-titanium.webp",
+      "/images/phones/apple-iphone-15-pro-white-titanium.webp",
+      "/images/phones/apple-iphone-15-pro-natural-titanium.webp"
+    ],
+    "price": 322000,
+    "metaTitle": "Apple iPhone 15 Pro Price in Pakistan - Rs 322,000 | PakMobileArena",
+    "metaDescription": "Apple iPhone 15 Pro price in Pakistan is Rs 322,000. Check full specifications, features, colours, variants, and camera details — updated daily on PakMobileArena."
+  },
+  {
+    "id": "apple-iphone-16-plus",
+    "name": "Apple iPhone 16 Plus",
+    "brand": "Apple",
+    "model": "iPhone 16 Plus (128GB)",
+    "pricePKR": 327999,
+    "officialPricePKR": 369999,
+    "marketPriceRangePKR": {
+      "min": 327999,
+      "max": 369999
+    },
+    "variants": [
+      {
+        "id": "iphone16plus-128gb",
+        "name": "128GB",
+        "storage": "128 GB NVMe flash storage",
+        "pricePKR": 327999,
+        "officialPricePKR": 369999,
+        "marketPriceRangePKR": {
+          "min": 327999,
+          "max": 369999
+        }
+      },
+      {
+        "id": "iphone16plus-256gb",
+        "name": "256GB",
+        "storage": "256 GB NVMe flash storage",
+        "pricePKR": 369999,
+        "officialPricePKR": 369999,
+        "marketPriceRangePKR": {
+          "min": 362500,
+          "max": 377500
+        }
+      },
+      {
+        "id": "iphone16plus-512gb",
+        "name": "512GB",
+        "storage": "512 GB NVMe flash storage",
+        "pricePKR": 473199,
+        "officialPricePKR": 473199,
+        "marketPriceRangePKR": {
+          "min": 463500,
+          "max": 482500
+        }
+      }
+    ],
+    "releaseDate": "September 2024",
+    "rating": 4.6,
+    "reviewCount": 1100,
+    "image": "/images/phones/apple-iphone-16-plus-black.webp",
+    "tags": [
+      "trending",
+      "camera"
+    ],
+    "specs": {
+      "processor": "Apple A18 (3nm) Hexa-Core (2x4.04 GHz Performance + 4x2.2 GHz Efficiency) with Apple 5-Core GPU",
+      "display": "6.7\" Super Retina XDR OLED, 1290 x 2796 pixels, 460 ppi, Dynamic Island, HDR10, Dolby Vision, 1000 nits (typ), 2000 nits (peak), Ceramic Shield",
+      "refreshRate": "60Hz",
+      "resolution": "Super Retina XDR OLED (1290 x 2796 pixels), 19.5:9 ratio (~460 ppi)",
+      "ram": "8 GB",
+      "storage": "128 GB / 256 GB / 512 GB",
+      "battery": "4600 mAh Li-Ion",
+      "peakBrightness": "1000 nits typical, 2000 nits peak",
+      "hdrSupport": "HDR10, Dolby Vision",
+      "charging": "25W MagSafe wireless (50% in 30 mins) + 15W Qi2 wireless charging, USB-C",
+      "waterResistance": "IP68 dust/water resistant (up to 6m for 30 mins)",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM; Nano-SIM + eSIM; VoLTE, Wi-Fi Calling, USB-C, Stereo speakers, Dolby Atmos",
+      "wifiBluetooth": "Wi-Fi 7 (802.11be), Bluetooth 5.3, NFC, Second-gen Ultra Wideband (UWB)",
+      "specialHardware": "Face ID, Dynamic Island, Camera Control button, MagSafe, USB-C, Crash Detection, Emergency SOS via satellite, Stereo speakers",
+      "biometricsAudio": "Face ID 3D facial scanner, stereo speakers with Spatial Audio",
+      "stabilization": "Sensor-shift OIS",
+      "videoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120/240fps, HDR, Dolby Vision HDR (up to 60fps), Cinematic mode (4K HDR@30fps), Action mode, Spatial video",
+      "frontVideoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120fps, Dolby Vision HDR, gyro-EIS",
+      "opticsFeatures": "Night mode, Deep Fusion, Smart HDR 5, Photonic Engine, Portrait mode, Macro mode, 2x optical-quality zoom",
+      "wirelessCharging": "25W MagSafe wireless, 15W Qi2 wireless charging",
+      "buildMaterials": "Aluminum frame, Ceramic Shield front, color-infused glass back",
+      "simSlot": "Nano-SIM + eSIM (Dual eSIM support)",
+      "mainCamera": "48MP Fusion (f/1.6, 26mm, sensor-shift OIS) + 12MP Ultra-Wide (f/2.2, 13mm, 120°, macro)",
+      "selfieCamera": "12MP TrueDepth (f/1.9, autofocus, 4K Dolby Vision HDR)",
+      "os": "iOS 18",
+      "dimensions": "160.9 x 77.8 x 7.8 mm, 199g"
+    },
+    "colors": [
+      "Black",
+      "White",
+      "Pink",
+      "Teal",
+      "Ultramarine"
+    ],
+    "colorImages": {
+      "Black": "/images/phones/apple-iphone-16-plus-black.webp",
+      "White": "/images/phones/apple-iphone-16-plus-white.webp",
+      "Pink": "/images/phones/apple-iphone-16-plus-pink.webp",
+      "Teal": "/images/phones/apple-iphone-16-plus-teal.webp",
+      "Ultramarine": "/images/phones/apple-iphone-16-plus-ultramarine.webp"
+    },
+    "colorHexes": {
+      "Black": "#1d1d1f",
+      "White": "#f5f5f7",
+      "Pink": "#f8d7d5",
+      "Teal": "#4f8f8a",
+      "Ultramarine": "#3a4a8c"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad"
+    ],
+    "images": [
+      "/images/phones/apple-iphone-16-plus-black.webp",
+      "/images/phones/apple-iphone-16-plus-white.webp",
+      "/images/phones/apple-iphone-16-plus-pink.webp",
+      "/images/phones/apple-iphone-16-plus-teal.webp",
+      "/images/phones/apple-iphone-16-plus-ultramarine.webp"
+    ],
+    "price": 327999,
+    "metaTitle": "Apple iPhone 16 Plus Price in Pakistan - Rs 327,999 | PakMobileArena",
+    "metaDescription": "Apple iPhone 16 Plus price in Pakistan is Rs 327,999. Check full specifications, features, colours, variants, and camera details — updated daily on PakMobileArena."
+  },
+  {
+    "id": "apple-iphone-16-pro",
+    "name": "Apple iPhone 16 Pro",
+    "brand": "Apple",
+    "model": "iPhone 16 Pro (128GB)",
+    "pricePKR": 366999,
+    "officialPricePKR": 479999,
+    "marketPriceRangePKR": {
+      "min": 366999,
+      "max": 479999
+    },
+    "variants": [
+      {
+        "id": "iphone16pro-128gb",
+        "name": "128GB",
+        "storage": "128 GB NVMe flash storage",
+        "pricePKR": 366999,
+        "officialPricePKR": 479999,
+        "marketPriceRangePKR": {
+          "min": 366999,
+          "max": 479999
+        }
+      },
+      {
+        "id": "iphone16pro-256gb",
+        "name": "256GB",
+        "storage": "256 GB NVMe flash storage",
+        "pricePKR": 411999,
+        "officialPricePKR": 411999,
+        "marketPriceRangePKR": {
+          "min": 404000,
+          "max": 420000
+        }
+      },
+      {
+        "id": "iphone16pro-512gb",
+        "name": "512GB",
+        "storage": "512 GB NVMe flash storage",
+        "pricePKR": 490399,
+        "officialPricePKR": 490399,
+        "marketPriceRangePKR": {
+          "min": 480500,
+          "max": 500000
+        }
+      },
+      {
+        "id": "iphone16pro-1tb",
+        "name": "1TB",
+        "storage": "1 TB NVMe flash storage",
+        "pricePKR": 546999,
+        "officialPricePKR": 546999,
+        "marketPriceRangePKR": {
+          "min": 536000,
+          "max": 558000
+        }
+      }
+    ],
+    "releaseDate": "September 2024",
+    "rating": 4.6,
+    "reviewCount": 1900,
+    "image": "/images/phones/apple-iphone-16-pro-black-titanium.webp",
+    "tags": [
+      "flagship",
+      "camera"
+    ],
+    "specs": {
+      "processor": "Apple A18 Pro (3nm) Hexa-Core (2x4.05 GHz Performance + 4x2.42 GHz Efficiency) with Apple 6-Core GPU and Hardware-Accelerated Ray Tracing",
+      "display": "6.3\" LTPO Super Retina XDR OLED, 1206 x 2622 pixels, 460 ppi, 120Hz ProMotion, Always-On Display, Dynamic Island, HDR10, Dolby Vision, 1000 nits (typ), 2000 nits (peak), Ceramic Shield 2024 gen",
+      "refreshRate": "120Hz ProMotion",
+      "resolution": "LTPO Super Retina XDR OLED (1206 x 2622 pixels), 19.5:9 ratio (~460 ppi)",
+      "ram": "8 GB",
+      "storage": "128 GB / 256 GB / 512 GB / 1 TB",
+      "battery": "3577 mAh Li-Ion",
+      "peakBrightness": "1000 nits typical, 2000 nits peak",
+      "hdrSupport": "HDR10, Dolby Vision, 120Hz ProMotion",
+      "charging": "25W MagSafe wireless (50% in 30 mins) + 15W Qi2 wireless charging, USB-C",
+      "waterResistance": "IP68 dust/water resistant (up to 6m for 30 mins)",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM; Nano-SIM + eSIM; VoLTE, Wi-Fi Calling, USB-C 3 (up to 10Gbps), Stereo speakers, Dolby Atmos",
+      "wifiBluetooth": "Wi-Fi 7 (802.11be), Bluetooth 5.3, NFC, Second-gen Ultra Wideband (UWB)",
+      "specialHardware": "Face ID, Dynamic Island, Action Button, Camera Control button, MagSafe, LiDAR Scanner, USB-C 3 (10Gbps), Titanium frame, Stereo speakers",
+      "biometricsAudio": "Face ID 3D facial scanner, stereo speakers with Spatial Audio",
+      "stabilization": "2nd-generation Sensor-shift OIS",
+      "videoRecording": "4K @ 24/30/60/100/120fps, 1080p @ 30/60/120/240fps, 10-bit HDR, Dolby Vision HDR (up to 120fps), ProRes, Log, Cinematic mode (4K HDR@30fps), Action mode, Spatial video",
+      "frontVideoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120fps, Dolby Vision HDR, gyro-EIS",
+      "opticsFeatures": "Night mode, Deep Fusion, Smart HDR 5, Photonic Engine, Portrait mode, Macro mode, LiDAR Scanner, ProRes, 5x optical zoom",
+      "wirelessCharging": "25W MagSafe wireless, 15W Qi2 wireless charging",
+      "buildMaterials": "Grade 5 Titanium frame, Ceramic Shield front, textured matte glass back",
+      "simSlot": "Nano-SIM + eSIM (Dual eSIM support)",
+      "mainCamera": "48MP Fusion (f/1.78, 24mm, 2nd-gen sensor-shift OIS) + 48MP Ultra-Wide (f/2.2, 13mm, 120°, macro) + 12MP Telephoto (f/2.8, 120mm, PDAF, OIS, 5x optical zoom) + LiDAR Scanner",
+      "selfieCamera": "12MP TrueDepth (f/1.9, autofocus, 4K Dolby Vision HDR)",
+      "os": "iOS 18",
+      "dimensions": "149.6 x 71.5 x 8.3 mm, 199g"
+    },
+    "colors": [
+      "Black Titanium",
+      "White Titanium",
+      "Natural Titanium",
+      "Desert Titanium"
+    ],
+    "colorImages": {
+      "Black Titanium": "/images/phones/apple-iphone-16-pro-black-titanium.webp",
+      "White Titanium": "/images/phones/apple-iphone-16-pro-white-titanium.webp",
+      "Natural Titanium": "/images/phones/apple-iphone-16-pro-natural-titanium.webp",
+      "Desert Titanium": "/images/phones/apple-iphone-16-pro-desert-titanium.webp"
+    },
+    "colorHexes": {
+      "Black Titanium": "#363538",
+      "White Titanium": "#e3e4e6",
+      "Natural Titanium": "#9a9893",
+      "Desert Titanium": "#c2a878"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad"
+    ],
+    "images": [
+      "/images/phones/apple-iphone-16-pro-black-titanium.webp",
+      "/images/phones/apple-iphone-16-pro-white-titanium.webp",
+      "/images/phones/apple-iphone-16-pro-natural-titanium.webp",
+      "/images/phones/apple-iphone-16-pro-desert-titanium.webp"
+    ],
+    "price": 366999,
+    "metaTitle": "Apple iPhone 16 Pro Price in Pakistan - Rs 366,999 | PakMobileArena",
+    "metaDescription": "Apple iPhone 16 Pro price in Pakistan is Rs 366,999. Check full specifications, features, colours, variants, and camera details — updated daily on PakMobileArena."
+  },
+  {
+    "id": "apple-iphone-16e",
+    "name": "Apple iPhone 16e",
+    "brand": "Apple",
+    "model": "iPhone 16e (128GB)",
+    "pricePKR": 254999,
+    "officialPricePKR": 329500,
+    "marketPriceRangePKR": {
+      "min": 254999,
+      "max": 329500
+    },
+    "variants": [
+      {
+        "id": "iphone16e-128gb",
+        "name": "128GB",
+        "storage": "128 GB NVMe flash storage",
+        "pricePKR": 254999,
+        "officialPricePKR": 329500,
+        "marketPriceRangePKR": {
+          "min": 254999,
+          "max": 329500
+        }
+      },
+      {
+        "id": "iphone16e-256gb",
+        "name": "256GB",
+        "storage": "256 GB NVMe flash storage",
+        "pricePKR": 320699,
+        "officialPricePKR": 320699,
+        "marketPriceRangePKR": {
+          "min": 314500,
+          "max": 327000
+        }
+      },
+      {
+        "id": "iphone16e-512gb",
+        "name": "512GB",
+        "storage": "512 GB NVMe flash storage",
+        "pricePKR": 406000,
+        "officialPricePKR": 406000,
+        "marketPriceRangePKR": {
+          "min": 398000,
+          "max": 414000
+        }
+      }
+    ],
+    "releaseDate": "February 2025",
+    "rating": 4.6,
+    "reviewCount": 700,
+    "image": "/images/phones/apple-iphone-16e-white.webp",
+    "tags": [
+      "trending",
+      "camera"
+    ],
+    "specs": {
+      "processor": "Apple A18 (3nm) Hexa-Core with Apple 4-Core GPU",
+      "display": "6.1\" Super Retina XDR OLED, 1170 x 2532 pixels, 460 ppi, HDR10, Dolby Vision, 800 nits (typ), 1200 nits (peak), Ceramic Shield",
+      "refreshRate": "60Hz",
+      "resolution": "Super Retina XDR OLED (1170 x 2532 pixels), 19.5:9 ratio (~460 ppi)",
+      "ram": "8 GB",
+      "storage": "128 GB / 256 GB / 512 GB",
+      "battery": "4005 mAh Li-Ion",
+      "peakBrightness": "800 nits typical, 1200 nits peak",
+      "hdrSupport": "HDR10, Dolby Vision",
+      "charging": "20W fast charging (50% in 30 mins) + 7.5W Qi wireless charging (no MagSafe), USB-C",
+      "waterResistance": "IP68 dust/water resistant (up to 6m for 30 mins)",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM; Nano-SIM + eSIM; VoLTE, Wi-Fi Calling, USB-C, Stereo speakers, Dolby Atmos",
+      "wifiBluetooth": "Wi-Fi 6 (802.11ax), Bluetooth 5.3, NFC",
+      "specialHardware": "Face ID, Action Button, MagSafe-free design, USB-C, Crash Detection, Emergency SOS via satellite, Stereo speakers",
+      "biometricsAudio": "Face ID 3D facial scanner, stereo speakers with Spatial Audio",
+      "stabilization": "OIS (optical image stabilization)",
+      "videoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120/240fps, HDR, Dolby Vision HDR (up to 60fps), Cinematic mode (1080p@30fps), Action mode",
+      "frontVideoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120fps, Dolby Vision HDR, gyro-EIS",
+      "opticsFeatures": "Night mode, Deep Fusion, Smart HDR 5, Photonic Engine, Portrait mode, 2x optical-quality zoom",
+      "wirelessCharging": "7.5W Qi wireless charging (no MagSafe)",
+      "buildMaterials": "Aluminum frame, Ceramic Shield front, glass back",
+      "simSlot": "Nano-SIM + eSIM (Dual eSIM support)",
+      "mainCamera": "48MP Fusion (f/1.6, 26mm, OIS)",
+      "selfieCamera": "12MP TrueDepth (f/1.9, autofocus, 4K Dolby Vision HDR)",
+      "os": "iOS 18",
+      "dimensions": "146.7 x 71.5 x 7.8 mm, 167g"
+    },
+    "colors": [
+      "White",
+      "Black"
+    ],
+    "colorImages": {
+      "White": "/images/phones/apple-iphone-16e-white.webp",
+      "Black": "/images/phones/apple-iphone-16e-black.webp"
+    },
+    "colorHexes": {
+      "White": "#f5f5f7",
+      "Black": "#1d1d1f"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad"
+    ],
+    "images": [
+      "/images/phones/apple-iphone-16e-white.webp",
+      "/images/phones/apple-iphone-16e-black.webp"
+    ],
+    "price": 254999,
+    "metaTitle": "Apple iPhone 16e Price in Pakistan - Rs 254,999 | PakMobileArena",
+    "metaDescription": "Apple iPhone 16e price in Pakistan is Rs 254,999. Check full specifications, features, colours, variants, and camera details — updated daily on PakMobileArena."
+  },
+  {
+    "id": "apple-iphone-7",
+    "name": "Apple iPhone 7",
+    "brand": "Apple",
+    "model": "iPhone 7 (32GB)",
+    "pricePKR": 64299,
+    "officialPricePKR": 73899,
+    "marketPriceRangePKR": {
+      "min": 64299,
+      "max": 73899
+    },
+    "variants": [
+      {
+        "id": "iphone7-32gb",
+        "name": "32GB",
+        "storage": "32 GB NVMe flash storage",
+        "pricePKR": 64299,
+        "officialPricePKR": 73899,
+        "marketPriceRangePKR": {
+          "min": 64299,
+          "max": 73899
+        }
+      },
+      {
+        "id": "iphone7-128gb",
+        "name": "128GB",
+        "storage": "128 GB NVMe flash storage",
+        "pricePKR": 64899,
+        "officialPricePKR": 64899,
+        "marketPriceRangePKR": {
+          "min": 63500,
+          "max": 66000
+        }
+      }
+    ],
+    "releaseDate": "September 2016",
+    "rating": 4.4,
+    "reviewCount": 900,
+    "image": "/images/phones/apple-iphone-7-rose-gold.webp",
+    "tags": [
+      "budget",
+      "camera"
+    ],
+    "specs": {
+      "processor": "Apple A10 Fusion (16nm) Quad-Core (2x2.34 GHz Hurricane + 2x1.1 GHz Zephyr) with PowerVR Series7XT Plus 6-Core GPU",
+      "display": "4.7\" Retina HD IPS LCD, 750 x 1334 pixels, 326 ppi, Ion-strengthened glass, oleophobic coating",
+      "refreshRate": "60Hz",
+      "resolution": "Retina HD IPS LCD (750 x 1334 pixels), 16:9 ratio (~326 ppi)",
+      "ram": "2 GB",
+      "storage": "32 GB / 128 GB",
+      "battery": "1960 mAh Li-Ion",
+      "peakBrightness": "625 nits max brightness",
+      "hdrSupport": "Not supported",
+      "charging": "10W wired charging + 7.5W Qi wireless charging",
+      "waterResistance": "IP67 dust/water resistant (up to 1m for 30 mins)",
+      "network": "4G LTE, 3G HSPA, 2G GSM; Nano-SIM; VoLTE, Wi-Fi Calling, Lightning connector, Stereo speakers",
+      "wifiBluetooth": "Wi-Fi 802.11ac (dual-band), Bluetooth 4.2, NFC with Apple Pay",
+      "specialHardware": "Touch ID fingerprint sensor (Home button), Taptic Engine, Stereo speakers",
+      "biometricsAudio": "Touch ID fingerprint sensor, stereo speakers",
+      "stabilization": "OIS (optical image stabilization)",
+      "videoRecording": "4K @ 30fps, 1080p @ 30/60/120fps, 720p @ 240fps",
+      "frontVideoRecording": "1080p @ 30fps",
+      "opticsFeatures": "Quad-LED dual-tone flash, HDR, Panorama",
+      "wirelessCharging": "7.5W Qi wireless charging",
+      "buildMaterials": "Aluminum frame, Ion-strengthened glass front and back",
+      "simSlot": "Nano-SIM",
+      "mainCamera": "12MP Wide (f/1.8, 28mm, PDAF, OIS, Quad-LED dual-tone flash)",
+      "selfieCamera": "7MP FaceTime HD (f/2.2, 1080p video)",
+      "os": "iOS 10 (upgradable to iOS 15)",
+      "dimensions": "138.3 x 67.1 x 7.1 mm, 138g"
+    },
+    "colors": [
+      "Rose Gold",
+      "Gold",
+      "Jet Black",
+      "Black",
+      "Silver",
+      "(PRODUCT)RED"
+    ],
+    "colorImages": {
+      "Rose Gold": "/images/phones/apple-iphone-7-rose-gold.webp",
+      "Gold": "/images/phones/apple-iphone-7-gold.webp",
+      "Jet Black": "/images/phones/apple-iphone-7-jet-black.webp",
+      "Black": "/images/phones/apple-iphone-7-black.webp",
+      "Silver": "/images/phones/apple-iphone-7-silver.webp",
+      "(PRODUCT)RED": "/images/phones/apple-iphone-7-main.webp"
+    },
+    "colorHexes": {
+      "Rose Gold": "#f6d9d0",
+      "Gold": "#f4e8ce",
+      "Jet Black": "#0a0a0a",
+      "Black": "#1d1d1f",
+      "Silver": "#e3e4e6",
+      "(PRODUCT)RED": "#d12825"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad"
+    ],
+    "images": [
+      "/images/phones/apple-iphone-7-rose-gold.webp",
+      "/images/phones/apple-iphone-7-gold.webp",
+      "/images/phones/apple-iphone-7-jet-black.webp",
+      "/images/phones/apple-iphone-7-black.webp",
+      "/images/phones/apple-iphone-7-silver.webp",
+      "/images/phones/apple-iphone-7-main.webp"
+    ],
+    "price": 64299,
+    "metaTitle": "Apple iPhone 7 Price in Pakistan - Rs 64,299 | PakMobileArena",
+    "metaDescription": "Apple iPhone 7 price in Pakistan is Rs 64,299. Check full specifications, features, colours, variants, and camera details — updated daily on PakMobileArena."
+  },
+  {
+    "id": "apple-iphone-se-2020",
+    "name": "Apple iPhone SE (2020)",
+    "brand": "Apple",
+    "model": "iPhone SE (2020) (64GB)",
+    "pricePKR": 92499,
+    "officialPricePKR": 95000,
+    "marketPriceRangePKR": {
+      "min": 92499,
+      "max": 95000
+    },
+    "variants": [
+      {
+        "id": "iphonese2020-64gb",
+        "name": "64GB",
+        "storage": "64 GB NVMe flash storage",
+        "pricePKR": 92499,
+        "officialPricePKR": 95000,
+        "marketPriceRangePKR": {
+          "min": 92499,
+          "max": 95000
+        }
+      }
+    ],
+    "releaseDate": "April 2020",
+    "rating": 4.4,
+    "reviewCount": 1200,
+    "image": "/images/phones/apple-iphone-se-2020-black.webp",
+    "tags": [
+      "budget",
+      "camera"
+    ],
+    "specs": {
+      "processor": "Apple A13 Bionic (7nm+) Hexa-Core (2x2.65 GHz Lightning + 4x1.8 GHz Thunder) with Apple 4-Core GPU",
+      "display": "4.7\" Retina HD IPS LCD, 750 x 1334 pixels, 326 ppi, Ion-strengthened glass, oleophobic coating",
+      "refreshRate": "60Hz",
+      "resolution": "Retina HD IPS LCD (750 x 1334 pixels), 16:9 ratio (~326 ppi)",
+      "ram": "3 GB",
+      "storage": "64 GB",
+      "battery": "1821 mAh Li-Ion",
+      "peakBrightness": "625 nits max brightness",
+      "hdrSupport": "HDR10, Dolby Vision",
+      "charging": "18W fast charging (50% in 30 mins) + 7.5W Qi wireless charging",
+      "waterResistance": "IP67 dust/water resistant (up to 1m for 30 mins)",
+      "network": "4G LTE, 3G HSPA, 2G GSM; Nano-SIM + eSIM; VoLTE, Wi-Fi Calling, Lightning connector, Stereo speakers",
+      "wifiBluetooth": "Wi-Fi 6 (802.11ax), Bluetooth 5.0, NFC with Apple Pay",
+      "specialHardware": "Touch ID fingerprint sensor (Home button), Haptic Touch, Stereo speakers",
+      "biometricsAudio": "Touch ID fingerprint sensor, stereo speakers",
+      "stabilization": "OIS (optical image stabilization)",
+      "videoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120/240fps, HDR, stereo sound rec.",
+      "frontVideoRecording": "1080p @ 30fps",
+      "opticsFeatures": "Portrait mode, Smart HDR, Quad-LED dual-tone flash",
+      "wirelessCharging": "7.5W Qi wireless charging",
+      "buildMaterials": "Aluminum frame, glass front and back",
+      "simSlot": "Nano-SIM + eSIM",
+      "mainCamera": "12MP Wide (f/1.8, 28mm, PDAF, OIS, Quad-LED dual-tone flash)",
+      "selfieCamera": "7MP FaceTime HD (f/2.2, 1080p video)",
+      "os": "iOS 13",
+      "dimensions": "138.4 x 67.3 x 7.3 mm, 148g"
+    },
+    "colors": [
+      "Black",
+      "White",
+      "(PRODUCT)RED"
+    ],
+    "colorImages": {
+      "Black": "/images/phones/apple-iphone-se-2020-black.webp",
+      "White": "/images/phones/apple-iphone-se-2020-white.webp",
+      "(PRODUCT)RED": "/images/phones/apple-iphone-se-2020-product-red.webp"
+    },
+    "colorHexes": {
+      "Black": "#1d1d1f",
+      "White": "#f5f5f7",
+      "(PRODUCT)RED": "#d12825"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad"
+    ],
+    "images": [
+      "/images/phones/apple-iphone-se-2020-black.webp",
+      "/images/phones/apple-iphone-se-2020-white.webp",
+      "/images/phones/apple-iphone-se-2020-product-red.webp"
+    ],
+    "price": 92499,
+    "metaTitle": "Apple iPhone SE (2020) Price in Pakistan - Rs 92,499 | PakMobileArena",
+    "metaDescription": "Apple iPhone SE (2020) price in Pakistan is Rs 92,499. Check full specifications, features, colours, variants, and camera details — updated daily on PakMobileArena."
+  },
+  {
+    "id": "apple-iphone-xr",
+    "name": "Apple iPhone XR",
+    "brand": "Apple",
+    "model": "iPhone XR (64GB)",
+    "pricePKR": 151799,
+    "officialPricePKR": 161599,
+    "marketPriceRangePKR": {
+      "min": 151799,
+      "max": 161599
+    },
+    "variants": [
+      {
+        "id": "iphonexr-64gb",
+        "name": "64GB",
+        "storage": "64 GB NVMe flash storage",
+        "pricePKR": 151799,
+        "officialPricePKR": 161599,
+        "marketPriceRangePKR": {
+          "min": 151799,
+          "max": 161599
+        }
+      },
+      {
+        "id": "iphonexr-128gb",
+        "name": "128GB",
+        "storage": "128 GB NVMe flash storage",
+        "pricePKR": 161599,
+        "officialPricePKR": 161599,
+        "marketPriceRangePKR": {
+          "min": 158500,
+          "max": 165000
+        }
+      }
+    ],
+    "releaseDate": "October 2018",
+    "rating": 4.5,
+    "reviewCount": 1400,
+    "image": "/images/phones/apple-iphone-xr-black.webp",
+    "tags": [
+      "budget",
+      "camera"
+    ],
+    "specs": {
+      "processor": "Apple A12 Bionic (7nm) Hexa-Core (2x2.5 GHz Vortex + 4x1.6 GHz Tempest) with Apple 4-Core GPU",
+      "display": "6.1\" Liquid Retina IPS LCD, 828 x 1792 pixels, 326 ppi, Scratch-resistant glass, oleophobic coating",
+      "refreshRate": "60Hz",
+      "resolution": "Liquid Retina IPS LCD (828 x 1792 pixels), 19.5:9 ratio (~326 ppi)",
+      "ram": "3 GB",
+      "storage": "64 GB / 128 GB",
+      "battery": "2942 mAh Li-Ion",
+      "peakBrightness": "625 nits max brightness",
+      "hdrSupport": "HDR10",
+      "charging": "18W fast charging (50% in 30 mins) + 7.5W Qi wireless charging",
+      "waterResistance": "IP67 dust/water resistant (up to 1m for 30 mins)",
+      "network": "4G LTE, 3G HSPA, 2G GSM; Nano-SIM + eSIM; VoLTE, Wi-Fi Calling, Lightning connector, Stereo speakers",
+      "wifiBluetooth": "Wi-Fi 802.11ac (dual-band), Bluetooth 5.0, NFC with Apple Pay",
+      "specialHardware": "Face ID, TrueDepth camera, Haptic Touch, Stereo speakers",
+      "biometricsAudio": "Face ID 3D facial scanner, stereo speakers",
+      "stabilization": "OIS (optical image stabilization)",
+      "videoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120/240fps, HDR, stereo sound rec.",
+      "frontVideoRecording": "1080p @ 30/60fps",
+      "opticsFeatures": "Portrait mode with Depth Control, Smart HDR, Quad-LED dual-tone flash",
+      "wirelessCharging": "7.5W Qi wireless charging",
+      "buildMaterials": "Aluminum frame, Ion-strengthened glass front and back",
+      "simSlot": "Nano-SIM + eSIM",
+      "mainCamera": "12MP Wide (f/1.8, 26mm, PDAF, OIS, Quad-LED dual-tone flash)",
+      "selfieCamera": "7MP TrueDepth (f/2.2, 1080p@60fps)",
+      "os": "iOS 12",
+      "dimensions": "150.9 x 75.7 x 8.3 mm, 194g"
+    },
+    "colors": [
+      "Black",
+      "Blue",
+      "Coral",
+      "(PRODUCT)RED",
+      "White",
+      "Yellow"
+    ],
+    "colorImages": {
+      "Black": "/images/phones/apple-iphone-xr-black.webp",
+      "Blue": "/images/phones/apple-iphone-xr-blue.webp",
+      "Coral": "/images/phones/apple-iphone-xr-coral.webp",
+      "(PRODUCT)RED": "/images/phones/apple-iphone-xr-product-red.webp",
+      "White": "/images/phones/apple-iphone-xr-white.webp",
+      "Yellow": "/images/phones/apple-iphone-xr-yellow.webp"
+    },
+    "colorHexes": {
+      "Black": "#1d1d1f",
+      "Blue": "#3e6b9e",
+      "Coral": "#ff7f5c",
+      "(PRODUCT)RED": "#d12825",
+      "White": "#f5f5f7",
+      "Yellow": "#f7e8a0"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad"
+    ],
+    "images": [
+      "/images/phones/apple-iphone-xr-black.webp",
+      "/images/phones/apple-iphone-xr-blue.webp",
+      "/images/phones/apple-iphone-xr-coral.webp",
+      "/images/phones/apple-iphone-xr-product-red.webp",
+      "/images/phones/apple-iphone-xr-white.webp",
+      "/images/phones/apple-iphone-xr-yellow.webp"
+    ],
+    "price": 151799,
+    "metaTitle": "Apple iPhone XR Price in Pakistan - Rs 151,799 | PakMobileArena",
+    "metaDescription": "Apple iPhone XR price in Pakistan is Rs 151,799. Check full specifications, features, colours, variants, and camera details — updated daily on PakMobileArena."
+  },
+  {
+    "id": "apple-iphone-xs-max",
+    "name": "Apple iPhone XS Max",
+    "brand": "Apple",
+    "model": "iPhone XS Max (64GB)",
+    "pricePKR": 167499,
+    "officialPricePKR": 164999,
+    "marketPriceRangePKR": {
+      "min": 164999,
+      "max": 167499
+    },
+    "variants": [
+      {
+        "id": "iphonexsmax-64gb",
+        "name": "64GB",
+        "storage": "64 GB NVMe flash storage",
+        "pricePKR": 167499,
+        "officialPricePKR": 164999,
+        "marketPriceRangePKR": {
+          "min": 164999,
+          "max": 167499
+        }
+      }
+    ],
+    "releaseDate": "September 2018",
+    "rating": 4.5,
+    "reviewCount": 1100,
+    "image": "/images/phones/apple-iphone-xs-max-space-grey.webp",
+    "tags": [
+      "budget",
+      "camera"
+    ],
+    "specs": {
+      "processor": "Apple A12 Bionic (7nm) Hexa-Core (2x2.5 GHz Vortex + 4x1.6 GHz Tempest) with Apple 4-Core GPU",
+      "display": "6.5\" Super Retina OLED, 1242 x 2688 pixels, 458 ppi, HDR10, Dolby Vision, Scratch-resistant glass",
+      "refreshRate": "60Hz",
+      "resolution": "Super Retina OLED (1242 x 2688 pixels), 19.5:9 ratio (~458 ppi)",
+      "ram": "4 GB",
+      "storage": "64 GB",
+      "battery": "3174 mAh Li-Ion",
+      "peakBrightness": "625 nits max brightness",
+      "hdrSupport": "HDR10, Dolby Vision",
+      "charging": "18W fast charging (50% in 30 mins) + 7.5W Qi wireless charging",
+      "waterResistance": "IP68 dust/water resistant (up to 2m for 30 mins)",
+      "network": "4G LTE, 3G HSPA, 2G GSM; Nano-SIM + eSIM; VoLTE, Wi-Fi Calling, Lightning connector, Stereo speakers",
+      "wifiBluetooth": "Wi-Fi 802.11ac (dual-band), Bluetooth 5.0, NFC with Apple Pay",
+      "specialHardware": "Face ID, TrueDepth camera, 3D Touch, Stereo speakers",
+      "biometricsAudio": "Face ID 3D facial scanner, stereo speakers",
+      "stabilization": "Dual OIS (optical image stabilization)",
+      "videoRecording": "4K @ 24/30/60fps, 1080p @ 30/60/120/240fps, HDR, stereo sound rec.",
+      "frontVideoRecording": "1080p @ 30/60fps",
+      "opticsFeatures": "Portrait mode with Depth Control, Smart HDR, Quad-LED dual-tone flash",
+      "wirelessCharging": "7.5W Qi wireless charging",
+      "buildMaterials": "Stainless steel frame, glass front and back",
+      "simSlot": "Nano-SIM + eSIM (Dual SIM, dual stand-by for China)",
+      "mainCamera": "12MP Wide (f/1.8, 26mm, PDAF, OIS) + 12MP Telephoto (f/2.4, 52mm, OIS, 2x optical zoom)",
+      "selfieCamera": "7MP TrueDepth (f/2.2)",
+      "os": "iOS 12",
+      "dimensions": "157.5 x 77.4 x 7.7 mm, 208g"
+    },
+    "colors": [
+      "Space Grey",
+      "Gold",
+      "Silver"
+    ],
+    "colorImages": {
+      "Space Grey": "/images/phones/apple-iphone-xs-max-space-grey.webp",
+      "Gold": "/images/phones/apple-iphone-xs-max-gold.webp",
+      "Silver": "/images/phones/apple-iphone-xs-max-silver.webp"
+    },
+    "colorHexes": {
+      "Space Grey": "#535150",
+      "Gold": "#f4e8ce",
+      "Silver": "#e3e4e6"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad"
+    ],
+    "images": [
+      "/images/phones/apple-iphone-xs-max-space-grey.webp",
+      "/images/phones/apple-iphone-xs-max-gold.webp",
+      "/images/phones/apple-iphone-xs-max-silver.webp"
+    ],
+    "price": 167499,
+    "metaTitle": "Apple iPhone XS Max Price in Pakistan - Rs 167,499 | PakMobileArena",
+    "metaDescription": "Apple iPhone XS Max price in Pakistan is Rs 167,499. Check full specifications, features, colours, variants, and camera details — updated daily on PakMobileArena."
+  },
+  {
+    "id": "oneplus-11",
+    "name": "OnePlus 11",
+    "brand": "OnePlus",
+    "model": "OnePlus 11 (8GB/128GB)",
+    "pricePKR": 147999,
+    "officialPricePKR": 147999,
+    "marketPriceRangePKR": {
+      "min": 114750,
+      "max": 209600
+    },
+    "variants": [
+      {
+        "id": "op11-8-128",
+        "name": "8GB / 128GB",
+        "ram": "8 GB",
+        "storage": "128 GB",
+        "pricePKR": 147999,
+        "officialPricePKR": 147999,
+        "marketPriceRangePKR": {
+          "min": 114750,
+          "max": 147999
+        }
+      },
+      {
+        "id": "op11-12-256",
+        "name": "12GB / 256GB",
+        "ram": "12 GB",
+        "storage": "256 GB",
+        "pricePKR": 154999,
+        "officialPricePKR": 154999,
+        "marketPriceRangePKR": {
+          "min": 154999,
+          "max": 154999
+        }
+      },
+      {
+        "id": "op11-16-256",
+        "name": "16GB / 256GB",
+        "ram": "16 GB",
+        "storage": "256 GB",
+        "pricePKR": 169999,
+        "officialPricePKR": 169999,
+        "marketPriceRangePKR": {
+          "min": 169999,
+          "max": 169999
+        }
+      },
+      {
+        "id": "op11-16-512",
+        "name": "16GB / 512GB",
+        "ram": "16 GB",
+        "storage": "512 GB",
+        "pricePKR": 179999,
+        "officialPricePKR": 179999,
+        "marketPriceRangePKR": {
+          "min": 179999,
+          "max": 179999
+        }
+      }
+    ],
+    "releaseDate": "January 2023",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/oneplus-11-main.webp",
+    "tags": [
+      "flagship",
+      "camera",
+      "5g"
+    ],
+    "specs": {
+      "display": "6.7 inches LTPO3 Fluid AMOLED, 1B colors, 120Hz, HDR10+, Dolby Vision, 1440 x 3216 pixels, 20:9 ratio (~525 ppi density)",
+      "refreshRate": "120Hz LTPO3 Fluid AMOLED",
+      "processor": "Qualcomm SM8550-AB Snapdragon 8 Gen 2 (4 nm) Octa-core (1x3.2 GHz Cortex-X3 & 2x2.8 GHz Cortex-A715 & 2x2.8 GHz Cortex-A710 & 3x2.0 GHz Cortex-A510) with Adreno 740 GPU",
+      "ram": "8 GB / 12 GB / 16 GB",
+      "storage": "128 GB / 256 GB / 512 GB",
+      "mainCamera": "50 MP, f/1.8, 24mm (wide), 1/1.56\", 1.0µm, multi-directional PDAF, OIS + 32 MP, f/2.0, 48mm (telephoto), 1/2.74\", PDAF, 2x optical zoom + 48 MP, f/2.2, 14mm, 115˚ (ultrawide), 1/2.0\", AF with Hasselblad Color Calibration, dual-LED flash, HDR, panorama",
+      "selfieCamera": "16 MP, f/2.4, 25mm (wide), 1/3.09\", 1.0µm, HDR",
+      "battery": "Li-Po 5000 mAh",
+      "charging": "100W wired, PD, 100% in 25 min",
+      "os": "Android 13, OxygenOS 13 (upgradable to Android 16, OxygenOS 16)",
+      "network": "GSM / CDMA / HSPA / LTE / 5G, Nano-SIM + Nano-SIM, USB Type-C 3.1, OTG",
+      "resolution": "1440 x 3216 pixels, 20:9 ratio (~525 ppi density)",
+      "peakBrightness": "1300 nits (peak)",
+      "hdrSupport": "HDR10+, Dolby Vision, 120Hz refresh rate",
+      "dimensions": "163.1 x 74.1 x 8.5 mm, 205g",
+      "buildMaterials": "Glass front (Gorilla Glass Victus), glass back (Gorilla Glass 5), aluminum frame",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "IP64 dust and water resistant",
+      "stabilization": "OIS (Optical Image Stabilization) on 50MP main sensor + gyro-EIS",
+      "videoRecording": "8K@24fps, 4K@30/60fps, 1080p@30/60/240fps, gyro-EIS, OIS, HDR10+ video",
+      "opticsFeatures": "Hasselblad Color Calibration, dual-LED flash, HDR, panorama, Laser AF",
+      "frontVideoRecording": "1080p@30fps, gyro-EIS",
+      "wirelessCharging": "Not supported (100W wired fast charging)",
+      "wifiBluetooth": "Wi-Fi 7 (802.11be), Bluetooth 5.3, NFC, GPS",
+      "specialHardware": "Alert slider, IR blaster, Hasselblad cameras",
+      "biometricsAudio": "Under-display fingerprint sensor, stereo speakers with Dolby Atmos"
+    },
+    "colors": [
+      "Eternal Green",
+      "Titan Black"
+    ],
+    "colorImages": {
+      "Eternal Green": "/images/phones/oneplus-11-main.webp",
+      "Titan Black": "/images/phones/oneplus-11-titan-black.webp"
+    },
+    "colorHexes": {
+      "Titan Black": "#1a1a1a",
+      "Eternal Green": "#1e4d3b"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ],
+    "images": [
+      "/images/phones/oneplus-11-main.webp",
+      "/images/phones/oneplus-11-titan-black.webp"
+    ],
+    "price": 147999,
+    "metaTitle": "OnePlus 11 Price in Pakistan & Specs",
+    "metaDescription": "OnePlus 11 price in Pakistan starts at Rs. 147,999. Check full specifications (8 GB / 12 GB / 16 GB, 128 GB / 256 GB / 512 GB built-in, 50 MP main camera, Li-Po 5000 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "oneplus-11r",
+    "name": "OnePlus 11R",
+    "brand": "OnePlus",
+    "model": "OnePlus 11R (8GB/128GB)",
+    "pricePKR": 88999,
+    "officialPricePKR": 88999,
+    "marketPriceRangePKR": {
+      "min": 88999,
+      "max": 155141
+    },
+    "variants": [
+      {
+        "id": "op11r-8-128",
+        "name": "8GB / 128GB",
+        "ram": "8 GB",
+        "storage": "128 GB",
+        "pricePKR": 88999,
+        "officialPricePKR": 88999,
+        "marketPriceRangePKR": {
+          "min": 88999,
+          "max": 88999
+        }
+      },
+      {
+        "id": "op11r-16-256",
+        "name": "16GB / 256GB",
+        "ram": "16 GB",
+        "storage": "256 GB",
+        "pricePKR": 124999,
+        "officialPricePKR": 124999,
+        "marketPriceRangePKR": {
+          "min": 124999,
+          "max": 124999
+        }
+      }
+    ],
+    "releaseDate": "February 2023",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/oneplus-11r-main.webp",
+    "tags": [
+      "flagship",
+      "gaming",
+      "5g"
+    ],
+    "specs": {
+      "display": "6.74 inches Fluid AMOLED, 1B colors, 120Hz, HDR10+, 1240 x 2772 pixels, 20:9 ratio (~451 ppi density)",
+      "refreshRate": "120Hz Fluid AMOLED",
+      "processor": "Qualcomm SM8475 Snapdragon 8+ Gen 1 (4 nm) Octa-core (1x3.19 GHz Cortex-X2 & 3x2.75 GHz Cortex-A710 & 4x1.80 GHz Cortex-A510) with Adreno 730 GPU",
+      "ram": "8 GB / 16 GB",
+      "storage": "128 GB / 256 GB",
+      "mainCamera": "50 MP, f/1.8, 24mm (wide), 1/1.56\", 1.0µm, PDAF, OIS + 8 MP, f/2.2, 16mm, 120˚ (ultrawide), 1/4.0\", 1.12µm + 2 MP, f/2.4, (macro) with LED flash, HDR, panorama",
+      "selfieCamera": "16 MP, f/2.4, 24mm (wide), 1/3.09\", 1.0µm, HDR",
+      "battery": "Li-Po 5000 mAh",
+      "charging": "100W wired, PD, 100% in 25 min",
+      "os": "Android 13, OxygenOS 13 (upgradable to Android 16, OxygenOS 16)",
+      "network": "GSM / CDMA / HSPA / LTE / 5G, Nano-SIM + Nano-SIM, USB Type-C 2.0, OTG",
+      "resolution": "1240 x 2772 pixels, 20:9 ratio (~451 ppi density)",
+      "peakBrightness": "1450 nits (peak)",
+      "hdrSupport": "HDR10+, 120Hz refresh rate",
+      "dimensions": "163.4 x 74.3 x 8.7 mm, 204g",
+      "buildMaterials": "Glass front (Gorilla Glass 5), glass back, plastic frame",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "Not specified",
+      "stabilization": "OIS (Optical Image Stabilization) on 50MP main sensor + gyro-EIS",
+      "videoRecording": "4K@30/60fps, 1080p@30/60/240fps, gyro-EIS, OIS",
+      "opticsFeatures": "LED flash, HDR, panorama",
+      "frontVideoRecording": "1080p@30fps, gyro-EIS",
+      "wirelessCharging": "Not supported (100W wired fast charging)",
+      "wifiBluetooth": "Wi-Fi 6 (802.11ax), Bluetooth 5.2, NFC, GPS",
+      "specialHardware": "Alert slider, IR blaster",
+      "biometricsAudio": "Under-display fingerprint sensor, stereo speakers"
+    },
+    "colors": [
+      "Galactic Silver",
+      "Sonic Black"
+    ],
+    "colorImages": {
+      "Galactic Silver": "/images/phones/oneplus-11r-main.webp",
+      "Sonic Black": "/images/phones/oneplus-11r-main.webp"
+    },
+    "colorHexes": {
+      "Galactic Silver": "#c0c0c0",
+      "Sonic Black": "#1a1a1a"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ],
+    "images": [
+      "/images/phones/oneplus-11r-main.webp"
+    ],
+    "price": 88999,
+    "metaTitle": "OnePlus 11R Price in Pakistan & Specs",
+    "metaDescription": "OnePlus 11R price in Pakistan starts at Rs. 88,999. Check full specifications (8 GB / 16 GB, 128 GB / 256 GB built-in, 50 MP main camera, Li-Po 5000 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "oneplus-12",
+    "name": "OnePlus 12",
+    "brand": "OnePlus",
+    "model": "OnePlus 12 (12GB/256GB)",
+    "pricePKR": 192000,
+    "officialPricePKR": 192000,
+    "marketPriceRangePKR": {
+      "min": 192000,
+      "max": 249999
+    },
+    "variants": [
+      {
+        "id": "op12-12-256",
+        "name": "12GB / 256GB",
+        "ram": "12 GB",
+        "storage": "256 GB",
+        "pricePKR": 192000,
+        "officialPricePKR": 192000,
+        "marketPriceRangePKR": {
+          "min": 192000,
+          "max": 192000
+        }
+      },
+      {
+        "id": "op12-16-512",
+        "name": "16GB / 512GB",
+        "ram": "16 GB",
+        "storage": "512 GB",
+        "pricePKR": 239999,
+        "officialPricePKR": 239999,
+        "marketPriceRangePKR": {
+          "min": 239396,
+          "max": 239999
+        }
+      }
+    ],
+    "releaseDate": "December 2023",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/oneplus-12-main.webp",
+    "tags": [
+      "flagship",
+      "camera",
+      "5g"
+    ],
+    "specs": {
+      "display": "6.82 inches LTPO AMOLED, 1B colors, 120Hz, Dolby Vision, HDR10+, 1440 x 3168 pixels, 19.8:9 ratio (~510 ppi density)",
+      "refreshRate": "120Hz LTPO AMOLED",
+      "processor": "Qualcomm SM8650-AB Snapdragon 8 Gen 3 (4 nm) Octa-core (1x3.3 GHz Cortex-X4 & 3x3.2 GHz Cortex-A720 & 2x3.0 GHz Cortex-A720 & 2x2.3 GHz Cortex-A520) with Adreno 750 GPU",
+      "ram": "12 GB / 16 GB",
+      "storage": "256 GB / 512 GB",
+      "mainCamera": "50 MP, f/1.6, 23mm (wide), 1/1.43\", 1.12µm, multi-directional PDAF, OIS + 64 MP, f/2.6, 70mm (periscope telephoto), 1/2.0\", 0.7µm, PDAF, OIS, 3x optical zoom + 48 MP, f/2.2, 14mm, 114˚ (ultrawide), 1/2.0\", AF with Hasselblad Color Calibration, Laser AF, LED flash, HDR, panorama",
+      "selfieCamera": "32 MP, f/2.4, 21mm (wide), 1/2.74\", 0.8µm, HDR",
+      "battery": "Li-Po 5400 mAh",
+      "charging": "100W wired, PD, 100% in 26 min (advertised) + 50W wireless, 100% in 55 min (advertised) + 10W reverse wireless",
+      "os": "Android 14, OxygenOS 14 (upgradable to Android 16, OxygenOS 16)",
+      "network": "GSM / CDMA / HSPA / LTE / 5G, Nano-SIM + Nano-SIM, USB Type-C 3.2, OTG",
+      "resolution": "1440 x 3168 pixels, 19.8:9 ratio (~510 ppi density)",
+      "peakBrightness": "4500 nits (peak)",
+      "hdrSupport": "Dolby Vision, HDR10+, 120Hz refresh rate",
+      "dimensions": "164.3 x 75.8 x 9.2 mm, 220g",
+      "buildMaterials": "Glass front (Gorilla Glass Victus 2), glass back (Gorilla Glass), aluminum frame",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "IP65 dust and water resistant",
+      "stabilization": "OIS (Optical Image Stabilization) on 50MP main + 64MP periscope + gyro-EIS",
+      "videoRecording": "8K@24fps, 4K@30/60fps, 1080p@30/60/240fps, gyro-EIS, OIS, Dolby Vision HDR",
+      "opticsFeatures": "Hasselblad Color Calibration, Laser AF, LED flash, HDR, panorama",
+      "frontVideoRecording": "4K@30fps, 1080p@30fps, gyro-EIS",
+      "wirelessCharging": "50W wireless, 10W reverse wireless (100W wired fast charging)",
+      "wifiBluetooth": "Wi-Fi 7 (802.11be), Bluetooth 5.4, NFC, GPS",
+      "specialHardware": "Alert slider, IR blaster, Hasselblad cameras",
+      "biometricsAudio": "Under-display fingerprint sensor, stereo speakers with Dolby Atmos"
+    },
+    "colors": [
+      "White",
+      "Silky Black",
+      "Flowy Emerald"
+    ],
+    "colorImages": {
+      "White": "/images/phones/oneplus-12-main.webp",
+      "Silky Black": "/images/phones/oneplus-12-main.webp",
+      "Flowy Emerald": "/images/phones/oneplus-12-main.webp"
+    },
+    "colorHexes": {
+      "Silky Black": "#1a1a1a",
+      "Flowy Emerald": "#1e5c46",
+      "White": "#f2f2f2"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ],
+    "images": [
+      "/images/phones/oneplus-12-main.webp"
+    ],
+    "price": 192000,
+    "metaTitle": "OnePlus 12 Price in Pakistan & Specs",
+    "metaDescription": "OnePlus 12 price in Pakistan starts at Rs. 192,000. Check full specifications (12 GB / 16 GB, 256 GB / 512 GB built-in, 50 MP main camera, Li-Po 5400 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "oneplus-12r",
+    "name": "OnePlus 12R",
+    "brand": "OnePlus",
+    "model": "OnePlus 12R (8GB/128GB)",
+    "pricePKR": 116565,
+    "officialPricePKR": 116565,
+    "marketPriceRangePKR": {
+      "min": 116565,
+      "max": 136796
+    },
+    "variants": [
+      {
+        "id": "op12r-8-128",
+        "name": "8GB / 128GB",
+        "ram": "8 GB",
+        "storage": "128 GB",
+        "pricePKR": 116565,
+        "officialPricePKR": 116565,
+        "marketPriceRangePKR": {
+          "min": 116565,
+          "max": 116565
+        }
+      },
+      {
+        "id": "op12r-16-256",
+        "name": "16GB / 256GB",
+        "ram": "16 GB",
+        "storage": "256 GB",
+        "pricePKR": 136796,
+        "officialPricePKR": 136796,
+        "marketPriceRangePKR": {
+          "min": 136796,
+          "max": 136796
+        }
+      }
+    ],
+    "releaseDate": "January 2024",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/oneplus-12r-main.webp",
+    "tags": [
+      "flagship",
+      "gaming",
+      "5g"
+    ],
+    "specs": {
+      "display": "6.78 inches LTPO AMOLED, 1B colors, 120Hz, HDR10+, Dolby Vision, 1264 x 2780 pixels, 19.8:9 ratio (~450 ppi density)",
+      "refreshRate": "120Hz LTPO AMOLED",
+      "processor": "Qualcomm SM8550-AB Snapdragon 8 Gen 2 (4 nm) Octa-core (1x3.2 GHz Cortex-X3 & 2x2.8 GHz Cortex-A715 & 2x2.8 GHz Cortex-A710 & 3x2.0 GHz Cortex-A510) with Adreno 740 GPU",
+      "ram": "8 GB / 16 GB",
+      "storage": "128 GB / 256 GB",
+      "mainCamera": "50 MP, f/1.8, 24mm (wide), 1/1.56\", 1.0µm, PDAF, OIS + 8 MP, f/2.2, 16mm, 112˚ (ultrawide), 1/4.0\", 1.12µm + 2 MP, f/2.4, (macro) with LED flash, HDR, panorama",
+      "selfieCamera": "16 MP, f/2.4, 26mm (wide), 1/3.09\", 1.0µm, HDR",
+      "battery": "Li-Po 5500 mAh",
+      "charging": "100W wired, PD, 100% in 26 min (advertised)",
+      "os": "Android 14, OxygenOS 14 (upgradable to Android 16, OxygenOS 16)",
+      "network": "GSM / CDMA / HSPA / LTE / 5G, Nano-SIM + Nano-SIM, USB Type-C 2.0, OTG",
+      "resolution": "1264 x 2780 pixels, 19.8:9 ratio (~450 ppi density)",
+      "peakBrightness": "4500 nits (peak)",
+      "hdrSupport": "HDR10+, Dolby Vision, 120Hz refresh rate",
+      "dimensions": "163.3 x 75.3 x 8.8 mm, 207g",
+      "buildMaterials": "Glass front (Gorilla Glass Victus 2), glass back (Gorilla Glass 5), aluminum frame",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "IP64 dust and water resistant",
+      "stabilization": "OIS (Optical Image Stabilization) on 50MP main sensor + gyro-EIS",
+      "videoRecording": "4K@30/60fps, 1080p@30/60/240fps, gyro-EIS, OIS",
+      "opticsFeatures": "LED flash, HDR, panorama",
+      "frontVideoRecording": "1080p@30fps, gyro-EIS",
+      "wirelessCharging": "Not supported (100W wired fast charging)",
+      "wifiBluetooth": "Wi-Fi 7 (802.11be), Bluetooth 5.3, NFC, GPS",
+      "specialHardware": "Alert slider, IR blaster",
+      "biometricsAudio": "Under-display fingerprint sensor, stereo speakers with Dolby Atmos"
+    },
+    "colors": [
+      "Cool Blue",
+      "Iron Gray"
+    ],
+    "colorImages": {
+      "Cool Blue": "/images/phones/oneplus-12r-main.webp",
+      "Iron Gray": "/images/phones/oneplus-12r-main.webp"
+    },
+    "colorHexes": {
+      "Cool Blue": "#7fa8c9",
+      "Iron Gray": "#3a3a3a"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ],
+    "images": [
+      "/images/phones/oneplus-12r-main.webp"
+    ],
+    "price": 116565,
+    "metaTitle": "OnePlus 12R Price in Pakistan & Specs",
+    "metaDescription": "OnePlus 12R price in Pakistan starts at Rs. 116,565. Check full specifications (8 GB / 16 GB, 128 GB / 256 GB built-in, 50 MP main camera, Li-Po 5500 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "oneplus-13",
+    "name": "OnePlus 13",
+    "brand": "OnePlus",
+    "model": "OnePlus 13 (12GB/256GB)",
+    "pricePKR": 205999,
+    "officialPricePKR": 205999,
+    "marketPriceRangePKR": {
+      "min": 179999,
+      "max": 294999
+    },
+    "variants": [
+      {
+        "id": "op13-12-256",
+        "name": "12GB / 256GB",
+        "ram": "12 GB",
+        "storage": "256 GB",
+        "pricePKR": 205999,
+        "officialPricePKR": 205999,
+        "marketPriceRangePKR": {
+          "min": 205999,
+          "max": 205999
+        }
+      },
+      {
+        "id": "op13-16-512",
+        "name": "16GB / 512GB",
+        "ram": "16 GB",
+        "storage": "512 GB",
+        "pricePKR": 221499,
+        "officialPricePKR": 221499,
+        "marketPriceRangePKR": {
+          "min": 221499,
+          "max": 232999
+        }
+      },
+      {
+        "id": "op13-24-1024",
+        "name": "24GB / 1TB",
+        "ram": "24 GB",
+        "storage": "1 TB",
+        "pricePKR": 287999,
+        "officialPricePKR": 287999,
+        "marketPriceRangePKR": {
+          "min": 287999,
+          "max": 294999
+        }
+      }
+    ],
+    "releaseDate": "November 2024",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/oneplus-13-main.webp",
+    "tags": [
+      "flagship",
+      "camera",
+      "5g"
+    ],
+    "specs": {
+      "display": "6.82 inches LTPO AMOLED, 1B colors, 120Hz, Dolby Vision, HDR10+, 1440 x 3168 pixels, 19.8:9 ratio (~510 ppi density)",
+      "refreshRate": "120Hz LTPO AMOLED",
+      "processor": "Qualcomm SM8750-AB Snapdragon 8 Elite (3 nm) Octa-core (2x4.32 GHz Oryon V2 Phoenix L & 6x3.53 GHz Oryon V2 Phoenix M) with Adreno 830 GPU",
+      "ram": "12 GB / 16 GB / 24 GB",
+      "storage": "256 GB / 512 GB / 1 TB",
+      "mainCamera": "50 MP, f/1.6, 23mm (wide), 1/1.43\", 1.12µm, multi-directional PDAF, OIS + 50 MP, f/2.6, 73mm (periscope telephoto), 1/1.95\", 0.8µm, PDAF, OIS, 3x optical zoom + 50 MP, f/2.0, 15mm, 120˚ (ultrawide), 1/2.75\", AF with Hasselblad Color Calibration, Laser AF, LED flash, HDR, panorama",
+      "selfieCamera": "32 MP, f/2.4, 21mm (wide), 1/2.74\", 0.8µm, HDR",
+      "battery": "Si/C Li-Ion 6000 mAh",
+      "charging": "100W wired, PD, 100% in 36 min (advertised) + 50W wireless, 100% in 75 min (advertised) + 10W reverse wireless",
+      "os": "Android 15, OxygenOS 15 (upgradable to Android 16, OxygenOS 16)",
+      "network": "GSM / CDMA / HSPA / LTE / 5G, Nano-SIM + Nano-SIM + eSIM (max 2 at a time), USB Type-C 3.2, OTG",
+      "resolution": "1440 x 3168 pixels, 19.8:9 ratio (~510 ppi density)",
+      "peakBrightness": "4500 nits (peak)",
+      "hdrSupport": "Dolby Vision, HDR10+, HDR Vivid, 120Hz refresh rate",
+      "dimensions": "162.9 x 76.5 x 8.5 mm, 213g",
+      "buildMaterials": "Glass front (Crystal Shield), glass back, aluminum frame",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "IP68/IP69 dust and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)",
+      "stabilization": "OIS (Optical Image Stabilization) on 50MP main + 50MP periscope + gyro-EIS",
+      "videoRecording": "8K@30fps, 4K@30/60fps, 1080p@30/60/240fps, gyro-EIS, OIS, Dolby Vision HDR",
+      "opticsFeatures": "Hasselblad Color Calibration, Laser AF, LED flash, HDR, panorama",
+      "frontVideoRecording": "4K@30/60fps, 1080p@30fps, gyro-EIS",
+      "wirelessCharging": "50W wireless, 10W reverse wireless (100W wired fast charging)",
+      "wifiBluetooth": "Wi-Fi 7 (802.11be), Bluetooth 5.4, NFC, GPS",
+      "specialHardware": "Alert slider, IR blaster, Hasselblad cameras",
+      "biometricsAudio": "Ultrasonic under-display fingerprint sensor, stereo speakers with Dolby Atmos"
+    },
+    "colors": [
+      "Midnight Ocean",
+      "Arctic Dawn",
+      "Black Eclipse"
+    ],
+    "colorImages": {
+      "Midnight Ocean": "/images/phones/oneplus-13-main.webp",
+      "Arctic Dawn": "/images/phones/oneplus-13-main.webp",
+      "Black Eclipse": "/images/phones/oneplus-13-main.webp"
+    },
+    "colorHexes": {
+      "Midnight Ocean": "#1f3a5f",
+      "Arctic Dawn": "#e8e8e8",
+      "Black Eclipse": "#1a1a1a"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ],
+    "images": [
+      "/images/phones/oneplus-13-main.webp"
+    ],
+    "price": 205999,
+    "metaTitle": "OnePlus 13 Price in Pakistan & Specs",
+    "metaDescription": "OnePlus 13 price in Pakistan starts at Rs. 205,999. Check full specifications (12 GB / 16 GB / 24 GB, 256 GB / 512 GB / 1 TB built-in, 50 MP main camera, Si/C Li-Ion 6000 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "oneplus-13r",
+    "name": "OnePlus 13R",
+    "brand": "OnePlus",
+    "model": "OnePlus 13R (12GB/256GB)",
+    "pricePKR": 149999,
+    "officialPricePKR": 149999,
+    "marketPriceRangePKR": {
+      "min": 147056,
+      "max": 204900
+    },
+    "variants": [
+      {
+        "id": "op13r-12-256",
+        "name": "12GB / 256GB",
+        "ram": "12 GB",
+        "storage": "256 GB",
+        "pricePKR": 149999,
+        "officialPricePKR": 149999,
+        "marketPriceRangePKR": {
+          "min": 149999,
+          "max": 149999
+        }
+      },
+      {
+        "id": "op13r-16-512",
+        "name": "16GB / 512GB",
+        "ram": "16 GB",
+        "storage": "512 GB",
+        "pricePKR": 167999,
+        "officialPricePKR": 167999,
+        "marketPriceRangePKR": {
+          "min": 167999,
+          "max": 167999
+        }
+      }
+    ],
+    "releaseDate": "January 2025",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/oneplus-13r-main.webp",
+    "tags": [
+      "flagship",
+      "gaming",
+      "5g"
+    ],
+    "specs": {
+      "display": "6.78 inches LTPO AMOLED, 1B colors, 120Hz, HDR10+, Dolby Vision, 1264 x 2780 pixels, 19.8:9 ratio (~450 ppi density)",
+      "refreshRate": "120Hz LTPO AMOLED",
+      "processor": "Qualcomm SM8650-AB Snapdragon 8 Gen 3 (4 nm) Octa-core (1x3.3 GHz Cortex-X4 & 3x3.2 GHz Cortex-A720 & 2x3.0 GHz Cortex-A720 & 2x2.3 GHz Cortex-A520) with Adreno 750 GPU",
+      "ram": "12 GB / 16 GB",
+      "storage": "256 GB / 512 GB",
+      "mainCamera": "50 MP, f/1.8, 24mm (wide), 1/1.56\", 1.0µm, PDAF, OIS + 50 MP, f/2.0, 47mm (telephoto), 1/2.75\", PDAF, 2x optical zoom + 8 MP, f/2.2, 16mm, 112˚ (ultrawide), 1/4.0\", 1.12µm with LED flash, HDR, panorama",
+      "selfieCamera": "16 MP, f/2.4, 26mm (wide), 1/3.09\", 1.0µm, HDR",
+      "battery": "Si/C Li-Ion 6000 mAh",
+      "charging": "80W wired, PD, 100% in 52 min (advertised)",
+      "os": "Android 15, OxygenOS 15 (upgradable to Android 16, OxygenOS 16)",
+      "network": "GSM / CDMA / HSPA / LTE / 5G, Nano-SIM + Nano-SIM, USB Type-C 2.0, OTG",
+      "resolution": "1264 x 2780 pixels, 19.8:9 ratio (~450 ppi density)",
+      "peakBrightness": "4500 nits (peak)",
+      "hdrSupport": "HDR10+, Dolby Vision, 120Hz refresh rate",
+      "dimensions": "161.7 x 75.8 x 8.0 mm, 206g",
+      "buildMaterials": "Glass front (Gorilla Glass 7i), glass back (Gorilla Glass 7i), aluminum frame",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "IP65 dust and water resistant",
+      "stabilization": "OIS (Optical Image Stabilization) on 50MP main sensor + gyro-EIS",
+      "videoRecording": "4K@30/60fps, 1080p@30/60/240fps, gyro-EIS, OIS",
+      "opticsFeatures": "LED flash, HDR, panorama",
+      "frontVideoRecording": "1080p@30fps, gyro-EIS",
+      "wirelessCharging": "Not supported (80W wired fast charging)",
+      "wifiBluetooth": "Wi-Fi 7 (802.11be), Bluetooth 5.4, NFC, GPS",
+      "specialHardware": "Alert slider, IR blaster",
+      "biometricsAudio": "Under-display fingerprint sensor, stereo speakers with Dolby Atmos"
+    },
+    "colors": [
+      "Astral Trail",
+      "Nebula Noir"
+    ],
+    "colorImages": {
+      "Astral Trail": "/images/phones/oneplus-13r-main.webp",
+      "Nebula Noir": "/images/phones/oneplus-13r-main.webp"
+    },
+    "colorHexes": {
+      "Nebula Noir": "#1a1a1a",
+      "Astral Trail": "#c8c0b0"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ],
+    "images": [
+      "/images/phones/oneplus-13r-main.webp"
+    ],
+    "price": 149999,
+    "metaTitle": "OnePlus 13R Price in Pakistan & Specs",
+    "metaDescription": "OnePlus 13R price in Pakistan starts at Rs. 149,999. Check full specifications (12 GB / 16 GB, 256 GB / 512 GB built-in, 50 MP main camera, Si/C Li-Ion 6000 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "oneplus-13s",
+    "name": "OnePlus 13s",
+    "brand": "OnePlus",
+    "model": "OnePlus 13s (12GB/256GB)",
+    "pricePKR": 169999,
+    "officialPricePKR": 169999,
+    "marketPriceRangePKR": {
+      "min": 153999,
+      "max": 184999
+    },
+    "variants": [
+      {
+        "id": "op13s-12-256",
+        "name": "12GB / 256GB",
+        "ram": "12 GB",
+        "storage": "256 GB",
+        "pricePKR": 169999,
+        "officialPricePKR": 169999,
+        "marketPriceRangePKR": {
+          "min": 169999,
+          "max": 169999
+        }
+      },
+      {
+        "id": "op13s-12-512",
+        "name": "12GB / 512GB",
+        "ram": "12 GB",
+        "storage": "512 GB",
+        "pricePKR": 184999,
+        "officialPricePKR": 184999,
+        "marketPriceRangePKR": {
+          "min": 178999,
+          "max": 184999
+        }
+      }
+    ],
+    "releaseDate": "June 2025",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/oneplus-13s-main.webp",
+    "tags": [
+      "flagship",
+      "camera",
+      "5g"
+    ],
+    "specs": {
+      "display": "6.32 inches LTPO AMOLED, 1B colors, 120Hz, HDR10+, Dolby Vision, 1216 x 2640 pixels, 19.5:9 ratio (~460 ppi density)",
+      "refreshRate": "120Hz LTPO AMOLED",
+      "processor": "Qualcomm SM8750-AB Snapdragon 8 Elite (3 nm) Octa-core (2x4.32 GHz Oryon V2 Phoenix L & 6x3.53 GHz Oryon V2 Phoenix M) with Adreno 830 GPU",
+      "ram": "12 GB",
+      "storage": "256 GB / 512 GB",
+      "mainCamera": "50 MP, f/1.8, 24mm (wide), 1/1.56\", 1.0µm, PDAF, OIS + 50 MP, f/2.0, 47mm (telephoto), 1/2.75\", PDAF, 2x optical zoom with LED flash, HDR, panorama",
+      "selfieCamera": "32 MP, f/2.4, 21mm (wide), 1/2.74\", 0.8µm, HDR",
+      "battery": "Si/C Li-Ion 5850 mAh",
+      "charging": "80W wired, PD, 100% in 50 min (advertised)",
+      "os": "Android 15, OxygenOS 15 (upgradable to Android 16, OxygenOS 16)",
+      "network": "GSM / CDMA / HSPA / LTE / 5G, Nano-SIM + Nano-SIM, USB Type-C 2.0, OTG",
+      "resolution": "1216 x 2640 pixels, 19.5:9 ratio (~460 ppi density)",
+      "peakBrightness": "1600 nits (peak)",
+      "hdrSupport": "HDR10+, Dolby Vision, 120Hz refresh rate",
+      "dimensions": "150.8 x 71.7 x 8.2 mm, 185g",
+      "buildMaterials": "Glass front (Gorilla Glass 7i), glass back, aluminum frame",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "IP65 dust and water resistant",
+      "stabilization": "OIS (Optical Image Stabilization) on 50MP main sensor + gyro-EIS",
+      "videoRecording": "4K@30/60fps, 1080p@30/60/240fps, gyro-EIS, OIS",
+      "opticsFeatures": "LED flash, HDR, panorama",
+      "frontVideoRecording": "4K@30fps, 1080p@30fps, gyro-EIS",
+      "wirelessCharging": "Not supported (80W wired fast charging)",
+      "wifiBluetooth": "Wi-Fi 7 (802.11be), Bluetooth 6.0, NFC, GPS",
+      "specialHardware": "Plus Key (customizable shortcut button), IR blaster",
+      "biometricsAudio": "Under-display fingerprint sensor, stereo speakers with Dolby Atmos"
+    },
+    "colors": [
+      "Black Velvet",
+      "Pink Satin",
+      "Green Silk"
+    ],
+    "colorImages": {
+      "Black Velvet": "/images/phones/oneplus-13s-main.webp",
+      "Pink Satin": "/images/phones/oneplus-13s-main.webp",
+      "Green Silk": "/images/phones/oneplus-13s-main.webp"
+    },
+    "colorHexes": {
+      "Black Velvet": "#1a1a1a",
+      "Pink Satin": "#f2c4ce",
+      "Green Silk": "#2e5d4b"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ],
+    "images": [
+      "/images/phones/oneplus-13s-main.webp"
+    ],
+    "price": 169999,
+    "metaTitle": "OnePlus 13s Price in Pakistan & Specs",
+    "metaDescription": "OnePlus 13s price in Pakistan starts at Rs. 169,999. Check full specifications (12 GB, 256 GB / 512 GB built-in, 50 MP main camera, Si/C Li-Ion 5850 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "oneplus-15",
+    "name": "OnePlus 15",
+    "brand": "OnePlus",
+    "model": "OnePlus 15 (12GB/256GB)",
+    "pricePKR": 205000,
+    "officialPricePKR": 205000,
+    "marketPriceRangePKR": {
+      "min": 189999,
+      "max": 400000
+    },
+    "variants": [
+      {
+        "id": "op15-12-256",
+        "name": "12GB / 256GB",
+        "ram": "12 GB",
+        "storage": "256 GB",
+        "pricePKR": 205000,
+        "officialPricePKR": 205000,
+        "marketPriceRangePKR": {
+          "min": 205000,
+          "max": 205000
+        }
+      },
+      {
+        "id": "op15-16-512",
+        "name": "16GB / 512GB",
+        "ram": "16 GB",
+        "storage": "512 GB",
+        "pricePKR": 264999,
+        "officialPricePKR": 264999,
+        "marketPriceRangePKR": {
+          "min": 264999,
+          "max": 284999
+        }
+      }
+    ],
+    "releaseDate": "November 2025",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/oneplus-15-main.webp",
+    "tags": [
+      "flagship",
+      "camera",
+      "5g"
+    ],
+    "specs": {
+      "display": "6.78 inches LTPO AMOLED, 1B colors, 165Hz, Dolby Vision, HDR10+, HDR Vivid, 1272 x 2772 pixels, 19.5:9 ratio (~450 ppi density)",
+      "refreshRate": "165Hz LTPO AMOLED",
+      "processor": "Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm) Octa-core (2x4.6 GHz Oryon V3 Phoenix L & 6x3.62 GHz Oryon V3 Phoenix M) with Adreno 840 GPU",
+      "ram": "12 GB / 16 GB",
+      "storage": "256 GB / 512 GB / 1 TB",
+      "mainCamera": "50 MP, f/1.8, 24mm (wide), 1/1.56\", 1.0µm, PDAF, OIS + 50 MP, f/2.8, 85mm (periscope telephoto), 1/2.76\", PDAF, OIS, 3.5x optical zoom + 50 MP, f/2.0, 16mm, 116˚ (ultrawide), 1/2.88\", PDAF with Lumo camera engine, LED flash, HDR, panorama",
+      "selfieCamera": "32 MP, f/2.4, 21mm (wide), 1/2.74\", 0.8µm, HDR",
+      "battery": "Si/C Li-Ion 7300 mAh",
+      "charging": "120W wired, 50% in 15 min, 100% in 40 min (advertised) + 50W wireless + 10W reverse wireless",
+      "os": "Android 16, OxygenOS 16",
+      "network": "GSM / CDMA / HSPA / LTE / 5G, Nano-SIM + Nano-SIM + eSIM (max 2 at a time), USB Type-C 3.2, OTG",
+      "resolution": "1272 x 2772 pixels, 19.5:9 ratio (~450 ppi density)",
+      "peakBrightness": "1800 nits (HBM)",
+      "hdrSupport": "Dolby Vision, HDR10+, HDR Vivid, 165Hz refresh rate",
+      "dimensions": "161.4 x 76.7 x 8.1 mm, 211g",
+      "buildMaterials": "Glass front (Crystal Shield), glass back, aluminum frame",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "IP68/IP69K dust and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)",
+      "stabilization": "OIS (Optical Image Stabilization) on 50MP main + 50MP periscope + gyro-EIS",
+      "videoRecording": "8K@30fps, 4K@30/60/120fps, 1080p@30/60/240fps, gyro-EIS, OIS, Dolby Vision HDR",
+      "opticsFeatures": "Lumo camera engine, LED flash, HDR, panorama",
+      "frontVideoRecording": "4K@30/60fps, 1080p@30fps, gyro-EIS",
+      "wirelessCharging": "50W wireless, 10W reverse wireless (120W wired fast charging)",
+      "wifiBluetooth": "Wi-Fi 7 (802.11be), Bluetooth 6.0, NFC, GPS",
+      "specialHardware": "Plus Key (customizable shortcut button), IR blaster, Lumo camera engine",
+      "biometricsAudio": "Ultrasonic under-display fingerprint sensor, stereo speakers with Dolby Atmos"
+    },
+    "colors": [
+      "Ultra Violet",
+      "Infinite Black",
+      "Sand Storm"
+    ],
+    "colorImages": {
+      "Ultra Violet": "/images/phones/oneplus-15-main.webp",
+      "Infinite Black": "/images/phones/oneplus-15-main.webp",
+      "Sand Storm": "/images/phones/oneplus-15-main.webp"
+    },
+    "colorHexes": {
+      "Infinite Black": "#1a1a1a",
+      "Ultra Violet": "#6b4fa1",
+      "Sand Storm": "#c9b18c"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ],
+    "images": [
+      "/images/phones/oneplus-15-main.webp"
+    ],
+    "price": 205000,
+    "metaTitle": "OnePlus 15 Price in Pakistan & Specs",
+    "metaDescription": "OnePlus 15 price in Pakistan starts at Rs. 205,000. Check full specifications (12 GB / 16 GB, 256 GB / 512 GB / 1 TB built-in, 50 MP main camera, Si/C Li-Ion 7300 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "oneplus-15r",
+    "name": "OnePlus 15R",
+    "brand": "OnePlus",
+    "model": "OnePlus 15R (12GB/256GB)",
+    "pricePKR": 173999,
+    "officialPricePKR": 173999,
+    "marketPriceRangePKR": {
+      "min": 166242,
+      "max": 204999
+    },
+    "variants": [
+      {
+        "id": "op15r-12-256",
+        "name": "12GB / 256GB",
+        "ram": "12 GB",
+        "storage": "256 GB",
+        "pricePKR": 173999,
+        "officialPricePKR": 173999,
+        "marketPriceRangePKR": {
+          "min": 173999,
+          "max": 173999
+        }
+      },
+      {
+        "id": "op15r-12-512",
+        "name": "12GB / 512GB",
+        "ram": "12 GB",
+        "storage": "512 GB",
+        "pricePKR": 194699,
+        "officialPricePKR": 194699,
+        "marketPriceRangePKR": {
+          "min": 194699,
+          "max": 204999
+        }
+      }
+    ],
+    "releaseDate": "December 2025",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/oneplus-15r-main.webp",
+    "tags": [
+      "flagship",
+      "gaming",
+      "5g"
+    ],
+    "specs": {
+      "display": "6.83 inches AMOLED, 1B colors, 165Hz, Dolby Vision, HDR10+, HDR Vivid, 1272 x 2800 pixels, 19.5:9 ratio (~450 ppi density)",
+      "refreshRate": "165Hz AMOLED",
+      "processor": "Qualcomm SM8845 Snapdragon 8 Gen 5 (3 nm) Octa-core with Adreno 829 GPU",
+      "ram": "12 GB",
+      "storage": "256 GB / 512 GB",
+      "mainCamera": "50 MP, f/1.8, 24mm (wide), 1/1.56\", 1.0µm, PDAF, OIS + 8 MP, f/2.2, 16mm, 112˚ (ultrawide), 1/4.0\", 1.12µm with color spectrum sensor, LED flash, HDR, panorama",
+      "selfieCamera": "32 MP, f/2.4, 21mm (wide), 1/2.74\", 0.8µm, HDR",
+      "battery": "Si/C Li-Ion 7400 mAh",
+      "charging": "80W wired, PD, 100% in 55 min (advertised)",
+      "os": "Android 16, OxygenOS 16",
+      "network": "GSM / CDMA / HSPA / LTE / 5G, Nano-SIM + Nano-SIM + eSIM (max 2 at a time), USB Type-C 2.0, OTG",
+      "resolution": "1272 x 2800 pixels, 19.5:9 ratio (~450 ppi density)",
+      "peakBrightness": "3600 nits (peak)",
+      "hdrSupport": "Dolby Vision, HDR10+, HDR Vivid, 165Hz refresh rate",
+      "dimensions": "163.4 x 77.0 x 8.1 mm, 213g",
+      "buildMaterials": "Glass front (Gorilla Glass 7i), glass back or glass-fiber reinforced plastic back, aluminum frame",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "IP68/IP69K dust and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)",
+      "stabilization": "OIS (Optical Image Stabilization) on 50MP main sensor + gyro-EIS",
+      "videoRecording": "4K@30/60/120fps, 1080p@30/60/120/240fps, gyro-EIS, OIS",
+      "opticsFeatures": "Color spectrum sensor, LED flash, HDR, panorama",
+      "frontVideoRecording": "4K@30/60fps, 1080p@30fps, gyro-EIS",
+      "wirelessCharging": "Not supported (80W wired fast charging)",
+      "wifiBluetooth": "Wi-Fi 7 (802.11be), Bluetooth 6.0, NFC, GPS",
+      "specialHardware": "Plus Key (customizable shortcut button), IR blaster",
+      "biometricsAudio": "Under-display fingerprint sensor, stereo speakers with Dolby Atmos"
+    },
+    "colors": [
+      "Charcoal Black",
+      "Mint Breeze",
+      "Electric Violet"
+    ],
+    "colorImages": {
+      "Charcoal Black": "/images/phones/oneplus-15r-main.webp",
+      "Mint Breeze": "/images/phones/oneplus-15r-main.webp",
+      "Electric Violet": "/images/phones/oneplus-15r-main.webp"
+    },
+    "colorHexes": {
+      "Charcoal Black": "#1a1a1a",
+      "Mint Breeze": "#b8e6d5",
+      "Electric Violet": "#7b5fc7"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ],
+    "images": [
+      "/images/phones/oneplus-15r-main.webp"
+    ],
+    "price": 173999,
+    "metaTitle": "OnePlus 15R Price in Pakistan & Specs",
+    "metaDescription": "OnePlus 15R price in Pakistan starts at Rs. 173,999. Check full specifications (12 GB, 256 GB / 512 GB built-in, 50 MP main camera, Si/C Li-Ion 7400 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "oneplus-open",
+    "name": "OnePlus Open",
+    "brand": "OnePlus",
+    "model": "OnePlus Open (16GB/512GB)",
+    "pricePKR": 250000,
+    "officialPricePKR": 250000,
+    "marketPriceRangePKR": {
+      "min": 250000,
+      "max": 490999
+    },
+    "variants": [
+      {
+        "id": "opopen-16-512",
+        "name": "16GB / 512GB",
+        "ram": "16 GB",
+        "storage": "512 GB",
+        "pricePKR": 250000,
+        "officialPricePKR": 250000,
+        "marketPriceRangePKR": {
+          "min": 250000,
+          "max": 250000
+        }
+      }
+    ],
+    "releaseDate": "October 2023",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/oneplus-open-main.webp",
+    "tags": [
+      "flagship",
+      "camera",
+      "5g"
+    ],
+    "specs": {
+      "display": "7.82 inches Foldable LTPO3 Flexi-fluid AMOLED, 1B colors, 120Hz, Dolby Vision, 2268 x 2440 pixels + 6.31 inches LTPO3 Flexi-fluid AMOLED cover display, 120Hz, 1116 x 2484 pixels",
+      "refreshRate": "120Hz Foldable LTPO3 AMOLED",
+      "processor": "Qualcomm SM8550-AB Snapdragon 8 Gen 2 (4 nm) Octa-core (1x3.2 GHz Cortex-X3 & 2x2.8 GHz Cortex-A715 & 2x2.8 GHz Cortex-A710 & 3x2.0 GHz Cortex-A510) with Adreno 740 GPU",
+      "ram": "16 GB",
+      "storage": "512 GB",
+      "mainCamera": "48 MP, f/1.7, 24mm (wide), 1/1.43\", 1.12µm, multi-directional PDAF, OIS + 64 MP, f/2.6, 70mm (periscope telephoto), 1/2.0\", 0.7µm, PDAF, OIS, 3x optical zoom + 48 MP, f/2.2, 14mm, 114˚ (ultrawide), 1/2.0\", AF with Hasselblad Color Calibration, LED flash, HDR, panorama",
+      "selfieCamera": "Cover camera: 20 MP, f/2.2, 22mm (wide), 1/3.4\", 0.8µm / Inner camera: 32 MP, f/2.4, 22mm (wide), 1/3.14\", 0.7µm",
+      "battery": "Li-Po 4805 mAh",
+      "charging": "67W wired, PD, 100% in 42 min (advertised)",
+      "os": "Android 13, OxygenOS 13.2 (upgradable to Android 16, OxygenOS 16)",
+      "network": "GSM / CDMA / HSPA / LTE / 5G, Nano-SIM + Nano-SIM, USB Type-C 3.1, OTG",
+      "resolution": "2268 x 2440 pixels (main) / 1116 x 2484 pixels (cover)",
+      "peakBrightness": "2800 nits (peak)",
+      "hdrSupport": "Dolby Vision, 120Hz refresh rate",
+      "dimensions": "Unfolded: 153.4 x 143.1 x 5.8 mm / Folded: 153.4 x 73.3 x 11.7 mm, 239g",
+      "buildMaterials": "Glass front (Ceramic Guard, folded), plastic front (unfolded), glass back or eco leather back, aluminum frame",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "IPX4 splash resistant",
+      "stabilization": "OIS (Optical Image Stabilization) on 48MP main + 64MP periscope + gyro-EIS",
+      "videoRecording": "4K@30/60fps, 1080p@30/60/240fps, gyro-EIS, OIS, Dolby Vision HDR",
+      "opticsFeatures": "Hasselblad Color Calibration, LED flash, HDR, panorama",
+      "frontVideoRecording": "1080p@30fps, gyro-EIS",
+      "wirelessCharging": "Not supported (67W wired fast charging)",
+      "wifiBluetooth": "Wi-Fi 7 (802.11be), Bluetooth 5.3, NFC, GPS",
+      "specialHardware": "Alert slider, Hasselblad cameras, Flexi-fluid hinge",
+      "biometricsAudio": "Side-mounted fingerprint sensor, stereo speakers with Dolby Atmos"
+    },
+    "colors": [
+      "Voyager Black",
+      "Emerald Dusk"
+    ],
+    "colorImages": {
+      "Voyager Black": "/images/phones/oneplus-open-main.webp",
+      "Emerald Dusk": "/images/phones/oneplus-open-main.webp"
+    },
+    "colorHexes": {
+      "Emerald Dusk": "#1e4d3b",
+      "Voyager Black": "#1a1a1a"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ],
+    "images": [
+      "/images/phones/oneplus-open-main.webp"
+    ],
+    "price": 250000,
+    "metaTitle": "OnePlus Open Price in Pakistan & Specs",
+    "metaDescription": "OnePlus Open price in Pakistan starts at Rs. 250,000. Check full specifications (16 GB, 512 GB built-in, 48 MP main camera, Li-Po 4805 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "oneplus-10t",
+    "name": "OnePlus 10T",
+    "brand": "OnePlus",
+    "model": "OnePlus 10T (8GB/128GB)",
+    "pricePKR": 121999,
+    "officialPricePKR": 121999,
+    "marketPriceRangePKR": {
+      "min": 115999,
+      "max": 154999
+    },
+    "variants": [
+      {
+        "id": "op10t-8-128",
+        "name": "8GB / 128GB",
+        "ram": "8 GB",
+        "storage": "128 GB",
+        "pricePKR": 121999,
+        "officialPricePKR": 121999,
+        "marketPriceRangePKR": {
+          "min": 121999,
+          "max": 121999
+        }
+      },
+      {
+        "id": "op10t-12-256",
+        "name": "12GB / 256GB",
+        "ram": "12 GB",
+        "storage": "256 GB",
+        "pricePKR": 127999,
+        "officialPricePKR": 127999,
+        "marketPriceRangePKR": {
+          "min": 127999,
+          "max": 127999
+        }
+      },
+      {
+        "id": "op10t-16-256",
+        "name": "16GB / 256GB",
+        "ram": "16 GB",
+        "storage": "256 GB",
+        "pricePKR": 134999,
+        "officialPricePKR": 134999,
+        "marketPriceRangePKR": {
+          "min": 134999,
+          "max": 134999
+        }
+      }
+    ],
+    "releaseDate": "August 2022",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/oneplus-10t-main.webp",
+    "tags": [
+      "flagship",
+      "gaming",
+      "5g"
+    ],
+    "specs": {
+      "display": "6.7 inches Fluid AMOLED, 1B colors, 120Hz, HDR10+, 1080 x 2412 pixels, 20.1:9 ratio (~394 ppi density)",
+      "refreshRate": "120Hz Fluid AMOLED",
+      "processor": "Qualcomm SM8475 Snapdragon 8+ Gen 1 (4 nm) Octa-core (1x3.19 GHz Cortex-X2 & 3x2.75 GHz Cortex-A710 & 4x1.80 GHz Cortex-A510) with Adreno 730 GPU",
+      "ram": "8 GB / 12 GB / 16 GB",
+      "storage": "128 GB / 256 GB",
+      "mainCamera": "50 MP, f/1.8, 24mm (wide), 1/1.56\", 1.0µm, PDAF, OIS + 8 MP, f/2.2, 16mm, 120˚ (ultrawide), 1/4.0\", 1.12µm + 2 MP, f/2.4, (macro) with LED flash, HDR, panorama",
+      "selfieCamera": "16 MP, f/2.4, 24mm (wide), 1/3.09\", 1.0µm, HDR",
+      "battery": "Li-Po 4800 mAh",
+      "charging": "150W wired, PD, 100% in 19 min (advertised)",
+      "os": "Android 12, OxygenOS 12.1 (upgradable to Android 14, OxygenOS 14)",
+      "network": "GSM / CDMA / HSPA / LTE / 5G, Nano-SIM + Nano-SIM, USB Type-C 2.0, OTG",
+      "resolution": "1080 x 2412 pixels, 20.1:9 ratio (~394 ppi density)",
+      "peakBrightness": "950 nits (peak)",
+      "hdrSupport": "HDR10+, 120Hz refresh rate",
+      "dimensions": "163.0 x 75.4 x 8.8 mm, 203.5g",
+      "buildMaterials": "Glass front (Gorilla Glass 5), glass back (Gorilla Glass 5), plastic frame",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "Not specified",
+      "stabilization": "OIS (Optical Image Stabilization) on 50MP main sensor + gyro-EIS",
+      "videoRecording": "4K@30/60fps, 1080p@30/60/240fps, gyro-EIS, OIS",
+      "opticsFeatures": "LED flash, HDR, panorama",
+      "frontVideoRecording": "1080p@30fps, gyro-EIS",
+      "wirelessCharging": "Not supported (150W wired fast charging)",
+      "wifiBluetooth": "Wi-Fi 6 (802.11ax), Bluetooth 5.2, NFC, GPS",
+      "specialHardware": "No alert slider, vapor chamber cooling",
+      "biometricsAudio": "Under-display fingerprint sensor, stereo speakers"
+    },
+    "colors": [
+      "Jade Green",
+      "Moonstone Black"
+    ],
+    "colorImages": {
+      "Jade Green": "/images/phones/oneplus-10t-main.webp",
+      "Moonstone Black": "/images/phones/oneplus-10t-main.webp"
+    },
+    "colorHexes": {
+      "Moonstone Black": "#1a1a1a",
+      "Jade Green": "#1e5c46"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ],
+    "images": [
+      "/images/phones/oneplus-10t-main.webp"
+    ],
+    "price": 121999,
+    "metaTitle": "OnePlus 10T Price in Pakistan & Specs",
+    "metaDescription": "OnePlus 10T price in Pakistan starts at Rs. 121,999. Check full specifications (8 GB / 12 GB / 16 GB, 128 GB / 256 GB built-in, 50 MP main camera, Li-Po 4800 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "oneplus-nord-3",
+    "name": "OnePlus Nord 3 5G",
+    "brand": "OnePlus",
+    "model": "OnePlus Nord 3 5G (8GB/128GB)",
+    "pricePKR": 87400,
+    "officialPricePKR": 87400,
+    "marketPriceRangePKR": {
+      "min": 86616,
+      "max": 126000
+    },
+    "variants": [
+      {
+        "id": "opn3-8-128",
+        "name": "8GB / 128GB",
+        "ram": "8 GB",
+        "storage": "128 GB",
+        "pricePKR": 87400,
+        "officialPricePKR": 87400,
+        "marketPriceRangePKR": {
+          "min": 87400,
+          "max": 87400
+        }
+      },
+      {
+        "id": "opn3-16-256",
+        "name": "16GB / 256GB",
+        "ram": "16 GB",
+        "storage": "256 GB",
+        "pricePKR": 103626,
+        "officialPricePKR": 103626,
+        "marketPriceRangePKR": {
+          "min": 103626,
+          "max": 126000
+        }
+      }
+    ],
+    "releaseDate": "July 2023",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/oneplus-nord-3-main.webp",
+    "tags": [
+      "camera",
+      "gaming",
+      "5g"
+    ],
+    "specs": {
+      "display": "6.74 inches Fluid AMOLED, 1B colors, 120Hz, HDR10+, 1240 x 2772 pixels, 20:9 ratio (~451 ppi density)",
+      "refreshRate": "120Hz Fluid AMOLED",
+      "processor": "Mediatek Dimensity 9000 (4 nm) Octa-core (1x3.05 GHz Cortex-X2 & 3x2.85 GHz Cortex-A710 & 4x1.80 GHz Cortex-A510) with Mali-G710 MC10 GPU",
+      "ram": "8 GB / 16 GB",
+      "storage": "128 GB / 256 GB",
+      "mainCamera": "50 MP, f/1.8, 24mm (wide), 1/1.56\", 1.0µm, PDAF, OIS + 8 MP, f/2.2, 16mm, 120˚ (ultrawide), 1/4.0\", 1.12µm + 2 MP, f/2.4, (macro) with LED flash, HDR, panorama",
+      "selfieCamera": "16 MP, f/2.4, 24mm (wide), 1/3.09\", 1.0µm, HDR",
+      "battery": "Li-Po 5000 mAh",
+      "charging": "80W wired, PD, 100% in 31 min (advertised)",
+      "os": "Android 13, OxygenOS 13.1 (upgradable to Android 15, OxygenOS 15)",
+      "network": "GSM / HSPA / LTE / 5G, Nano-SIM + Nano-SIM, USB Type-C 2.0, OTG",
+      "resolution": "1240 x 2772 pixels, 20:9 ratio (~451 ppi density)",
+      "peakBrightness": "1450 nits (peak)",
+      "hdrSupport": "HDR10+, 120Hz refresh rate",
+      "dimensions": "162.6 x 75.1 x 8.2 mm, 193.5g",
+      "buildMaterials": "Glass front (Gorilla Glass 5), glass back (Gorilla Glass 5), plastic frame",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "IP50 dust and splash resistant",
+      "stabilization": "OIS (Optical Image Stabilization) on 50MP main sensor + gyro-EIS",
+      "videoRecording": "4K@30/60fps, 1080p@30/60/240fps, gyro-EIS, OIS",
+      "opticsFeatures": "LED flash, HDR, panorama",
+      "frontVideoRecording": "1080p@30fps, gyro-EIS",
+      "wirelessCharging": "Not supported (80W wired fast charging)",
+      "wifiBluetooth": "Wi-Fi 6 (802.11ax), Bluetooth 5.3, NFC, GPS",
+      "specialHardware": "Alert slider, IR blaster",
+      "biometricsAudio": "Under-display fingerprint sensor, stereo speakers"
+    },
+    "colors": [
+      "Misty Green",
+      "Tempest Gray"
+    ],
+    "colorImages": {
+      "Misty Green": "/images/phones/oneplus-nord-3-main.webp",
+      "Tempest Gray": "/images/phones/oneplus-nord-3-main.webp"
+    },
+    "colorHexes": {
+      "Tempest Gray": "#4a4a4a",
+      "Misty Green": "#9db8a6"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ],
+    "images": [
+      "/images/phones/oneplus-nord-3-main.webp"
+    ],
+    "price": 87400,
+    "metaTitle": "OnePlus Nord 3 5G Price in Pakistan & Specs",
+    "metaDescription": "OnePlus Nord 3 5G price in Pakistan starts at Rs. 87,400. Check full specifications (8 GB / 16 GB, 128 GB / 256 GB built-in, 50 MP main camera, Li-Po 5000 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "oneplus-nord-4",
+    "name": "OnePlus Nord 4",
+    "brand": "OnePlus",
+    "model": "OnePlus Nord 4 (8GB/128GB)",
+    "pricePKR": 95999,
+    "officialPricePKR": 95999,
+    "marketPriceRangePKR": {
+      "min": 92512,
+      "max": 129999
+    },
+    "variants": [
+      {
+        "id": "opn4-8-128",
+        "name": "8GB / 128GB",
+        "ram": "8 GB",
+        "storage": "128 GB",
+        "pricePKR": 95999,
+        "officialPricePKR": 95999,
+        "marketPriceRangePKR": {
+          "min": 95999,
+          "max": 99999
+        }
+      },
+      {
+        "id": "opn4-8-256",
+        "name": "8GB / 256GB",
+        "ram": "8 GB",
+        "storage": "256 GB",
+        "pricePKR": 114999,
+        "officialPricePKR": 114999,
+        "marketPriceRangePKR": {
+          "min": 114999,
+          "max": 114999
+        }
+      },
+      {
+        "id": "opn4-12-256",
+        "name": "12GB / 256GB",
+        "ram": "12 GB",
+        "storage": "256 GB",
+        "pricePKR": 121999,
+        "officialPricePKR": 121999,
+        "marketPriceRangePKR": {
+          "min": 121999,
+          "max": 121999
+        }
+      },
+      {
+        "id": "opn4-16-512",
+        "name": "16GB / 512GB",
+        "ram": "16 GB",
+        "storage": "512 GB",
+        "pricePKR": 129999,
+        "officialPricePKR": 129999,
+        "marketPriceRangePKR": {
+          "min": 129999,
+          "max": 129999
+        }
+      }
+    ],
+    "releaseDate": "July 2024",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/oneplus-nord-4-main.webp",
+    "tags": [
+      "camera",
+      "gaming",
+      "5g"
+    ],
+    "specs": {
+      "display": "6.74 inches Fluid AMOLED, 1B colors, 120Hz, HDR10+, 1240 x 2772 pixels, 20:9 ratio (~451 ppi density)",
+      "refreshRate": "120Hz Fluid AMOLED",
+      "processor": "Qualcomm SM7550-AB Snapdragon 7+ Gen 3 (4 nm) Octa-core (1x2.8 GHz Cortex-X4 & 4x2.6 GHz Cortex-A720 & 3x1.9 GHz Cortex-A520) with Adreno 732 GPU",
+      "ram": "8 GB / 12 GB / 16 GB",
+      "storage": "128 GB / 256 GB / 512 GB",
+      "mainCamera": "50 MP, f/1.8, 24mm (wide), 1/1.95\", 0.8µm, PDAF, OIS + 8 MP, f/2.2, 16mm, 112˚ (ultrawide), 1/4.0\", 1.12µm with LED flash, HDR, panorama",
+      "selfieCamera": "16 MP, f/2.4, 24mm (wide), 1/3.09\", 1.0µm, HDR",
+      "battery": "Li-Po 5500 mAh",
+      "charging": "100W wired, PD, 100% in 28 min (advertised)",
+      "os": "Android 14, OxygenOS 14.1 (upgradable to Android 16, OxygenOS 16)",
+      "network": "GSM / HSPA / LTE / 5G, Nano-SIM + Nano-SIM, USB Type-C 2.0, OTG",
+      "resolution": "1240 x 2772 pixels, 20:9 ratio (~451 ppi density)",
+      "peakBrightness": "2150 nits (peak)",
+      "hdrSupport": "HDR10+, 120Hz refresh rate",
+      "dimensions": "162.6 x 75.0 x 8.0 mm, 199.5g",
+      "buildMaterials": "Glass front, aluminum frame, aluminum back (metal unibody)",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "IP65 dust and water resistant",
+      "stabilization": "OIS (Optical Image Stabilization) on 50MP main sensor + gyro-EIS",
+      "videoRecording": "4K@30/60fps, 1080p@30/60/240fps, gyro-EIS, OIS",
+      "opticsFeatures": "LED flash, HDR, panorama",
+      "frontVideoRecording": "1080p@30fps, gyro-EIS",
+      "wirelessCharging": "Not supported (100W wired fast charging)",
+      "wifiBluetooth": "Wi-Fi 6 (802.11ax), Bluetooth 5.4, NFC, GPS",
+      "specialHardware": "Alert slider, Aqua Touch display",
+      "biometricsAudio": "Under-display fingerprint sensor, stereo speakers"
+    },
+    "colors": [
+      "Mercurial Silver",
+      "Obsidian Midnight",
+      "Oasis Green"
+    ],
+    "colorImages": {
+      "Mercurial Silver": "/images/phones/oneplus-nord-4-main.webp",
+      "Obsidian Midnight": "/images/phones/oneplus-nord-4-main.webp",
+      "Oasis Green": "/images/phones/oneplus-nord-4-main.webp"
+    },
+    "colorHexes": {
+      "Obsidian Midnight": "#1a1a1a",
+      "Mercurial Silver": "#c0c0c0",
+      "Oasis Green": "#3f7d6b"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ],
+    "images": [
+      "/images/phones/oneplus-nord-4-main.webp"
+    ],
+    "price": 95999,
+    "metaTitle": "OnePlus Nord 4 Price in Pakistan & Specs",
+    "metaDescription": "OnePlus Nord 4 price in Pakistan starts at Rs. 95,999. Check full specifications (8 GB / 12 GB / 16 GB, 128 GB / 256 GB / 512 GB built-in, 50 MP main camera, Li-Po 5500 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "oneplus-nord-5",
+    "name": "OnePlus Nord 5",
+    "brand": "OnePlus",
+    "model": "OnePlus Nord 5 (8GB/256GB)",
+    "pricePKR": 121999,
+    "officialPricePKR": 121999,
+    "marketPriceRangePKR": {
+      "min": 121999,
+      "max": 137999
+    },
+    "variants": [
+      {
+        "id": "opn5-8-256",
+        "name": "8GB / 256GB",
+        "ram": "8 GB",
+        "storage": "256 GB",
+        "pricePKR": 121999,
+        "officialPricePKR": 121999,
+        "marketPriceRangePKR": {
+          "min": 121999,
+          "max": 121999
+        }
+      },
+      {
+        "id": "opn5-12-256",
+        "name": "12GB / 256GB",
+        "ram": "12 GB",
+        "storage": "256 GB",
+        "pricePKR": 127999,
+        "officialPricePKR": 127999,
+        "marketPriceRangePKR": {
+          "min": 127999,
+          "max": 127999
+        }
+      },
+      {
+        "id": "opn5-12-512",
+        "name": "12GB / 512GB",
+        "ram": "12 GB",
+        "storage": "512 GB",
+        "pricePKR": 137999,
+        "officialPricePKR": 137999,
+        "marketPriceRangePKR": {
+          "min": 137999,
+          "max": 137999
+        }
+      }
+    ],
+    "releaseDate": "July 2025",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/oneplus-nord-5-main.webp",
+    "tags": [
+      "gaming",
+      "camera",
+      "5g"
+    ],
+    "specs": {
+      "display": "6.83 inches Swift AMOLED, 1B colors, 144Hz, HDR10+, 1272 x 2800 pixels, 19.5:9 ratio (~450 ppi density)",
+      "refreshRate": "144Hz Swift AMOLED",
+      "processor": "Qualcomm SM8635 Snapdragon 8s Gen 3 (4 nm) Octa-core (1x3.0 GHz Cortex-X4 & 4x2.8 GHz Cortex-A720 & 3x2.0 GHz Cortex-A520) with Adreno 735 GPU",
+      "ram": "8 GB / 12 GB",
+      "storage": "256 GB / 512 GB",
+      "mainCamera": "50 MP, f/1.8, 24mm (wide), 1/1.56\", 1.0µm, PDAF, OIS + 8 MP, f/2.2, 16mm, 116˚ (ultrawide), 1/4.0\", 1.12µm, AF with LED flash, HDR, panorama",
+      "selfieCamera": "50 MP, f/2.0, 21mm (wide), 1/2.76\", 0.64µm, AF, HDR",
+      "battery": "Si/C Li-Ion 6800 mAh (India/Pakistan import variant; global variant 5200 mAh)",
+      "charging": "80W wired, PD, 100% in 54 min (advertised) + 5W reverse wired + bypass charging",
+      "os": "Android 15, OxygenOS 15 (upgradable to Android 16, OxygenOS 16)",
+      "network": "GSM / HSPA / LTE / 5G, Nano-SIM + Nano-SIM, USB Type-C 2.0, OTG",
+      "resolution": "1272 x 2800 pixels, 19.5:9 ratio (~450 ppi density)",
+      "peakBrightness": "1800 nits (peak)",
+      "hdrSupport": "HDR10+, 144Hz refresh rate",
+      "dimensions": "163.4 x 77.0 x 8.0 mm, 211g",
+      "buildMaterials": "Glass front (Gorilla Glass 7i), plastic frame, glass back",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "IP65 dust and water resistant",
+      "stabilization": "OIS (Optical Image Stabilization) on 50MP main sensor + gyro-EIS",
+      "videoRecording": "4K@30/60fps, 1080p@30/60/120/240fps, gyro-EIS, OIS",
+      "opticsFeatures": "LED flash, HDR, panorama",
+      "frontVideoRecording": "4K@30/60fps, 1080p@30fps, gyro-EIS",
+      "wirelessCharging": "Not supported (80W wired fast charging)",
+      "wifiBluetooth": "Wi-Fi 6 (802.11ax), Bluetooth 5.4, NFC, GPS",
+      "specialHardware": "Plus Key (customizable shortcut button), IR blaster, bypass charging",
+      "biometricsAudio": "Under-display fingerprint sensor, stereo speakers"
+    },
+    "colors": [
+      "Dry Ice",
+      "Marble Sands",
+      "Phantom Grey"
+    ],
+    "colorImages": {
+      "Dry Ice": "/images/phones/oneplus-nord-5-main.webp",
+      "Marble Sands": "/images/phones/oneplus-nord-5-main.webp",
+      "Phantom Grey": "/images/phones/oneplus-nord-5-main.webp"
+    },
+    "colorHexes": {
+      "Dry Ice": "#b8d4e8",
+      "Marble Sands": "#d8cfc0",
+      "Phantom Grey": "#3a3a3a"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ],
+    "images": [
+      "/images/phones/oneplus-nord-5-main.webp"
+    ],
+    "price": 121999,
+    "metaTitle": "OnePlus Nord 5 Price in Pakistan & Specs",
+    "metaDescription": "OnePlus Nord 5 price in Pakistan starts at Rs. 121,999. Check full specifications (8 GB / 12 GB, 256 GB / 512 GB built-in, 50 MP main camera, Si/C Li-Ion 6800 mAh (India/Pakistan import variant; global variant 5200 mAh)), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "oneplus-nord-2t",
+    "name": "OnePlus Nord 2T",
+    "brand": "OnePlus",
+    "model": "OnePlus Nord 2T (8GB/128GB)",
+    "pricePKR": 79999,
+    "officialPricePKR": 79999,
+    "marketPriceRangePKR": {
+      "min": 79999,
+      "max": 99176
+    },
+    "variants": [
+      {
+        "id": "opn2t-8-128",
+        "name": "8GB / 128GB",
+        "ram": "8 GB",
+        "storage": "128 GB",
+        "pricePKR": 79999,
+        "officialPricePKR": 79999,
+        "marketPriceRangePKR": {
+          "min": 79999,
+          "max": 79999
+        }
+      },
+      {
+        "id": "opn2t-12-256",
+        "name": "12GB / 256GB",
+        "ram": "12 GB",
+        "storage": "256 GB",
+        "pricePKR": 94999,
+        "officialPricePKR": 94999,
+        "marketPriceRangePKR": {
+          "min": 94999,
+          "max": 94999
+        }
+      }
+    ],
+    "releaseDate": "May 2022",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/oneplus-nord-2t-main.webp",
+    "tags": [
+      "camera",
+      "5g",
+      "budget"
+    ],
+    "specs": {
+      "display": "6.43 inches Fluid AMOLED, 90Hz, HDR10+, 1080 x 2400 pixels, 20:9 ratio (~409 ppi density)",
+      "refreshRate": "90Hz Fluid AMOLED",
+      "processor": "Mediatek Dimensity 1300 (6 nm) Octa-core (1x3.0 GHz Cortex-A78 & 3x2.6 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55) with Mali-G77 MC9 GPU",
+      "ram": "8 GB / 12 GB",
+      "storage": "128 GB / 256 GB",
+      "mainCamera": "50 MP, f/1.8, 24mm (wide), 1/1.56\", 1.0µm, PDAF, OIS + 8 MP, f/2.2, 16mm, 120˚ (ultrawide), 1/4.0\", 1.12µm + 2 MP, f/2.4, (monochrome) with dual-LED flash, HDR, panorama",
+      "selfieCamera": "32 MP, f/2.4, (wide), 1/2.74\", 0.8µm, HDR",
+      "battery": "Li-Po 4500 mAh",
+      "charging": "80W wired, PD, 100% in 27 min (advertised)",
+      "os": "Android 12, OxygenOS 12.1 (upgradable to Android 14, OxygenOS 14)",
+      "network": "GSM / HSPA / LTE / 5G, Nano-SIM + Nano-SIM, USB Type-C 2.0, OTG",
+      "resolution": "1080 x 2400 pixels, 20:9 ratio (~409 ppi density)",
+      "peakBrightness": "Not specified",
+      "hdrSupport": "HDR10+, 90Hz refresh rate",
+      "dimensions": "159.1 x 73.2 x 8.2 mm, 190g",
+      "buildMaterials": "Glass front (Gorilla Glass 5), glass back (Gorilla Glass 5), plastic frame",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "Not specified",
+      "stabilization": "OIS (Optical Image Stabilization) on 50MP main sensor + gyro-EIS",
+      "videoRecording": "4K@30fps, 1080p@30/60/240fps, gyro-EIS, OIS",
+      "opticsFeatures": "Dual-LED flash, HDR, panorama",
+      "frontVideoRecording": "1080p@30fps, gyro-EIS",
+      "wirelessCharging": "Not supported (80W wired fast charging)",
+      "wifiBluetooth": "Wi-Fi 6 (802.11ax), Bluetooth 5.2, NFC, GPS",
+      "specialHardware": "Alert slider",
+      "biometricsAudio": "Under-display fingerprint sensor, stereo speakers"
+    },
+    "colors": [
+      "Jade Fog",
+      "Gray Shadow"
+    ],
+    "colorImages": {
+      "Jade Fog": "/images/phones/oneplus-nord-2t-main.webp",
+      "Gray Shadow": "/images/phones/oneplus-nord-2t-gray-shadow.webp"
+    },
+    "colorHexes": {
+      "Gray Shadow": "#4a4a4a",
+      "Jade Fog": "#a8c8b8"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ],
+    "images": [
+      "/images/phones/oneplus-nord-2t-main.webp",
+      "/images/phones/oneplus-nord-2t-gray-shadow.webp"
+    ],
+    "price": 79999,
+    "metaTitle": "OnePlus Nord 2T Price in Pakistan & Specs",
+    "metaDescription": "OnePlus Nord 2T price in Pakistan starts at Rs. 79,999. Check full specifications (8 GB / 12 GB, 128 GB / 256 GB built-in, 50 MP main camera, Li-Po 4500 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "oneplus-nord-ce-3",
+    "name": "OnePlus Nord CE 3 5G",
+    "brand": "OnePlus",
+    "model": "OnePlus Nord CE 3 5G (8GB/128GB)",
+    "pricePKR": 64999,
+    "officialPricePKR": 64999,
+    "marketPriceRangePKR": {
+      "min": 64999,
+      "max": 99145
+    },
+    "variants": [
+      {
+        "id": "opnce3-8-128",
+        "name": "8GB / 128GB",
+        "ram": "8 GB",
+        "storage": "128 GB",
+        "pricePKR": 64999,
+        "officialPricePKR": 64999,
+        "marketPriceRangePKR": {
+          "min": 64999,
+          "max": 64999
+        }
+      },
+      {
+        "id": "opnce3-12-256",
+        "name": "12GB / 256GB",
+        "ram": "12 GB",
+        "storage": "256 GB",
+        "pricePKR": 83999,
+        "officialPricePKR": 83999,
+        "marketPriceRangePKR": {
+          "min": 83999,
+          "max": 83999
+        }
+      }
+    ],
+    "releaseDate": "July 2023",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/oneplus-nord-ce-3-main.webp",
+    "tags": [
+      "budget",
+      "camera",
+      "5g"
+    ],
+    "specs": {
+      "display": "6.7 inches Fluid AMOLED, 120Hz, HDR10+, 1080 x 2412 pixels, 20.1:9 ratio (~394 ppi density)",
+      "refreshRate": "120Hz Fluid AMOLED",
+      "processor": "Qualcomm SM7325-AE Snapdragon 782G 5G (6 nm) Octa-core (1x2.7 GHz Cortex-A78 & 3x2.4 GHz Cortex-A78 & 4x1.8 GHz Cortex-A55) with Adreno 642L GPU",
+      "ram": "8 GB / 12 GB",
+      "storage": "128 GB / 256 GB",
+      "mainCamera": "50 MP, f/1.8, 24mm (wide), 1/1.56\", 1.0µm, PDAF, OIS + 8 MP, f/2.2, 16mm, 112˚ (ultrawide), 1/4.0\", 1.12µm + 2 MP, f/2.4, (macro) with LED flash, HDR, panorama",
+      "selfieCamera": "16 MP, f/2.4, 24mm (wide), 1/3.09\", 1.0µm, HDR",
+      "battery": "Li-Po 5000 mAh",
+      "charging": "80W wired, PD, 100% in 30 min (advertised)",
+      "os": "Android 13, OxygenOS 13.1 (upgradable to Android 15, OxygenOS 15)",
+      "network": "GSM / HSPA / LTE / 5G, Nano-SIM + Nano-SIM, USB Type-C 2.0, OTG",
+      "resolution": "1080 x 2412 pixels, 20.1:9 ratio (~394 ppi density)",
+      "peakBrightness": "950 nits (peak)",
+      "hdrSupport": "HDR10+, 120Hz refresh rate",
+      "dimensions": "162.7 x 75.5 x 8.2 mm, 184g",
+      "buildMaterials": "Glass front, plastic frame, plastic back",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "Not specified",
+      "stabilization": "OIS (Optical Image Stabilization) on 50MP main sensor + gyro-EIS",
+      "videoRecording": "4K@30fps, 1080p@30/60/240fps, gyro-EIS, OIS",
+      "opticsFeatures": "LED flash, HDR, panorama",
+      "frontVideoRecording": "1080p@30fps, gyro-EIS",
+      "wirelessCharging": "Not supported (80W wired fast charging)",
+      "wifiBluetooth": "Wi-Fi 6 (802.11ax), Bluetooth 5.2, NFC, GPS",
+      "specialHardware": "IR blaster",
+      "biometricsAudio": "Side-mounted fingerprint sensor, stereo speakers"
+    },
+    "colors": [
+      "Aqua Surge",
+      "Gray Shimmer"
+    ],
+    "colorImages": {
+      "Aqua Surge": "/images/phones/oneplus-nord-ce-3-main.webp",
+      "Gray Shimmer": "/images/phones/oneplus-nord-ce-3-main.webp"
+    },
+    "colorHexes": {
+      "Aqua Surge": "#4db8c8",
+      "Gray Shimmer": "#8a8a8a"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ],
+    "images": [
+      "/images/phones/oneplus-nord-ce-3-main.webp"
+    ],
+    "price": 64999,
+    "metaTitle": "OnePlus Nord CE 3 5G Price in Pakistan & Specs",
+    "metaDescription": "OnePlus Nord CE 3 5G price in Pakistan starts at Rs. 64,999. Check full specifications (8 GB / 12 GB, 128 GB / 256 GB built-in, 50 MP main camera, Li-Po 5000 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "oneplus-nord-ce-3-lite",
+    "name": "OnePlus Nord CE 3 Lite 5G",
+    "brand": "OnePlus",
+    "model": "OnePlus Nord CE 3 Lite 5G (8GB/128GB)",
+    "pricePKR": 79999,
+    "officialPricePKR": 79999,
+    "marketPriceRangePKR": {
+      "min": 69000,
+      "max": 87815
+    },
+    "variants": [
+      {
+        "id": "opnce3l-8-128",
+        "name": "8GB / 128GB",
+        "ram": "8 GB",
+        "storage": "128 GB",
+        "pricePKR": 79999,
+        "officialPricePKR": 79999,
+        "marketPriceRangePKR": {
+          "min": 79999,
+          "max": 79999
+        }
+      },
+      {
+        "id": "opnce3l-8-256",
+        "name": "8GB / 256GB",
+        "ram": "8 GB",
+        "storage": "256 GB",
+        "pricePKR": 87815,
+        "officialPricePKR": 87815,
+        "marketPriceRangePKR": {
+          "min": 87815,
+          "max": 87815
+        }
+      }
+    ],
+    "releaseDate": "April 2023",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/oneplus-nord-ce-3-lite-main.webp",
+    "tags": [
+      "budget",
+      "battery",
+      "5g"
+    ],
+    "specs": {
+      "display": "6.72 inches IPS LCD, 120Hz, 1080 x 2400 pixels, 20:9 ratio (~392 ppi density)",
+      "refreshRate": "120Hz IPS LCD",
+      "processor": "Qualcomm SM6375 Snapdragon 695 5G (6 nm) Octa-core (2x2.2 GHz Kryo 660 Gold & 6x1.7 GHz Kryo 660 Silver) with Adreno 619 GPU",
+      "ram": "8 GB",
+      "storage": "128 GB / 256 GB",
+      "mainCamera": "108 MP, f/1.8, 24mm (wide), 1/1.67\", 0.64µm, PDAF + 2 MP, f/2.4, (macro) + 2 MP, f/2.4, (depth) with LED flash, HDR, panorama",
+      "selfieCamera": "16 MP, f/2.4, 24mm (wide), 1/3.09\", 1.0µm, HDR",
+      "battery": "Li-Po 5000 mAh",
+      "charging": "67W wired, PD, 100% in 34 min (advertised)",
+      "os": "Android 13, OxygenOS 13.1 (upgradable to Android 15, OxygenOS 15)",
+      "network": "GSM / HSPA / LTE / 5G, Nano-SIM + Nano-SIM, microSDXC (uses shared SIM slot), USB Type-C 2.0, OTG",
+      "resolution": "1080 x 2400 pixels, 20:9 ratio (~392 ppi density)",
+      "peakBrightness": "680 nits (peak)",
+      "hdrSupport": "Not specified",
+      "dimensions": "165.5 x 76.0 x 8.3 mm, 195g",
+      "buildMaterials": "Glass front, plastic frame, plastic back",
+      "simSlot": "Hybrid Dual SIM (Nano-SIM, dual stand-by, microSD slot)",
+      "waterResistance": "Not specified",
+      "stabilization": "Not specified",
+      "videoRecording": "1080p@30fps, gyro-EIS",
+      "opticsFeatures": "LED flash, HDR, panorama",
+      "frontVideoRecording": "1080p@30fps",
+      "wirelessCharging": "Not supported (67W wired fast charging)",
+      "wifiBluetooth": "Wi-Fi 5 (802.11ac), Bluetooth 5.1, NFC, GPS",
+      "specialHardware": "3.5mm headphone jack, microSD card slot",
+      "biometricsAudio": "Side-mounted fingerprint sensor, stereo speakers"
+    },
+    "colors": [
+      "Pastel Lime",
+      "Chromatic Gray"
+    ],
+    "colorImages": {
+      "Pastel Lime": "/images/phones/oneplus-nord-ce-3-lite-main.webp",
+      "Chromatic Gray": "/images/phones/oneplus-nord-ce-3-lite-main.webp"
+    },
+    "colorHexes": {
+      "Pastel Lime": "#c8e6a0",
+      "Chromatic Gray": "#6a6a6a"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ],
+    "images": [
+      "/images/phones/oneplus-nord-ce-3-lite-main.webp"
+    ],
+    "price": 79999,
+    "metaTitle": "OnePlus Nord CE 3 Lite 5G Price in Pakistan & Specs",
+    "metaDescription": "OnePlus Nord CE 3 Lite 5G price in Pakistan starts at Rs. 79,999. Check full specifications (8 GB, 128 GB / 256 GB built-in, 108 MP main camera, Li-Po 5000 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "oneplus-nord-ce-4",
+    "name": "OnePlus Nord CE 4",
+    "brand": "OnePlus",
+    "model": "OnePlus Nord CE 4 (8GB/128GB)",
+    "pricePKR": 71999,
+    "officialPricePKR": 71999,
+    "marketPriceRangePKR": {
+      "min": 71999,
+      "max": 93999
+    },
+    "variants": [
+      {
+        "id": "opnce4-8-128",
+        "name": "8GB / 128GB",
+        "ram": "8 GB",
+        "storage": "128 GB",
+        "pricePKR": 71999,
+        "officialPricePKR": 71999,
+        "marketPriceRangePKR": {
+          "min": 71999,
+          "max": 71999
+        }
+      },
+      {
+        "id": "opnce4-8-256",
+        "name": "8GB / 256GB",
+        "ram": "8 GB",
+        "storage": "256 GB",
+        "pricePKR": 82999,
+        "officialPricePKR": 82999,
+        "marketPriceRangePKR": {
+          "min": 82999,
+          "max": 82999
+        }
+      }
+    ],
+    "releaseDate": "April 2024",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/oneplus-nord-ce-4-main.webp",
+    "tags": [
+      "budget",
+      "camera",
+      "5g"
+    ],
+    "specs": {
+      "display": "6.74 inches Fluid AMOLED, 1B colors, 120Hz, HDR10+, 1240 x 2772 pixels, 20:9 ratio (~451 ppi density)",
+      "refreshRate": "120Hz Fluid AMOLED",
+      "processor": "Qualcomm SM7550-AB Snapdragon 7 Gen 3 (4 nm) Octa-core (1x2.63 GHz Cortex-A715 & 3x2.4 GHz Cortex-A715 & 4x1.8 GHz Cortex-A510) with Adreno 720 GPU",
+      "ram": "8 GB",
+      "storage": "128 GB / 256 GB",
+      "mainCamera": "50 MP, f/1.8, 24mm (wide), 1/1.95\", 0.8µm, PDAF, OIS + 8 MP, f/2.2, 16mm, 112˚ (ultrawide), 1/4.0\", 1.12µm with LED flash, HDR, panorama",
+      "selfieCamera": "16 MP, f/2.4, 24mm (wide), 1/3.09\", 1.0µm, HDR",
+      "battery": "Li-Po 5500 mAh",
+      "charging": "100W wired, PD, 100% in 29 min (advertised)",
+      "os": "Android 14, OxygenOS 14 (upgradable to Android 16, OxygenOS 16)",
+      "network": "GSM / HSPA / LTE / 5G, Nano-SIM + Nano-SIM, microSDXC (uses shared SIM slot), USB Type-C 2.0, OTG",
+      "resolution": "1240 x 2772 pixels, 20:9 ratio (~451 ppi density)",
+      "peakBrightness": "1100 nits (peak)",
+      "hdrSupport": "HDR10+, 120Hz refresh rate",
+      "dimensions": "162.5 x 75.3 x 8.4 mm, 186g",
+      "buildMaterials": "Glass front, plastic frame, plastic back",
+      "simSlot": "Hybrid Dual SIM (Nano-SIM, dual stand-by, microSD slot)",
+      "waterResistance": "IP54 dust and splash resistant",
+      "stabilization": "OIS (Optical Image Stabilization) on 50MP main sensor + gyro-EIS",
+      "videoRecording": "4K@30fps, 1080p@30/60/240fps, gyro-EIS, OIS",
+      "opticsFeatures": "LED flash, HDR, panorama",
+      "frontVideoRecording": "1080p@30fps, gyro-EIS",
+      "wirelessCharging": "Not supported (100W wired fast charging)",
+      "wifiBluetooth": "Wi-Fi 6 (802.11ax), Bluetooth 5.4, NFC, GPS",
+      "specialHardware": "Aqua Touch display, microSD card slot",
+      "biometricsAudio": "Under-display fingerprint sensor, stereo speakers"
+    },
+    "colors": [
+      "Celadon Marble",
+      "Dark Chrome"
+    ],
+    "colorImages": {
+      "Celadon Marble": "/images/phones/oneplus-nord-ce-4-main.webp",
+      "Dark Chrome": "/images/phones/oneplus-nord-ce-4-main.webp"
+    },
+    "colorHexes": {
+      "Celadon Marble": "#b8d8c8",
+      "Dark Chrome": "#2a2a2a"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ],
+    "images": [
+      "/images/phones/oneplus-nord-ce-4-main.webp"
+    ],
+    "price": 71999,
+    "metaTitle": "OnePlus Nord CE 4 Price in Pakistan & Specs",
+    "metaDescription": "OnePlus Nord CE 4 price in Pakistan starts at Rs. 71,999. Check full specifications (8 GB, 128 GB / 256 GB built-in, 50 MP main camera, Li-Po 5500 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "oneplus-nord-ce-4-lite",
+    "name": "OnePlus Nord CE 4 Lite 5G",
+    "brand": "OnePlus",
+    "model": "OnePlus Nord CE 4 Lite 5G (8GB/128GB)",
+    "pricePKR": 67999,
+    "officialPricePKR": 67999,
+    "marketPriceRangePKR": {
+      "min": 66960,
+      "max": 89999
+    },
+    "variants": [
+      {
+        "id": "opnce4l-8-128",
+        "name": "8GB / 128GB",
+        "ram": "8 GB",
+        "storage": "128 GB",
+        "pricePKR": 67999,
+        "officialPricePKR": 67999,
+        "marketPriceRangePKR": {
+          "min": 67999,
+          "max": 67999
+        }
+      },
+      {
+        "id": "opnce4l-8-256",
+        "name": "8GB / 256GB",
+        "ram": "8 GB",
+        "storage": "256 GB",
+        "pricePKR": 83999,
+        "officialPricePKR": 83999,
+        "marketPriceRangePKR": {
+          "min": 83999,
+          "max": 89999
+        }
+      }
+    ],
+    "releaseDate": "June 2024",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/oneplus-nord-ce-4-lite-main.webp",
+    "tags": [
+      "budget",
+      "battery",
+      "5g"
+    ],
+    "specs": {
+      "display": "6.72 inches AMOLED, 120Hz, 1080 x 2400 pixels, 20:9 ratio (~392 ppi density)",
+      "refreshRate": "120Hz AMOLED",
+      "processor": "Qualcomm SM6375 Snapdragon 695 5G (6 nm) Octa-core (2x2.2 GHz Kryo 660 Gold & 6x1.7 GHz Kryo 660 Silver) with Adreno 619 GPU",
+      "ram": "8 GB",
+      "storage": "128 GB / 256 GB",
+      "mainCamera": "50 MP, f/1.8, 24mm (wide), 1/1.95\", 0.8µm, PDAF, OIS + 2 MP, f/2.4, (depth) with LED flash, HDR, panorama",
+      "selfieCamera": "16 MP, f/2.4, 24mm (wide), 1/3.09\", 1.0µm, HDR",
+      "battery": "Li-Po 5500 mAh",
+      "charging": "80W wired, PD, 100% in 40 min (advertised)",
+      "os": "Android 14, OxygenOS 14 (upgradable to Android 16, OxygenOS 16)",
+      "network": "GSM / HSPA / LTE / 5G, Nano-SIM + Nano-SIM, microSDXC (uses shared SIM slot), USB Type-C 2.0, OTG",
+      "resolution": "1080 x 2400 pixels, 20:9 ratio (~392 ppi density)",
+      "peakBrightness": "2100 nits (peak)",
+      "hdrSupport": "Not specified",
+      "dimensions": "162.9 x 75.6 x 8.2 mm, 191g",
+      "buildMaterials": "Glass front, plastic frame, plastic back",
+      "simSlot": "Hybrid Dual SIM (Nano-SIM, dual stand-by, microSD slot)",
+      "waterResistance": "IP54 dust and splash resistant",
+      "stabilization": "OIS (Optical Image Stabilization) on 50MP main sensor + gyro-EIS",
+      "videoRecording": "1080p@30fps, gyro-EIS, OIS",
+      "opticsFeatures": "LED flash, HDR, panorama",
+      "frontVideoRecording": "1080p@30fps",
+      "wirelessCharging": "Not supported (80W wired fast charging)",
+      "wifiBluetooth": "Wi-Fi 5 (802.11ac), Bluetooth 5.1, NFC, GPS",
+      "specialHardware": "3.5mm headphone jack, microSD card slot, Aqua Touch display",
+      "biometricsAudio": "Under-display fingerprint sensor, stereo speakers"
+    },
+    "colors": [
+      "Mega Blue",
+      "Super Silver"
+    ],
+    "colorImages": {
+      "Mega Blue": "/images/phones/oneplus-nord-ce-4-lite-main.webp",
+      "Super Silver": "/images/phones/oneplus-nord-ce-4-lite-main.webp"
+    },
+    "colorHexes": {
+      "Super Silver": "#c0c0c0",
+      "Mega Blue": "#2e5aa8"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ],
+    "images": [
+      "/images/phones/oneplus-nord-ce-4-lite-main.webp"
+    ],
+    "price": 67999,
+    "metaTitle": "OnePlus Nord CE 4 Lite 5G Price in Pakistan & Specs",
+    "metaDescription": "OnePlus Nord CE 4 Lite 5G price in Pakistan starts at Rs. 67,999. Check full specifications (8 GB, 128 GB / 256 GB built-in, 50 MP main camera, Li-Po 5500 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "oneplus-nord-ce-5",
+    "name": "OnePlus Nord CE 5",
+    "brand": "OnePlus",
+    "model": "OnePlus Nord CE 5 (8GB/128GB)",
+    "pricePKR": 64199,
+    "officialPricePKR": 64199,
+    "marketPriceRangePKR": {
+      "min": 64199,
+      "max": 75399
+    },
+    "variants": [
+      {
+        "id": "opnce5-8-128",
+        "name": "8GB / 128GB",
+        "ram": "8 GB",
+        "storage": "128 GB",
+        "pricePKR": 64199,
+        "officialPricePKR": 64199,
+        "marketPriceRangePKR": {
+          "min": 64199,
+          "max": 64199
+        }
+      },
+      {
+        "id": "opnce5-12-256",
+        "name": "12GB / 256GB",
+        "ram": "12 GB",
+        "storage": "256 GB",
+        "pricePKR": 75399,
+        "officialPricePKR": 75399,
+        "marketPriceRangePKR": {
+          "min": 75399,
+          "max": 75399
+        }
+      }
+    ],
+    "releaseDate": "July 2025",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/oneplus-nord-ce-5-main.webp",
+    "tags": [
+      "budget",
+      "battery",
+      "5g"
+    ],
+    "specs": {
+      "display": "6.77 inches Fluid AMOLED, 1B colors, 120Hz, HDR10+, 1080 x 2392 pixels, 20:9 ratio (~387 ppi density)",
+      "refreshRate": "120Hz Fluid AMOLED",
+      "processor": "Mediatek Dimensity 8350 Apex (4 nm) Octa-core (1x3.35 GHz Cortex-A715 & 3x3.20 GHz Cortex-A715 & 4x2.20 GHz Cortex-A510) with Mali-G615 MC6 GPU",
+      "ram": "8 GB / 12 GB",
+      "storage": "128 GB / 256 GB",
+      "mainCamera": "50 MP, f/1.8, 26mm (wide), 1/1.95\", 0.8µm, PDAF, OIS + 8 MP, f/2.2, 16mm, 112˚ (ultrawide), 1/4.0\", 1.12µm with LED flash, HDR, panorama",
+      "selfieCamera": "16 MP, f/2.4, 23mm (wide), 1/3.0\", 1.0µm, HDR",
+      "battery": "Si/C Li-Ion 7100 mAh (India/Pakistan import variant; global variant 5200 mAh)",
+      "charging": "80W wired, PD, bypass charging",
+      "os": "Android 15, OxygenOS 15 (upgradable to Android 16, OxygenOS 16)",
+      "network": "GSM / HSPA / LTE / 5G, Nano-SIM + Nano-SIM, microSDXC (uses shared SIM slot), USB Type-C 2.0, OTG",
+      "resolution": "1080 x 2392 pixels, 20:9 ratio (~387 ppi density)",
+      "peakBrightness": "1430 nits (peak)",
+      "hdrSupport": "HDR10+, 120Hz refresh rate",
+      "dimensions": "163.6 x 76.0 x 8.2 mm, 199g",
+      "buildMaterials": "Glass front, plastic frame, plastic back",
+      "simSlot": "Hybrid Dual SIM (Nano-SIM, dual stand-by, microSD slot)",
+      "waterResistance": "IP65 dust and water resistant",
+      "stabilization": "OIS (Optical Image Stabilization) on 50MP main sensor + gyro-EIS",
+      "videoRecording": "4K@30/60fps (HDR), 1080p@30/60/120/480fps, gyro-EIS, OIS",
+      "opticsFeatures": "LED flash, HDR, panorama",
+      "frontVideoRecording": "1080p@30/60fps, gyro-EIS",
+      "wirelessCharging": "Not supported (80W wired fast charging)",
+      "wifiBluetooth": "Wi-Fi 6 (802.11ax), Bluetooth 5.4, NFC, GPS",
+      "specialHardware": "Bypass charging, microSD card slot",
+      "biometricsAudio": "Under-display fingerprint sensor, stereo speakers"
+    },
+    "colors": [
+      "Black Infinity",
+      "Marble Mist",
+      "Nexus Blue"
+    ],
+    "colorImages": {
+      "Black Infinity": "/images/phones/oneplus-nord-ce-5-main.webp",
+      "Marble Mist": "/images/phones/oneplus-nord-ce-5-main.webp",
+      "Nexus Blue": "/images/phones/oneplus-nord-ce-5-main.webp"
+    },
+    "colorHexes": {
+      "Black Infinity": "#1a1a1a",
+      "Marble Mist": "#d8d8d8",
+      "Nexus Blue": "#2e5aa8"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ],
+    "images": [
+      "/images/phones/oneplus-nord-ce-5-main.webp"
+    ],
+    "price": 64199,
+    "metaTitle": "OnePlus Nord CE 5 Price in Pakistan & Specs",
+    "metaDescription": "OnePlus Nord CE 5 price in Pakistan starts at Rs. 64,199. Check full specifications (8 GB / 12 GB, 128 GB / 256 GB built-in, 50 MP main camera, Si/C Li-Ion 7100 mAh (India/Pakistan import variant; global variant 5200 mAh)), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "oneplus-nord-n30-se",
+    "name": "OnePlus Nord N30 SE 5G",
+    "brand": "OnePlus",
+    "model": "OnePlus Nord N30 SE 5G (4GB/128GB)",
+    "pricePKR": 49999,
+    "officialPricePKR": 49999,
+    "marketPriceRangePKR": {
+      "min": 38750,
+      "max": 55999
+    },
+    "variants": [
+      {
+        "id": "opn30se-4-128",
+        "name": "4GB / 128GB",
+        "ram": "4 GB",
+        "storage": "128 GB",
+        "pricePKR": 49999,
+        "officialPricePKR": 49999,
+        "marketPriceRangePKR": {
+          "min": 44999,
+          "max": 55999
+        }
+      }
+    ],
+    "releaseDate": "January 2024",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/oneplus-nord-n30-se-main.webp",
+    "tags": [
+      "budget",
+      "battery",
+      "5g"
+    ],
+    "specs": {
+      "display": "6.72 inches IPS LCD, 120Hz, 1080 x 2400 pixels, 20:9 ratio (~392 ppi density)",
+      "refreshRate": "120Hz IPS LCD",
+      "processor": "Mediatek Dimensity 6020 (7 nm) Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55) with Mali-G57 MC2 GPU",
+      "ram": "4 GB",
+      "storage": "128 GB",
+      "mainCamera": "50 MP, f/1.8, (wide), PDAF + 2 MP, f/2.4, (depth) with LED flash, HDR, panorama",
+      "selfieCamera": "8 MP, f/2.0, (wide)",
+      "battery": "Li-Po 5000 mAh",
+      "charging": "33W wired, PD, 100% in 60 min (advertised)",
+      "os": "Android 13, OxygenOS 13.1 (upgradable to Android 15, OxygenOS 15)",
+      "network": "GSM / HSPA / LTE / 5G, Nano-SIM + Nano-SIM, microSDXC (uses shared SIM slot), USB Type-C 2.0, OTG",
+      "resolution": "1080 x 2400 pixels, 20:9 ratio (~392 ppi density)",
+      "peakBrightness": "680 nits (peak)",
+      "hdrSupport": "Not specified",
+      "dimensions": "165.6 x 76.0 x 8.0 mm, 193g",
+      "buildMaterials": "Glass front, plastic frame, plastic back",
+      "simSlot": "Hybrid Dual SIM (Nano-SIM, dual stand-by, microSD slot)",
+      "waterResistance": "Not specified",
+      "stabilization": "Not specified",
+      "videoRecording": "1080p@30fps",
+      "opticsFeatures": "LED flash, HDR, panorama",
+      "frontVideoRecording": "1080p@30fps",
+      "wirelessCharging": "Not supported (33W wired fast charging)",
+      "wifiBluetooth": "Wi-Fi 5 (802.11ac), Bluetooth 5.3, NFC, GPS",
+      "specialHardware": "3.5mm headphone jack, microSD card slot",
+      "biometricsAudio": "Side-mounted fingerprint sensor, stereo speakers"
+    },
+    "colors": [
+      "Cyan Sparkle",
+      "Black Satin"
+    ],
+    "colorImages": {
+      "Cyan Sparkle": "/images/phones/oneplus-nord-n30-se-main.webp",
+      "Black Satin": "/images/phones/oneplus-nord-n30-se-main.webp"
+    },
+    "colorHexes": {
+      "Cyan Sparkle": "#4db8d8",
+      "Black Satin": "#1a1a1a"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ],
+    "images": [
+      "/images/phones/oneplus-nord-n30-se-main.webp"
+    ],
+    "price": 49999,
+    "metaTitle": "OnePlus Nord N30 SE 5G Price in Pakistan & Specs",
+    "metaDescription": "OnePlus Nord N30 SE 5G price in Pakistan starts at Rs. 49,999. Check full specifications (4 GB, 128 GB built-in, 50 MP main camera, Li-Po 5000 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "oneplus-one",
+    "name": "OnePlus One",
+    "brand": "OnePlus",
+    "model": "OnePlus One (3GB/16GB)",
+    "pricePKR": 35000,
+    "officialPricePKR": 35000,
+    "marketPriceRangePKR": {
+      "min": 35000,
+      "max": 37499
+    },
+    "variants": [
+      {
+        "id": "op1-3-16",
+        "name": "3GB / 16GB",
+        "ram": "3 GB",
+        "storage": "16 GB",
+        "pricePKR": 35000,
+        "officialPricePKR": 35000,
+        "marketPriceRangePKR": {
+          "min": 34999,
+          "max": 35000
+        }
+      },
+      {
+        "id": "op1-3-64",
+        "name": "3GB / 64GB",
+        "ram": "3 GB",
+        "storage": "64 GB",
+        "pricePKR": 37499,
+        "officialPricePKR": 37499,
+        "marketPriceRangePKR": {
+          "min": 37499,
+          "max": 37499
+        }
+      }
+    ],
+    "releaseDate": "June 2014",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/oneplus-one-main.webp",
+    "tags": [
+      "budget"
+    ],
+    "specs": {
+      "display": "5.5 inches IPS LCD, 1080 x 1920 pixels, 16:9 ratio (~401 ppi density)",
+      "refreshRate": "60Hz IPS LCD",
+      "processor": "Qualcomm MSM8974AC Snapdragon 801 (28 nm) Quad-core 2.5 GHz Krait 400 with Adreno 330 GPU",
+      "ram": "3 GB",
+      "storage": "16 GB / 64 GB",
+      "mainCamera": "13 MP, f/2.0, 1/3.06\", 1.12µm, AF with dual-LED flash, HDR, panorama",
+      "selfieCamera": "5 MP, f/2.0, 720p video",
+      "battery": "Li-Ion 3100 mAh, non-removable",
+      "charging": "5W wired charging",
+      "os": "Android 4.4.2 KitKat, CyanogenMod 11S (upgradable to Android 6.0.1, CyanogenOS 13)",
+      "network": "GSM / CDMA / HSPA / LTE, Micro-SIM, microUSB 2.0, OTG",
+      "resolution": "1080 x 1920 pixels, 16:9 ratio (~401 ppi density)",
+      "peakBrightness": "Not specified",
+      "hdrSupport": "Not specified",
+      "dimensions": "152.9 x 75.9 x 8.9 mm, 162g",
+      "buildMaterials": "Glass front (Gorilla Glass 3), plastic frame, plastic back",
+      "simSlot": "Single SIM (Micro-SIM)",
+      "waterResistance": "Not specified",
+      "stabilization": "Not specified",
+      "videoRecording": "4K@30fps, 1080p@60fps, 720p@120fps",
+      "opticsFeatures": "Dual-LED flash, HDR, panorama",
+      "frontVideoRecording": "720p video",
+      "wirelessCharging": "Not supported (5W wired charging)",
+      "wifiBluetooth": "Wi-Fi 5 (802.11ac), Bluetooth 4.1, NFC, GPS",
+      "specialHardware": "CyanogenMod, notification LED",
+      "biometricsAudio": "No fingerprint sensor, mono loudspeaker"
+    },
+    "colors": [
+      "Sandstone Black",
+      "Silk White"
+    ],
+    "colorImages": {
+      "Sandstone Black": "/images/phones/oneplus-one-main.webp",
+      "Silk White": "/images/phones/oneplus-one-main.webp"
+    },
+    "colorHexes": {
+      "Silk White": "#f5f5f5",
+      "Sandstone Black": "#1a1a1a"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ],
+    "images": [
+      "/images/phones/oneplus-one-main.webp"
+    ],
+    "price": 35000,
+    "metaTitle": "OnePlus One Price in Pakistan & Specs",
+    "metaDescription": "OnePlus One price in Pakistan starts at Rs. 35,000. Check full specifications (3 GB, 16 GB / 64 GB built-in, 13 MP main camera, Li-Ion 3100 mAh, non-removable), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+  },
+  {
+    "id": "google-pixel-6",
+    "name": "Google Pixel 6",
+    "brand": "Google",
+    "model": "Pixel 6 (8 GB/128 GB, 8 GB/256 GB)",
+    "pricePKR": 48000,
+    "officialPricePKR": 48000,
+    "marketPriceRangePKR": {
+      "min": 48000,
+      "max": 72000
+    },
+    "variants": [
+      {
+        "id": "px6-128",
+        "name": "8 GB / 128 GB",
+        "ram": "8 GB",
+        "storage": "128 GB (UFS 3.1, no card slot)",
+        "pricePKR": 48000,
+        "officialPricePKR": 48000,
+        "marketPriceRangePKR": {
+          "min": 48000,
+          "max": 72000
+        }
+      },
+      {
+        "id": "px6-256",
+        "name": "8 GB / 256 GB",
+        "ram": "8 GB",
+        "storage": "256 GB (UFS 3.1, no card slot)",
+        "pricePKR": 58000,
+        "officialPricePKR": 58000,
+        "marketPriceRangePKR": {
+          "min": 48000,
+          "max": 72000
+        }
+      }
+    ],
+    "releaseDate": "October 2021",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/google-pixel-6-main.webp",
+    "tags": [
+      "5g",
+      "camera",
+      "flagship"
+    ],
+    "specs": {
+      "display": "6.4 inches AMOLED, 90Hz, HDR10+",
+      "refreshRate": "90Hz",
+      "processor": "Google Tensor (Octa-core (2x2.80 GHz Cortex-X1 & 2x2.25 GHz Cortex-A76 & 4x1.80 GHz Cortex-A55))",
+      "ram": "8 GB",
+      "storage": "128 GB / 256 GB (UFS 3.1, no card slot)",
+      "mainCamera": "50 MP, f/1.9, 25mm (wide), 1/1.31\", 1.2µm, dual pixel PDAF, OIS + 12 MP, f/2.2, 17mm, 114˚ (ultrawide), 1.25µm",
+      "selfieCamera": "8 MP, f/2.0, 24mm (wide), 1.12µm",
+      "battery": "Li-Ion 4614 mAh",
+      "charging": "Wired (based on 30W charger), PD3.0, 50% in 30 min 21W wireless Reverse wireless",
+      "os": "Android 12, upgradable to Android 17, up to 5 major OS updates",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM",
+      "resolution": "1080 x 2400 pixels, 20:9 ratio (~411 ppi density)",
+      "peakBrightness": "Not specified",
+      "hdrSupport": "HDR10+",
+      "dimensions": "158.6 x 74.8 x 8.9 mm, 207g",
+      "buildMaterials": "Glass front (Gorilla Glass Victus), glass back (Gorilla Glass 6), aluminum frame",
+      "simSlot": "Nano-SIM + eSIM",
+      "waterResistance": "IP68 dust/water resistant",
+      "stabilization": "OIS (Optical Image Stabilization) + gyro-EIS",
+      "videoRecording": "4K@30/60fps, 1080p@30/60/120/240fps; gyro-EIS, OIS",
+      "opticsFeatures": "Laser AF, Dual-LED flash, Pixel Shift, Auto-HDR, panorama",
+      "frontVideoRecording": "1080p@30fps",
+      "wirelessCharging": "21W wireless + Reverse wireless",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac/6e, dual-band, Wi-Fi Direct, Bluetooth 5.2, NFC",
+      "specialHardware": "Titan M2 security chip",
+      "biometricsAudio": "Under-display fingerprint scanner, stereo speakers"
+    },
+    "colors": [
+      "Sorta Seafoam",
+      "Kinda Coral",
+      "Stormy Black"
+    ],
+    "colorHexes": {
+      "Sorta Seafoam": "#a8d5c8",
+      "Kinda Coral": "#ff8a7a",
+      "Stormy Black": "#2b2b2b"
+    },
+    "images": [
+      "/images/phones/google-pixel-6-main.webp"
+    ],
+    "price": 48000,
+    "metaTitle": "Google Pixel 6 Price in Pakistan & Specs",
+    "metaDescription": "Official Google Pixel 6 price in Pakistan starts at Rs. 48,000. Check full specifications (8 GB, 128 GB built-in, 50 MP, f/1.9, 25mm (wide), 1/1.31\", 1.2µm, dual pixel PDAF, Li-Ion 4614 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Sorta Seafoam": "/images/phones/google-pixel-6-main.webp",
+      "Kinda Coral": "/images/phones/google-pixel-6-main.webp",
+      "Stormy Black": "/images/phones/google-pixel-6-main.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "google-pixel-6a",
+    "name": "Google Pixel 6a",
+    "brand": "Google",
+    "model": "Pixel 6a (6 GB/128 GB)",
+    "pricePKR": 52000,
+    "officialPricePKR": 52000,
+    "marketPriceRangePKR": {
+      "min": 52000,
+      "max": 60000
+    },
+    "variants": [
+      {
+        "id": "px6a-128",
+        "name": "6 GB / 128 GB",
+        "ram": "6 GB",
+        "storage": "128 GB (UFS 3.1, no card slot)",
+        "pricePKR": 52000,
+        "officialPricePKR": 52000,
+        "marketPriceRangePKR": {
+          "min": 52000,
+          "max": 60000
+        }
+      }
+    ],
+    "releaseDate": "July 2022",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/google-pixel-6a-main.webp",
+    "tags": [
+      "5g",
+      "camera",
+      "value"
+    ],
+    "specs": {
+      "display": "6.1 inches OLED, HDR",
+      "refreshRate": "60Hz",
+      "processor": "Google Tensor (Octa-core (2x2.80 GHz Cortex-X1 & 2x2.25 GHz Cortex-A76 & 4x1.80 GHz Cortex-A55))",
+      "ram": "6 GB",
+      "storage": "128 GB (UFS 3.1, no card slot)",
+      "mainCamera": "12.2 MP, f/1.7, 27mm, (wide), 1/2.55\", 1.4µm, dual pixel PDAF, OIS + 12 MP, f/2.2, 17mm, 114˚ (ultrawide), 1.25µm",
+      "selfieCamera": "8 MP, f/2.0, 24mm (wide), 1.12µm",
+      "battery": "Li-Po 4410 mAh",
+      "charging": "18W wired, PD3.0",
+      "os": "Android 12, upgradable to Android 17, up to 5 major OS updates",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM",
+      "resolution": "1080 x 2400 pixels, 20:9 ratio (~429 ppi density)",
+      "peakBrightness": "Not specified",
+      "hdrSupport": "HDR",
+      "dimensions": "152.2 x 71.8 x 8.9 mm, 178g",
+      "buildMaterials": "Glass front (Gorilla Glass 3), aluminum frame, plastic back",
+      "simSlot": "Nano-SIM + eSIM",
+      "waterResistance": "IP67 dust/water resistant",
+      "stabilization": "OIS (Optical Image Stabilization) + gyro-EIS",
+      "videoRecording": "4K@30/60fps, 1080p@30/60/120/240fps; gyro-EIS, OIS",
+      "opticsFeatures": "Dual-LED flash, Pixel Shift, Auto-HDR, panorama",
+      "frontVideoRecording": "1080p@30fps",
+      "wirelessCharging": "Not supported",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac/6e, dual-band, Wi-Fi Direct, Bluetooth 5.2, NFC",
+      "specialHardware": "Titan M2 security chip",
+      "biometricsAudio": "Under-display fingerprint scanner, stereo speakers"
+    },
+    "colors": [
+      "Chalk",
+      "Charcoal",
+      "Sage"
+    ],
+    "colorHexes": {
+      "Chalk": "#f5f5f0",
+      "Charcoal": "#3a3a3a",
+      "Sage": "#b8c4a8"
+    },
+    "images": [
+      "/images/phones/google-pixel-6a-main.webp"
+    ],
+    "price": 52000,
+    "metaTitle": "Google Pixel 6a Price in Pakistan & Specs",
+    "metaDescription": "Official Google Pixel 6a price in Pakistan starts at Rs. 52,000. Check full specifications (6 GB, 128 GB built-in, 12.2 MP, f/1.7, 27mm, (wide), 1/2.55\", 1.4µm, dual pixel PDA, Li-Po 4410 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Chalk": "/images/phones/google-pixel-6a-main.webp",
+      "Charcoal": "/images/phones/google-pixel-6a-main.webp",
+      "Sage": "/images/phones/google-pixel-6a-main.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "google-pixel-7",
+    "name": "Google Pixel 7",
+    "brand": "Google",
+    "model": "Pixel 7 (8 GB/128 GB, 8 GB/256 GB)",
+    "pricePKR": 68000,
+    "officialPricePKR": 68000,
+    "marketPriceRangePKR": {
+      "min": 54000,
+      "max": 88000
+    },
+    "variants": [
+      {
+        "id": "px7-128",
+        "name": "8 GB / 128 GB",
+        "ram": "8 GB",
+        "storage": "128 GB (UFS 3.1, no card slot)",
+        "pricePKR": 68000,
+        "officialPricePKR": 68000,
+        "marketPriceRangePKR": {
+          "min": 54000,
+          "max": 88000
+        }
+      },
+      {
+        "id": "px7-256",
+        "name": "8 GB / 256 GB",
+        "ram": "8 GB",
+        "storage": "256 GB (UFS 3.1, no card slot)",
+        "pricePKR": 78000,
+        "officialPricePKR": 78000,
+        "marketPriceRangePKR": {
+          "min": 54000,
+          "max": 88000
+        }
+      }
+    ],
+    "releaseDate": "October 2022",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/google-pixel-7-main.webp",
+    "tags": [
+      "5g",
+      "camera",
+      "flagship"
+    ],
+    "specs": {
+      "display": "6.3 inches AMOLED, 90Hz, HDR10+, 1000 nits (HBM), 1400 nits (peak)",
+      "refreshRate": "90Hz",
+      "processor": "Google Tensor G2 (Octa-core (2x2.85 GHz Cortex-X1 & 2x2.35 GHz Cortex-A78 & 4x1.80 GHz Cortex-A55))",
+      "ram": "8 GB",
+      "storage": "128 GB / 256 GB (UFS 3.1, no card slot)",
+      "mainCamera": "50 MP, f/1.9, 25mm (wide), 1/1.31\", 1.2µm, dual pixel PDAF, OIS + 12 MP, f/2.2, 114˚ (ultrawide), 1/2.9\", 1.25µm",
+      "selfieCamera": "10.8 MP, f/2.2, 21mm (ultrawide), 1/3.1\", 1.22µm",
+      "battery": "Li-Ion 4355 mAh",
+      "charging": "20W wired, PD3.0, 50% in 30 min 20W wireless Reverse wireless Bypass charging",
+      "os": "Android 13, upgradable to Android 17, up to 5 major OS updates",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM",
+      "resolution": "1080 x 2400 pixels, 20:9 ratio (~416 ppi density)",
+      "peakBrightness": "1400 nits (peak)",
+      "hdrSupport": "HDR10+",
+      "dimensions": "155.6 x 73.2 x 8.7 mm, 197g",
+      "buildMaterials": "Glass front (Gorilla Glass Victus), glass back (Gorilla Glass Victus), aluminum frame",
+      "simSlot": "Nano-SIM + eSIM",
+      "waterResistance": "IP68 dust/water resistant",
+      "stabilization": "OIS (Optical Image Stabilization) + gyro-EIS",
+      "videoRecording": "4K@30/60fps, 1080p@30/60/120/240fps; gyro-EIS, OIS, 10-bit HDR",
+      "opticsFeatures": "Laser AF, Dual-LED flash, Pixel Shift, Auto-HDR, panorama",
+      "frontVideoRecording": "4K@30/60fps, 1080p@30/60fps",
+      "wirelessCharging": "20W wireless + Reverse wireless",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac/6e, tri-band, Wi-Fi Direct, Bluetooth 5.2, NFC",
+      "specialHardware": "Titan M2 security chip",
+      "biometricsAudio": "Under-display fingerprint scanner, stereo speakers"
+    },
+    "colors": [
+      "Obsidian",
+      "Lemongrass",
+      "Snow"
+    ],
+    "colorHexes": {
+      "Obsidian": "#222222",
+      "Lemongrass": "#d8e2b0",
+      "Snow": "#f2f2f2"
+    },
+    "images": [
+      "/images/phones/google-pixel-7-main.webp",
+      "/images/phones/google-pixel-7-snow.webp"
+    ],
+    "price": 68000,
+    "metaTitle": "Google Pixel 7 Price in Pakistan & Specs",
+    "metaDescription": "Official Google Pixel 7 price in Pakistan starts at Rs. 68,000. Check full specifications (8 GB, 128 GB built-in, 50 MP, f/1.9, 25mm (wide), 1/1.31\", 1.2µm, dual pixel PDAF, Li-Ion 4355 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Obsidian": "/images/phones/google-pixel-7-main.webp",
+      "Lemongrass": "/images/phones/google-pixel-7-main.webp",
+      "Snow": "/images/phones/google-pixel-7-snow.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "google-pixel-7-pro",
+    "name": "Google Pixel 7 Pro",
+    "brand": "Google",
+    "model": "Pixel 7 Pro (12 GB/128 GB, 12 GB/256 GB)",
+    "pricePKR": 100000,
+    "officialPricePKR": 100000,
+    "marketPriceRangePKR": {
+      "min": 85000,
+      "max": 110000
+    },
+    "variants": [
+      {
+        "id": "px7pro-128",
+        "name": "12 GB / 128 GB",
+        "ram": "12 GB",
+        "storage": "128 GB (UFS 3.1, no card slot)",
+        "pricePKR": 100000,
+        "officialPricePKR": 100000,
+        "marketPriceRangePKR": {
+          "min": 85000,
+          "max": 110000
+        }
+      },
+      {
+        "id": "px7pro-256",
+        "name": "12 GB / 256 GB",
+        "ram": "12 GB",
+        "storage": "256 GB (UFS 3.1, no card slot)",
+        "pricePKR": 110000,
+        "officialPricePKR": 110000,
+        "marketPriceRangePKR": {
+          "min": 85000,
+          "max": 110000
+        }
+      }
+    ],
+    "releaseDate": "October 2022",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/google-pixel-7-pro-main.webp",
+    "tags": [
+      "5g",
+      "camera",
+      "flagship"
+    ],
+    "specs": {
+      "display": "6.7 inches LTPO AMOLED, 120Hz, HDR10+, 1000 nits (HBM), 1500 nits (peak)",
+      "refreshRate": "120Hz",
+      "processor": "Google Tensor G2 (Octa-core (2x2.85 GHz Cortex-X1 & 2x2.35 GHz Cortex-A78 & 4x1.80 GHz Cortex-A55))",
+      "ram": "12 GB",
+      "storage": "128 GB / 256 GB / 512 GB (UFS 3.1, no card slot)",
+      "mainCamera": "50 MP, f/1.9, 25mm (wide), 1/1.31\", 1.2µm, dual pixel PDAF, OIS + 48 MP, f/3.5, 120mm (periscope telephoto), 1/2.55\", 0.7µm, dual pixel PDAF, OIS, 5x optical zoom + 12 MP, f/2.2, 126˚ (ultrawide), 1/2.9\", 1.25µm, AF",
+      "selfieCamera": "10.8 MP, f/2.2, 21mm (ultrawide), 1/3.1\", 1.22µm",
+      "battery": "Li-Ion 5000 mAh",
+      "charging": "23W wired, PD3.0, 50% in 30 min 23W wireless Reverse wireless Bypass charging",
+      "os": "Android 13, upgradable to Android 17, up to 5 major OS updates",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM",
+      "resolution": "1440 x 3120 pixels, 19.5:9 ratio (~512 ppi density)",
+      "peakBrightness": "1500 nits (peak)",
+      "hdrSupport": "HDR10+",
+      "dimensions": "162.9 x 76.6 x 8.9 mm, 212g",
+      "buildMaterials": "Glass front (Gorilla Glass Victus), glass back (Gorilla Glass Victus), aluminum frame",
+      "simSlot": "Nano-SIM + eSIM",
+      "waterResistance": "IP68 dust/water resistant",
+      "stabilization": "OIS (Optical Image Stabilization) + gyro-EIS",
+      "videoRecording": "4K@30/60fps, 1080p@30/60/120/240fps; gyro-EIS, OIS, 10-bit HDR",
+      "opticsFeatures": "Laser AF, Dual-LED flash, Pixel Shift, Auto-HDR, panorama",
+      "frontVideoRecording": "4K@30/60fps, 1080p@30/60fps",
+      "wirelessCharging": "23W wireless + Reverse wireless",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac/6e, tri-band, Wi-Fi Direct, Bluetooth 5.2, NFC",
+      "specialHardware": "Titan M2 security chip",
+      "biometricsAudio": "Under-display fingerprint scanner, stereo speakers"
+    },
+    "colors": [
+      "Obsidian",
+      "Snow",
+      "Hazel"
+    ],
+    "colorHexes": {
+      "Obsidian": "#222222",
+      "Snow": "#f2f2f2",
+      "Hazel": "#9aa08a"
+    },
+    "images": [
+      "/images/phones/google-pixel-7-pro-main.webp"
+    ],
+    "price": 100000,
+    "metaTitle": "Google Pixel 7 Pro Price in Pakistan & Specs",
+    "metaDescription": "Official Google Pixel 7 Pro price in Pakistan starts at Rs. 100,000. Check full specifications (12 GB, 128 GB built-in, 50 MP, f/1.9, 25mm (wide), 1/1.31\", 1.2µm, dual pixel PDAF, Li-Ion 5000 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Obsidian": "/images/phones/google-pixel-7-pro-main.webp",
+      "Snow": "/images/phones/google-pixel-7-pro-main.webp",
+      "Hazel": "/images/phones/google-pixel-7-pro-main.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "google-pixel-7a",
+    "name": "Google Pixel 7a",
+    "brand": "Google",
+    "model": "Pixel 7a (8 GB/128 GB)",
+    "pricePKR": 54000,
+    "officialPricePKR": 54000,
+    "marketPriceRangePKR": {
+      "min": 54000,
+      "max": 61000
+    },
+    "variants": [
+      {
+        "id": "px7a-128",
+        "name": "8 GB / 128 GB",
+        "ram": "8 GB",
+        "storage": "128 GB (UFS 3.1, no card slot)",
+        "pricePKR": 54000,
+        "officialPricePKR": 54000,
+        "marketPriceRangePKR": {
+          "min": 54000,
+          "max": 61000
+        }
+      }
+    ],
+    "releaseDate": "May 2023",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/google-pixel-7a-main.webp",
+    "tags": [
+      "5g",
+      "camera",
+      "value"
+    ],
+    "specs": {
+      "display": "6.1 inches OLED, HDR, 90Hz",
+      "refreshRate": "90Hz",
+      "processor": "Google Tensor G2 (Octa-core (2x2.85 GHz Cortex-X1 & 2x2.35 GHz Cortex-A78 & 4x1.80 GHz Cortex-A55))",
+      "ram": "8 GB",
+      "storage": "128 GB (UFS 3.1, no card slot)",
+      "mainCamera": "64 MP, f/1.9, 26mm (wide), 1/1.73\", 0.8µm, dual pixel PDAF, OIS + 13 MP, f/2.2, 120˚ (ultrawide), 1.12µm",
+      "selfieCamera": "13 MP, f/2.2, 20mm (ultrawide), 1.12µm",
+      "battery": "Li-Po 4385 mAh",
+      "charging": "18W wired, PD3.0 7.5W wireless",
+      "os": "Android 13, upgradable to Android 17, up to 5 major OS updates",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM",
+      "resolution": "1080 x 2400 pixels, 20:9 ratio (~429 ppi density)",
+      "peakBrightness": "Not specified",
+      "hdrSupport": "HDR",
+      "dimensions": "152 x 72.9 x 9 mm, 5g",
+      "buildMaterials": "Glass front (Gorilla Glass 3), aluminum frame, plastic back",
+      "simSlot": "Nano-SIM + eSIM",
+      "waterResistance": "IP67 dust/water resistant",
+      "stabilization": "OIS (Optical Image Stabilization) + gyro-EIS",
+      "videoRecording": "4K@30/60fps, 1080p@30/60/120/240fps, OIS",
+      "opticsFeatures": "Dual-LED flash, Pixel Shift, Auto-HDR, panorama",
+      "frontVideoRecording": "4K@30fps, 1080p@30fps",
+      "wirelessCharging": "7.5W wireless",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac/6e, tri-band, Bluetooth 5.3, NFC",
+      "specialHardware": "Titan M2 security chip",
+      "biometricsAudio": "Under-display fingerprint scanner, stereo speakers"
+    },
+    "colors": [
+      "Charcoal",
+      "Snow",
+      "Sea",
+      "Coral"
+    ],
+    "colorHexes": {
+      "Charcoal": "#3a3a3a",
+      "Snow": "#f2f2f2",
+      "Sea": "#7fb8c9",
+      "Coral": "#ff7f6b"
+    },
+    "images": [
+      "/images/phones/google-pixel-7a-main.webp",
+      "/images/phones/google-pixel-7a-coral.webp"
+    ],
+    "price": 54000,
+    "metaTitle": "Google Pixel 7a Price in Pakistan & Specs",
+    "metaDescription": "Official Google Pixel 7a price in Pakistan starts at Rs. 54,000. Check full specifications (8 GB, 128 GB built-in, 64 MP, f/1.9, 26mm (wide), 1/1.73\", 0.8µm, dual pixel PDAF, Li-Po 4385 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Charcoal": "/images/phones/google-pixel-7a-main.webp",
+      "Snow": "/images/phones/google-pixel-7a-main.webp",
+      "Sea": "/images/phones/google-pixel-7a-main.webp",
+      "Coral": "/images/phones/google-pixel-7a-coral.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "google-pixel-fold",
+    "name": "Google Pixel Fold",
+    "brand": "Google",
+    "model": "Pixel Fold (12 GB/256 GB)",
+    "pricePKR": 174999,
+    "officialPricePKR": 174999,
+    "marketPriceRangePKR": {
+      "min": 118000,
+      "max": 225000
+    },
+    "variants": [
+      {
+        "id": "pxfold-256",
+        "name": "12 GB / 256 GB",
+        "ram": "12 GB",
+        "storage": "256 GB (UFS 3.1, no card slot)",
+        "pricePKR": 174999,
+        "officialPricePKR": 174999,
+        "marketPriceRangePKR": {
+          "min": 118000,
+          "max": 225000
+        }
+      }
+    ],
+    "releaseDate": "June 2023",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/google-pixel-fold-main.webp",
+    "tags": [
+      "5g",
+      "camera",
+      "flagship"
+    ],
+    "specs": {
+      "display": "7.6 inches Foldable OLED, 120Hz, HDR10+, 1450 nits (peak) — inner; 5.8 inches OLED cover display, 120Hz, 2092 x 1080 pixels",
+      "refreshRate": "120Hz",
+      "processor": "Google Tensor G2 (Octa-core (2x2.85 GHz Cortex-X1 & 2x2.35 GHz Cortex-A78 & 4x1.80 GHz Cortex-A55))",
+      "ram": "12 GB",
+      "storage": "256 GB / 512 GB (UFS 3.1, no card slot)",
+      "mainCamera": "48 MP, f/1.7, 25mm (wide), 1/2.0\", 0.8µm, dual pixel PDAF, OIS + 10.8 MP, f/3.1, 112mm (telephoto), 1/3.1\", 1.22µm, dual pixel PDAF, OIS, 5x optical zoom + 10.8 MP, f/2.2, 121˚, (ultrawide), 1/3.0\", 1.25µm",
+      "selfieCamera": "8 MP, f/2.0, 24mm (wide), 1/4.0\", 1.12µm + Cover camera: + 9.5 MP, f/2.2, 24mm (wide), 1.22µm, dual pixel PDAF",
+      "battery": "Li-Po 4821 mAh",
+      "charging": "Wired, PD3.0 Wireless",
+      "os": "Android 13, upgradable to Android 15, up to 5 major OS updates",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM",
+      "resolution": "1840 x 2208 pixels (~380 ppi density) — inner; 1080 x 2092 pixels cover",
+      "peakBrightness": "1450 nits (peak)",
+      "hdrSupport": "HDR10+",
+      "dimensions": "139.7 x 158.7 x 5.8 mm, 283g",
+      "buildMaterials": "Glass front (Gorilla Glass Victus) (folded), plastic front (unfolded), glass back (Gorilla Glass Victus), aluminum frame",
+      "simSlot": "Nano-SIM + eSIM",
+      "waterResistance": "IPX8 water resistant (up to 1.5m for 30 min)",
+      "stabilization": "OIS (Optical Image Stabilization) + gyro-EIS",
+      "videoRecording": "4K@30/60fps, 1080p@30/60/120/240fps, 10-bit HDR",
+      "opticsFeatures": "Laser AF, Dual-LED flash, HDR, panorama",
+      "frontVideoRecording": "4K@30/60fps, 1080p@30/60fps",
+      "wirelessCharging": "Wireless",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac/6e, tri-band, Wi-Fi Direct, Bluetooth 5.2, NFC",
+      "specialHardware": "Titan M2 security chip",
+      "biometricsAudio": "Under-display fingerprint scanner, stereo speakers"
+    },
+    "colors": [
+      "Porcelain",
+      "Obsidian"
+    ],
+    "colorHexes": {
+      "Porcelain": "#ece5d8",
+      "Obsidian": "#222222"
+    },
+    "images": [
+      "/images/phones/google-pixel-fold-main.webp",
+      "/images/phones/google-pixel-fold-obsidian.webp"
+    ],
+    "price": 174999,
+    "metaTitle": "Google Pixel Fold Price in Pakistan & Specs",
+    "metaDescription": "Official Google Pixel Fold price in Pakistan starts at Rs. 174,999. Check full specifications (12 GB, 256 GB built-in, 48 MP, f/1.7, 25mm (wide), 1/2.0\", 0.8µm, dual pixel PDAF, O, Li-Po 4821 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Porcelain": "/images/phones/google-pixel-fold-main.webp",
+      "Obsidian": "/images/phones/google-pixel-fold-obsidian.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "google-pixel-8",
+    "name": "Google Pixel 8",
+    "brand": "Google",
+    "model": "Pixel 8 (8 GB/128 GB, 8 GB/256 GB)",
+    "pricePKR": 70000,
+    "officialPricePKR": 70000,
+    "marketPriceRangePKR": {
+      "min": 70000,
+      "max": 96000
+    },
+    "variants": [
+      {
+        "id": "px8-128",
+        "name": "8 GB / 128 GB",
+        "ram": "8 GB",
+        "storage": "128 GB (UFS 3.1, no card slot)",
+        "pricePKR": 70000,
+        "officialPricePKR": 70000,
+        "marketPriceRangePKR": {
+          "min": 70000,
+          "max": 96000
+        }
+      },
+      {
+        "id": "px8-256",
+        "name": "8 GB / 256 GB",
+        "ram": "8 GB",
+        "storage": "256 GB (UFS 3.1, no card slot)",
+        "pricePKR": 80000,
+        "officialPricePKR": 80000,
+        "marketPriceRangePKR": {
+          "min": 70000,
+          "max": 96000
+        }
+      }
+    ],
+    "releaseDate": "October 2023",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/google-pixel-8-main.webp",
+    "tags": [
+      "5g",
+      "camera",
+      "flagship"
+    ],
+    "specs": {
+      "display": "6.2 inches OLED, 120Hz, HDR10+, 1400 nits (HBM), 2000 nits (peak)",
+      "refreshRate": "120Hz",
+      "processor": "Google Tensor G3 (Nona-core (1x2.91 GHz Cortex-X3 & 4x2.37 GHz Cortex-A715 & 4x1.70 GHz Cortex-A510))",
+      "ram": "8 GB",
+      "storage": "128 GB / 256 GB (UFS 3.1, no card slot)",
+      "mainCamera": "50 MP (12 MP eff.), f/1.7, 25mm (wide), 1/1.31\", 1.2µm, dual pixel PDAF, OIS + 12 MP, f/2.2, 126˚ (ultrawide), 1/2.9\", 1.25µm, AF",
+      "selfieCamera": "10.5 MP, f/2.2, 20mm (ultrawide), 1/3.1\", 1.22µm",
+      "battery": "Li-Ion 4575 mAh",
+      "charging": "27W wired, PD3.0, PPS, 50% in 30 min 18W wireless Reverse wireless Bypass charging",
+      "os": "Android 14, upgradable to Android 17, up to 7 major OS updates",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM",
+      "resolution": "1080 x 2400 pixels, 20:9 ratio (~428 ppi density)",
+      "peakBrightness": "2000 nits (peak)",
+      "hdrSupport": "HDR10+",
+      "dimensions": "150.5 x 70.8 x 8.9 mm, 187g",
+      "buildMaterials": "Glass front (Gorilla Glass Victus), glass back (Gorilla Glass Victus), aluminum frame",
+      "simSlot": "Nano-SIM + eSIM",
+      "waterResistance": "IP68 dust/water resistant",
+      "stabilization": "OIS (Optical Image Stabilization) + gyro-EIS",
+      "videoRecording": "4K@24/30/60fps, 1080p@30/60/120/240fps; gyro-EIS, OIS, 10-bit HDR",
+      "opticsFeatures": "Laser AF, Dual-LED flash, Pixel Shift, Ultra HDR, panorama, Best Take",
+      "frontVideoRecording": "4K@24/30/60fps, 1080p@30/60fps",
+      "wirelessCharging": "18W wireless + Reverse wireless",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band, Wi-Fi Direct, Bluetooth 5.3, NFC",
+      "specialHardware": "Titan M2 security chip, Face Unlock",
+      "biometricsAudio": "Under-display fingerprint scanner, stereo speakers"
+    },
+    "colors": [
+      "Obsidian",
+      "Hazel",
+      "Rose",
+      "Mint"
+    ],
+    "colorHexes": {
+      "Obsidian": "#222222",
+      "Hazel": "#9aa08a",
+      "Rose": "#f2c4c4",
+      "Mint": "#bfe3cf"
+    },
+    "images": [
+      "/images/phones/google-pixel-8-main.webp"
+    ],
+    "price": 70000,
+    "metaTitle": "Google Pixel 8 Price in Pakistan & Specs",
+    "metaDescription": "Official Google Pixel 8 price in Pakistan starts at Rs. 70,000. Check full specifications (8 GB, 128 GB built-in, 50 MP (12 MP eff.), f/1.7, 25mm (wide), 1/1.31\", 1.2µm, dual, Li-Ion 4575 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Obsidian": "/images/phones/google-pixel-8-main.webp",
+      "Hazel": "/images/phones/google-pixel-8-main.webp",
+      "Rose": "/images/phones/google-pixel-8-main.webp",
+      "Mint": "/images/phones/google-pixel-8-main.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "google-pixel-8-pro",
+    "name": "Google Pixel 8 Pro",
+    "brand": "Google",
+    "model": "Pixel 8 Pro (12 GB/128 GB, 12 GB/256 GB, 12 GB/512 GB)",
+    "pricePKR": 122000,
+    "officialPricePKR": 122000,
+    "marketPriceRangePKR": {
+      "min": 122000,
+      "max": 134000
+    },
+    "variants": [
+      {
+        "id": "px8pro-128",
+        "name": "12 GB / 128 GB",
+        "ram": "12 GB",
+        "storage": "128 GB (UFS 3.1, no card slot)",
+        "pricePKR": 122000,
+        "officialPricePKR": 122000,
+        "marketPriceRangePKR": {
+          "min": 122000,
+          "max": 134000
+        }
+      },
+      {
+        "id": "px8pro-256",
+        "name": "12 GB / 256 GB",
+        "ram": "12 GB",
+        "storage": "256 GB (UFS 3.1, no card slot)",
+        "pricePKR": 134000,
+        "officialPricePKR": 134000,
+        "marketPriceRangePKR": {
+          "min": 122000,
+          "max": 134000
+        }
+      },
+      {
+        "id": "px8pro-512",
+        "name": "12 GB / 512 GB",
+        "ram": "12 GB",
+        "storage": "512 GB (UFS 3.1, no card slot)",
+        "pricePKR": 132000,
+        "officialPricePKR": 132000,
+        "marketPriceRangePKR": {
+          "min": 122000,
+          "max": 134000
+        }
+      }
+    ],
+    "releaseDate": "October 2023",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/google-pixel-8-pro-main.webp",
+    "tags": [
+      "5g",
+      "camera",
+      "flagship"
+    ],
+    "specs": {
+      "display": "6.7 inches LTPO OLED, 120Hz, HDR10+, 1600 nits (HBM), 2400 nits (peak)",
+      "refreshRate": "120Hz",
+      "processor": "Google Tensor G3 (Nona-core (1x2.91 GHz Cortex-X3 & 4x2.37 GHz Cortex-A715 & 4x1.70 GHz Cortex-A510))",
+      "ram": "12 GB",
+      "storage": "128 GB / 256 GB / 512 GB / 1 TB (UFS 3.1, no card slot)",
+      "mainCamera": "50 MP, f/1.7, 25mm (wide), 1/1.31\", 1.2µm, dual pixel PDAF, OIS + 48 MP, f/2.8, 113mm (periscope telephoto), 1/2.55\", 0.7µm, dual pixel PDAF, OIS, 5x optical zoom + 48 MP, f/2.0, 126˚ (ultrawide), 1/2.0\", 0.8µm, dual pixel PDAF",
+      "selfieCamera": "10.5 MP, f/2.2, 20mm (ultrawide), 1/3.1\", 1.22µm, PDAF",
+      "battery": "Li-Ion 5050 mAh",
+      "charging": "30W wired, PD3.0, PPS, 50% in 30 min 23W wireless Reverse wireless Bypass charging",
+      "os": "Android 14, upgradable to Android 17, up to 7 major OS updates",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM",
+      "resolution": "1344 x 2992 pixels, 20:9 ratio (~489 ppi density)",
+      "peakBrightness": "2400 nits (peak)",
+      "hdrSupport": "HDR10+",
+      "dimensions": "162.6 x 76.5 x 8.8 mm, 213g",
+      "buildMaterials": "Glass front (Gorilla Glass Victus 2), glass back (Gorilla Glass Victus 2), aluminum frame",
+      "simSlot": "Nano-SIM + eSIM",
+      "waterResistance": "IP68 dust/water resistant",
+      "stabilization": "OIS (Optical Image Stabilization) + gyro-EIS",
+      "videoRecording": "4K@30/60fps, 1080p@24/30/60/120/240fps; gyro-EIS, OIS, 10-bit HDR",
+      "opticsFeatures": "Multi-zone Laser AF, Dual-LED flash, Pixel Shift, Ultra-HDR, panorama, Best Take, Zoom Enhance",
+      "frontVideoRecording": "4K@24/30/60fps, 1080p@30/60fps",
+      "wirelessCharging": "23W wireless + Reverse wireless",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band, Wi-Fi Direct, Bluetooth 5.3, NFC",
+      "specialHardware": "Built-in thermometer (skin temperature), Titan M2 security chip, Face Unlock",
+      "biometricsAudio": "Under-display fingerprint scanner, stereo speakers"
+    },
+    "colors": [
+      "Obsidian",
+      "Porcelain",
+      "Bay",
+      "Mint"
+    ],
+    "colorHexes": {
+      "Obsidian": "#222222",
+      "Porcelain": "#ece5d8",
+      "Bay": "#7ba7d4",
+      "Mint": "#bfe3cf"
+    },
+    "images": [
+      "/images/phones/google-pixel-8-pro-main.webp"
+    ],
+    "price": 122000,
+    "metaTitle": "Google Pixel 8 Pro Price in Pakistan & Specs",
+    "metaDescription": "Official Google Pixel 8 Pro price in Pakistan starts at Rs. 122,000. Check full specifications (12 GB, 128 GB built-in, 50 MP, f/1.7, 25mm (wide), 1/1.31\", 1.2µm, dual pixel PDAF, Li-Ion 5050 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Obsidian": "/images/phones/google-pixel-8-pro-main.webp",
+      "Porcelain": "/images/phones/google-pixel-8-pro-main.webp",
+      "Bay": "/images/phones/google-pixel-8-pro-main.webp",
+      "Mint": "/images/phones/google-pixel-8-pro-main.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "google-pixel-8a",
+    "name": "Google Pixel 8a",
+    "brand": "Google",
+    "model": "Pixel 8a (8 GB/128 GB, 8 GB/256 GB)",
+    "pricePKR": 69000,
+    "officialPricePKR": 69000,
+    "marketPriceRangePKR": {
+      "min": 69000,
+      "max": 77000
+    },
+    "variants": [
+      {
+        "id": "px8a-128",
+        "name": "8 GB / 128 GB",
+        "ram": "8 GB",
+        "storage": "128 GB (UFS 3.1, no card slot)",
+        "pricePKR": 69000,
+        "officialPricePKR": 69000,
+        "marketPriceRangePKR": {
+          "min": 69000,
+          "max": 77000
+        }
+      },
+      {
+        "id": "px8a-256",
+        "name": "8 GB / 256 GB",
+        "ram": "8 GB",
+        "storage": "256 GB (UFS 3.1, no card slot)",
+        "pricePKR": 77000,
+        "officialPricePKR": 77000,
+        "marketPriceRangePKR": {
+          "min": 69000,
+          "max": 77000
+        }
+      }
+    ],
+    "releaseDate": "May 2024",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/google-pixel-8a-main.webp",
+    "tags": [
+      "5g",
+      "camera",
+      "value"
+    ],
+    "specs": {
+      "display": "6.1 inches OLED, HDR, 120Hz, 2000 nits (peak)",
+      "refreshRate": "120Hz",
+      "processor": "Google Tensor G3 (Nona-core (1x2.91 GHz Cortex-X3 & 4x2.37 GHz Cortex-A715 & 4x1.70 GHz Cortex-A510))",
+      "ram": "8 GB",
+      "storage": "128 GB / 256 GB (UFS 3.1, no card slot)",
+      "mainCamera": "64 MP (16 MP eff.), f/1.9, 26mm (wide), 1/1.73\", 0.8µm, dual pixel PDAF, OIS + 13 MP, f/2.2, 120˚ (ultrawide), 1.12µm",
+      "selfieCamera": "13 MP, f/2.2, 20mm (ultrawide), 1.12µm",
+      "battery": "Li-Po 4492 mAh",
+      "charging": "18W wired, PD3.0 7.5W wireless Bypass charging",
+      "os": "Android 14, upgradable to Android 17, up to 7 major OS updates",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM",
+      "resolution": "1080 x 2400 pixels, 20:9 ratio (~430 ppi density)",
+      "peakBrightness": "2000 nits (peak)",
+      "hdrSupport": "HDR",
+      "dimensions": "152.1 x 72.7 x 8.9 mm, 188g",
+      "buildMaterials": "Glass front (Gorilla Glass 3), aluminum frame, plastic back",
+      "simSlot": "Nano-SIM + eSIM",
+      "waterResistance": "IP67 dust/water resistant",
+      "stabilization": "OIS (Optical Image Stabilization) + gyro-EIS",
+      "videoRecording": "4K@30/60fps, 1080p@30/60/120/240fps, OIS",
+      "opticsFeatures": "Dual-LED flash, Pixel Shift, Ultra HDR, panorama, Best Take",
+      "frontVideoRecording": "4K@30fps, 1080p@30/60fps",
+      "wirelessCharging": "7.5W wireless",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac/6e, dual/tri-band (market/region dependent), Bluetooth 5.3, NFC",
+      "specialHardware": "Titan M2 security chip, Face Unlock",
+      "biometricsAudio": "Under-display fingerprint scanner, stereo speakers"
+    },
+    "colors": [
+      "Obsidian",
+      "Porcelain",
+      "Bay",
+      "Aloe"
+    ],
+    "colorHexes": {
+      "Obsidian": "#222222",
+      "Porcelain": "#ece5d8",
+      "Bay": "#7ba7d4",
+      "Aloe": "#a8d5a2"
+    },
+    "images": [
+      "/images/phones/google-pixel-8a-main.webp"
+    ],
+    "price": 69000,
+    "metaTitle": "Google Pixel 8a Price in Pakistan & Specs",
+    "metaDescription": "Official Google Pixel 8a price in Pakistan starts at Rs. 69,000. Check full specifications (8 GB, 128 GB built-in, 64 MP (16 MP eff.), f/1.9, 26mm (wide), 1/1.73\", 0.8µm, dual, Li-Po 4492 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Obsidian": "/images/phones/google-pixel-8a-main.webp",
+      "Porcelain": "/images/phones/google-pixel-8a-main.webp",
+      "Bay": "/images/phones/google-pixel-8a-main.webp",
+      "Aloe": "/images/phones/google-pixel-8a-main.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "google-pixel-9",
+    "name": "Google Pixel 9",
+    "brand": "Google",
+    "model": "Pixel 9 (12 GB/128 GB, 12 GB/256 GB)",
+    "pricePKR": 172000,
+    "officialPricePKR": 172000,
+    "marketPriceRangePKR": {
+      "min": 120000,
+      "max": 223000
+    },
+    "variants": [
+      {
+        "id": "px9-128",
+        "name": "12 GB / 128 GB",
+        "ram": "12 GB",
+        "storage": "128 GB (UFS 3.1, no card slot)",
+        "pricePKR": 172000,
+        "officialPricePKR": 172000,
+        "marketPriceRangePKR": {
+          "min": 120000,
+          "max": 223000
+        }
+      },
+      {
+        "id": "px9-256",
+        "name": "12 GB / 256 GB",
+        "ram": "12 GB",
+        "storage": "256 GB (UFS 3.1, no card slot)",
+        "pricePKR": 187000,
+        "officialPricePKR": 187000,
+        "marketPriceRangePKR": {
+          "min": 120000,
+          "max": 223000
+        }
+      }
+    ],
+    "releaseDate": "August 2024",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/google-pixel-9-main.webp",
+    "tags": [
+      "5g",
+      "camera",
+      "flagship"
+    ],
+    "specs": {
+      "display": "6.3 inches OLED, 120Hz, HDR10+, 1800 nits (HBM), 2700 nits (peak)",
+      "refreshRate": "120Hz",
+      "processor": "Google Tensor G4 (Octa-core (1x3.1 GHz Cortex-X4 & 3x2.6 GHz Cortex-A720 & 4x1.92 GHz Cortex-A520))",
+      "ram": "12 GB",
+      "storage": "128 GB / 256 GB (UFS 3.1, no card slot)",
+      "mainCamera": "50 MP, f/1.7, 25mm (wide), 1/1.31\", 1.2µm, dual pixel PDAF, OIS + 48 MP, f/1.7, 123˚ (ultrawide), 1/2.55\", dual pixel PDAF",
+      "selfieCamera": "10.5 MP, f/2.2, 20mm (ultrawide), 1/3.1\", 1.22µm, PDAF",
+      "battery": "Li-Ion 4700 mAh",
+      "charging": "27W wired, PD3.0, PPS, 55% in 30 min 15W wireless (w/ Pixel Stand) 12W wireless (w/ Qi compatible charger) Reverse wireless Bypass charging",
+      "os": "Android 14, upgradable to Android 17, up to 7 major OS updates",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM",
+      "resolution": "1080 x 2424 pixels, 20:9 ratio (~422 ppi density)",
+      "peakBrightness": "2700 nits (peak)",
+      "hdrSupport": "HDR10+",
+      "dimensions": "152.8 x 72 x 8.5 mm, 198g",
+      "buildMaterials": "Glass front (Gorilla Glass Victus 2), glass back (Gorilla Glass Victus 2), aluminum frame",
+      "simSlot": "Nano-SIM + eSIM",
+      "waterResistance": "IP68 dust/water resistant",
+      "stabilization": "OIS (Optical Image Stabilization) + gyro-EIS",
+      "videoRecording": "4K@24/30/60fps, 1080p@24/30/60/120/240fps; gyro-EIS, OIS, 10-bit HDR",
+      "opticsFeatures": "Single-zone Laser AF, LED flash, Pixel Shift, Ultra-HDR, panorama, Best Take",
+      "frontVideoRecording": "4K@30/60fps, 1080p@30/60fps",
+      "wirelessCharging": "15W wireless (w/ Pixel Stand) + 12W wireless (w/ Qi compatible charger) + Reverse wireless",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band, Bluetooth 5.3, NFC",
+      "specialHardware": "Titan M2 security chip, Face Unlock",
+      "biometricsAudio": "Under-display fingerprint scanner, stereo speakers"
+    },
+    "colors": [
+      "Obsidian",
+      "Porcelain",
+      "Wintergreen",
+      "Peony"
+    ],
+    "colorHexes": {
+      "Obsidian": "#222222",
+      "Porcelain": "#ece5d8",
+      "Wintergreen": "#a8c8b8",
+      "Peony": "#f3c6d3"
+    },
+    "images": [
+      "/images/phones/google-pixel-9-main.webp"
+    ],
+    "price": 172000,
+    "metaTitle": "Google Pixel 9 Price in Pakistan & Specs",
+    "metaDescription": "Official Google Pixel 9 price in Pakistan starts at Rs. 172,000. Check full specifications (12 GB, 128 GB built-in, 50 MP, f/1.7, 25mm (wide), 1/1.31\", 1.2µm, dual pixel PDAF, Li-Ion 4700 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Obsidian": "/images/phones/google-pixel-9-main.webp",
+      "Porcelain": "/images/phones/google-pixel-9-main.webp",
+      "Wintergreen": "/images/phones/google-pixel-9-main.webp",
+      "Peony": "/images/phones/google-pixel-9-main.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "google-pixel-9-pro",
+    "name": "Google Pixel 9 Pro",
+    "brand": "Google",
+    "model": "Pixel 9 Pro (16 GB/128 GB, 16 GB/256 GB)",
+    "pricePKR": 210000,
+    "officialPricePKR": 210000,
+    "marketPriceRangePKR": {
+      "min": 210000,
+      "max": 334000
+    },
+    "variants": [
+      {
+        "id": "px9pro-128",
+        "name": "16 GB / 128 GB",
+        "ram": "16 GB",
+        "storage": "128 GB (UFS 3.1, no card slot)",
+        "pricePKR": 210000,
+        "officialPricePKR": 210000,
+        "marketPriceRangePKR": {
+          "min": 210000,
+          "max": 334000
+        }
+      },
+      {
+        "id": "px9pro-256",
+        "name": "16 GB / 256 GB",
+        "ram": "16 GB",
+        "storage": "256 GB (UFS 3.1, no card slot)",
+        "pricePKR": 224000,
+        "officialPricePKR": 224000,
+        "marketPriceRangePKR": {
+          "min": 210000,
+          "max": 334000
+        }
+      }
+    ],
+    "releaseDate": "September 2024",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/google-pixel-9-pro-main.webp",
+    "tags": [
+      "5g",
+      "camera",
+      "flagship"
+    ],
+    "specs": {
+      "display": "6.3 inches LTPO OLED, 120Hz, HDR10+, 2000 nits (HBM), 3000 nits (peak)",
+      "refreshRate": "120Hz",
+      "processor": "Google Tensor G4 (Octa-core (1x3.1 GHz Cortex-X4 & 3x2.6 GHz Cortex-A720 & 4x1.92 GHz Cortex-A520))",
+      "ram": "16 GB",
+      "storage": "128 GB / 256 GB / 512 GB / 1 TB (UFS 3.1, no card slot)",
+      "mainCamera": "50 MP, f/1.7, 25mm (wide), 1/1.31\", 1.2µm, dual pixel PDAF, OIS + 48 MP, f/2.8, 113mm (periscope telephoto), 1/2.55\", dual pixel PDAF, OIS, 5x optical zoom + 48 MP, f/1.7, 123˚ (ultrawide), 1/2.55\", dual pixel PDAF",
+      "selfieCamera": "42 MP, f/2.2, 17mm (ultrawide), PDAF",
+      "battery": "Li-Ion 4700 mAh",
+      "charging": "27W wired, PD3.0, PPS, 55% in 30 min 21W wireless (w/ Pixel Stand) 12W wireless (w/ Qi compatible charger) Reverse wireless Bypass charging",
+      "os": "Android 14, upgradable to Android 17, up to 7 major OS updates",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM",
+      "resolution": "1280 x 2856 pixels, 20:9 ratio (~495 ppi density)",
+      "peakBrightness": "3000 nits (peak)",
+      "hdrSupport": "HDR10+",
+      "dimensions": "152.8 x 72 x 8.5 mm, 199g",
+      "buildMaterials": "Glass front (Gorilla Glass Victus 2), glass back (Gorilla Glass Victus 2), aluminum frame",
+      "simSlot": "Nano-SIM + eSIM",
+      "waterResistance": "IP68 dust/water resistant",
+      "stabilization": "OIS (Optical Image Stabilization) + gyro-EIS",
+      "videoRecording": "8K@30fps (via cloud-based upscaling), 4K@24/30/60fps, 1080p@24/30/60/120/240fps; gyro-EIS, OIS, 10-bit HDR",
+      "opticsFeatures": "Multi-zone Laser AF, LED flash, Pixel Shift, Ultra-HDR, panorama, Best Take, Zoom Enhance",
+      "frontVideoRecording": "4K@30/60fps, 1080p@30/60fps",
+      "wirelessCharging": "21W wireless (w/ Pixel Stand) + 12W wireless (w/ Qi compatible charger) + Reverse wireless",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band, Bluetooth 5.3, NFC",
+      "specialHardware": "Titan M2 security chip, Face Unlock",
+      "biometricsAudio": "Under-display fingerprint scanner, stereo speakers"
+    },
+    "colors": [
+      "Porcelain",
+      "Rose Quartz",
+      "Hazel",
+      "Obsidian"
+    ],
+    "colorHexes": {
+      "Porcelain": "#ece5d8",
+      "Rose Quartz": "#e8b4b8",
+      "Hazel": "#9aa08a",
+      "Obsidian": "#222222"
+    },
+    "images": [
+      "/images/phones/google-pixel-9-pro-main.webp",
+      "/images/phones/google-pixel-9-pro-hazel.webp"
+    ],
+    "price": 210000,
+    "metaTitle": "Google Pixel 9 Pro Price in Pakistan & Specs",
+    "metaDescription": "Official Google Pixel 9 Pro price in Pakistan starts at Rs. 210,000. Check full specifications (16 GB, 128 GB built-in, 50 MP, f/1.7, 25mm (wide), 1/1.31\", 1.2µm, dual pixel PDAF, Li-Ion 4700 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Porcelain": "/images/phones/google-pixel-9-pro-main.webp",
+      "Rose Quartz": "/images/phones/google-pixel-9-pro-main.webp",
+      "Hazel": "/images/phones/google-pixel-9-pro-hazel.webp",
+      "Obsidian": "/images/phones/google-pixel-9-pro-main.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "google-pixel-9-pro-xl",
+    "name": "Google Pixel 9 Pro XL",
+    "brand": "Google",
+    "model": "Pixel 9 Pro XL (16 GB/128 GB, 16 GB/256 GB)",
+    "pricePKR": 265000,
+    "officialPricePKR": 265000,
+    "marketPriceRangePKR": {
+      "min": 265000,
+      "max": 380999
+    },
+    "variants": [
+      {
+        "id": "px9proxl-128",
+        "name": "16 GB / 128 GB",
+        "ram": "16 GB",
+        "storage": "128 GB (UFS 3.1, no card slot)",
+        "pricePKR": 265000,
+        "officialPricePKR": 265000,
+        "marketPriceRangePKR": {
+          "min": 265000,
+          "max": 380999
+        }
+      },
+      {
+        "id": "px9proxl-256",
+        "name": "16 GB / 256 GB",
+        "ram": "16 GB",
+        "storage": "256 GB (UFS 3.1, no card slot)",
+        "pricePKR": 285000,
+        "officialPricePKR": 285000,
+        "marketPriceRangePKR": {
+          "min": 265000,
+          "max": 380999
+        }
+      }
+    ],
+    "releaseDate": "August 2024",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/google-pixel-9-pro-xl-main.webp",
+    "tags": [
+      "5g",
+      "camera",
+      "flagship"
+    ],
+    "specs": {
+      "display": "6.8 inches LTPO OLED, 120Hz, HDR10+, 2000 nits (HBM), 3000 nits (peak)",
+      "refreshRate": "120Hz",
+      "processor": "Google Tensor G4 (Octa-core (1x3.1 GHz Cortex-X4 & 3x2.6 GHz Cortex-A720 & 4x1.92 GHz Cortex-A520))",
+      "ram": "16 GB",
+      "storage": "128 GB / 256 GB / 512 GB / 1 TB (UFS 3.1, no card slot)",
+      "mainCamera": "50 MP, f/1.7, 25mm (wide), 1/1.31\", 1.2µm, dual pixel PDAF, OIS + 48 MP, f/2.8, 113mm (periscope telephoto), 1/2.55\", dual pixel PDAF, OIS, 5x optical zoom + 48 MP, f/1.7, 123˚ (ultrawide), 1/2.55\", dual pixel PDAF,",
+      "selfieCamera": "42 MP, f/2.2, 17mm (ultrawide), PDAF",
+      "battery": "Li-Ion 5060 mAh",
+      "charging": "37W wired, PD3.0, PPS, 70% in 30 min 23W wireless (w/ Pixel Stand) 12W wireless (w/ Qi compatible charger) Reverse wireless Bypass charging",
+      "os": "Android 14, upgradable to Android 17, up to 7 major OS updates",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM",
+      "resolution": "1344 x 2992 pixels, 20:9 ratio (~486 ppi density)",
+      "peakBrightness": "3000 nits (peak)",
+      "hdrSupport": "HDR10+",
+      "dimensions": "162.8 x 76.6 x 8.5 mm, 221g",
+      "buildMaterials": "Glass front (Gorilla Glass Victus 2), glass back (Gorilla Glass Victus 2), aluminum frame",
+      "simSlot": "Nano-SIM + eSIM",
+      "waterResistance": "IP68 dust/water resistant",
+      "stabilization": "OIS (Optical Image Stabilization) + gyro-EIS",
+      "videoRecording": "8K@30fps (via cloud-based upscaling), 4K@24/30/60fps, 1080p@24/30/60/120/240fps; gyro-EIS, OIS, 10-bit HDR",
+      "opticsFeatures": "Multi-zone Laser AF, LED flash, Pixel Shift, Ultra-HDR, panorama, Best Take, Zoom Enhance",
+      "frontVideoRecording": "4K@30/60fps, 1080p@30/60fps",
+      "wirelessCharging": "23W wireless (w/ Pixel Stand) + 12W wireless (w/ Qi compatible charger) + Reverse wireless",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band, Bluetooth 5.3, NFC",
+      "specialHardware": "Titan M2 security chip, Face Unlock",
+      "biometricsAudio": "Under-display fingerprint scanner, stereo speakers"
+    },
+    "colors": [
+      "Porcelain",
+      "Rose Quartz",
+      "Hazel",
+      "Obsidian"
+    ],
+    "colorHexes": {
+      "Porcelain": "#ece5d8",
+      "Rose Quartz": "#e8b4b8",
+      "Hazel": "#9aa08a",
+      "Obsidian": "#222222"
+    },
+    "images": [
+      "/images/phones/google-pixel-9-pro-xl-main.webp"
+    ],
+    "price": 265000,
+    "metaTitle": "Google Pixel 9 Pro XL Price in Pakistan & Specs",
+    "metaDescription": "Official Google Pixel 9 Pro XL price in Pakistan starts at Rs. 265,000. Check full specifications (16 GB, 128 GB built-in, 50 MP, f/1.7, 25mm (wide), 1/1.31\", 1.2µm, dual pixel PDAF, Li-Ion 5060 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Porcelain": "/images/phones/google-pixel-9-pro-xl-main.webp",
+      "Rose Quartz": "/images/phones/google-pixel-9-pro-xl-main.webp",
+      "Hazel": "/images/phones/google-pixel-9-pro-xl-main.webp",
+      "Obsidian": "/images/phones/google-pixel-9-pro-xl-main.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "google-pixel-9-pro-fold",
+    "name": "Google Pixel 9 Pro Fold",
+    "brand": "Google",
+    "model": "Pixel 9 Pro Fold (16 GB/256 GB)",
+    "pricePKR": 352999,
+    "officialPricePKR": 352999,
+    "marketPriceRangePKR": {
+      "min": 212000,
+      "max": 385000
+    },
+    "variants": [
+      {
+        "id": "px9profold-256",
+        "name": "16 GB / 256 GB",
+        "ram": "16 GB",
+        "storage": "256 GB (UFS 3.1, no card slot)",
+        "pricePKR": 352999,
+        "officialPricePKR": 352999,
+        "marketPriceRangePKR": {
+          "min": 212000,
+          "max": 385000
+        }
+      }
+    ],
+    "releaseDate": "September 2024",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/google-pixel-9-pro-fold-main.webp",
+    "tags": [
+      "5g",
+      "camera",
+      "flagship"
+    ],
+    "specs": {
+      "display": "8.0 inches Foldable LTPO OLED, 120Hz, HDR10+, 2700 nits (peak) — inner; 6.3 inches OLED cover display, 120Hz, 2424 x 1080 pixels",
+      "refreshRate": "120Hz",
+      "processor": "Google Tensor G4 (Octa-core (1x3.1 GHz Cortex-X4 & 3x2.6 GHz Cortex-A720 & 4x1.92 GHz Cortex-A520))",
+      "ram": "16 GB",
+      "storage": "256 GB / 512 GB (UFS 3.1, no card slot)",
+      "mainCamera": "48 MP, f/1.7, 25mm (wide), 1/2.0\", 0.8µm, dual pixel PDAF, OIS + 10.8 MP, f/3.1, 112mm (telephoto), 1/3.2\", dual pixel PDAF, OIS, 5x optical zoom + 10.5 MP, f/2.2, 127˚ (ultrawide), 1/3.4\", PDAF",
+      "selfieCamera": "10 MP, f/2.2, 23mm (wide), 1/3.94\", PDAF + Cover camera: + 10 MP, f/2.2, 23mm (wide), 1/3.94\", PDAF",
+      "battery": "4650 mAh",
+      "charging": "21W wired 7.5W wireless Bypass charging",
+      "os": "Android 14, upgradable to Android 17, up to 7 major OS updates",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM",
+      "resolution": "2076 x 2152 pixels (~373 ppi density) — inner; 1080 x 2424 pixels cover",
+      "peakBrightness": "2700 nits (peak)",
+      "hdrSupport": "HDR10+",
+      "dimensions": "155.2 x 150.2 x 5.1 mm, 257g",
+      "buildMaterials": "Glass front (Gorilla Glass Victus 2) (folded), plastic front (unfolded), glass back (Gorilla Glass Victus 2), aluminum frame",
+      "simSlot": "Nano-SIM + eSIM",
+      "waterResistance": "IPX8 water resistant (up to 1.5m for 30 min)",
+      "stabilization": "OIS (Optical Image Stabilization) + gyro-EIS",
+      "videoRecording": "4K@24/30/60fps, 1080p@24/30/60/120/240fps, 10-bit HDR, gyro-EIS, OIS",
+      "opticsFeatures": "Multi-zone Laser AF, LED flash, Pixel Shift, Ultra-HDR, panorama, Best Take, Zoom Enhance",
+      "frontVideoRecording": "4K@30/60fps, 1080p@30/60fps",
+      "wirelessCharging": "7.5W wireless",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band, Bluetooth 5.3, NFC",
+      "specialHardware": "Titan M2 security chip",
+      "biometricsAudio": "Under-display fingerprint scanner, stereo speakers"
+    },
+    "colors": [
+      "Obsidian",
+      "Porcelain"
+    ],
+    "colorHexes": {
+      "Obsidian": "#222222",
+      "Porcelain": "#ece5d8"
+    },
+    "images": [
+      "/images/phones/google-pixel-9-pro-fold-obsidian.webp",
+      "/images/phones/google-pixel-9-pro-fold-main.webp"
+    ],
+    "price": 352999,
+    "metaTitle": "Google Pixel 9 Pro Fold Price in Pakistan & Specs",
+    "metaDescription": "Official Google Pixel 9 Pro Fold price in Pakistan starts at Rs. 352,999. Check full specifications (16 GB, 256 GB built-in, 48 MP, f/1.7, 25mm (wide), 1/2.0\", 0.8µm, dual pixel PDAF, O, 4650 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Obsidian": "/images/phones/google-pixel-9-pro-fold-obsidian.webp",
+      "Porcelain": "/images/phones/google-pixel-9-pro-fold-main.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "google-pixel-9a",
+    "name": "Google Pixel 9a",
+    "brand": "Google",
+    "model": "Pixel 9a (8 GB/128 GB, 8 GB/256 GB)",
+    "pricePKR": 94000,
+    "officialPricePKR": 94000,
+    "marketPriceRangePKR": {
+      "min": 94000,
+      "max": 138999
+    },
+    "variants": [
+      {
+        "id": "px9a-128",
+        "name": "8 GB / 128 GB",
+        "ram": "8 GB",
+        "storage": "128 GB (UFS 3.1, no card slot)",
+        "pricePKR": 94000,
+        "officialPricePKR": 94000,
+        "marketPriceRangePKR": {
+          "min": 94000,
+          "max": 138999
+        }
+      },
+      {
+        "id": "px9a-256",
+        "name": "8 GB / 256 GB",
+        "ram": "8 GB",
+        "storage": "256 GB (UFS 3.1, no card slot)",
+        "pricePKR": 102000,
+        "officialPricePKR": 102000,
+        "marketPriceRangePKR": {
+          "min": 94000,
+          "max": 138999
+        }
+      }
+    ],
+    "releaseDate": "April 2025",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/google-pixel-9a-main.webp",
+    "tags": [
+      "5g",
+      "camera",
+      "value"
+    ],
+    "specs": {
+      "display": "6.3 inches P-OLED, HDR, 120Hz, 1800 nits (HBM), 2700 nits (peak)",
+      "refreshRate": "120Hz",
+      "processor": "Google Tensor G4 (Octa-core (1x3.1 GHz Cortex-X4 & 3x2.6 GHz Cortex-A720 & 4x1.9 GHz Cortex-A520))",
+      "ram": "8 GB",
+      "storage": "128 GB / 256 GB (UFS 3.1, no card slot)",
+      "mainCamera": "48 MP, f/1.7, 25mm (wide), 1/2.0\", 0.8µm, dual pixel PDAF, OIS + 13 MP, f/2.2, 120˚ (ultrawide), 1/3.1\", 1.12µm",
+      "selfieCamera": "13 MP, f/2.2, 20mm (ultrawide), 1/3.1\", 1.12µm",
+      "battery": "Li-Po 5100 mAh",
+      "charging": "23W wired, PD3.0 7.5W wireless Bypass charging",
+      "os": "Android 15, upgradable to Android 17, up to 7 major OS updates",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM",
+      "resolution": "1080 x 2424 pixels, 20:9 ratio (~422 ppi density)",
+      "peakBrightness": "2700 nits (peak)",
+      "hdrSupport": "HDR",
+      "dimensions": "154.7 x 73.3 x 8.9 mm, 186g",
+      "buildMaterials": "Glass front (Gorilla Glass 3), aluminum frame, plastic back",
+      "simSlot": "Nano-SIM + eSIM",
+      "waterResistance": "IP68 dust/water resistant",
+      "stabilization": "OIS (Optical Image Stabilization) + gyro-EIS",
+      "videoRecording": "4K@30/60fps, 1080p@30/60/120/240fps, gyro-EIS, OIS",
+      "opticsFeatures": "Dual-LED flash, Pixel Shift, Ultra HDR, panorama, Best Take",
+      "frontVideoRecording": "4K@30fps, 1080p@30fps",
+      "wirelessCharging": "7.5W wireless",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac/6e, dual/tri-band (market/region dependent), Bluetooth 5.3, NFC",
+      "specialHardware": "Titan M2 security chip, Face Unlock",
+      "biometricsAudio": "Under-display fingerprint scanner, stereo speakers"
+    },
+    "colors": [
+      "Obsidian",
+      "Porcelain",
+      "Iris",
+      "Peony"
+    ],
+    "colorHexes": {
+      "Obsidian": "#222222",
+      "Porcelain": "#ece5d8",
+      "Iris": "#b9a7e6",
+      "Peony": "#f3c6d3"
+    },
+    "images": [
+      "/images/phones/google-pixel-9a-main.webp"
+    ],
+    "price": 94000,
+    "metaTitle": "Google Pixel 9a Price in Pakistan & Specs",
+    "metaDescription": "Official Google Pixel 9a price in Pakistan starts at Rs. 94,000. Check full specifications (8 GB, 128 GB built-in, 48 MP, f/1.7, 25mm (wide), 1/2.0\", 0.8µm, dual pixel PDAF, O, Li-Po 5100 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Obsidian": "/images/phones/google-pixel-9a-main.webp",
+      "Porcelain": "/images/phones/google-pixel-9a-main.webp",
+      "Iris": "/images/phones/google-pixel-9a-main.webp",
+      "Peony": "/images/phones/google-pixel-9a-main.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "google-pixel-10",
+    "name": "Google Pixel 10",
+    "brand": "Google",
+    "model": "Pixel 10 (12 GB/128 GB, 12 GB/256 GB)",
+    "pricePKR": 190000,
+    "officialPricePKR": 190000,
+    "marketPriceRangePKR": {
+      "min": 190000,
+      "max": 302999
+    },
+    "variants": [
+      {
+        "id": "px10-128",
+        "name": "12 GB / 128 GB",
+        "ram": "12 GB",
+        "storage": "128 GB (UFS 3.1, no card slot)",
+        "pricePKR": 190000,
+        "officialPricePKR": 190000,
+        "marketPriceRangePKR": {
+          "min": 190000,
+          "max": 302999
+        }
+      },
+      {
+        "id": "px10-256",
+        "name": "12 GB / 256 GB",
+        "ram": "12 GB",
+        "storage": "256 GB (UFS 3.1, no card slot)",
+        "pricePKR": 210000,
+        "officialPricePKR": 210000,
+        "marketPriceRangePKR": {
+          "min": 190000,
+          "max": 302999
+        }
+      }
+    ],
+    "releaseDate": "August 2025",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/google-pixel-10-main.webp",
+    "tags": [
+      "5g",
+      "camera",
+      "flagship"
+    ],
+    "specs": {
+      "display": "6.3 inches OLED, 120Hz, HDR10+, 2000 nits (HBM), 3000 nits (peak)",
+      "refreshRate": "120Hz",
+      "processor": "Google Tensor G5 (Octa-core (1x3.78 GHz Cortex-X4 & 5x3.05 GHz Cortex-A725 & 2x2.25 GHz Cortex-A520))",
+      "ram": "12 GB",
+      "storage": "128 GB / 256 GB (UFS 3.1 - 128GB  UFS 4.0 - 256GB, no card slot)",
+      "mainCamera": "48 MP, f/1.7, 25mm (wide), 1/2.0\", 0.8µm, dual pixel PDAF, OIS + 10.8 MP, f/3.1, 112mm (telephoto), 1/3.2\", dual pixel PDAF, OIS, 5x optical zoom + 13 MP, f/2.2, 120˚ (ultrawide), 1/3.1\"",
+      "selfieCamera": "10.5 MP, f/2.2, 95˚, 20mm (ultrawide), 1/3.1\", 1.22µm, PDAF",
+      "battery": "Li-Ion 4970 mAh",
+      "charging": "30W wired, PD3.0, PPS, 55% in 30 minutes 15W wireless (magnetic), Qi2 Reverse wired Bypass charging",
+      "os": "Android 16, upgradable to Android 17, up to 7 major OS updates",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM",
+      "resolution": "1080 x 2424 pixels, 20:9 ratio (~422 ppi density)",
+      "peakBrightness": "3000 nits (peak)",
+      "hdrSupport": "HDR10+",
+      "dimensions": "152.8 x 72 x 8.6 mm, 204g",
+      "buildMaterials": "Glass front (Gorilla Glass Victus 2), glass back (Gorilla Glass Victus 2), aluminum frame",
+      "simSlot": "Nano-SIM + eSIM",
+      "waterResistance": "IP68 dust/water resistant",
+      "stabilization": "OIS (Optical Image Stabilization) + gyro-EIS",
+      "videoRecording": "4K@24/30/60fps, 1080p@24/30/60/120/240fps; gyro-EIS, OIS, 10-bit HDR",
+      "opticsFeatures": "Multi-zone Laser AF, LED flash, Pixel Shift, Ultra-HDR, panorama, Best Take",
+      "frontVideoRecording": "4K@30/60fps, 1080p@30/60fps",
+      "wirelessCharging": "15W wireless (magnetic), Qi2",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac/6e, tri-band, Bluetooth 6, NFC",
+      "specialHardware": "Titan M2 security chip, Face Unlock",
+      "biometricsAudio": "Under-display fingerprint scanner, stereo speakers"
+    },
+    "colors": [
+      "Indigo",
+      "Frost",
+      "Lemongrass",
+      "Obsidian"
+    ],
+    "colorHexes": {
+      "Indigo": "#4a5d8a",
+      "Frost": "#dfe8f0",
+      "Lemongrass": "#d8e2b0",
+      "Obsidian": "#222222"
+    },
+    "images": [
+      "/images/phones/google-pixel-10-main.webp"
+    ],
+    "price": 190000,
+    "metaTitle": "Google Pixel 10 Price in Pakistan & Specs",
+    "metaDescription": "Official Google Pixel 10 price in Pakistan starts at Rs. 190,000. Check full specifications (12 GB, 128 GB built-in, 48 MP, f/1.7, 25mm (wide), 1/2.0\", 0.8µm, dual pixel PDAF, O, Li-Ion 4970 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Indigo": "/images/phones/google-pixel-10-main.webp",
+      "Frost": "/images/phones/google-pixel-10-main.webp",
+      "Lemongrass": "/images/phones/google-pixel-10-main.webp",
+      "Obsidian": "/images/phones/google-pixel-10-main.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "google-pixel-10-pro",
+    "name": "Google Pixel 10 Pro",
+    "brand": "Google",
+    "model": "Pixel 10 Pro (16 GB/128 GB, 16 GB/256 GB)",
+    "pricePKR": 235000,
+    "officialPricePKR": 235000,
+    "marketPriceRangePKR": {
+      "min": 155000,
+      "max": 410000
+    },
+    "variants": [
+      {
+        "id": "px10pro-128",
+        "name": "16 GB / 128 GB",
+        "ram": "16 GB",
+        "storage": "128 GB (UFS 3.1, no card slot)",
+        "pricePKR": 235000,
+        "officialPricePKR": 235000,
+        "marketPriceRangePKR": {
+          "min": 155000,
+          "max": 410000
+        }
+      },
+      {
+        "id": "px10pro-256",
+        "name": "16 GB / 256 GB",
+        "ram": "16 GB",
+        "storage": "256 GB (UFS 3.1, no card slot)",
+        "pricePKR": 250000,
+        "officialPricePKR": 250000,
+        "marketPriceRangePKR": {
+          "min": 155000,
+          "max": 410000
+        }
+      }
+    ],
+    "releaseDate": "August 2025",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/google-pixel-10-pro-main.webp",
+    "tags": [
+      "5g",
+      "camera",
+      "flagship"
+    ],
+    "specs": {
+      "display": "6.3 inches LTPO OLED, 120Hz, HDR10+, 2200 nits (HBM), 3300 nits (peak)",
+      "refreshRate": "120Hz",
+      "processor": "Google Tensor G5 (Octa-core (1x3.78 GHz Cortex-X4 & 5x3.05 GHz Cortex-A725 & 2x2.25 GHz Cortex-A520))",
+      "ram": "16 GB",
+      "storage": "128 GB / 256 GB / 512 GB / 1 TB (UFS 3.1 - 128GB only  UFS 4.0, no card slot)",
+      "mainCamera": "50 MP, f/1.7, 25mm (wide), 1/1.31\", 1.2µm, dual pixel PDAF, OIS + 48 MP, f/2.8, 113mm (periscope telephoto), 1/2.55\", dual pixel PDAF, OIS, 5x optical zoom + 48 MP, f/1.7, 123˚ (ultrawide), 1/2.55\", dual pixel PDAF",
+      "selfieCamera": "42 MP, f/2.2, 17mm (ultrawide), PDAF",
+      "battery": "Li-Ion 4870 mAh",
+      "charging": "30W wired, PD3.0, PPS, 55% in 30 min 15W wireless (magnetic), Qi2 Reverse wired Bypass charging",
+      "os": "Android 16, upgradable to Android 17, up to 7 major OS updates",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM",
+      "resolution": "1280 x 2856 pixels, 20:9 ratio (~495 ppi density)",
+      "peakBrightness": "3300 nits (peak)",
+      "hdrSupport": "HDR10+",
+      "dimensions": "152.8 x 72 x 8.5 mm, 207g",
+      "buildMaterials": "Glass front (Gorilla Glass Victus 2), glass back (Gorilla Glass Victus 2), aluminum frame",
+      "simSlot": "Nano-SIM + eSIM",
+      "waterResistance": "IP68 dust/water resistant",
+      "stabilization": "OIS (Optical Image Stabilization) + gyro-EIS",
+      "videoRecording": "8K@30fps (via cloud-based upscaling), 4K@24/30/60fps, 1080p@24/30/60/120/240fps; gyro-EIS, OIS, 10-bit HDR",
+      "opticsFeatures": "Multi-zone Laser AF, LED flash, Pixel Shift, Ultra-HDR, panorama, Best Take, Zoom Enhance",
+      "frontVideoRecording": "4K@30/60fps, 1080p@30/60fps",
+      "wirelessCharging": "15W wireless (magnetic), Qi2",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band, Bluetooth 6, NFC",
+      "specialHardware": "Titan M2 security chip, Face Unlock",
+      "biometricsAudio": "Under-display fingerprint scanner, stereo speakers"
+    },
+    "colors": [
+      "Moonstone",
+      "Jade",
+      "Porcelain",
+      "Obsidian"
+    ],
+    "colorHexes": {
+      "Moonstone": "#c8cdd4",
+      "Jade": "#7fb069",
+      "Porcelain": "#ece5d8",
+      "Obsidian": "#222222"
+    },
+    "images": [
+      "/images/phones/google-pixel-10-pro-main.webp"
+    ],
+    "price": 235000,
+    "metaTitle": "Google Pixel 10 Pro Price in Pakistan & Specs",
+    "metaDescription": "Official Google Pixel 10 Pro price in Pakistan starts at Rs. 235,000. Check full specifications (16 GB, 128 GB built-in, 50 MP, f/1.7, 25mm (wide), 1/1.31\", 1.2µm, dual pixel PDAF, Li-Ion 4870 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Moonstone": "/images/phones/google-pixel-10-pro-main.webp",
+      "Jade": "/images/phones/google-pixel-10-pro-main.webp",
+      "Porcelain": "/images/phones/google-pixel-10-pro-main.webp",
+      "Obsidian": "/images/phones/google-pixel-10-pro-main.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "google-pixel-10-pro-xl",
+    "name": "Google Pixel 10 Pro XL",
+    "brand": "Google",
+    "model": "Pixel 10 Pro XL (16 GB/256 GB, 16 GB/512 GB)",
+    "pricePKR": 380999,
+    "officialPricePKR": 380999,
+    "marketPriceRangePKR": {
+      "min": 380999,
+      "max": 470000
+    },
+    "variants": [
+      {
+        "id": "px10proxl-256",
+        "name": "16 GB / 256 GB",
+        "ram": "16 GB",
+        "storage": "256 GB (UFS 3.1, no card slot)",
+        "pricePKR": 380999,
+        "officialPricePKR": 380999,
+        "marketPriceRangePKR": {
+          "min": 380999,
+          "max": 470000
+        }
+      },
+      {
+        "id": "px10proxl-512",
+        "name": "16 GB / 512 GB",
+        "ram": "16 GB",
+        "storage": "512 GB (UFS 3.1, no card slot)",
+        "pricePKR": 470000,
+        "officialPricePKR": 470000,
+        "marketPriceRangePKR": {
+          "min": 380999,
+          "max": 470000
+        }
+      }
+    ],
+    "releaseDate": "August 2025",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/google-pixel-10-pro-xl-main.webp",
+    "tags": [
+      "5g",
+      "camera",
+      "flagship"
+    ],
+    "specs": {
+      "display": "6.8 inches LTPO OLED, 120Hz, HDR10+, 2200 nits (HBM), 3300 nits (peak)",
+      "refreshRate": "120Hz",
+      "processor": "Google Tensor G5 (Octa-core (1x3.78 GHz Cortex-X4 & 5x3.05 GHz Cortex-A725 & 2x2.25 GHz Cortex-A520))",
+      "ram": "16 GB",
+      "storage": "256 GB / 512 GB / 1 TB (UFS 4.0, no card slot)",
+      "mainCamera": "50 MP, f/1.7, 25mm (wide), 1/1.31\", 1.2µm, dual pixel PDAF, OIS + 48 MP, f/2.8, 113mm (periscope telephoto), 1/2.55\", dual pixel PDAF, OIS, 5x optical zoom + 48 MP, f/1.7, 123˚ (ultrawide), 1/2.55\", dual pixel PDAF,",
+      "selfieCamera": "42 MP, f/2.2, 17mm (ultrawide), PDAF",
+      "battery": "Li-Ion 5200 mAh",
+      "charging": "45W wired, PD3.0, PPS, 70% in 30 min 25W wireless (magnetic), Qi2 Reverse wired Bypass charging",
+      "os": "Android 16, upgradable to Android 17, up to 7 major OS updates",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM",
+      "resolution": "1344 x 2992 pixels, 20:9 ratio (~486 ppi density)",
+      "peakBrightness": "3300 nits (peak)",
+      "hdrSupport": "HDR10+",
+      "dimensions": "162.8 x 76.6 x 8.5 mm, 232g",
+      "buildMaterials": "Glass front (Gorilla Glass Victus 2), glass back (Gorilla Glass Victus 2), aluminum frame",
+      "simSlot": "Nano-SIM + eSIM",
+      "waterResistance": "IP68 dust/water resistant",
+      "stabilization": "OIS (Optical Image Stabilization) + gyro-EIS",
+      "videoRecording": "8K@30fps (via cloud-based upscaling), 4K@24/30/60fps, 1080p@24/30/60/120/240fps; gyro-EIS, OIS, 10-bit HDR",
+      "opticsFeatures": "Multi-zone Laser AF, LED flash, Pixel Shift, Ultra-HDR, panorama, Best Take, Zoom Enhance",
+      "frontVideoRecording": "4K@30/60fps, 1080p@30/60fps",
+      "wirelessCharging": "25W wireless (magnetic), Qi2",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band, Bluetooth 6, NFC",
+      "specialHardware": "Titan M2 security chip, Face Unlock",
+      "biometricsAudio": "Under-display fingerprint scanner, stereo speakers"
+    },
+    "colors": [
+      "Moonstone",
+      "Jade",
+      "Porcelain",
+      "Obsidian"
+    ],
+    "colorHexes": {
+      "Moonstone": "#c8cdd4",
+      "Jade": "#7fb069",
+      "Porcelain": "#ece5d8",
+      "Obsidian": "#222222"
+    },
+    "images": [
+      "/images/phones/google-pixel-10-pro-xl-main.webp"
+    ],
+    "price": 380999,
+    "metaTitle": "Google Pixel 10 Pro XL Price in Pakistan & Specs",
+    "metaDescription": "Official Google Pixel 10 Pro XL price in Pakistan starts at Rs. 380,999. Check full specifications (16 GB, 256 GB built-in, 50 MP, f/1.7, 25mm (wide), 1/1.31\", 1.2µm, dual pixel PDAF, Li-Ion 5200 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Moonstone": "/images/phones/google-pixel-10-pro-xl-main.webp",
+      "Jade": "/images/phones/google-pixel-10-pro-xl-main.webp",
+      "Porcelain": "/images/phones/google-pixel-10-pro-xl-main.webp",
+      "Obsidian": "/images/phones/google-pixel-10-pro-xl-main.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "google-pixel-10-pro-fold",
+    "name": "Google Pixel 10 Pro Fold",
+    "brand": "Google",
+    "model": "Pixel 10 Pro Fold (16 GB/256 GB)",
+    "pricePKR": 242000,
+    "officialPricePKR": 242000,
+    "marketPriceRangePKR": {
+      "min": 225000,
+      "max": 435000
+    },
+    "variants": [
+      {
+        "id": "px10profold-256",
+        "name": "16 GB / 256 GB",
+        "ram": "16 GB",
+        "storage": "256 GB (UFS 3.1, no card slot)",
+        "pricePKR": 242000,
+        "officialPricePKR": 242000,
+        "marketPriceRangePKR": {
+          "min": 225000,
+          "max": 435000
+        }
+      }
+    ],
+    "releaseDate": "October 2025",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/google-pixel-10-pro-fold-main.webp",
+    "tags": [
+      "5g",
+      "camera",
+      "flagship"
+    ],
+    "specs": {
+      "display": "8.0 inches Foldable LTPO OLED, 120Hz, HDR10+, 3000 nits (peak) — inner; 6.4 inches OLED cover display, 120Hz, 2364 x 1080 pixels",
+      "refreshRate": "120Hz",
+      "processor": "Google Tensor G5 (Octa-core (1x3.78 GHz Cortex-X4 & 5x3.05 GHz Cortex-A725 & 2x2.25 GHz Cortex-A520))",
+      "ram": "16 GB",
+      "storage": "256 GB / 512 GB / 1 TB (no card slot)",
+      "mainCamera": "48 MP, f/1.7, 25mm (wide), 1/2.0\", 0.8µm, dual pixel PDAF, OIS + 10.8 MP, f/3.1, 112mm (telephoto), 1/3.2\", dual pixel PDAF, OIS, 5x optical zoom + 10.5 MP, f/2.2, 127˚ (ultrawide), 1/3.4\", PDAF",
+      "selfieCamera": "10 MP, f/2.2, 23mm (wide), 1/3.94\", PDAF + Cover camera: + 10 MP, f/2.2, 23mm (wide), 1/3.94\", PDAF",
+      "battery": "5015 mAh",
+      "charging": "30W wired, PPS, 50% in 30 min 15W wireless (magnetic), Qi2 Bypass charging",
+      "os": "Android 16, upgradable to Android 17, up to 7 major OS updates",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM",
+      "resolution": "2076 x 2152 pixels (~373 ppi density) — inner; 1080 x 2364 pixels cover",
+      "peakBrightness": "3000 nits (peak)",
+      "hdrSupport": "HDR10+",
+      "dimensions": "155.2 x 150.4 x 5.2 mm, 258g",
+      "buildMaterials": "Glass front (Gorilla Glass Victus 2) (folded), plastic front (unfolded), glass back (Gorilla Glass Victus 2), aluminum frame",
+      "simSlot": "Nano-SIM + eSIM",
+      "waterResistance": "IP68 dust/water resistant",
+      "stabilization": "OIS (Optical Image Stabilization) + gyro-EIS",
+      "videoRecording": "4K@24/30/60fps, 1080p@24/30/60/120/240fps, 10-bit HDR, gyro-EIS, OIS",
+      "opticsFeatures": "Multi-zone Laser AF, LED flash, Pixel Shift, Ultra-HDR, panorama, Best Take, Zoom Enhance",
+      "frontVideoRecording": "4K@30/60fps, 1080p@30/60fps",
+      "wirelessCharging": "15W wireless (magnetic), Qi2",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band, Bluetooth 6, NFC",
+      "specialHardware": "Titan M2 security chip",
+      "biometricsAudio": "Under-display fingerprint scanner, stereo speakers"
+    },
+    "colors": [
+      "Moonstone",
+      "Jade"
+    ],
+    "colorHexes": {
+      "Moonstone": "#c8cdd4",
+      "Jade": "#7fb069"
+    },
+    "images": [
+      "/images/phones/google-pixel-10-pro-fold-main.webp"
+    ],
+    "price": 242000,
+    "metaTitle": "Google Pixel 10 Pro Fold Price in Pakistan & Specs",
+    "metaDescription": "Official Google Pixel 10 Pro Fold price in Pakistan starts at Rs. 242,000. Check full specifications (16 GB, 256 GB built-in, 48 MP, f/1.7, 25mm (wide), 1/2.0\", 0.8µm, dual pixel PDAF, O, 5015 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Moonstone": "/images/phones/google-pixel-10-pro-fold-main.webp",
+      "Jade": "/images/phones/google-pixel-10-pro-fold-main.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "google-pixel-10a",
+    "name": "Google Pixel 10a",
+    "brand": "Google",
+    "model": "Pixel 10a (8 GB/128 GB, 8 GB/256 GB)",
+    "pricePKR": 158000,
+    "officialPricePKR": 158000,
+    "marketPriceRangePKR": {
+      "min": 158000,
+      "max": 183999
+    },
+    "variants": [
+      {
+        "id": "px10a-128",
+        "name": "8 GB / 128 GB",
+        "ram": "8 GB",
+        "storage": "128 GB (UFS 3.1, no card slot)",
+        "pricePKR": 158000,
+        "officialPricePKR": 158000,
+        "marketPriceRangePKR": {
+          "min": 158000,
+          "max": 183999
+        }
+      },
+      {
+        "id": "px10a-256",
+        "name": "8 GB / 256 GB",
+        "ram": "8 GB",
+        "storage": "256 GB (UFS 3.1, no card slot)",
+        "pricePKR": 183999,
+        "officialPricePKR": 183999,
+        "marketPriceRangePKR": {
+          "min": 158000,
+          "max": 183999
+        }
+      }
+    ],
+    "releaseDate": "March 2026",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/google-pixel-10a-main.webp",
+    "tags": [
+      "5g",
+      "camera",
+      "value"
+    ],
+    "specs": {
+      "display": "6.3 inches P-OLED, HDR, 120Hz, 2000 nits (HBM), 3000 nits (peak)",
+      "refreshRate": "120Hz",
+      "processor": "Google Tensor G4 (Octa-core (1x3.1 GHz Cortex-X4 & 3x2.6 GHz Cortex-A720 & 4x1.9 GHz Cortex-A520))",
+      "ram": "8 GB",
+      "storage": "128 GB / 256 GB (UFS 3.1, no card slot)",
+      "mainCamera": "48 MP, f/1.7, 25mm (wide), 1/2.0\", 0.8µm, dual pixel PDAF, OIS + 13 MP, f/2.2, 120˚ (ultrawide), 1/3.1\", 1.12µm",
+      "selfieCamera": "13 MP, f/2.2, 20mm (ultrawide), 1/3.1\", 1.12µm",
+      "battery": "Li-Po 5100 mAh",
+      "charging": "30W wired, PD3.0, 50% in 30 min 10W wireless Bypass charging",
+      "os": "Android 16, upgradable to Android 17, up to 7 major OS updates",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM",
+      "resolution": "1080 x 2424 pixels, 20:9 ratio (~422 ppi density)",
+      "peakBrightness": "3000 nits (peak)",
+      "hdrSupport": "HDR",
+      "dimensions": "153.9 x 73 x 9 mm, 183g",
+      "buildMaterials": "Glass front (Gorilla Glass 7i), aluminum frame, plastic back",
+      "simSlot": "Nano-SIM + eSIM",
+      "waterResistance": "IP68 dust/water resistant",
+      "stabilization": "OIS (Optical Image Stabilization) + gyro-EIS",
+      "videoRecording": "4K@30/60fps, 1080p@30/60/120/240fps, gyro-EIS, OIS",
+      "opticsFeatures": "Dual-LED flash, Pixel Shift, Ultra HDR, panorama, Best Take",
+      "frontVideoRecording": "4K@30fps, 1080p@30fps",
+      "wirelessCharging": "10W wireless",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac/6e, dual/tri-band (market/region dependent), Bluetooth 6, NFC",
+      "specialHardware": "Titan M2 security chip, Face Unlock",
+      "biometricsAudio": "Under-display fingerprint scanner, stereo speakers"
+    },
+    "colors": [
+      "Obsidian",
+      "Fog",
+      "Berry",
+      "Lavender"
+    ],
+    "colorHexes": {
+      "Obsidian": "#222222",
+      "Fog": "#d9dee3",
+      "Berry": "#c44d7a",
+      "Lavender": "#c5b3e6"
+    },
+    "images": [
+      "/images/phones/google-pixel-10a-main.webp"
+    ],
+    "price": 158000,
+    "metaTitle": "Google Pixel 10a Price in Pakistan & Specs",
+    "metaDescription": "Official Google Pixel 10a price in Pakistan starts at Rs. 158,000. Check full specifications (8 GB, 128 GB built-in, 48 MP, f/1.7, 25mm (wide), 1/2.0\", 0.8µm, dual pixel PDAF, O, Li-Po 5100 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Obsidian": "/images/phones/google-pixel-10a-main.webp",
+      "Fog": "/images/phones/google-pixel-10a-main.webp",
+      "Berry": "/images/phones/google-pixel-10a-main.webp",
+      "Lavender": "/images/phones/google-pixel-10a-main.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "google-pixel-11",
+    "name": "Google Pixel 11",
+    "brand": "Google",
+    "model": "Pixel 11 (12 GB/256 GB, 12 GB/512 GB)",
+    "pricePKR": 285000,
+    "officialPricePKR": 285000,
+    "marketPriceRangePKR": {
+      "min": 249999,
+      "max": 315000
+    },
+    "variants": [
+      {
+        "id": "px11-256",
+        "name": "12 GB / 256 GB",
+        "ram": "12 GB",
+        "storage": "256 GB (UFS 3.1, no card slot)",
+        "pricePKR": 285000,
+        "officialPricePKR": 285000,
+        "marketPriceRangePKR": {
+          "min": 249999,
+          "max": 315000
+        }
+      },
+      {
+        "id": "px11-512",
+        "name": "12 GB / 512 GB",
+        "ram": "12 GB",
+        "storage": "512 GB (UFS 3.1, no card slot)",
+        "pricePKR": 315000,
+        "officialPricePKR": 315000,
+        "marketPriceRangePKR": {
+          "min": 249999,
+          "max": 315000
+        }
+      }
+    ],
+    "releaseDate": "August 2026",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/google-pixel-11-main.webp",
+    "tags": [
+      "5g",
+      "camera",
+      "flagship"
+    ],
+    "specs": {
+      "display": "6.3 inches OLED, 120Hz, HDR10+, 2000 nits (HBM), 3000 nits (peak)",
+      "refreshRate": "120Hz",
+      "processor": "Google Tensor G6 (7-core (1x4.1 GHz ARM C1-Ultra & 4x3.4 GHz ARM C1-Pro & 2x2.65 GHz ARM C1-Pro))",
+      "ram": "12 GB",
+      "storage": "256 GB / 512 GB (UFS 4.x, no card slot)",
+      "mainCamera": "48 MP, f/1.7, 24mm (wide), 1/1.56\", 1.0µm, mutli-directional PDAF, OIS + 10.8 MP, f/3.1, 105mm (telephoto), 1/3.2\", 1.22µm, dual pixel PDAF, OIS, 5x optical zoom + 13 MP, f/2.2, 14mm, 120˚ (ultrawide), 1/3.1\", 1.12µm",
+      "selfieCamera": "10.5 MP, f/2.2, 20mm (ultrawide), 1/3.1\", 1.22µm, PDAF",
+      "battery": "Li-Ion 4985 mAh",
+      "charging": "30W wired, PD3.0, PPS, 55% in 30 minutes 25W wireless (magnetic), Qi2.2 Reverse wired Bypass charging",
+      "os": "Android 17, up to 7 major OS updates",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM",
+      "resolution": "1080 x 2424 pixels, 20:9 ratio (~422 ppi density)",
+      "peakBrightness": "3000 nits (peak)",
+      "hdrSupport": "HDR10+",
+      "dimensions": "152.8 x 72 x 8.6 mm, 197g",
+      "buildMaterials": "Glass front (Gorilla Glass Victus 2), glass back (Gorilla Glass Victus 2), aluminum frame",
+      "simSlot": "Nano-SIM + eSIM",
+      "waterResistance": "IP68 dust/water resistant",
+      "stabilization": "OIS (Optical Image Stabilization) + gyro-EIS",
+      "videoRecording": "4K@24/30/60fps, 1080p@24/30/60/120/240fps; gyro-EIS, OIS, 10-bit HDR",
+      "opticsFeatures": "Multi-zone Laser AF, LED flash, Pixel Shift, Ultra-HDR, panorama, Best Take",
+      "frontVideoRecording": "4K@30/60fps, 1080p@30/60fps",
+      "wirelessCharging": "25W wireless (magnetic), Qi2.2",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac/6e, tri-band, Bluetooth 6, NFC",
+      "specialHardware": "Titan M3 security chip, Face Unlock",
+      "biometricsAudio": "Under-display fingerprint scanner, stereo speakers"
+    },
+    "colors": [
+      "Frost",
+      "Pistachio",
+      "Hibiscus",
+      "Obsidian"
+    ],
+    "colorHexes": {
+      "Frost": "#dfe8f0",
+      "Pistachio": "#c8d6a0",
+      "Hibiscus": "#e85d75",
+      "Obsidian": "#222222"
+    },
+    "images": [
+      "/images/phones/google-pixel-11-main.webp"
+    ],
+    "price": 285000,
+    "metaTitle": "Google Pixel 11 Price in Pakistan & Specs",
+    "metaDescription": "Official Google Pixel 11 price in Pakistan starts at Rs. 285,000. Check full specifications (12 GB, 256 GB built-in, 48 MP, f/1.7, 24mm (wide), 1/1.56\", 1.0µm, mutli-directional, Li-Ion 4985 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Frost": "/images/phones/google-pixel-11-main.webp",
+      "Pistachio": "/images/phones/google-pixel-11-main.webp",
+      "Hibiscus": "/images/phones/google-pixel-11-main.webp",
+      "Obsidian": "/images/phones/google-pixel-11-main.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "google-pixel-11-pro",
+    "name": "Google Pixel 11 Pro",
+    "brand": "Google",
+    "model": "Pixel 11 Pro (12 GB/256 GB, 16 GB/512 GB, 16 GB/1 TB)",
+    "pricePKR": 284999,
+    "officialPricePKR": 284999,
+    "marketPriceRangePKR": {
+      "min": 284999,
+      "max": 529999
+    },
+    "variants": [
+      {
+        "id": "px11pro-256",
+        "name": "12 GB / 256 GB",
+        "ram": "12 GB",
+        "storage": "256 GB (UFS 3.1, no card slot)",
+        "pricePKR": 284999,
+        "officialPricePKR": 284999,
+        "marketPriceRangePKR": {
+          "min": 284999,
+          "max": 529999
+        }
+      },
+      {
+        "id": "px11pro-512",
+        "name": "16 GB / 512 GB",
+        "ram": "16 GB",
+        "storage": "512 GB (UFS 3.1, no card slot)",
+        "pricePKR": 375000,
+        "officialPricePKR": 375000,
+        "marketPriceRangePKR": {
+          "min": 284999,
+          "max": 529999
+        }
+      },
+      {
+        "id": "px11pro-1",
+        "name": "16 GB / 1 TB",
+        "ram": "16 GB",
+        "storage": "1 TB (UFS 3.1, no card slot)",
+        "pricePKR": 499000,
+        "officialPricePKR": 499000,
+        "marketPriceRangePKR": {
+          "min": 284999,
+          "max": 529999
+        }
+      }
+    ],
+    "releaseDate": "August 2026",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/google-pixel-11-pro-main.webp",
+    "tags": [
+      "5g",
+      "camera",
+      "flagship"
+    ],
+    "specs": {
+      "display": "6.3 inches LTPO OLED, 120Hz, HDR10+, 2400 nits (HBM), 3600 nits (peak)",
+      "refreshRate": "120Hz",
+      "processor": "Google Tensor G6 (7-core (1x4.1 GHz ARM C1-Ultra & 4x3.4 GHz ARM C1-Pro & 2x2.65 GHz ARM C1-Pro))",
+      "ram": "12 GB / 16 GB",
+      "storage": "256 GB / 512 GB / 1 TB (UFS 4.x, no card slot)",
+      "mainCamera": "50 MP, f/1.7, 24mm (wide), 1/1.3\", 1.2µm, dual pixel PDAF, OIS + 48 MP, f/2.8, 105mm (periscope telephoto), 1/1.95\", 0.8µm, multi-directional PDAF, OIS, 5x optical zoom + 48 MP, f/1.7, 12mm, 123˚ (ultrawide), 1/2.51\", 0.7µm, multi-directional PDAF",
+      "selfieCamera": "42 MP, f/2.2, 17mm, 103˚ (ultrawide), 0.7µm, dual pixel PDAF",
+      "battery": "Li-Ion 4850 mAh",
+      "charging": "30W wired, PD3.0, PPS, 55% in 30 min 25W wireless (magnetic), Qi2.2 Reverse wired Bypass charging",
+      "os": "Android 17, up to 7 major OS updates",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM",
+      "resolution": "1280 x 2856 pixels, 20:9 ratio (~495 ppi density)",
+      "peakBrightness": "3600 nits (peak)",
+      "hdrSupport": "HDR10+",
+      "dimensions": "152.7 x 71.9 x 8.4 mm, 204g",
+      "buildMaterials": "Glass front (Gorilla Glass Victus 2), glass back (Gorilla Glass Victus 2), aluminum frame",
+      "simSlot": "Nano-SIM + eSIM",
+      "waterResistance": "IP68 dust/water resistant",
+      "stabilization": "OIS (Optical Image Stabilization) + gyro-EIS",
+      "videoRecording": "8K@24/30fps, 4K@24/30/60fps, 1080p@24/30/60/120/240fps; gyro-EIS, OIS, 10-bit HDR",
+      "opticsFeatures": "Multi-zone Laser AF, LED flash, Pixel Shift, Ultra-HDR, panorama, Best Take, Zoom Enhance",
+      "frontVideoRecording": "4K@30/60fps, 1080p@30/60fps",
+      "wirelessCharging": "25W wireless (magnetic), Qi2.2",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band, Bluetooth 6, NFC",
+      "specialHardware": "Titan M3 security chip, Face Unlock",
+      "biometricsAudio": "Under-display fingerprint scanner, stereo speakers"
+    },
+    "colors": [
+      "Canyon",
+      "Olive",
+      "Fog",
+      "Obsidian"
+    ],
+    "colorHexes": {
+      "Canyon": "#b5673c",
+      "Olive": "#7a7a52",
+      "Fog": "#d9dee3",
+      "Obsidian": "#222222"
+    },
+    "images": [
+      "/images/phones/google-pixel-11-pro-main.webp"
+    ],
+    "price": 284999,
+    "metaTitle": "Google Pixel 11 Pro Price in Pakistan & Specs",
+    "metaDescription": "Official Google Pixel 11 Pro price in Pakistan starts at Rs. 284,999. Check full specifications (12 GB, 256 GB built-in, 50 MP, f/1.7, 24mm (wide), 1/1.3\", 1.2µm, dual pixel PDAF, O, Li-Ion 4850 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Canyon": "/images/phones/google-pixel-11-pro-main.webp",
+      "Olive": "/images/phones/google-pixel-11-pro-main.webp",
+      "Fog": "/images/phones/google-pixel-11-pro-main.webp",
+      "Obsidian": "/images/phones/google-pixel-11-pro-main.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "google-pixel-11-pro-xl",
+    "name": "Google Pixel 11 Pro XL",
+    "brand": "Google",
+    "model": "Pixel 11 Pro XL (12 GB/256 GB, 16 GB/512 GB)",
+    "pricePKR": 304999,
+    "officialPricePKR": 304999,
+    "marketPriceRangePKR": {
+      "min": 304999,
+      "max": 399999
+    },
+    "variants": [
+      {
+        "id": "px11proxl-256",
+        "name": "12 GB / 256 GB",
+        "ram": "12 GB",
+        "storage": "256 GB (UFS 3.1, no card slot)",
+        "pricePKR": 304999,
+        "officialPricePKR": 304999,
+        "marketPriceRangePKR": {
+          "min": 304999,
+          "max": 399999
+        }
+      },
+      {
+        "id": "px11proxl-512",
+        "name": "16 GB / 512 GB",
+        "ram": "16 GB",
+        "storage": "512 GB (UFS 3.1, no card slot)",
+        "pricePKR": 399999,
+        "officialPricePKR": 399999,
+        "marketPriceRangePKR": {
+          "min": 304999,
+          "max": 399999
+        }
+      }
+    ],
+    "releaseDate": "August 2026",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/google-pixel-11-pro-xl-main.webp",
+    "tags": [
+      "5g",
+      "camera",
+      "flagship"
+    ],
+    "specs": {
+      "display": "6.8 inches LTPO OLED, 120Hz, HDR10+, 2400 nits (HBM), 3600 nits (peak)",
+      "refreshRate": "120Hz",
+      "processor": "Google Tensor G6 (7-core (1x4.1 GHz ARM C1-Ultra & 4x3.4 GHz ARM C1-Pro & 2x2.65 GHz ARM C1-Pro))",
+      "ram": "12 GB / 16 GB",
+      "storage": "256 GB / 512 GB / 1 TB (UFS 4.x, no card slot)",
+      "mainCamera": "50 MP, f/1.7, 24mm (wide), 1/1.3\", 1.2µm, dual pixel PDAF, OIS + 48 MP, f/2.8, 105mm (periscope telephoto), 1/1.95\", 0.8µm, multi-directional PDAF, OIS, 5x optical zoom + 48 MP, f/1.7, 12mm, 123˚ (ultrawide), 1/2.51\", 0.7µm, multi-directional PDAF",
+      "selfieCamera": "42 MP, f/2.2, 17mm, 103˚ (ultrawide), 0.7µm, dual pixel PDAF",
+      "battery": "Li-Ion 5115 mAh",
+      "charging": "45W wired, PD3.0, PPS, 75% in 30 min 25W wireless (magnetic), Qi2.2 Reverse wired Bypass charging",
+      "os": "Android 17, up to 7 major OS updates",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM",
+      "resolution": "1344 x 2992 pixels, 20:9 ratio (~486 ppi density)",
+      "peakBrightness": "3600 nits (peak)",
+      "hdrSupport": "HDR10+",
+      "dimensions": "162.7 x 76.5 x 8.5 mm, 226g",
+      "buildMaterials": "Glass front (Gorilla Glass Victus 2), glass back (Gorilla Glass Victus 2), aluminum frame",
+      "simSlot": "Nano-SIM + eSIM",
+      "waterResistance": "IP68 dust/water resistant",
+      "stabilization": "OIS (Optical Image Stabilization) + gyro-EIS",
+      "videoRecording": "8K@24/30fps, 4K@24/30/60fps, 1080p@24/30/60/120/240fps; gyro-EIS, OIS, 10-bit HDR",
+      "opticsFeatures": "Multi-zone Laser AF, LED flash, Pixel Shift, Ultra-HDR, panorama, Best Take, Zoom Enhance",
+      "frontVideoRecording": "4K@30/60fps, 1080p@30/60fps",
+      "wirelessCharging": "25W wireless (magnetic), Qi2.2",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band, Bluetooth 6, NFC",
+      "specialHardware": "Titan M3 security chip, Face Unlock",
+      "biometricsAudio": "Under-display fingerprint scanner, stereo speakers"
+    },
+    "colors": [
+      "Canyon",
+      "Olive",
+      "Fog",
+      "Obsidian"
+    ],
+    "colorHexes": {
+      "Canyon": "#b5673c",
+      "Olive": "#7a7a52",
+      "Fog": "#d9dee3",
+      "Obsidian": "#222222"
+    },
+    "images": [
+      "/images/phones/google-pixel-11-pro-xl-main.webp"
+    ],
+    "price": 304999,
+    "metaTitle": "Google Pixel 11 Pro XL Price in Pakistan & Specs",
+    "metaDescription": "Official Google Pixel 11 Pro XL price in Pakistan starts at Rs. 304,999. Check full specifications (12 GB, 256 GB built-in, 50 MP, f/1.7, 24mm (wide), 1/1.3\", 1.2µm, dual pixel PDAF, O, Li-Ion 5115 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Canyon": "/images/phones/google-pixel-11-pro-xl-main.webp",
+      "Olive": "/images/phones/google-pixel-11-pro-xl-main.webp",
+      "Fog": "/images/phones/google-pixel-11-pro-xl-main.webp",
+      "Obsidian": "/images/phones/google-pixel-11-pro-xl-main.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "google-pixel-11-pro-fold",
+    "name": "Google Pixel 11 Pro Fold",
+    "brand": "Google",
+    "model": "Pixel 11 Pro Fold (16 GB/256 GB, 16 GB/512 GB)",
+    "pricePKR": 439999,
+    "officialPricePKR": 439999,
+    "marketPriceRangePKR": {
+      "min": 268000,
+      "max": 580000
+    },
+    "variants": [
+      {
+        "id": "px11profold-256",
+        "name": "16 GB / 256 GB",
+        "ram": "16 GB",
+        "storage": "256 GB (UFS 3.1, no card slot)",
+        "pricePKR": 439999,
+        "officialPricePKR": 439999,
+        "marketPriceRangePKR": {
+          "min": 268000,
+          "max": 580000
+        }
+      },
+      {
+        "id": "px11profold-512",
+        "name": "16 GB / 512 GB",
+        "ram": "16 GB",
+        "storage": "512 GB (UFS 3.1, no card slot)",
+        "pricePKR": 580000,
+        "officialPricePKR": 580000,
+        "marketPriceRangePKR": {
+          "min": 268000,
+          "max": 580000
+        }
+      }
+    ],
+    "releaseDate": "August 2026",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/google-pixel-11-pro-fold-main.webp",
+    "tags": [
+      "5g",
+      "camera",
+      "flagship"
+    ],
+    "specs": {
+      "display": "8.0 inches Foldable LTPO OLED, 120Hz, HDR10+, 3600 nits (peak) — inner; 6.5 inches OLED cover display, 120Hz, 2520 x 1080 pixels",
+      "refreshRate": "120Hz",
+      "processor": "Google Tensor G6 (7-core (1x4.1 GHz ARM C1-Ultra & 4x3.4 GHz ARM C1-Pro & 2x2.65 GHz ARM C1-Pro))",
+      "ram": "16 GB",
+      "storage": "256 GB / 512 GB / 1 TB (UFS 4.x, no card slot)",
+      "mainCamera": "48 MP, f/1.7, 24mm (wide), 1/1.56\", 1.0µm, dual pixel PDAF, OIS + 10.8 MP, f/3.1, 112mm (telephoto), 1/3.2\", dual pixel PDAF, OIS, 5x optical zoom + 10.5 MP, f/2.2, 127˚ (ultrawide), 1/3.4\", PDAF",
+      "selfieCamera": "10 MP, f/2.2, 23mm (wide), 1/3.94\", PDAF + Cover camera: + 10 MP, f/2.2, 23mm (wide), 1/3.94\", PDAF",
+      "battery": "4806 mAh",
+      "charging": "30W wired, PPS, 50% in 30 min 25W wireless (magnetic), Qi2.2 Bypass charging",
+      "os": "Android 17, up to 7 major OS updates",
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM",
+      "resolution": "2076 x 2152 pixels (~373 ppi density) — inner; 1080 x 2520 pixels cover",
+      "peakBrightness": "3600 nits (peak)",
+      "hdrSupport": "HDR10+",
+      "dimensions": "155.2 x 150.4 x 5 mm, 239g",
+      "buildMaterials": "Glass front (glass-ceramic glass) (folded), plastic front (unfolded), glass back (Gorilla Glass Victus 2), aluminum frame",
+      "simSlot": "Nano-SIM + eSIM",
+      "waterResistance": "IP68 dust/water resistant",
+      "stabilization": "OIS (Optical Image Stabilization) + gyro-EIS",
+      "videoRecording": "4K@24/30/60fps, 1080p@24/30/60/120/240fps, 10-bit HDR, gyro-EIS, OIS",
+      "opticsFeatures": "Multi-zone Laser AF, LED flash, Pixel Shift, Ultra-HDR, panorama, Best Take, Zoom Enhance",
+      "frontVideoRecording": "4K@30/60fps, 1080p@30/60fps",
+      "wirelessCharging": "25W wireless (magnetic), Qi2.2",
+      "wifiBluetooth": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band, Bluetooth 6, NFC",
+      "specialHardware": "Titan M3 security chip, Face Unlock",
+      "biometricsAudio": "Under-display fingerprint scanner, stereo speakers"
+    },
+    "colors": [
+      "Obsidian",
+      "Olive"
+    ],
+    "colorHexes": {
+      "Obsidian": "#222222",
+      "Olive": "#7a7a52"
+    },
+    "images": [
+      "/images/phones/google-pixel-11-pro-fold-main.webp"
+    ],
+    "price": 439999,
+    "metaTitle": "Google Pixel 11 Pro Fold Price in Pakistan & Specs",
+    "metaDescription": "Official Google Pixel 11 Pro Fold price in Pakistan starts at Rs. 439,999. Check full specifications (16 GB, 256 GB built-in, 48 MP, f/1.7, 24mm (wide), 1/1.56\", 1.0µm, dual pixel PDAF, 4806 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Obsidian": "/images/phones/google-pixel-11-pro-fold-main.webp",
+      "Olive": "/images/phones/google-pixel-11-pro-fold-main.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
   }
 ];
 
