@@ -466,10 +466,19 @@ export const PhoneDetailPage: React.FC<PhoneDetailPageProps> = ({
 
   // When the color changes (tapping a color box — the ONLY way a color
   // changes), scroll the selected color box into view inside the row.
+  // CSS.escape is REQUIRED here: color names can contain selector-breaking
+  // characters — e.g. iPhone "(PRODUCT)RED" makes the id
+  // "colorway-btn-(product)red", and querySelector('#colorway-btn-(product)red')
+  // throws a SyntaxError that the error boundary turns into the
+  // "unexpected state" page. Found 2026-12-05: iPhone 11 crashed on load
+  // (its first color is (PRODUCT)RED); 11 more phones crash when that color
+  // is tapped (iPhone 7/12/12 mini/13/13 mini/14/14 Plus/SE 2020/XR,
+  // Tecno Spark 20 Pro+ "Magic Skin 2.0 Green", Oppo Find X5 Pro
+  // "Blue (eco leather)"). Never build a selector from a raw color name.
   useEffect(() => {
     const el = colorRowRef.current;
     if (!el) return;
-    const btn = el.querySelector(`#colorway-btn-${selectedColor.toLowerCase().replace(/\s+/g, '-')}`);
+    const btn = el.querySelector(`#${CSS.escape(`colorway-btn-${selectedColor.toLowerCase().replace(/\s+/g, '-')}`)}`);
     if (btn) (btn as HTMLElement).scrollIntoView({ behavior: 'smooth', inline: 'nearest', block: 'nearest' });
   }, [selectedColor]);
 
