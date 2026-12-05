@@ -10,6 +10,17 @@
   }
 }
 
+/* no-drag: stop the browser (notably iOS Safari) from starting a native
+   image drag when a finger swipe begins on a phone photo inside a
+   horizontal row — that drag steals the gesture and the row feels stuck.
+   Used on card/gallery images; the detail-page color boxes already carry
+   draggable={false} for the same reason. */
+.no-drag {
+  -webkit-user-drag: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
 /* Horizontal-overflow backstop (never the only fix — the real fixes are
    min-w-0 on the hero grid/chip rows so they shrink instead of blowing
    the track out). `clip` (not `hidden`) keeps position: sticky working. */
