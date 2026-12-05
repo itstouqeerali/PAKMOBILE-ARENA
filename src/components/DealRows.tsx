@@ -55,13 +55,19 @@ const DealRow: React.FC<DealRowProps> = ({
           )}
         </span>
       </div>
-      {/* snap-proximity, NOT mandatory: mandatory snap fights the finger on
-          mobile — the row sticks mid-swipe and the next card arrives with a
-          jolt. Proximity only settles gently when the swipe stops near a
-          card. overscroll-x-contain stops the swipe chaining into the page. */}
-      <div className="flex gap-4 overflow-x-auto no-scrollbar pb-2 snap-x snap-proximity overscroll-x-contain">
+      {/* NO scroll snapping here at all (owner, 2026-12-05 — second report):
+          snap-proximity still pulled short/slow swipes back to the row start,
+          which on a real phone feels exactly like the row sticking + jolting.
+          Free momentum scrolling only, like PriceOye rows. touchAction
+          pan-x pan-y tells the browser the swipe IS a scroll, so it commits
+          immediately instead of waiting to disambiguate the gesture.
+          overscroll-x-contain stops the swipe chaining into the page. */}
+      <div
+        className="flex gap-4 overflow-x-auto no-scrollbar pb-2 overscroll-x-contain select-none"
+        style={{ touchAction: 'pan-x pan-y' }}
+      >
         {phones.map((phone) => (
-          <div key={phone.id} className="w-44 sm:w-60 shrink-0 snap-start">
+          <div key={phone.id} className="w-44 sm:w-60 shrink-0">
             <PhoneCard
               cardIdPrefix="deal-card"
               phone={phone}
