@@ -2,6 +2,143 @@ import { NewsArticle } from '../types';
 
 export const NEWS_DATA: NewsArticle[] = [
   {
+    "id": "redmi-note-17-series-pakistan-prices-availability-december-2026",
+    "slug": "redmi-note-17-series-pakistan-prices-availability-december-2026",
+    "title": "Redmi Note 17 Series in Pakistan: Official Prices, Market Prices and Availability After Pre-Booking",
+    "summary": "Xiaomi launched the Redmi Note 17, Note 17 Pro and Note 17 Pro Max 5G in Pakistan on 15 December 2026. With pre-booking closed on 24 December, here are the official prices, the current market prices and what each model offers.",
+    "category": "Smartphones & Hardware",
+    "author": "PakMobile Arena Tech Desk",
+    "date": "December 29, 2026",
+    "isoDate": "2026-12-29",
+    "readTime": "4 min read",
+    "imageUrl": "/images/phones/xiaomi-redmi-note-17-pro-max-5g-main.webp",
+    "image": "/images/phones/xiaomi-redmi-note-17-pro-max-5g-main.webp",
+    "tags": [
+      "Xiaomi",
+      "Redmi Note 17",
+      "Redmi Note 17 Pro",
+      "Redmi Note 17 Pro Max",
+      "Pakistan Launch",
+      "Mobile Prices Pakistan"
+    ],
+    "metaTitle": "Redmi Note 17 Series Price in Pakistan: Note 17, Pro & Pro Max | PakMobile Arena",
+    "metaDescription": "Redmi Note 17 5G Rs 115,495, Note 17 Pro 5G Rs 134,995 and Note 17 Pro Max 5G Rs 182,995 in Pakistan — official prices, variants, colors, specs and availability after pre-booking ended 24 December 2026.",
+    "content": [
+      {
+        "heading": "Launched in Pakistan on 15 December, Pre-Booking Now Closed",
+        "paragraphs": [
+          "Xiaomi officially launched the Redmi Note 17 series in Pakistan on 15 December 2026, with pre-booking running until 24 December. The series has three models this year — the Redmi Note 17 5G, Redmi Note 17 Pro 5G and, for the first time in the Note line, a Redmi Note 17 Pro Max 5G. All three run Android 16 with HyperOS 3.",
+          "Official prices at launch were Rs 119,999 for the Note 17 5G (8GB/256GB), Rs 139,999 for the Note 17 Pro 5G (8GB/256GB) and Rs 189,999 for the Note 17 Pro Max 5G (12GB/256GB). Current market prices tracked by PakMobile Arena are lower: Rs 115,495, Rs 134,995 and Rs 182,995 respectively. Availability can vary by store and color, so confirm stock before ordering — the Pro Max in particular has seen limited online stock."
+        ]
+      },
+      {
+        "heading": "Redmi Note 17 5G — Rs 115,495",
+        "paragraphs": [
+          "The standard Note 17 5G comes in Celestial Purple, Sky Teal and Black with 8GB RAM and 256GB storage. It uses a 6.99-inch AMOLED display with 120Hz refresh rate, a Snapdragon 4 Gen 4 chipset, a 50MP main camera and a large 7,700mAh battery with 45W charging. The body is IP65 rated for dust and water resistance."
+        ]
+      },
+      {
+        "heading": "Redmi Note 17 Pro 5G — Rs 134,995",
+        "paragraphs": [
+          "The Pro model steps up to a 6.83-inch 1.5K AMOLED 120Hz display, Snapdragon 6s Gen 4, a 50MP main camera with optical image stabilisation plus an 8MP ultra-wide camera, and an 8,340mAh battery with 67W charging. It carries IP66/IP68/IP69/IP69K ratings and comes in Sky Blue, Satin Orange, Purple and Black with 8GB/256GB memory."
+        ]
+      },
+      {
+        "heading": "Redmi Note 17 Pro Max 5G — Rs 182,995",
+        "paragraphs": [
+          "The new Pro Max is the flagship of the series: 12GB RAM with 256GB storage in a single Cloud Blush color, a 6.83-inch 1.5K AMOLED display, Snapdragon 6 Gen 5, 50MP OIS main camera with 8MP ultra-wide, a 32MP selfie camera and a huge 10,000mAh battery with 100W charging. Like the Pro, it is rated IP66/IP68/IP69/IP69K.",
+          "You can compare all three models side by side, with full specifications and every color, on their PakMobile Arena phone pages."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tecno-spark-50c-pakistan-price-ip68-specs-december-2026",
+    "slug": "tecno-spark-50c-pakistan-price-ip68-specs-december-2026",
+    "title": "Tecno Spark 50C in Pakistan: Rs 51,995 Market Price, IP68/IP69 Toughness and Full Specs",
+    "summary": "Tecno launched the Spark 50C in Pakistan on 9 December 2026 at an official price of Rs 54,999. The rugged budget phone is now selling at Rs 51,995 — here is what it offers.",
+    "category": "Smartphones & Hardware",
+    "author": "PakMobile Arena Tech Desk",
+    "date": "December 29, 2026",
+    "isoDate": "2026-12-29",
+    "readTime": "3 min read",
+    "imageUrl": "/images/phones/tecno-spark-50c-main.webp",
+    "image": "/images/phones/tecno-spark-50c-main.webp",
+    "tags": [
+      "Tecno",
+      "Tecno Spark 50C",
+      "Budget Phones",
+      "Pakistan Launch",
+      "Mobile Prices Pakistan"
+    ],
+    "metaTitle": "Tecno Spark 50C Price in Pakistan Rs 51,995: Specs & Colors | PakMobile Arena",
+    "metaDescription": "Tecno Spark 50C price in Pakistan is Rs 51,995 (official Rs 54,999) for 4GB/128GB — IP68/IP69 rating, Helio G81, 5,200mAh battery, 120Hz display and four colors.",
+    "content": [
+      {
+        "heading": "A Rugged Budget Phone, Launched 9 December",
+        "paragraphs": [
+          "Tecno launched the Spark 50C in Pakistan on 9 December 2026 with an official price of Rs 54,999 for the 4GB RAM (with 8GB extended RAM) and 128GB storage variant. The current market price tracked by PakMobile Arena is Rs 51,995. It is available in four colors: Burgundy Red, Forge Orange, Basalt Titanium and Eclipse Black."
+        ]
+      },
+      {
+        "heading": "Built Tough: IP68/IP69 and Drop Resistance",
+        "paragraphs": [
+          "The Spark 50C's headline feature at this price is durability. It carries both IP68 and IP69 ratings against dust and water, along with 1.7-metre drop resistance — protection normally seen on far more expensive phones, aimed at users who work outdoors or simply drop their phones often."
+        ]
+      },
+      {
+        "heading": "Display, Performance and Battery",
+        "paragraphs": [
+          "The phone has a 6.78-inch IPS LCD display with 120Hz refresh rate, a MediaTek Helio G81 chipset, a 13MP rear camera and 8MP front camera, and a 5,200mAh battery with 15W charging. It runs Android 16 with HiOS 16 and supports Tecno's FreeLink 2.0 feature.",
+          "Full specifications, all four color photos and the latest price are on the Tecno Spark 50C page on PakMobile Arena."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "coloros-17-december-29-rollout-oppo-oneplus-realme",
+    "slug": "coloros-17-december-29-rollout-oppo-oneplus-realme",
+    "title": "ColorOS 17 Final December Wave Rolls Out 29 December for Oppo, OnePlus and Realme Phones",
+    "summary": "The largest December batch of the ColorOS 17 update starts rolling out on 29 December 2026, covering the Oppo Reno 13F 4G, OnePlus Pad Go 2 and a long list of Realme models. Rollouts are phased, so the update may reach your phone a few days later.",
+    "category": "Software & Updates",
+    "author": "PakMobile Arena Tech Desk",
+    "date": "December 29, 2026",
+    "isoDate": "2026-12-29",
+    "readTime": "3 min read",
+    "imageUrl": "/images/phones/oppo-a7-pro-shine-titanium.webp",
+    "image": "/images/phones/oppo-a7-pro-shine-titanium.webp",
+    "tags": [
+      "ColorOS 17",
+      "Oppo",
+      "OnePlus",
+      "Realme",
+      "Software Update"
+    ],
+    "metaTitle": "ColorOS 17 December 29 Rollout: Eligible Oppo, OnePlus & Realme Phones | PakMobile Arena",
+    "metaDescription": "ColorOS 17 final December 2026 wave starts 29 December for Oppo Reno 13F 4G, OnePlus Pad Go 2 and many Realme phones including the 14 and 16 series and Narzo models.",
+    "content": [
+      {
+        "heading": "The Biggest December Batch Lands Today",
+        "paragraphs": [
+          "Oppo's ColorOS 17 December rollout schedule ends with its largest wave on 29 December 2026. Because Oppo, OnePlus and Realme share the same software base, this batch covers devices from all three brands. As with every ColorOS release, the update is phased — it reaches a small group first and widens over the following days, so not seeing it today does not mean your phone is excluded."
+        ]
+      },
+      {
+        "heading": "Which Devices Are Included",
+        "paragraphs": [
+          "On the Oppo side, the Reno 13F 4G is in this wave, along with the Pad 3, Pad 3 Matte, Pad 5 and Pad 5 Matte tablets. OnePlus includes the Pad Go 2. The Realme list is the longest: the 16T and 16x, the 14 Pro, 14, 14T and 14x, the P4R, P3, P3x and P3 Lite, and the Narzo 100x, 80 Pro, 80x and 80 Lite 5G.",
+          "Pakistani owners of these models should check Settings, then About device, then Software update. Keep the phone charged above 50 percent and use Wi-Fi for the download, as major version updates are large."
+        ]
+      },
+      {
+        "heading": "What to Do If the Update Has Not Arrived",
+        "paragraphs": [
+          "Phased rollouts can slip by several days depending on region and carrier variant. If your model is listed above but no update appears, wait a few days and check again rather than installing files from unofficial sources, which can break banking apps and warranty support."
+        ]
+      }
+    ]
+  },
+  {
     "id": "realme-gt-7-pro-eco2-oled-plus-display-titan-battery-launch",
     "slug": "realme-gt-7-pro-eco2-oled-plus-display-titan-battery-launch",
     "title": "realme GT 7 Pro Unveiled: Samsung Eco² OLED Plus Display and 6,500mAh Silicon-Carbon Titan Battery",
