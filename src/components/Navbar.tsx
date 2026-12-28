@@ -273,7 +273,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               id="mobile-nav-drawer"
               role="dialog"
               aria-label="Menu"
-              className="md:hidden fixed top-0 right-0 bottom-0 w-[min(300px,84vw)] z-[80] bg-white dark:bg-zinc-900 border-l border-gray-200 dark:border-zinc-800 shadow-[-24px_0_60px_rgba(0,0,0,0.35)] flex flex-col p-5"
+              className="md:hidden fixed top-0 right-0 bottom-0 w-[min(300px,84vw)] z-[80] bg-white dark:bg-zinc-900 border-l border-gray-200 dark:border-zinc-800 shadow-[-24px_0_60px_rgba(0,0,0,0.35)] flex flex-col p-5 overflow-y-auto"
             >
               <div className="flex items-center justify-between mb-4">
                 <span className="text-sm font-extrabold text-gray-900 dark:text-white font-['Outfit']">
@@ -347,15 +347,15 @@ export const Navbar: React.FC<NavbarProps> = ({
                 </button>
               </nav>
 
-              {/* Quick brand grid in mobile drawer */}
+              {/* All brands grid in mobile drawer (owner, 2026-12-28: every
+                  brand must be here, not just the first few) */}
               <div className="pt-3 mt-3 border-t border-gray-100 dark:border-zinc-800">
                 <div className="text-[11px] font-bold text-gray-500 dark:text-zinc-400 mb-2 px-1 uppercase tracking-wider flex items-center justify-between">
-                  <span>Popular Brands</span>
+                  <span>All Brands</span>
                   <Layers className="w-3.5 h-3.5 text-orange-600" />
                 </div>
                 <div className="grid grid-cols-3 gap-1.5">
                   {BRANDS.filter((b) => b.count > 0)
-                    .slice(0, 9)
                     .map((b) => (
                       <button
                         key={b.slug}
