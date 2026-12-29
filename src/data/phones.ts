@@ -11514,10 +11514,10 @@ export const PHONES_DATA: PhoneSpec[] = [
     "name": "Honor T10",
     "brand": "Honor",
     "model": "T10 (4GB/64GB)",
-    "pricePKR": 29995,
+    "pricePKR": 30995,
     "officialPricePKR": 32999,
     "marketPriceRangePKR": {
-      "min": 29995,
+      "min": 30995,
       "max": 32999
     },
     "variants": [
@@ -11526,10 +11526,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "4GB / 64GB",
         "ram": "4 GB",
         "storage": "64 GB",
-        "pricePKR": 29995,
+        "pricePKR": 30995,
         "officialPricePKR": 32999,
         "marketPriceRangePKR": {
-          "min": 29995,
+          "min": 30995,
           "max": 32999
         }
       }
@@ -11582,9 +11582,9 @@ export const PHONES_DATA: PhoneSpec[] = [
       "/images/phones/honor-t10-black.webp",
       "/images/phones/honor-t10-silver.webp"
     ],
-    "price": 29995,
+    "price": 30995,
     "metaTitle": "Honor T10 Price in Pakistan & Specs",
-    "metaDescription": "Official Honor T10 price in Pakistan starts at Rs. 29,995. Check full specifications (4 GB, 64 GB built-in, 13MP main, 5000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "metaDescription": "Official Honor T10 price in Pakistan starts at Rs. 30,995. Check full specifications (4 GB, 64 GB built-in, 13MP main, 5000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
     "colorImages": {
       "Black": "/images/phones/honor-t10-black.webp",
       "Silver": "/images/phones/honor-t10-silver.webp"
@@ -12022,10 +12022,10 @@ export const PHONES_DATA: PhoneSpec[] = [
     "name": "Apple iPhone 17",
     "brand": "Apple",
     "model": "iPhone 17 (256GB, 512GB)",
-    "pricePKR": 375595,
+    "pricePKR": 380645,
     "officialPricePKR": 434599,
     "marketPriceRangePKR": {
-      "min": 375595,
+      "min": 380645,
       "max": 434599
     },
     "variants": [
@@ -12034,10 +12034,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "256GB",
         "ram": "8 GB",
         "storage": "256 GB",
-        "pricePKR": 375595,
+        "pricePKR": 380645,
         "officialPricePKR": 434599,
         "marketPriceRangePKR": {
-          "min": 375595,
+          "min": 380645,
           "max": 434599
         }
       },
@@ -12130,9 +12130,9 @@ export const PHONES_DATA: PhoneSpec[] = [
       "/images/phones/apple-iphone-17-lavender.webp",
       "/images/phones/apple-iphone-17-mist-blue.webp"
     ],
-    "price": 375595,
+    "price": 380645,
     "metaTitle": "Apple iPhone 17 Price in Pakistan & Specs",
-    "metaDescription": "Official Apple iPhone 17 price in Pakistan starts at Rs. 375,595. Check full specifications (8 GB, 256 GB built-in, 48MP Fusion main (f/1.6, 3692 mAh Li-ion battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Apple iPhone 17 price in Pakistan starts at Rs. 380,645. Check full specifications (8 GB, 256 GB built-in, 48MP Fusion main (f/1.6, 3692 mAh Li-ion battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "apple-iphone-17-air",
@@ -12468,10 +12468,10 @@ export const PHONES_DATA: PhoneSpec[] = [
     "name": "Apple iPhone 18 Pro",
     "brand": "Apple",
     "model": "iPhone 18 Pro (256GB, 512GB, 1TB, 2TB)",
-    "pricePKR": 519145,
+    "pricePKR": 532875,
     "officialPricePKR": 581999,
     "marketPriceRangePKR": {
-      "min": 519145,
+      "min": 532875,
       "max": 581999
     },
     "variants": [
@@ -12480,10 +12480,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "256GB",
         "ram": "12 GB",
         "storage": "256 GB",
-        "pricePKR": 519145,
+        "pricePKR": 532875,
         "officialPricePKR": 581999,
         "marketPriceRangePKR": {
-          "min": 519145,
+          "min": 532875,
           "max": 581999
         }
       },
@@ -12596,9 +12596,9 @@ export const PHONES_DATA: PhoneSpec[] = [
       "/images/phones/apple-iphone-18-pro-glacier.webp",
       "/images/phones/apple-iphone-18-pro-burgundy.webp"
     ],
-    "price": 519145,
+    "price": 532875,
     "metaTitle": "Apple iPhone 18 Pro Price in Pakistan & Specs",
-    "metaDescription": "Official Apple iPhone 18 Pro price in Pakistan starts at Rs. 519,145. Check full specifications (12 GB, 256 GB built-in, 48MP Fusion main with variable aperture (f/1.4-f/2.0, 4288 mAh Li-ion battery (eSIM model), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Apple iPhone 18 Pro price in Pakistan starts at Rs. 532,875. Check full specifications (12 GB, 256 GB built-in, 48MP Fusion main with variable aperture (f/1.4-f/2.0, 4288 mAh Li-ion battery (eSIM model), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "apple-iphone-18-pro-max",
@@ -31565,10 +31565,10 @@ export const PHONES_DATA: PhoneSpec[] = [
     "name": "Vivo V80",
     "brand": "Vivo",
     "model": "V80 (8GB/256GB)",
-    "pricePKR": 183495,
+    "pricePKR": 183995,
     "officialPricePKR": 209999,
     "marketPriceRangePKR": {
-      "min": 186995,
+      "min": 183995,
       "max": 209999
     },
     "variants": [
@@ -31577,10 +31577,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "8 GB / 256 GB",
         "ram": "8 GB",
         "storage": "256 GB",
-        "pricePKR": 183495,
+        "pricePKR": 183995,
         "officialPricePKR": 209999,
         "marketPriceRangePKR": {
-          "min": 186995,
+          "min": 183995,
           "max": 209999
         }
       },
@@ -31650,7 +31650,7 @@ export const PHONES_DATA: PhoneSpec[] = [
       "/images/phones/vivo-v80-grey.webp",
       "/images/phones/vivo-v80-orange.webp"
     ],
-    "price": 183495,
+    "price": 183995,
     "metaTitle": "Vivo V80 Price in Pakistan & Specs",
     "metaDescription": "Official Vivo V80 price in Pakistan starts at Rs. 186,995. Check full specifications (8 GB, 256 GB built-in, 50 MP, Si/C Li-Ion 7200 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
     "colorImages": {
@@ -37654,10 +37654,10 @@ export const PHONES_DATA: PhoneSpec[] = [
     "name": "Realme C100",
     "brand": "Realme",
     "model": "C100 (8GB/256GB)",
-    "pricePKR": 82495,
+    "pricePKR": 83995,
     "officialPricePKR": 99999,
     "marketPriceRangePKR": {
-      "min": 82495,
+      "min": 83995,
       "max": 99999
     },
     "variants": [
@@ -37666,10 +37666,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "8GB / 256GB",
         "ram": "8 GB",
         "storage": "256 GB",
-        "pricePKR": 82495,
+        "pricePKR": 83995,
         "officialPricePKR": 99999,
         "marketPriceRangePKR": {
-          "min": 82495,
+          "min": 83995,
           "max": 99999
         }
       }
@@ -37727,9 +37727,9 @@ export const PHONES_DATA: PhoneSpec[] = [
       "/images/phones/realme-c100-victory-purple.webp",
       "/images/phones/realme-c100-endurance-brown.webp"
     ],
-    "price": 82495,
+    "price": 83995,
     "metaTitle": "Realme C100 Price in Pakistan & Specs",
-    "metaDescription": "Official Realme C100 price in Pakistan starts at Rs. 82,495. Check full specifications (8 GB, 256 GB built-in, 50MP, 8000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "metaDescription": "Official Realme C100 price in Pakistan starts at Rs. 83,995. Check full specifications (8 GB, 256 GB built-in, 50MP, 8000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
     "colorImages": {
       "Glory White": "/images/phones/realme-c100-glory-white.webp",
       "Victory Purple": "/images/phones/realme-c100-victory-purple.webp",
@@ -37868,7 +37868,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     "name": "Realme C100X",
     "brand": "Realme",
     "model": "C100X (6GB/128GB)",
-    "pricePKR": 59995,
+    "pricePKR": 60495,
     "officialPricePKR": 74999,
     "marketPriceRangePKR": {
       "min": 60495,
@@ -37880,7 +37880,7 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "6GB / 128GB",
         "ram": "6 GB",
         "storage": "128 GB",
-        "pricePKR": 59995,
+        "pricePKR": 60495,
         "officialPricePKR": 74999,
         "marketPriceRangePKR": {
           "min": 60495,
@@ -37950,7 +37950,7 @@ export const PHONES_DATA: PhoneSpec[] = [
       "/images/phones/realme-c100x-golden-coast.webp",
       "/images/phones/realme-c100x-deep-blue-tides.webp"
     ],
-    "price": 59995,
+    "price": 60495,
     "metaTitle": "Realme C100X Price in Pakistan & Specs",
     "metaDescription": "Official Realme C100X price in Pakistan starts at Rs. 60,495. Check full specifications (6 GB, 128 GB built-in, 50MP, 8000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
     "colorImages": {
@@ -42248,10 +42248,10 @@ export const PHONES_DATA: PhoneSpec[] = [
     "name": "Xiaomi Redmi 17 5G",
     "brand": "Xiaomi",
     "model": "Redmi 17 5G (4GB / 128GB)",
-    "pricePKR": 72999,
+    "pricePKR": 66995,
     "officialPricePKR": 72999,
     "marketPriceRangePKR": {
-      "min": 72999,
+      "min": 66995,
       "max": 76649
     },
     "variants": [
@@ -42260,10 +42260,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "4GB / 128GB",
         "ram": "4 GB",
         "storage": "128 GB",
-        "pricePKR": 72999,
+        "pricePKR": 66995,
         "officialPricePKR": 72999,
         "marketPriceRangePKR": {
-          "min": 72999,
+          "min": 66995,
           "max": 76649
         }
       }
@@ -42321,9 +42321,9 @@ export const PHONES_DATA: PhoneSpec[] = [
       "/images/phones/xiaomi-redmi-17-5g-deep-blue.webp",
       "/images/phones/xiaomi-redmi-17-5g-vivid-orange.webp"
     ],
-    "price": 72999,
+    "price": 66995,
     "metaTitle": "Xiaomi Redmi 17 5G Price in Pakistan & Specs",
-    "metaDescription": "Official Xiaomi Redmi 17 5G price in Pakistan starts at Rs. 72,999. Check full specifications (8 GB, 128 GB built-in, 50 MP, Si/C Li-Ion 7500 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "metaDescription": "Official Xiaomi Redmi 17 5G price in Pakistan starts at Rs. 66,995. Check full specifications (8 GB, 128 GB built-in, 50 MP, Si/C Li-Ion 7500 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
     "colorImages": {
       "Black": "/images/phones/xiaomi-redmi-17-5g-black.webp",
       "Deep Blue": "/images/phones/xiaomi-redmi-17-5g-deep-blue.webp",
@@ -49607,10 +49607,10 @@ export const PHONES_DATA: PhoneSpec[] = [
     "name": "Infinix Hot 70 Pro 5G",
     "brand": "Infinix",
     "model": "Hot 70 Pro 5G (8GB/128GB)",
-    "pricePKR": 79995,
+    "pricePKR": 80995,
     "officialPricePKR": 89999,
     "marketPriceRangePKR": {
-      "min": 79545,
+      "min": 80995,
       "max": 89999
     },
     "variants": [
@@ -49619,10 +49619,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "8GB / 128GB",
         "ram": "8 GB",
         "storage": "128 GB (microSD card supported)",
-        "pricePKR": 79995,
+        "pricePKR": 80995,
         "officialPricePKR": 89999,
         "marketPriceRangePKR": {
-          "min": 79545,
+          "min": 80995,
           "max": 89999
         }
       }
@@ -49702,7 +49702,7 @@ export const PHONES_DATA: PhoneSpec[] = [
       "/images/phones/infinix-hot-70-pro-5g-mirage-green.webp",
       "/images/phones/infinix-hot-70-pro-5g-silk-glow-purple.webp"
     ],
-    "price": 79995,
+    "price": 80995,
     "metaTitle": "Infinix Hot 70 Pro 5G Price in Pakistan & Specs",
     "metaDescription": "Official Infinix Hot 70 Pro 5G price in Pakistan starts at Rs. 79,545. Check full specifications (8 GB, 128 GB (microSD card supported) built-in, 50MP Main camera, 6000 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
@@ -52271,10 +52271,10 @@ export const PHONES_DATA: PhoneSpec[] = [
     "name": "Sparx Neo 16",
     "brand": "Sparx",
     "model": "Neo 16 (4GB/64GB)",
-    "pricePKR": 26149,
+    "pricePKR": 26795,
     "officialPricePKR": 28499,
     "marketPriceRangePKR": {
-      "min": 26149,
+      "min": 26795,
       "max": 28499
     },
     "variants": [
@@ -52283,10 +52283,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "4GB / 64GB",
         "ram": "4 GB (+4 GB extended RAM)",
         "storage": "64 GB (microSD up to 128 GB)",
-        "pricePKR": 26149,
+        "pricePKR": 26795,
         "officialPricePKR": 28499,
         "marketPriceRangePKR": {
-          "min": 26149,
+          "min": 26795,
           "max": 28499
         }
       }
@@ -52343,9 +52343,9 @@ export const PHONES_DATA: PhoneSpec[] = [
     "images": [
       "/images/phones/sparx-neo-16-main.webp"
     ],
-    "price": 26149,
+    "price": 26795,
     "metaTitle": "Sparx Neo 16 Price in Pakistan & Specs",
-    "metaDescription": "Official Sparx Neo 16 price in Pakistan starts at Rs. 26,149. Check full specifications (4 GB, 64 GB built-in, 13MP rear camera, 5000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "metaDescription": "Official Sparx Neo 16 price in Pakistan starts at Rs. 26,795. Check full specifications (4 GB, 64 GB built-in, 13MP rear camera, 5000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
     "colorImages": {
       "Cosmic Orange": "/images/phones/sparx-neo-16-main.webp",
       "Silver Cloud White": "/images/phones/sparx-neo-16-main.webp",
@@ -52368,10 +52368,10 @@ export const PHONES_DATA: PhoneSpec[] = [
     "name": "Sparx Neo 16 Pro",
     "brand": "Sparx",
     "model": "Neo 16 Pro (6GB/128GB)",
-    "pricePKR": 27245,
+    "pricePKR": 27895,
     "officialPricePKR": 29999,
     "marketPriceRangePKR": {
-      "min": 30299,
+      "min": 27895,
       "max": 31814
     },
     "variants": [
@@ -52380,10 +52380,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "6GB / 128GB",
         "ram": "6 GB (3 GB + 3 GB extended RAM)",
         "storage": "128 GB",
-        "pricePKR": 27245,
+        "pricePKR": 27895,
         "officialPricePKR": 29999,
         "marketPriceRangePKR": {
-          "min": 30299,
+          "min": 27895,
           "max": 31814
         }
       }
@@ -52436,7 +52436,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     "images": [
       "/images/phones/sparx-neo-16-pro-main.webp"
     ],
-    "price": 27245,
+    "price": 27895,
     "metaTitle": "Sparx Neo 16 Pro Price in Pakistan & Specs",
     "metaDescription": "Official Sparx Neo 16 Pro price in Pakistan starts at Rs. 30,299. Check full specifications (6 GB, 128 GB built-in, 13MP rear camera, 5000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
     "colorImages": {
@@ -108804,10 +108804,10 @@ export const PHONES_DATA: PhoneSpec[] = [
     "name": "Sego Note 80 Ultra",
     "brand": "Sego",
     "model": "Note 80 Ultra (4GB/128GB)",
-    "pricePKR": 32495,
+    "pricePKR": 32795,
     "officialPricePKR": 34999,
     "marketPriceRangePKR": {
-      "min": 31395,
+      "min": 32795,
       "max": 34999
     },
     "variants": [
@@ -108816,10 +108816,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "4GB / 128GB",
         "ram": "4 GB (+8 GB extended RAM)",
         "storage": "128 GB",
-        "pricePKR": 32495,
+        "pricePKR": 32795,
         "officialPricePKR": 34999,
         "marketPriceRangePKR": {
-          "min": 31395,
+          "min": 32795,
           "max": 34999
         }
       }
@@ -108873,7 +108873,7 @@ export const PHONES_DATA: PhoneSpec[] = [
       "/images/phones/sego-note-80-ultra-main.webp",
       "/images/phones/sego-note-80-ultra-silver.webp"
     ],
-    "price": 32495,
+    "price": 32795,
     "metaTitle": "Sego Note 80 Ultra Price in Pakistan & Specs",
     "metaDescription": "Official Sego Note 80 Ultra price in Pakistan starts at Rs. 31,395. Check full specifications (4 GB, 128 GB built-in, 64MP AI camera, 5200 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
     "colorImages": {
@@ -108988,10 +108988,10 @@ export const PHONES_DATA: PhoneSpec[] = [
     "name": "Sego Note 80x Pro",
     "brand": "Sego",
     "model": "Note 80x Pro (4GB/64GB)",
-    "pricePKR": 23295,
+    "pricePKR": 23895,
     "officialPricePKR": 28999,
     "marketPriceRangePKR": {
-      "min": 23495,
+      "min": 23895,
       "max": 28999
     },
     "variants": [
@@ -109000,10 +109000,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "4GB / 64GB",
         "ram": "4 GB (+8 GB extended RAM)",
         "storage": "64 GB",
-        "pricePKR": 23295,
+        "pricePKR": 23895,
         "officialPricePKR": 28999,
         "marketPriceRangePKR": {
-          "min": 23495,
+          "min": 23895,
           "max": 28999
         }
       }
@@ -109056,7 +109056,7 @@ export const PHONES_DATA: PhoneSpec[] = [
       "/images/phones/sego-note-80x-pro-main.webp",
       "/images/phones/sego-note-80x-pro-deep-blue.webp"
     ],
-    "price": 23295,
+    "price": 23895,
     "metaTitle": "Sego Note 80x Pro Price in Pakistan & Specs",
     "metaDescription": "Official Sego Note 80x Pro price in Pakistan starts at Rs. 23,495. Check full specifications (4 GB, 64 GB built-in, 13MP AI camera, 5000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
     "colorImages": {
@@ -109079,10 +109079,10 @@ export const PHONES_DATA: PhoneSpec[] = [
     "name": "Sego Smart 20 HD",
     "brand": "Sego",
     "model": "Smart 20 HD (3GB/32GB, 4GB/64GB)",
-    "pricePKR": 18995,
+    "pricePKR": 19195,
     "officialPricePKR": 21999,
     "marketPriceRangePKR": {
-      "min": 19395,
+      "min": 19195,
       "max": 22395
     },
     "variants": [
@@ -109091,10 +109091,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "3GB / 32GB",
         "ram": "3 GB (+4 GB extended RAM)",
         "storage": "32 GB",
-        "pricePKR": 18995,
+        "pricePKR": 19195,
         "officialPricePKR": 21999,
         "marketPriceRangePKR": {
-          "min": 19395,
+          "min": 19195,
           "max": 21999
         }
       },
@@ -109159,7 +109159,7 @@ export const PHONES_DATA: PhoneSpec[] = [
       "/images/phones/sego-smart-20-hd-main.webp",
       "/images/phones/sego-smart-20-hd-cosmic-orange.webp"
     ],
-    "price": 18995,
+    "price": 19195,
     "metaTitle": "Sego Smart 20 HD Price in Pakistan & Specs",
     "metaDescription": "Official Sego Smart 20 HD price in Pakistan starts at Rs. 19,395. Check full specifications (3 GB, 32 GB built-in, 13MP camera, 5000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
     "colorImages": {
@@ -110611,10 +110611,10 @@ export const PHONES_DATA: PhoneSpec[] = [
     "name": "itel City 200S",
     "brand": "Itel",
     "model": "City 200S (4GB/128GB)",
-    "pricePKR": 35195,
+    "pricePKR": 37995,
     "officialPricePKR": 41999,
     "marketPriceRangePKR": {
-      "min": 35195,
+      "min": 37995,
       "max": 41999
     },
     "variants": [
@@ -110623,10 +110623,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "4GB / 128GB",
         "ram": "4 GB (+8 GB extended RAM)",
         "storage": "128 GB",
-        "pricePKR": 35195,
+        "pricePKR": 37995,
         "officialPricePKR": 41999,
         "marketPriceRangePKR": {
-          "min": 35195,
+          "min": 37995,
           "max": 41999
         }
       }
@@ -110682,9 +110682,9 @@ export const PHONES_DATA: PhoneSpec[] = [
     "images": [
       "/images/phones/itel-city-200s-main.webp"
     ],
-    "price": 35195,
+    "price": 37995,
     "metaTitle": "itel City 200S Price in Pakistan & Specs",
-    "metaDescription": "Official itel City 200S price in Pakistan starts at Rs. 35,195. Check full specifications (4 GB, 128 GB built-in, 50MP AI camera, 5200 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "metaDescription": "Official itel City 200S price in Pakistan starts at Rs. 37,995. Check full specifications (4 GB, 128 GB built-in, 50MP AI camera, 5200 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
     "colorImages": {
       "Nova Gold": "/images/phones/itel-city-200s-main.webp",
       "Neo Blue": "/images/phones/itel-city-200s-main.webp",
@@ -163066,10 +163066,10 @@ export const PHONES_DATA: PhoneSpec[] = [
     "name": "Vivo V80 FE",
     "brand": "Vivo",
     "model": "V80 FE (8GB/128GB, 8GB/256GB)",
-    "pricePKR": 138995,
+    "pricePKR": 139995,
     "officialPricePKR": 159999,
     "marketPriceRangePKR": {
-      "min": 159999,
+      "min": 139995,
       "max": 159999
     },
     "variants": [
@@ -163078,10 +163078,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "8GB / 128GB",
         "ram": "8 GB",
         "storage": "128 GB",
-        "pricePKR": 138995,
+        "pricePKR": 139995,
         "officialPricePKR": 159999,
         "marketPriceRangePKR": {
-          "min": 159999,
+          "min": 139995,
           "max": 159999
         }
       },
@@ -163150,7 +163150,7 @@ export const PHONES_DATA: PhoneSpec[] = [
       "/images/phones/vivo-v80-fe-aspire-green.webp",
       "/images/phones/vivo-v80-fe-bold-black.webp"
     ],
-    "price": 138995,
+    "price": 139995,
     "metaTitle": "Vivo V80 FE Price in Pakistan & Specs",
     "metaDescription": "Official Vivo V80 FE price in Pakistan starts at Rs. 159,999. Check full specifications (8 GB, 128 GB built-in, 50MP ZEISS camera, 7000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
     "colorImages": {
@@ -165018,22 +165018,22 @@ export const PHONES_DATA: PhoneSpec[] = [
     "name": "Tecno Spark 50C",
     "brand": "Tecno",
     "model": "Spark 50C (4GB/128GB)",
-    "pricePKR": 51995,
+    "pricePKR": 52195,
     "officialPricePKR": 54999,
     "marketPriceRangePKR": {
       "max": 54999,
-      "min": 51995
+      "min": 52195
     },
     "variants": [
       {
         "id": "spark50c-4-128",
         "marketPriceRangePKR": {
           "max": 54999,
-          "min": 51995
+          "min": 52195
         },
         "name": "4GB / 128GB",
         "officialPricePKR": 54999,
-        "pricePKR": 51995,
+        "pricePKR": 52195,
         "ram": "4 GB (+8GB Extended RAM)",
         "storage": "128 GB"
       }
@@ -165093,14 +165093,106 @@ export const PHONES_DATA: PhoneSpec[] = [
       "/images/phones/tecno-spark-50c-basalt-titanium.webp",
       "/images/phones/tecno-spark-50c-eclipse-black.webp"
     ],
-    "price": 51995,
+    "price": 52195,
     "metaTitle": "Tecno Spark 50C Price in Pakistan & Specs",
-    "metaDescription": "Official Tecno Spark 50C price in Pakistan starts at Rs. 51,995. Check full specifications (4 GB, 128 GB built-in, 13MP main camera, 5200 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "metaDescription": "Official Tecno Spark 50C price in Pakistan starts at Rs. 52,195. Check full specifications (4 GB, 128 GB built-in, 13MP main camera, 5200 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
     "colorImages": {
       "Basalt Titanium": "/images/phones/tecno-spark-50c-basalt-titanium.webp",
       "Burgundy Red": "/images/phones/tecno-spark-50c-burgundy-red.webp",
       "Eclipse Black": "/images/phones/tecno-spark-50c-eclipse-black.webp",
       "Forge Orange": "/images/phones/tecno-spark-50c-forge-orange.webp"
+    },
+    "popularInCities": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Rawalpindi",
+      "Peshawar",
+      "Faisalabad",
+      "Multan",
+      "Quetta"
+    ]
+  },
+  {
+    "id": "itel-city-300i-5g",
+    "name": "itel City 300i 5G",
+    "brand": "Itel",
+    "model": "City 300i 5G (6GB/128GB)",
+    "pricePKR": 47999,
+    "officialPricePKR": 47999,
+    "marketPriceRangePKR": {
+      "min": 47999,
+      "max": 47999
+    },
+    "variants": [
+      {
+        "id": "city-300i-6-128",
+        "name": "6GB / 128GB",
+        "ram": "6 GB (+12 GB extended RAM)",
+        "storage": "128 GB",
+        "pricePKR": 47999,
+        "officialPricePKR": 47999,
+        "marketPriceRangePKR": {
+          "min": 47999,
+          "max": 47999
+        }
+      }
+    ],
+    "releaseDate": "December 2026",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/images/phones/itel-city-300i-5g-main.webp",
+    "tags": [
+      "budget",
+      "5g",
+      "battery",
+      "trending"
+    ],
+    "specs": {
+      "network": "5G, 4G LTE, 3G HSPA, 2G GSM",
+      "peakBrightness": "700 nits",
+      "hdrSupport": "Not specified",
+      "dimensions": "165.9 x 76.9 x 8.4 mm",
+      "buildMaterials": "Glass front, plastic frame, plastic back",
+      "simSlot": "Dual SIM (Nano-SIM, dual stand-by)",
+      "waterResistance": "IP65 dust and water resistance",
+      "stabilization": "Not specified",
+      "videoRecording": "Not specified",
+      "opticsFeatures": "LED flash, infrared sensor",
+      "frontVideoRecording": "Not specified",
+      "wirelessCharging": "Not supported",
+      "wifiBluetooth": "Wi-Fi, Bluetooth, GPS, NFC, infrared blaster",
+      "specialHardware": "Side-mounted fingerprint sensor, face unlock, NFC, IR blaster, 1.5m drop resistance",
+      "biometricsAudio": "Side-mounted fingerprint sensor, face unlock, loudspeaker",
+      "display": "6.78\" IPS LCD, HD+ 720 x 1576 pixels, 120Hz refresh rate, 700 nits HBM brightness",
+      "refreshRate": "120Hz",
+      "processor": "MediaTek Dimensity 6400 octa-core (6 nm)",
+      "ram": "6 GB (+12 GB extended RAM)",
+      "storage": "128 GB",
+      "mainCamera": "50MP main camera + infrared sensor, LED flash",
+      "selfieCamera": "8MP front camera",
+      "battery": "5000 mAh",
+      "charging": "18W wired fast charging, USB Type-C",
+      "os": "Android 16, itel OS 16.3",
+      "resolution": "HD+ (720 x 1576 pixels)"
+    },
+    "colors": [
+      "Carbon Black",
+      "Frost White"
+    ],
+    "colorHexes": {
+      "Carbon Black": "#1A1A1A",
+      "Frost White": "#F5F5F5"
+    },
+    "images": [
+      "/images/phones/itel-city-300i-5g-main.webp"
+    ],
+    "price": 47999,
+    "metaTitle": "itel City 300i 5G Price in Pakistan & Specs",
+    "metaDescription": "Official itel City 300i 5G price in Pakistan is Rs. 47,999. Check full specifications (6 GB, 128 GB built-in, Dimensity 6400 5G, 50MP camera, 5000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "colorImages": {
+      "Carbon Black": "/images/phones/itel-city-300i-5g-carbon-black.webp",
+      "Frost White": "/images/phones/itel-city-300i-5g-frost-white.webp"
     },
     "popularInCities": [
       "Karachi",
