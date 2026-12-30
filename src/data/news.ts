@@ -2,6 +2,80 @@ import { NewsArticle } from '../types';
 
 export const NEWS_DATA: NewsArticle[] = [
   {
+    "id": "sparx-neo-16-plus-reported-pakistan-rs-29999-december-2026",
+    "slug": "sparx-neo-16-plus-reported-pakistan-rs-29999-december-2026",
+    "title": "Sparx Neo 16 Plus Reported in Pakistan at Rs 29,999 With 6GB RAM — Official Listing Still Awaited",
+    "summary": "A Sparx Neo 16 Plus with 6GB RAM, 128GB storage and a 50MP camera has been reported in Pakistan at Rs 29,999. It is not on PriceOye or Sparx's official store yet, so confirm the model and price before buying.",
+    "category": "Smartphones & Hardware",
+    "author": "PakMobile Arena Tech Desk",
+    "date": "December 31, 2026",
+    "isoDate": "2026-12-31",
+    "readTime": "3 min read",
+    "imageUrl": "/images/phones/sparx-neo-16-pro-main.webp",
+    "image": "/images/phones/sparx-neo-16-pro-main.webp",
+    "tags": [
+      "Sparx",
+      "Sparx Neo 16 Plus",
+      "Budget Phones",
+      "Mobile Prices Pakistan"
+    ],
+    "metaTitle": "Sparx Neo 16 Plus Price in Pakistan Reported Rs 29,999 | PakMobile Arena",
+    "metaDescription": "Sparx Neo 16 Plus reported in Pakistan at Rs 29,999 for 6GB/128GB with a 6.75-inch 90Hz display, Unisoc T615, 50MP camera and 5,000mAh battery. Official PriceOye and Sparx store listings are still awaited.",
+    "content": [
+      {
+        "heading": "A Third Neo 16, and the Names Are Easy to Mix Up",
+        "paragraphs": [
+          "Sparx's Neo 16 family appears to have a third member. The Neo 16 Plus was reported in Pakistan on 29 December 2026 at Rs 29,999 for a single 6GB RAM and 128GB storage variant, in Glacier Blue and Crystal Green. That sits alongside the Neo 16 and Neo 16 Pro already on sale here, and the near-identical names make it easy to buy the wrong phone — always check the exact model name on the box.",
+          "One caution before anything else: as of 31 December, the Neo 16 Plus does not appear on PriceOye or in Sparx's official online store, where the Neo 16 and Neo 16 Pro are listed. The Rs 29,999 figure comes from Pakistani price listings published this week. We will add the phone to our catalog with a verified price as soon as an official or PriceOye listing appears."
+        ]
+      },
+      {
+        "heading": "What the Reported Specifications Offer",
+        "paragraphs": [
+          "Reported specifications include a 6.75-inch IPS LCD with HD+ resolution and a 90Hz refresh rate, a Unisoc T615 processor, Android 16, a 50MP rear camera with an 8MP selfie camera, and a 5,000mAh battery with 18W wired charging. It is a 4G phone with dual SIM, a side fingerprint sensor, USB-C and a 3.5mm headphone jack.",
+          "On paper, 6GB of real RAM and a 50MP camera at under Rs 30,000 would make the Plus the strongest value in the Neo 16 line for everyday use, messaging, video and light gaming. Until official availability is confirmed, treat the price as reported rather than final, and confirm stock, warranty and the exact variant with your seller."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "honor-wide-phone-leak-triple-200mp-december-2026",
+    "slug": "honor-wide-phone-leak-triple-200mp-december-2026",
+    "title": "Honor's Unusual Wide Phone Leaks With Triple 200MP Cameras and a Rear Display",
+    "summary": "Leaked images dated 30 December show an unannounced Honor phone with a much wider body, three 200MP cameras, a rear display and a battery around 8,000mAh. Nothing is confirmed, and there is no Pakistan launch or price.",
+    "category": "Smartphones & Hardware",
+    "author": "PakMobile Arena Tech Desk",
+    "date": "December 31, 2026",
+    "isoDate": "2026-12-31",
+    "readTime": "3 min read",
+    "imageUrl": "/images/phones/honor-x9e-pro-midnight-black.webp",
+    "image": "/images/phones/honor-x9e-pro-midnight-black.webp",
+    "tags": [
+      "Honor",
+      "Upcoming Phones",
+      "Camera Phones",
+      "Leaks"
+    ],
+    "metaTitle": "Honor Wide Phone Leak: Triple 200MP Cameras, Rear Display | PakMobile Arena",
+    "metaDescription": "A leaked Honor wide-format phone shows triple 200MP cameras, a rear display and a battery around 8,000mAh, expected in the first half of 2027. Unconfirmed — no Pakistan launch or price announced.",
+    "content": [
+      {
+        "heading": "A Phone That Is Wider Than It Is Tall-Looking",
+        "paragraphs": [
+          "Images that surfaced on 30 December 2026 show an unannounced Honor smartphone with a noticeably wider body than today's tall, narrow phones. Reports describe a roughly 6.39-inch wide-format display, a rear secondary display, and a camera system built around three 200MP sensors. A battery of around 8,000mAh and a flagship-class Snapdragon chip are also mentioned in the leaks.",
+          "This is a leak, not an announcement. Honor has not confirmed the phone, its name, its specifications or any launch date, and there is no Pakistan availability or price. Treat every figure here as unconfirmed until Honor speaks officially."
+        ]
+      },
+      {
+        "heading": "Why It Matters for Pakistan Buyers",
+        "paragraphs": [
+          "If the design reaches the market in the first half of 2027 as leakers expect, it would be one of the most unusual flagships in years — closer in feel to a small tablet for reading, video and photography than to a conventional phone. Honor already sells phones in Pakistan, so a local launch is possible, but it is far too early to assume one.",
+          "For buyers shopping today, nothing changes: compare the Honor phones already available in Pakistan in our catalog, with current PKR prices and full specifications, and wait for official confirmation before planning around a leaked model."
+        ]
+      }
+    ]
+  },
+  {
     "id": "itel-city-300i-5g-pakistan-official-price-december-2026",
     "slug": "itel-city-300i-5g-pakistan-official-price-december-2026",
     "title": "itel City 300i 5G in Pakistan: Official Rs 47,999 Price, Dimensity 6400 and IP65 Design",
@@ -3257,8 +3331,7 @@ export const NEWS_DATA: NewsArticle[] = [
       }
     ]
   }
-]
-;
+];
 export function getSortedNews(articles: NewsArticle[] = NEWS_DATA): NewsArticle[] {
   return [...articles].sort((a, b) => new Date(b.isoDate || b.date).getTime() - new Date(a.isoDate || a.date).getTime());
 }
