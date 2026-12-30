@@ -3663,11 +3663,11 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "8GB/256GB",
         "ram": "8 GB LPDDR4X (+8GB Extended RAM)",
         "storage": "256GB UFS 3.1",
-        "pricePKR": 133495,
+        "pricePKR": 129495,
         "officialPricePKR": 149999,
         "marketPriceRangePKR": {
-          "min": 109995,
-          "max": 124999
+          "min": 129495,
+          "max": 129495
         }
       }
     ],
@@ -9147,10 +9147,10 @@ export const PHONES_DATA: PhoneSpec[] = [
     "name": "Oppo A7 Pro",
     "brand": "Oppo",
     "model": "A7 Pro 5G (8GB/128GB)",
-    "pricePKR": 124995,
+    "pricePKR": 125695,
     "officialPricePKR": 139999,
     "marketPriceRangePKR": {
-      "min": 135999,
+      "min": 125695,
       "max": 143999
     },
     "variants": [
@@ -9159,10 +9159,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "8GB / 128GB",
         "ram": "8 GB LPDDR4X",
         "storage": "128 GB (UFS 2.2, microSDXC supported)",
-        "pricePKR": 124995,
+        "pricePKR": 125695,
         "officialPricePKR": 139999,
         "marketPriceRangePKR": {
-          "min": 135999,
+          "min": 125695,
           "max": 143999
         }
       },
@@ -9171,10 +9171,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "8GB / 256GB",
         "ram": "8 GB LPDDR4X",
         "storage": "256 GB (UFS 2.2, microSDXC supported)",
-        "pricePKR": 159995,
+        "pricePKR": 142695,
         "officialPricePKR": 159999,
         "marketPriceRangePKR": {
-          "min": 154999,
+          "min": 142695,
           "max": 164999
         }
       }
@@ -9229,7 +9229,7 @@ export const PHONES_DATA: PhoneSpec[] = [
       "/images/phones/oppo-a7-pro-shine-titanium.webp",
       "/images/phones/oppo-a7-pro-surfing-blue.webp"
     ],
-    "price": 124995,
+    "price": 125695,
     "metaTitle": "Oppo A7 Pro Price in Pakistan & Specs",
     "metaDescription": "Official Oppo A7 Pro price in Pakistan starts at Rs. 139,995. Check full specifications (8 GB, 128 GB built-in, 50MP main with OIS, 8000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
     "colorImages": {
@@ -9333,10 +9333,10 @@ export const PHONES_DATA: PhoneSpec[] = [
     "name": "Samsung Galaxy A08",
     "brand": "Samsung",
     "model": "Galaxy A08 (4GB/64GB)",
-    "pricePKR": 55999,
+    "pricePKR": 49995,
     "officialPricePKR": 55999,
     "marketPriceRangePKR": {
-      "min": 53999,
+      "min": 49995,
       "max": 57999
     },
     "variants": [
@@ -9345,10 +9345,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "4GB / 64GB",
         "ram": "4 GB",
         "storage": "64 GB (microSDXC dedicated slot up to 2TB)",
-        "pricePKR": 55999,
+        "pricePKR": 49995,
         "officialPricePKR": 55999,
         "marketPriceRangePKR": {
-          "min": 53999,
+          "min": 49995,
           "max": 57999
         }
       },
@@ -9369,10 +9369,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "6GB / 128GB",
         "ram": "6 GB",
         "storage": "128 GB (microSDXC dedicated slot up to 2TB)",
-        "pricePKR": 78999,
+        "pricePKR": 74495,
         "officialPricePKR": 78999,
         "marketPriceRangePKR": {
-          "min": 76999,
+          "min": 74495,
           "max": 80999
         }
       }
@@ -9429,9 +9429,9 @@ export const PHONES_DATA: PhoneSpec[] = [
       "/images/phones/samsung-galaxy-a08-silver.webp",
       "/images/phones/samsung-galaxy-a08-green.webp"
     ],
-    "price": 55999,
+    "price": 49995,
     "metaTitle": "Samsung Galaxy A08 Price in Pakistan & Specs",
-    "metaDescription": "Official Samsung Galaxy A08 price in Pakistan starts at Rs. 55,999. Check full specifications (4 GB, 64 GB built-in, 50MP main camera, 6000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "metaDescription": "Official Samsung Galaxy A08 price in Pakistan starts at Rs. 49,995. Check full specifications (4 GB, 64 GB built-in, 50MP main camera, 6000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
     "colorImages": {
       "Dark Blue": "/images/phones/samsung-galaxy-a08-dark-blue.webp",
       "Silver": "/images/phones/samsung-galaxy-a08-silver.webp",
@@ -9446,7 +9446,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     "pricePKR": 93495,
     "officialPricePKR": 99999,
     "marketPriceRangePKR": {
-      "min": 96999,
+      "min": 93495,
       "max": 102999
     },
     "variants": [
@@ -9467,10 +9467,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "8GB / 256GB",
         "ram": "8 GB",
         "storage": "256 GB (microSDXC up to 2TB via hybrid slot)",
-        "pricePKR": 122500,
+        "pricePKR": 114595,
         "officialPricePKR": 122500,
         "marketPriceRangePKR": {
-          "min": 118999,
+          "min": 114595,
           "max": 125999
         }
       }
@@ -9544,7 +9544,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     "pricePKR": 119999,
     "officialPricePKR": 119999,
     "marketPriceRangePKR": {
-      "min": 115999,
+      "min": 119999,
       "max": 149495
     },
     "variants": [
@@ -9565,10 +9565,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "8GB / 256GB",
         "ram": "8 GB (RAM expansion up to 24GB virtual)",
         "storage": "256 GB built-in (no microSD slot)",
-        "pricePKR": 146995,
+        "pricePKR": 147495,
         "officialPricePKR": 154999,
         "marketPriceRangePKR": {
-          "min": 115999,
+          "min": 147495,
           "max": 154999
         }
       }
@@ -9644,10 +9644,10 @@ export const PHONES_DATA: PhoneSpec[] = [
     "name": "Motorola Moto G47",
     "brand": "Motorola",
     "model": "Moto G47 5G (8GB/128GB)",
-    "pricePKR": 72195,
+    "pricePKR": 72495,
     "officialPricePKR": 75999,
     "marketPriceRangePKR": {
-      "min": 69999,
+      "min": 72495,
       "max": 74999
     },
     "variants": [
@@ -9656,10 +9656,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "8GB / 128GB",
         "ram": "8 GB LPDDR4X (+ up to 16GB virtual RAM Boost)",
         "storage": "128 GB (UFS 2.2, microSDXC up to 1TB)",
-        "pricePKR": 72195,
+        "pricePKR": 72495,
         "officialPricePKR": 75999,
         "marketPriceRangePKR": {
-          "min": 69999,
+          "min": 72495,
           "max": 74999
         }
       }
@@ -9717,7 +9717,7 @@ export const PHONES_DATA: PhoneSpec[] = [
       "/images/phones/motorola-moto-g47-pantone-nautical-blue.webp",
       "/images/phones/motorola-moto-g47-pantone-fuchsia-red.webp"
     ],
-    "price": 72195,
+    "price": 72495,
     "metaTitle": "Motorola Moto G47 Price in Pakistan & Specs",
     "metaDescription": "Official Motorola Moto G47 price in Pakistan starts at Rs. 72,495. Check full specifications (8 GB, 128 GB built-in, 108MP main camera, 5200 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
     "colorImages": {
@@ -11418,10 +11418,10 @@ export const PHONES_DATA: PhoneSpec[] = [
     "name": "Honor Play 20C",
     "brand": "Honor",
     "model": "Play 20C (4GB/64GB)",
-    "pricePKR": 38995,
+    "pricePKR": 38495,
     "officialPricePKR": 38995,
     "marketPriceRangePKR": {
-      "min": 38995,
+      "min": 38495,
       "max": 40995
     },
     "variants": [
@@ -11430,10 +11430,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "4GB / 64GB",
         "ram": "4 GB",
         "storage": "64 GB (microSDXC supported, dedicated slot)",
-        "pricePKR": 38995,
+        "pricePKR": 38495,
         "officialPricePKR": 38995,
         "marketPriceRangePKR": {
-          "min": 38995,
+          "min": 38495,
           "max": 38995
         }
       }
@@ -11490,9 +11490,9 @@ export const PHONES_DATA: PhoneSpec[] = [
       "/images/phones/honor-play-20c-sunrise-gold.webp",
       "/images/phones/honor-play-20c-midnight-black.webp"
     ],
-    "price": 38995,
+    "price": 38495,
     "metaTitle": "Honor Play 20C Price in Pakistan & Specs",
-    "metaDescription": "Official Honor Play 20C price in Pakistan starts at Rs. 38,995. Check full specifications (4 GB, 64 GB built-in, 13MP main, 6000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "metaDescription": "Official Honor Play 20C price in Pakistan starts at Rs. 38,495. Check full specifications (4 GB, 64 GB built-in, 13MP main, 6000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
     "colorImages": {
       "Forest Green": "/images/phones/honor-play-20c-forest-green.webp",
       "Sunrise Gold": "/images/phones/honor-play-20c-sunrise-gold.webp",
@@ -12468,10 +12468,10 @@ export const PHONES_DATA: PhoneSpec[] = [
     "name": "Apple iPhone 18 Pro",
     "brand": "Apple",
     "model": "iPhone 18 Pro (256GB, 512GB, 1TB, 2TB)",
-    "pricePKR": 532875,
+    "pricePKR": 516595,
     "officialPricePKR": 581999,
     "marketPriceRangePKR": {
-      "min": 532875,
+      "min": 516595,
       "max": 581999
     },
     "variants": [
@@ -12480,10 +12480,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "256GB",
         "ram": "12 GB",
         "storage": "256 GB",
-        "pricePKR": 532875,
+        "pricePKR": 516595,
         "officialPricePKR": 581999,
         "marketPriceRangePKR": {
-          "min": 532875,
+          "min": 516595,
           "max": 581999
         }
       },
@@ -12492,10 +12492,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "512GB",
         "ram": "12 GB",
         "storage": "512 GB",
-        "pricePKR": 591895,
+        "pricePKR": 589745,
         "officialPricePKR": 673949,
         "marketPriceRangePKR": {
-          "min": 591895,
+          "min": 589745,
           "max": 673949
         }
       },
@@ -12504,10 +12504,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "1TB",
         "ram": "12 GB",
         "storage": "1 TB",
-        "pricePKR": 762595,
+        "pricePKR": 766345,
         "officialPricePKR": 859999,
         "marketPriceRangePKR": {
-          "min": 762595,
+          "min": 766345,
           "max": 859999
         }
       },
@@ -12596,9 +12596,9 @@ export const PHONES_DATA: PhoneSpec[] = [
       "/images/phones/apple-iphone-18-pro-glacier.webp",
       "/images/phones/apple-iphone-18-pro-burgundy.webp"
     ],
-    "price": 532875,
+    "price": 516595,
     "metaTitle": "Apple iPhone 18 Pro Price in Pakistan & Specs",
-    "metaDescription": "Official Apple iPhone 18 Pro price in Pakistan starts at Rs. 532,875. Check full specifications (12 GB, 256 GB built-in, 48MP Fusion main with variable aperture (f/1.4-f/2.0, 4288 mAh Li-ion battery (eSIM model), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
+    "metaDescription": "Official Apple iPhone 18 Pro price in Pakistan starts at Rs. 516,595. Check full specifications (12 GB, 256 GB built-in, 48MP Fusion main with variable aperture (f/1.4-f/2.0, 4288 mAh Li-ion battery (eSIM model), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide."
   },
   {
     "id": "apple-iphone-18-pro-max",
@@ -12629,10 +12629,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "512GB",
         "ram": "12 GB",
         "storage": "512 GB",
-        "pricePKR": 637045,
+        "pricePKR": 625245,
         "officialPricePKR": 709999,
         "marketPriceRangePKR": {
-          "min": 637045,
+          "min": 625245,
           "max": 709999
         }
       },
@@ -12641,10 +12641,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "1TB",
         "ram": "12 GB",
         "storage": "1 TB",
-        "pricePKR": 808045,
+        "pricePKR": 812045,
         "officialPricePKR": 879999,
         "marketPriceRangePKR": {
-          "min": 808045,
+          "min": 812045,
           "max": 879999
         }
       },
@@ -16526,10 +16526,10 @@ export const PHONES_DATA: PhoneSpec[] = [
     "name": "nubia A57",
     "brand": "nubia",
     "model": "A57 (4GB/64GB)",
-    "pricePKR": 31395,
+    "pricePKR": 31995,
     "officialPricePKR": 34999,
     "marketPriceRangePKR": {
-      "min": 31845,
+      "min": 31995,
       "max": 39999
     },
     "variants": [
@@ -16538,10 +16538,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "4GB / 64GB",
         "ram": "4 GB (+ up to 8GB Extended RAM)",
         "storage": "64 GB (microSDXC supported)",
-        "pricePKR": 31395,
+        "pricePKR": 31995,
         "officialPricePKR": 34999,
         "marketPriceRangePKR": {
-          "min": 31845,
+          "min": 31995,
           "max": 34999
         }
       },
@@ -16550,10 +16550,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "4GB / 128GB",
         "ram": "4 GB (+ up to 8GB Extended RAM)",
         "storage": "128 GB (microSDXC supported)",
-        "pricePKR": 36495,
+        "pricePKR": 36995,
         "officialPricePKR": 39999,
         "marketPriceRangePKR": {
-          "min": 36495,
+          "min": 36995,
           "max": 39999
         }
       }
@@ -16610,7 +16610,7 @@ export const PHONES_DATA: PhoneSpec[] = [
       "/images/phones/nubia-a57-orange.webp",
       "/images/phones/nubia-a57-silver.webp"
     ],
-    "price": 31395,
+    "price": 31995,
     "metaTitle": "nubia A57 Price in Pakistan & Specs",
     "metaDescription": "Official nubia A57 price in Pakistan starts at Rs. 31,845. Check full specifications (4 GB, 64 GB built-in, 13MP main camera, 5000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
     "colorImages": {
@@ -28023,10 +28023,10 @@ export const PHONES_DATA: PhoneSpec[] = [
     "name": "Oppo Reno 16F 5G",
     "brand": "Oppo",
     "model": "Reno 16F 5G (8GB/256GB)",
-    "pricePKR": 150445,
+    "pricePKR": 151145,
     "officialPricePKR": 179999,
     "marketPriceRangePKR": {
-      "min": 147995,
+      "min": 151145,
       "max": 179999
     },
     "variants": [
@@ -28035,10 +28035,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "8GB / 256GB",
         "ram": "8 GB LPDDR5X",
         "storage": "256 GB (UFS 3.1)",
-        "pricePKR": 150445,
+        "pricePKR": 151145,
         "officialPricePKR": 179999,
         "marketPriceRangePKR": {
-          "min": 147995,
+          "min": 151145,
           "max": 179999
         }
       }
@@ -28092,7 +28092,7 @@ export const PHONES_DATA: PhoneSpec[] = [
       "/images/phones/oppo-reno-16f-5g-main.webp",
       "/images/phones/oppo-reno-16f-5g-pop-white.webp"
     ],
-    "price": 150445,
+    "price": 151145,
     "metaTitle": "Oppo Reno 16F 5G Price in Pakistan & Specs",
     "metaDescription": "Official Oppo Reno 16F 5G price in Pakistan starts at Rs. 147,995. Check full specifications (8 GB, 256 GB built-in, 50MP main camera with OIS, 7000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
     "colorImages": {
@@ -28115,10 +28115,10 @@ export const PHONES_DATA: PhoneSpec[] = [
     "name": "Oppo Reno 16 5G",
     "brand": "Oppo",
     "model": "Reno 16 5G (12GB/256GB)",
-    "pricePKR": 204995,
+    "pricePKR": 205695,
     "officialPricePKR": 229999,
     "marketPriceRangePKR": {
-      "min": 204995,
+      "min": 205695,
       "max": 229999
     },
     "variants": [
@@ -28127,10 +28127,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "12GB / 256GB",
         "ram": "12 GB LPDDR5X",
         "storage": "256 GB (UFS 3.1)",
-        "pricePKR": 204995,
+        "pricePKR": 205695,
         "officialPricePKR": 229999,
         "marketPriceRangePKR": {
-          "min": 204995,
+          "min": 205695,
           "max": 229999
         }
       }
@@ -28187,9 +28187,9 @@ export const PHONES_DATA: PhoneSpec[] = [
       "/images/phones/oppo-reno-16-5g-twilight-violet.webp",
       "/images/phones/oppo-reno-16-5g-dream-purple.webp"
     ],
-    "price": 204995,
+    "price": 205695,
     "metaTitle": "Oppo Reno 16 5G Price in Pakistan & Specs",
-    "metaDescription": "Official Oppo Reno 16 5G price in Pakistan starts at Rs. 204,995. Check full specifications (12 GB, 256 GB built-in, 50MP main camera with OIS, 6700 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "metaDescription": "Official Oppo Reno 16 5G price in Pakistan starts at Rs. 205,695. Check full specifications (12 GB, 256 GB built-in, 50MP main camera with OIS, 6700 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
     "colorImages": {
       "Pop White": "/images/phones/oppo-reno-16-5g-main.webp",
       "Twilight Violet": "/images/phones/oppo-reno-16-5g-twilight-violet.webp",
@@ -31565,10 +31565,10 @@ export const PHONES_DATA: PhoneSpec[] = [
     "name": "Vivo V80",
     "brand": "Vivo",
     "model": "V80 (8GB/256GB)",
-    "pricePKR": 183995,
+    "pricePKR": 185495,
     "officialPricePKR": 209999,
     "marketPriceRangePKR": {
-      "min": 183995,
+      "min": 185495,
       "max": 209999
     },
     "variants": [
@@ -31577,10 +31577,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "8 GB / 256 GB",
         "ram": "8 GB",
         "storage": "256 GB",
-        "pricePKR": 183995,
+        "pricePKR": 185495,
         "officialPricePKR": 209999,
         "marketPriceRangePKR": {
-          "min": 183995,
+          "min": 185495,
           "max": 209999
         }
       },
@@ -31589,10 +31589,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "8 GB / 512 GB",
         "ram": "8 GB",
         "storage": "512 GB",
-        "pricePKR": 222495,
+        "pricePKR": 222995,
         "officialPricePKR": 249999,
         "marketPriceRangePKR": {
-          "min": 222495,
+          "min": 222995,
           "max": 249999
         }
       }
@@ -31650,7 +31650,7 @@ export const PHONES_DATA: PhoneSpec[] = [
       "/images/phones/vivo-v80-grey.webp",
       "/images/phones/vivo-v80-orange.webp"
     ],
-    "price": 183995,
+    "price": 185495,
     "metaTitle": "Vivo V80 Price in Pakistan & Specs",
     "metaDescription": "Official Vivo V80 price in Pakistan starts at Rs. 186,995. Check full specifications (8 GB, 256 GB built-in, 50 MP, Si/C Li-Ion 7200 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
     "colorImages": {
@@ -32158,10 +32158,10 @@ export const PHONES_DATA: PhoneSpec[] = [
     "name": "Vivo Y05e",
     "brand": "Vivo",
     "model": "Y05e (4GB/64GB)",
-    "pricePKR": 36495,
+    "pricePKR": 37995,
     "officialPricePKR": 41999,
     "marketPriceRangePKR": {
-      "min": 36495,
+      "min": 37995,
       "max": 41999
     },
     "variants": [
@@ -32170,10 +32170,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "4 GB / 64 GB",
         "ram": "4 GB",
         "storage": "64 GB",
-        "pricePKR": 36495,
+        "pricePKR": 37995,
         "officialPricePKR": 41999,
         "marketPriceRangePKR": {
-          "min": 36495,
+          "min": 37995,
           "max": 41999
         }
       }
@@ -32226,9 +32226,9 @@ export const PHONES_DATA: PhoneSpec[] = [
       "/images/phones/vivo-y05e-grand-black.webp",
       "/images/phones/vivo-y05e-crest-teal.webp"
     ],
-    "price": 36495,
+    "price": 37995,
     "metaTitle": "Vivo Y05e Price in Pakistan & Specs",
-    "metaDescription": "Official Vivo Y05e price in Pakistan starts at Rs. 36,495. Check full specifications (4 GB, 64 GB built-in, 8MP, 5150mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "metaDescription": "Official Vivo Y05e price in Pakistan starts at Rs. 37,995. Check full specifications (4 GB, 64 GB built-in, 8MP, 5150mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
     "colorImages": {
       "Grand - Black": "/images/phones/vivo-y05e-grand-black.webp",
       "Crest - Teal": "/images/phones/vivo-y05e-crest-teal.webp"
@@ -37892,10 +37892,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "8GB / 128GB",
         "ram": "8 GB",
         "storage": "128 GB",
-        "pricePKR": 70995,
+        "pricePKR": 71995,
         "officialPricePKR": 84999,
         "marketPriceRangePKR": {
-          "min": 70995,
+          "min": 71995,
           "max": 84999
         }
       }
@@ -40960,10 +40960,10 @@ export const PHONES_DATA: PhoneSpec[] = [
     "name": "Realme Note 80",
     "brand": "Realme",
     "model": "Note 80 (4GB/64GB)",
-    "pricePKR": 37995,
+    "pricePKR": 39995,
     "officialPricePKR": 42999,
     "marketPriceRangePKR": {
-      "min": 39495,
+      "min": 39995,
       "max": 42999
     },
     "variants": [
@@ -40972,10 +40972,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "4GB / 64GB",
         "ram": "4 GB",
         "storage": "64 GB",
-        "pricePKR": 37995,
+        "pricePKR": 39995,
         "officialPricePKR": 42999,
         "marketPriceRangePKR": {
-          "min": 39495,
+          "min": 39995,
           "max": 42999
         }
       }
@@ -41030,7 +41030,7 @@ export const PHONES_DATA: PhoneSpec[] = [
       "/images/phones/realme-note-80-glacier-blue.webp",
       "/images/phones/realme-note-80-storm-black.webp"
     ],
-    "price": 37995,
+    "price": 39995,
     "metaTitle": "Realme Note 80 Price in Pakistan & Specs",
     "metaDescription": "Official Realme Note 80 price in Pakistan starts at Rs. 39,495. Check full specifications (4 GB, 64 GB built-in, 8MP, 6300 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
     "colorImages": {
@@ -42136,10 +42136,10 @@ export const PHONES_DATA: PhoneSpec[] = [
     "name": "Xiaomi Redmi 17",
     "brand": "Xiaomi",
     "model": "Redmi 17 (4GB / 128GB, 8GB / 256GB)",
-    "pricePKR": 59495,
+    "pricePKR": 57995,
     "officialPricePKR": 62999,
     "marketPriceRangePKR": {
-      "min": 59495,
+      "min": 57995,
       "max": 62999
     },
     "variants": [
@@ -42148,10 +42148,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "4GB / 128GB",
         "ram": "4 GB",
         "storage": "128 GB",
-        "pricePKR": 59495,
+        "pricePKR": 57995,
         "officialPricePKR": 62999,
         "marketPriceRangePKR": {
-          "min": 59495,
+          "min": 57995,
           "max": 62999
         }
       },
@@ -42223,9 +42223,9 @@ export const PHONES_DATA: PhoneSpec[] = [
       "/images/phones/xiaomi-redmi-17-lotus-purple.webp",
       "/images/phones/xiaomi-redmi-17-oak-green.webp"
     ],
-    "price": 59495,
+    "price": 57995,
     "metaTitle": "Xiaomi Redmi 17 Price in Pakistan & Specs",
-    "metaDescription": "Official Xiaomi Redmi 17 price in Pakistan starts at Rs. 59,495. Check full specifications (8 GB, 128 GB built-in, 50 MP, Si/C Li-Ion 7500 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
+    "metaDescription": "Official Xiaomi Redmi 17 price in Pakistan starts at Rs. 57,995. Check full specifications (8 GB, 128 GB built-in, 50 MP, Si/C Li-Ion 7500 mAh), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
     "colorImages": {
       "Black": "/images/phones/xiaomi-redmi-17-black.webp",
       "Deep Blue": "/images/phones/xiaomi-redmi-17-deep-blue.webp",
@@ -51270,10 +51270,10 @@ export const PHONES_DATA: PhoneSpec[] = [
     "name": "Dcode Cygnal EVO 2",
     "brand": "Dcode",
     "model": "Cygnal EVO 2 (4GB/128GB)",
-    "pricePKR": 30645,
+    "pricePKR": 30995,
     "officialPricePKR": 35099,
     "marketPriceRangePKR": {
-      "min": 31499,
+      "min": 30995,
       "max": 35099
     },
     "variants": [
@@ -51282,10 +51282,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "4GB / 128GB",
         "ram": "4 GB (+8 GB extended)",
         "storage": "128 GB (microSD supported)",
-        "pricePKR": 30645,
+        "pricePKR": 30995,
         "officialPricePKR": 35099,
         "marketPriceRangePKR": {
-          "min": 31499,
+          "min": 30995,
           "max": 35099
         }
       }
@@ -51339,7 +51339,7 @@ export const PHONES_DATA: PhoneSpec[] = [
       "/images/phones/dcode-cygnal-evo-2-main.webp",
       "/images/phones/dcode-cygnal-evo-2-arctic-white.webp"
     ],
-    "price": 30645,
+    "price": 30995,
     "metaTitle": "Dcode Cygnal EVO 2 Price in Pakistan & Specs",
     "metaDescription": "Official Dcode Cygnal EVO 2 price in Pakistan starts at Rs. 31,499. Check full specifications (4 GB, 128 GB built-in, 13MP camera, 5000 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
     "colorImages": {
@@ -63490,7 +63490,7 @@ export const PHONES_DATA: PhoneSpec[] = [
     "pricePKR": 211995,
     "officialPricePKR": 250000,
     "marketPriceRangePKR": {
-      "min": 222995,
+      "min": 211995,
       "max": 250000
     },
     "variants": [
@@ -63511,10 +63511,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "8GB / 512 GB",
         "ram": "8 GB",
         "storage": "512 GB",
-        "pricePKR": 284995,
+        "pricePKR": 273495,
         "officialPricePKR": 320000,
         "marketPriceRangePKR": {
-          "min": 284995,
+          "min": 273495,
           "max": 320000
         }
       }
@@ -109103,11 +109103,11 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "4GB / 64GB",
         "ram": "4 GB (+8 GB extended RAM)",
         "storage": "64 GB",
-        "pricePKR": 22395,
+        "pricePKR": 22895,
         "officialPricePKR": 22395,
         "marketPriceRangePKR": {
-          "min": 22395,
-          "max": 22395
+          "min": 22895,
+          "max": 22895
         }
       }
     ],
@@ -154239,10 +154239,10 @@ export const PHONES_DATA: PhoneSpec[] = [
     "name": "Honor X9e S",
     "brand": "Honor",
     "model": "X9e S 5G (8GB/256GB)",
-    "pricePKR": 127995,
+    "pricePKR": 128995,
     "officialPricePKR": 134999,
     "marketPriceRangePKR": {
-      "min": 129995,
+      "min": 128995,
       "max": 134999
     },
     "variants": [
@@ -154251,10 +154251,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "8GB / 256GB",
         "ram": "8 GB",
         "storage": "256 GB (UFS 3.1)",
-        "pricePKR": 127995,
+        "pricePKR": 128995,
         "officialPricePKR": 134999,
         "marketPriceRangePKR": {
-          "min": 129995,
+          "min": 128995,
           "max": 134999
         }
       }
@@ -154312,7 +154312,7 @@ export const PHONES_DATA: PhoneSpec[] = [
       "/images/phones/honor-x9e-s-midnight-black.webp",
       "/images/phones/honor-x9e-s-glacier-white.webp"
     ],
-    "price": 127995,
+    "price": 128995,
     "metaTitle": "Honor X9e S Price in Pakistan & Specs",
     "metaDescription": "Official Honor X9e S price in Pakistan starts at Rs. 129,995. Check full specifications (8 GB, 256 GB built-in, 50MP main with OIS, 8560 mAh battery), and real-time market prices across Karachi, Lahore, Islamabad, and nationwide.",
     "colorImages": {
@@ -163090,10 +163090,10 @@ export const PHONES_DATA: PhoneSpec[] = [
         "name": "8GB / 256GB",
         "ram": "8 GB",
         "storage": "256 GB",
-        "pricePKR": 179999,
+        "pricePKR": 157995,
         "officialPricePKR": 179999,
         "marketPriceRangePKR": {
-          "min": 179999,
+          "min": 157995,
           "max": 179999
         }
       }
