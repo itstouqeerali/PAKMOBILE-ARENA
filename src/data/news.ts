@@ -2,6 +2,80 @@ import { NewsArticle } from '../types';
 
 export const NEWS_DATA: NewsArticle[] = [
   {
+    "id": "infinix-smart-20e-pakistan-retail-rs-38000-january-2027",
+    "slug": "infinix-smart-20e-pakistan-retail-rs-38000-january-2027",
+    "title": "Infinix Smart 20e Reaches Pakistan Retail Shelves From Rs 38,000 — 120Hz Screen on a Budget",
+    "summary": "The Infinix Smart 20e arrived at Pakistan retail on 1 January, reported at Rs 38,000 (4GB/64GB) and Rs 50,000 (6GB/128GB). No official Infinix Pakistan or PriceOye listing yet, so confirm the price before buying.",
+    "category": "Smartphones & Hardware",
+    "author": "PakMobile Arena Tech Desk",
+    "date": "January 2, 2027",
+    "isoDate": "2027-01-02",
+    "readTime": "3 min read",
+    "imageUrl": "/images/phones/infinix-smart-20-main.webp",
+    "image": "/images/phones/infinix-smart-20-main.webp",
+    "tags": [
+      "Infinix",
+      "Infinix Smart 20e",
+      "Budget Phones",
+      "Mobile Prices Pakistan"
+    ],
+    "metaTitle": "Infinix Smart 20e Price in Pakistan: Retail Arrival From Rs 38,000 | PakMobile Arena",
+    "metaDescription": "Infinix Smart 20e reached Pakistan retail on 1 January 2027, reported Rs 38,000 (4GB/64GB) and Rs 50,000 (6GB/128GB). 120Hz 6.75-inch screen, Unisoc T7250, 5,000mAh. Official listing pending.",
+    "content": [
+      {
+        "heading": "Budget Phone, Fast Screen",
+        "paragraphs": [
+          "The Infinix Smart 20e reached Pakistan retail shelves on 1 January 2027, reported at Rs 38,000 for the 4GB/64GB version and Rs 50,000 for 6GB/128GB, in Night Pulse, Silver Dancer, Deep Cherry and Hush Blue. These are reported retail figures — Infinix Pakistan has not published an official price yet and there is no PriceOye listing, so confirm the exact price and warranty with your seller before paying.",
+          "For the money you get a 6.75-inch 720p IPS display with a 120Hz refresh rate, a Unisoc T7250 processor, Android 16 with XOS 16, IP64 splash resistance, a side fingerprint reader, microSD expansion and a 5,000mAh battery with 10W charging. Cameras are basic: 8MP at the back and 5MP for selfies, and the phone is 4G only."
+        ]
+      },
+      {
+        "heading": "Who Should Consider It",
+        "paragraphs": [
+          "The Smart 20e suits buyers who want a big, smooth screen for calls, social apps and video at the lowest possible price, and who do not need 5G or strong cameras. Note the jump to Rs 50,000 for the 6GB/128GB version is large — at that level, compare it against other budget phones in our Infinix catalog before deciding.",
+          "We will add the Smart 20e to our catalog with a verified price as soon as an official Infinix Pakistan or PriceOye listing appears. Until then, treat any price below Rs 38,000 with suspicion and never pay an advance to an unknown seller."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oppo-a7c-egypt-launch-7000mah-battery-january-2027",
+    "slug": "oppo-a7c-egypt-launch-7000mah-battery-january-2027",
+    "title": "Oppo A7c Launches in Egypt With a Huge 7,000mAh Battery — No Pakistan Launch Yet",
+    "summary": "Oppo launched the budget A7c in Egypt on 1 January with a 7,000mAh battery and IP64 rating at around $215. There is no Pakistan launch date or official Pakistan price yet.",
+    "category": "Smartphones & Hardware",
+    "author": "PakMobile Arena Tech Desk",
+    "date": "January 2, 2027",
+    "isoDate": "2027-01-02",
+    "readTime": "2 min read",
+    "imageUrl": "/images/phones/oppo-a6-main.webp",
+    "image": "/images/phones/oppo-a6-main.webp",
+    "tags": [
+      "Oppo",
+      "Oppo A7c",
+      "Budget Phones",
+      "Upcoming Phones"
+    ],
+    "metaTitle": "Oppo A7c Egypt Launch: 7,000mAh Battery, No Pakistan Price Yet | PakMobile Arena",
+    "metaDescription": "Oppo A7c launched in Egypt on 1 January 2027 with a 7,000mAh battery, IP64 and Unisoc T7250 at around $215. No Pakistan launch or official Pakistan price announced yet.",
+    "content": [
+      {
+        "heading": "Big Battery, Budget Specs",
+        "paragraphs": [
+          "Oppo launched the A7c in Egypt on 1 January 2027 at around $215 for the 4GB/64GB version. The headline feature is a very large 7,000mAh battery in an 8.95mm, 215g body with an IP64 rating. Inside is a Unisoc T7250 processor with a 720p display — clearly a phone built for endurance and everyday tasks, not gaming.",
+          "That dollar figure is only a conversion, not a Pakistan price. Oppo has not announced a Pakistan launch date or official Pakistan price for the A7c, and it is not in our catalog."
+        ]
+      },
+      {
+        "heading": "What It Means for Pakistan Buyers",
+        "paragraphs": [
+          "Budget phones with very large batteries have been popular in Pakistan, so an A7c launch here would not be surprising — but until Oppo Pakistan announces it, any rupee price you see online is a guess. Do not pay advances for 'pre-orders'.",
+          "If you need a long-battery budget phone today, compare the current Oppo A-series models in our catalog, where prices are re-checked against Pakistani retailers. We will add the A7c with a verified price if and when it officially launches in Pakistan."
+        ]
+      }
+    ]
+  },
+  {
     "id": "samsung-pakistan-holiday-sale-ended-prices-back-up-december-2026",
     "slug": "samsung-pakistan-holiday-sale-ended-prices-back-up-december-2026",
     "title": "Samsung Pakistan Holiday Sale Ends — Galaxy A57, A37 and S26 Series Official Prices Jump Back Up",
